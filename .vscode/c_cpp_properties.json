@@ -1,0 +1,33 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "linux-clang-x64",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/mingya/miniconda3/envs/opencv4_env/include/opencv4",
+                "/tools/Xilinx/Vitis/2024.2/include",
+                "/tools/Xilinx/Vivado/2024.2/data/embeddedsw/lib/bsp/standalone_v9_2/**",
+                "/usr/include",
+                "/usr/local/include"
+            ],
+            "defines": [
+                "HLS_TEST"
+            ],
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/**",
+                    "/home/mingya/miniconda3/envs/opencv4_env/include/opencv4",
+                    // "/tools/Xilinx/Vivado/2024.2/data/embeddedsw/lib/bsp/standalone_v9_2/src/arm/cortexa9/**",
+                    "/tools/Xilinx/Vitis/2024.2/include"
+                ],
+                "limitSymbolsToIncludedHeaders": true,
+                "databaseFilename": ""
+            }
+        }
+    ],
+    "version": 4
+}

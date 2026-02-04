@@ -1,0 +1,14 @@
+BasedOnStyle: Google
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 120
+AllowShortFunctionsOnASingleLine: Empty
+PointerBindsToType: false
+DerivePointerAlignment: false
+IndentPPDirectives: AfterHash
+
+# HLS-friendly tweaks
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations: true
+PointerAlignment: Left
+IndentGotoLabels: true

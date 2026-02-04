@@ -1,0 +1,19 @@
+{
+    "editor.formatOnSave": false,
+    // "[cpp]": {
+    //     "editor.defaultFormatter": "xaver.clang-format",
+    //     "editor.formatOnSave": false
+    // },
+    // "[c]": {
+    //     "editor.defaultFormatter": "xaver.clang-format",
+    //     "editor.formatOnSave": false
+    // },
+    // "emeraldwalk.runonsave": {
+    //     "commands": [
+    //         {
+    //             "match": "\\.([ch]pp|c|cc|cpp|h)$",
+    //             "cmd": "clang-format -i \"${file}\" && python3 \"${workspaceFolder}/tools/fix_pragmas.py\" \"${file}\""
+    //         }
+    //     ]
+    // }
+}
