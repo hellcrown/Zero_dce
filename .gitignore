@@ -1,0 +1,10 @@
+# HLS/Vivado outputs
+zero_dce_prj/
+build/
+
+# Generated images
+images/output/
+
+# Tool logs/journals
+*.log
+*.jou

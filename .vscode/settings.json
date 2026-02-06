@@ -1,5 +1,11 @@
 {
     "editor.formatOnSave": false,
+    "chat.tools.terminal.autoApprove": {
+        "/^vitis_hls run_hls\\.tcl$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    },
     // "[cpp]": {
     //     "editor.defaultFormatter": "xaver.clang-format",
     //     "editor.formatOnSave": false

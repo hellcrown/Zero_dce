@@ -1,0 +1,366 @@
+<stg><name>downsample_to_ddr</name>
+
+
+<trans_list>
+
+<trans id="14" from="1" to="2">
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+</trans>
+</trans_list>
+
+
+
+<state_list>
+
+<state id="1" st_id="1">
+
+<operation id="3" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="9" bw="9" op_0_bw="9" op_1_bw="9">
+<![CDATA[
+entry:0 %out_width_read_1 = read i9 @_ssdm_op_Read.ap_auto.i9, i9 %out_width_read
+
+]]></Node>
+<StgValue><ssdm name="out_width_read_1"/></StgValue>
+</operation>
+
+<operation id="4" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="10" bw="8" op_0_bw="8" op_1_bw="8">
+<![CDATA[
+entry:1 %out_height_read_1 = read i8 @_ssdm_op_Read.ap_auto.i8, i8 %out_height_read
+
+]]></Node>
+<StgValue><ssdm name="out_height_read_1"/></StgValue>
+</operation>
+
+<operation id="5" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="11" bw="11" op_0_bw="11" op_1_bw="11">
+<![CDATA[
+entry:2 %width_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %width
+
+]]></Node>
+<StgValue><ssdm name="width_read"/></StgValue>
+</operation>
+
+<operation id="6" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="12" bw="10" op_0_bw="10" op_1_bw="10">
+<![CDATA[
+entry:3 %height_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %height
+
+]]></Node>
+<StgValue><ssdm name="height_read"/></StgValue>
+</operation>
+
+<operation id="7" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="13" bw="64" op_0_bw="64" op_1_bw="64">
+<![CDATA[
+entry:4 %lowres_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %lowres_ddr
+
+]]></Node>
+<StgValue><ssdm name="lowres_ddr_read"/></StgValue>
+</operation>
+
+<operation id="8" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="14" bw="64" op_0_bw="64" op_1_bw="64">
+<![CDATA[
+entry:5 %in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img
+
+]]></Node>
+<StgValue><ssdm name="in_img_read"/></StgValue>
+</operation>
+
+<operation id="9" st_id="1" stage="2" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="17" bw="64" op_0_bw="64" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="8" op_6_bw="9" op_7_bw="10" op_8_bw="11">
+<![CDATA[
+entry:8 %call_ret = call i64 @downsample_12x, i32 %gmem0, i64 %in_img_read, i128 %gmem1, i64 %lowres_ddr_read, i8 %out_height_read_1, i9 %out_width_read_1, i10 %height_read, i11 %width_read
+
+]]></Node>
+<StgValue><ssdm name="call_ret"/></StgValue>
+</operation>
+</state>
+
+<state id="2" st_id="2">
+
+<operation id="10" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="15" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<![CDATA[
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="11" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="16" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<![CDATA[
+entry:7 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="12" st_id="2" stage="1" lat="2">
+<core></core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="17" bw="64" op_0_bw="64" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="8" op_6_bw="9" op_7_bw="10" op_8_bw="11">
+<![CDATA[
+entry:8 %call_ret = call i64 @downsample_12x, i32 %gmem0, i64 %in_img_read, i128 %gmem1, i64 %lowres_ddr_read, i8 %out_height_read_1, i9 %out_width_read_1, i10 %height_read, i11 %width_read
+
+]]></Node>
+<StgValue><ssdm name="call_ret"/></StgValue>
+</operation>
+
+<operation id="13" st_id="2" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="18" bw="0" op_0_bw="64">
+<![CDATA[
+entry:9 %ret_ln209 = ret i64 %call_ret
+
+]]></Node>
+<StgValue><ssdm name="ret_ln209"/></StgValue>
+</operation>
+</state>
+</state_list>
+
+
+<ports>
+<port id="15" name="gmem0" dir="0" iftype="4">
+<core>NULL</core><StgValue><ssdm name="gmem0"/><MemPortTyVec>0 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="16" name="in_img" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="in_img"/></StgValue>
+</port>
+<port id="17" name="gmem1" dir="1" iftype="4">
+<core>NULL</core><StgValue><ssdm name="gmem1"/><MemPortTyVec>1 </MemPortTyVec>
+</StgValue>
+</port>
+<port id="18" name="lowres_ddr" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="lowres_ddr"/></StgValue>
+</port>
+<port id="19" name="height" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="height"/></StgValue>
+</port>
+<port id="20" name="width" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="width"/></StgValue>
+</port>
+<port id="21" name="out_height_read" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="out_height_read"/></StgValue>
+</port>
+<port id="22" name="out_width_read" dir="0" iftype="0">
+<core>NULL</core><StgValue><ssdm name="out_width_read"/></StgValue>
+</port>
+</ports>
+
+
+<dataflows>
+<dataflow id="24" from="_ssdm_op_Read.ap_auto.i9" to="out_width_read_1" fromId="23" toId="3">
+</dataflow>
+<dataflow id="25" from="out_width_read" to="out_width_read_1" fromId="22" toId="3">
+</dataflow>
+<dataflow id="27" from="_ssdm_op_Read.ap_auto.i8" to="out_height_read_1" fromId="26" toId="4">
+</dataflow>
+<dataflow id="28" from="out_height_read" to="out_height_read_1" fromId="21" toId="4">
+</dataflow>
+<dataflow id="30" from="_ssdm_op_Read.ap_auto.i11" to="width_read" fromId="29" toId="5">
+</dataflow>
+<dataflow id="31" from="width" to="width_read" fromId="20" toId="5">
+</dataflow>
+<dataflow id="33" from="_ssdm_op_Read.ap_auto.i10" to="height_read" fromId="32" toId="6">
+</dataflow>
+<dataflow id="34" from="height" to="height_read" fromId="19" toId="6">
+</dataflow>
+<dataflow id="36" from="_ssdm_op_Read.ap_auto.i64" to="lowres_ddr_read" fromId="35" toId="7">
+</dataflow>
+<dataflow id="37" from="lowres_ddr" to="lowres_ddr_read" fromId="18" toId="7">
+</dataflow>
+<dataflow id="38" from="_ssdm_op_Read.ap_auto.i64" to="in_img_read" fromId="35" toId="8">
+</dataflow>
+<dataflow id="39" from="in_img" to="in_img_read" fromId="16" toId="8">
+</dataflow>
+<dataflow id="41" from="downsample_12x" to="call_ret" fromId="40" toId="9">
+</dataflow>
+<dataflow id="42" from="gmem0" to="call_ret" fromId="15" toId="9">
+</dataflow>
+<dataflow id="43" from="in_img_read" to="call_ret" fromId="8" toId="9">
+</dataflow>
+<dataflow id="44" from="gmem1" to="call_ret" fromId="17" toId="9">
+</dataflow>
+<dataflow id="45" from="lowres_ddr_read" to="call_ret" fromId="7" toId="9">
+</dataflow>
+<dataflow id="46" from="out_height_read_1" to="call_ret" fromId="4" toId="9">
+</dataflow>
+<dataflow id="47" from="out_width_read_1" to="call_ret" fromId="3" toId="9">
+</dataflow>
+<dataflow id="48" from="height_read" to="call_ret" fromId="6" toId="9">
+</dataflow>
+<dataflow id="49" from="width_read" to="call_ret" fromId="5" toId="9">
+</dataflow>
+<dataflow id="51" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="50" toId="10">
+</dataflow>
+<dataflow id="52" from="gmem1" to="specinterface_ln0" fromId="17" toId="10">
+</dataflow>
+<dataflow id="54" from="empty_41" to="specinterface_ln0" fromId="53" toId="10">
+</dataflow>
+<dataflow id="56" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="10">
+</dataflow>
+<dataflow id="57" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="10">
+</dataflow>
+<dataflow id="59" from="empty_11" to="specinterface_ln0" fromId="58" toId="10">
+</dataflow>
+<dataflow id="60" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="10">
+</dataflow>
+<dataflow id="62" from="StgValue_61" to="specinterface_ln0" fromId="61" toId="10">
+</dataflow>
+<dataflow id="64" from="empty_26" to="specinterface_ln0" fromId="63" toId="10">
+</dataflow>
+<dataflow id="66" from="empty_13" to="specinterface_ln0" fromId="65" toId="10">
+</dataflow>
+<dataflow id="67" from="empty_11" to="specinterface_ln0" fromId="58" toId="10">
+</dataflow>
+<dataflow id="69" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="10">
+</dataflow>
+<dataflow id="70" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="10">
+</dataflow>
+<dataflow id="71" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="10">
+</dataflow>
+<dataflow id="72" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="10">
+</dataflow>
+<dataflow id="73" from="empty_11" to="specinterface_ln0" fromId="58" toId="10">
+</dataflow>
+<dataflow id="74" from="empty_11" to="specinterface_ln0" fromId="58" toId="10">
+</dataflow>
+<dataflow id="76" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="10">
+</dataflow>
+<dataflow id="77" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="10">
+</dataflow>
+<dataflow id="78" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="10">
+</dataflow>
+<dataflow id="79" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="50" toId="11">
+</dataflow>
+<dataflow id="80" from="gmem0" to="specinterface_ln0" fromId="15" toId="11">
+</dataflow>
+<dataflow id="81" from="empty_41" to="specinterface_ln0" fromId="53" toId="11">
+</dataflow>
+<dataflow id="82" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="11">
+</dataflow>
+<dataflow id="83" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="11">
+</dataflow>
+<dataflow id="84" from="empty_11" to="specinterface_ln0" fromId="58" toId="11">
+</dataflow>
+<dataflow id="85" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="11">
+</dataflow>
+<dataflow id="87" from="StgValue_86" to="specinterface_ln0" fromId="86" toId="11">
+</dataflow>
+<dataflow id="89" from="empty_12" to="specinterface_ln0" fromId="88" toId="11">
+</dataflow>
+<dataflow id="90" from="empty_13" to="specinterface_ln0" fromId="65" toId="11">
+</dataflow>
+<dataflow id="91" from="empty_11" to="specinterface_ln0" fromId="58" toId="11">
+</dataflow>
+<dataflow id="92" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="11">
+</dataflow>
+<dataflow id="93" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="11">
+</dataflow>
+<dataflow id="94" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="11">
+</dataflow>
+<dataflow id="95" from="StgValue_68" to="specinterface_ln0" fromId="68" toId="11">
+</dataflow>
+<dataflow id="96" from="empty_11" to="specinterface_ln0" fromId="58" toId="11">
+</dataflow>
+<dataflow id="97" from="empty_11" to="specinterface_ln0" fromId="58" toId="11">
+</dataflow>
+<dataflow id="98" from="StgValue_75" to="specinterface_ln0" fromId="75" toId="11">
+</dataflow>
+<dataflow id="99" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="11">
+</dataflow>
+<dataflow id="100" from="StgValue_55" to="specinterface_ln0" fromId="55" toId="11">
+</dataflow>
+<dataflow id="101" from="downsample_12x" to="call_ret" fromId="40" toId="12">
+</dataflow>
+<dataflow id="102" from="gmem0" to="call_ret" fromId="15" toId="12">
+</dataflow>
+<dataflow id="103" from="in_img_read" to="call_ret" fromId="8" toId="12">
+</dataflow>
+<dataflow id="104" from="gmem1" to="call_ret" fromId="17" toId="12">
+</dataflow>
+<dataflow id="105" from="lowres_ddr_read" to="call_ret" fromId="7" toId="12">
+</dataflow>
+<dataflow id="106" from="out_height_read_1" to="call_ret" fromId="4" toId="12">
+</dataflow>
+<dataflow id="107" from="out_width_read_1" to="call_ret" fromId="3" toId="12">
+</dataflow>
+<dataflow id="108" from="height_read" to="call_ret" fromId="6" toId="12">
+</dataflow>
+<dataflow id="109" from="width_read" to="call_ret" fromId="5" toId="12">
+</dataflow>
+<dataflow id="110" from="call_ret" to="ret_ln209" fromId="12" toId="13">
+</dataflow>
+</dataflows>
+
+
+</stg>

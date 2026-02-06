@@ -1,0 +1,450 @@
+
+
+================================================================
+== Vitis HLS Report for 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1'
+================================================================
+* Date:           Fri Feb  6 08:57:05 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        zero_dce_prj
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  14.600 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+-----------+-----+---------+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute)  |    Interval   |                    Pipeline                    |
+    |   min   |   max   |    min   |    max    | min |   max   |                      Type                      |
+    +---------+---------+----------+-----------+-----+---------+------------------------------------------------+
+    |       12|  2764809|  0.240 us|  55.296 ms|    6|  2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+-----------+-----+---------+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------------+---------+---------+----------+-----------+-----------+------------+----------+
+        |                    |  Latency (cycles) | Iteration|  Initiation Interval  |    Trip    |          |
+        |      Loop Name     |   min   |   max   |  Latency |  achieved |   target  |    Count   | Pipelined|
+        +--------------------+---------+---------+----------+-----------+-----------+------------+----------+
+        |- VITIS_LOOP_763_1  |       10|  2764807|        11|          3|          3|  1 ~ 921600|       yes|
+        +--------------------+---------+---------+----------+-----------+-----------+------------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 3, depth = 11
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 11
+* Pipeline : 1
+  Pipeline-0 : II = 3, D = 11, States = { 1 2 3 4 5 6 7 8 9 10 11 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 5.37>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%count_1 = alloca i32 1" [code/zero_dce.cpp:760]   --->   Operation 14 'alloca' 'count_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%i = alloca i32 1" [code/zero_dce.cpp:763]   --->   Operation 15 'alloca' 'i' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%chunks = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 16 'alloca' 'chunks' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%chunks_1 = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 17 'alloca' 'chunks_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%chunks_2 = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 18 'alloca' 'chunks_2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%chunks_3 = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 19 'alloca' 'chunks_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%chunks_4 = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 20 'alloca' 'chunks_4' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%chunks_5 = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 21 'alloca' 'chunks_5' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%chunks_6 = alloca i32 1" [code/zero_dce.cpp:757]   --->   Operation 22 'alloca' 'chunks_6' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%word_idx = alloca i32 1" [code/zero_dce.cpp:761]   --->   Operation 23 'alloca' 'word_idx' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%p_0_027216 = alloca i32 1"   --->   Operation 24 'alloca' 'p_0_027216' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%p_0_027027 = alloca i32 1"   --->   Operation 25 'alloca' 'p_0_027027' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%p_0_026838 = alloca i32 1"   --->   Operation 26 'alloca' 'p_0_026838' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%p_0_026649 = alloca i32 1"   --->   Operation 27 'alloca' 'p_0_026649' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%p_0_026460 = alloca i32 1"   --->   Operation 28 'alloca' 'p_0_026460' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%p_0_026271 = alloca i32 1"   --->   Operation 29 'alloca' 'p_0_026271' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%p_0_026082 = alloca i32 1"   --->   Operation 30 'alloca' 'p_0_026082' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%p_0_025893 = alloca i32 1"   --->   Operation 31 'alloca' 'p_0_025893' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf"   --->   Operation 32 'read' 'img_buf_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%sext_ln763_read = read i62 @_ssdm_op_Read.ap_auto.i62, i62 %sext_ln763"   --->   Operation 33 'read' 'sext_ln763_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%npix_read = read i20 @_ssdm_op_Read.ap_auto.i20, i20 %npix"   --->   Operation 34 'read' 'npix_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%sext_ln763_cast = sext i62 %sext_ln763_read"   --->   Operation 35 'sext' 'sext_ln763_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 36 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 37 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (1.58ns)   --->   "%store_ln761 = store i32 0, i32 %word_idx" [code/zero_dce.cpp:761]   --->   Operation 38 'store' 'store_ln761' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 39 [1/1] (1.58ns)   --->   "%store_ln763 = store i20 0, i20 %i" [code/zero_dce.cpp:763]   --->   Operation 39 'store' 'store_ln763' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 40 [1/1] (1.58ns)   --->   "%store_ln760 = store i3 0, i3 %count_1" [code/zero_dce.cpp:760]   --->   Operation 40 'store' 'store_ln760' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%br_ln0 = br void %VITIS_LOOP_768_2"   --->   Operation 41 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%i_1 = load i20 %i" [code/zero_dce.cpp:763]   --->   Operation 42 'load' 'i_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 43 [1/1] (2.19ns)   --->   "%icmp_ln763 = icmp_eq  i20 %i_1, i20 %npix_read" [code/zero_dce.cpp:763]   --->   Operation 43 'icmp' 'icmp_ln763' <Predicate = true> <Delay = 2.19> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.19> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 44 [1/1] (2.19ns)   --->   "%add_ln763 = add i20 %i_1, i20 1" [code/zero_dce.cpp:763]   --->   Operation 44 'add' 'add_ln763' <Predicate = true> <Delay = 2.19> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.19> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%br_ln763 = br i1 %icmp_ln763, void %VITIS_LOOP_768_2.split, void %for.end34.loopexit.exitStub" [code/zero_dce.cpp:763]   --->   Operation 45 'br' 'br_ln763' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 46 [1/1] (1.58ns)   --->   "%store_ln763 = store i20 %add_ln763, i20 %i" [code/zero_dce.cpp:763]   --->   Operation 46 'store' 'store_ln763' <Predicate = (!icmp_ln763)> <Delay = 1.58>
+
+State 2 <SV = 1> <Delay = 14.6>
+ST_2 : Operation 47 [1/1] (0.00ns)   --->   "%k = load i3 %count_1"   --->   Operation 47 'load' 'k' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 48 [1/1] (0.00ns)   --->   "%word_idx_7 = load i32 %word_idx" [code/zero_dce.cpp:778]   --->   Operation 48 'load' 'word_idx_7' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 49 [1/1] (0.00ns)   --->   "%zext_ln763 = zext i3 %k" [code/zero_dce.cpp:763]   --->   Operation 49 'zext' 'zext_ln763' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 50 [1/1] (0.00ns)   --->   "%gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln763_cast" [code/zero_dce.cpp:763]   --->   Operation 50 'getelementptr' 'gmem0_addr' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 51 [1/1] (14.6ns)   --->   "%px = read i32 @_ssdm_op_Read.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:767]   --->   Operation 51 'read' 'px' <Predicate = (!icmp_ln763)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_2 : Operation 52 [1/1] (0.00ns)   --->   "%trunc_ln770 = trunc i32 %px" [code/zero_dce.cpp:770]   --->   Operation 52 'trunc' 'trunc_ln770' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 53 [1/1] (0.00ns)   --->   "%tmp = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %px, i32 7" [code/zero_dce.cpp:770]   --->   Operation 53 'bitselect' 'tmp' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 54 [1/1] (1.65ns)   --->   "%count_8 = add i4 %zext_ln763, i4 1" [code/zero_dce.cpp:773]   --->   Operation 54 'add' 'count_8' <Predicate = (!icmp_ln763)> <Delay = 1.65> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.65> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 55 [1/1] (0.00ns)   --->   "%trunc_ln775 = trunc i4 %count_8" [code/zero_dce.cpp:775]   --->   Operation 55 'trunc' 'trunc_ln775' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 56 [1/1] (1.73ns)   --->   "%icmp_ln775 = icmp_eq  i4 %count_8, i4 8" [code/zero_dce.cpp:775]   --->   Operation 56 'icmp' 'icmp_ln775' <Predicate = (!icmp_ln763)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 57 [1/1] (0.00ns)   --->   "%shl_ln2 = bitconcatenate i36 @_ssdm_op_BitConcatenate.i36.i32.i4, i32 %word_idx_7, i4 0" [code/zero_dce.cpp:778]   --->   Operation 57 'bitconcatenate' 'shl_ln2' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_2 : Operation 58 [1/1] (0.00ns)   --->   "%sext_ln778 = sext i36 %shl_ln2" [code/zero_dce.cpp:778]   --->   Operation 58 'sext' 'sext_ln778' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_2 : Operation 59 [1/1] (3.52ns)   --->   "%add_ln778 = add i64 %sext_ln778, i64 %img_buf_read" [code/zero_dce.cpp:778]   --->   Operation 59 'add' 'add_ln778' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 3.52> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 3.52> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 60 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i60 @_ssdm_op_PartSelect.i60.i64.i32.i32, i64 %add_ln778, i32 4, i32 63" [code/zero_dce.cpp:778]   --->   Operation 60 'partselect' 'trunc_ln' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_2 : Operation 61 [1/1] (0.00ns)   --->   "%tmp_s = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %px, i32 8, i32 15" [code/zero_dce.cpp:770]   --->   Operation 61 'partselect' 'tmp_s' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 62 [1/1] (0.00ns)   --->   "%tmp_35 = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %px, i32 15" [code/zero_dce.cpp:770]   --->   Operation 62 'bitselect' 'tmp_35' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 63 [1/1] (0.00ns)   --->   "%tmp_14 = partselect i8 @_ssdm_op_PartSelect.i8.i32.i32.i32, i32 %px, i32 16, i32 23" [code/zero_dce.cpp:770]   --->   Operation 63 'partselect' 'tmp_14' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_2 : Operation 64 [1/1] (0.00ns)   --->   "%tmp_36 = bitselect i1 @_ssdm_op_BitSelect.i1.i32.i32, i32 %px, i32 23" [code/zero_dce.cpp:770]   --->   Operation 64 'bitselect' 'tmp_36' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+
+State 3 <SV = 2> <Delay = 14.6>
+ST_3 : Operation 65 [1/1] (0.00ns)   --->   "%chunks_7 = load i16 %chunks"   --->   Operation 65 'load' 'chunks_7' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 66 [1/1] (0.00ns)   --->   "%chunks_15 = load i16 %chunks_1"   --->   Operation 66 'load' 'chunks_15' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 67 [1/1] (0.00ns)   --->   "%chunks_23 = load i16 %chunks_2"   --->   Operation 67 'load' 'chunks_23' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 68 [1/1] (0.00ns)   --->   "%chunks_31 = load i16 %chunks_3"   --->   Operation 68 'load' 'chunks_31' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 69 [1/1] (0.00ns)   --->   "%chunks_32 = load i16 %chunks_4"   --->   Operation 69 'load' 'chunks_32' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 70 [1/1] (0.00ns)   --->   "%chunks_33 = load i16 %chunks_5"   --->   Operation 70 'load' 'chunks_33' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 71 [1/1] (0.00ns)   --->   "%chunks_34 = load i16 %chunks_6"   --->   Operation 71 'load' 'chunks_34' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 72 [1/1] (0.00ns)   --->   "%p_0_027216_load = load i16 %p_0_027216"   --->   Operation 72 'load' 'p_0_027216_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 73 [1/1] (0.00ns)   --->   "%p_0_027027_load = load i16 %p_0_027027"   --->   Operation 73 'load' 'p_0_027027_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 74 [1/1] (0.00ns)   --->   "%p_0_026838_load = load i16 %p_0_026838"   --->   Operation 74 'load' 'p_0_026838_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 75 [1/1] (0.00ns)   --->   "%p_0_026649_load = load i16 %p_0_026649"   --->   Operation 75 'load' 'p_0_026649_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 76 [1/1] (0.00ns)   --->   "%p_0_026460_load = load i16 %p_0_026460"   --->   Operation 76 'load' 'p_0_026460_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 77 [1/1] (0.00ns)   --->   "%p_0_026271_load = load i16 %p_0_026271"   --->   Operation 77 'load' 'p_0_026271_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 78 [1/1] (0.00ns)   --->   "%p_0_026082_load = load i16 %p_0_026082"   --->   Operation 78 'load' 'p_0_026082_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 79 [1/1] (0.00ns)   --->   "%p_0_025893_load = load i16 %p_0_025893"   --->   Operation 79 'load' 'p_0_025893_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 80 [1/1] (0.00ns)   --->   "%speclooptripcount_ln0 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 1, i64 921600, i64 0"   --->   Operation 80 'speclooptripcount' 'speclooptripcount_ln0' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 81 [1/1] (0.00ns)   --->   "%specpipeline_ln766 = specpipeline void @_ssdm_op_SpecPipeline, i32 3, i32 0, i32 0, i32 0, void @empty_11" [code/zero_dce.cpp:766]   --->   Operation 81 'specpipeline' 'specpipeline_ln766' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 82 [1/1] (0.00ns)   --->   "%specloopname_ln763 = specloopname void @_ssdm_op_SpecLoopName, void @empty_40" [code/zero_dce.cpp:763]   --->   Operation 82 'specloopname' 'specloopname_ln763' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 83 [1/1] (0.00ns)   --->   "%shl_ln = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i8.i8, i8 %trunc_ln770, i8 0" [code/zero_dce.cpp:770]   --->   Operation 83 'bitconcatenate' 'shl_ln' <Predicate = (!icmp_ln763 & !tmp)> <Delay = 0.00>
+ST_3 : Operation 84 [1/1] (0.80ns)   --->   "%select_ln770 = select i1 %tmp, i16 32767, i16 %shl_ln" [code/zero_dce.cpp:770]   --->   Operation 84 'select' 'select_ln770' <Predicate = (!icmp_ln763)> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 85 [1/1] (0.00ns)   --->   "%shl_ln770_1 = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i16.i8, i16 %select_ln770, i8 0" [code/zero_dce.cpp:770]   --->   Operation 85 'bitconcatenate' 'shl_ln770_1' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 86 [1/1] (0.00ns)   --->   "%zext_ln770 = zext i24 %shl_ln770_1" [code/zero_dce.cpp:770]   --->   Operation 86 'zext' 'zext_ln770' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 87 [1/1] (6.91ns)   --->   "%mul_ln770 = mul i49 %zext_ln770, i49 16777729" [code/zero_dce.cpp:770]   --->   Operation 87 'mul' 'mul_ln770' <Predicate = (!icmp_ln763)> <Delay = 6.91> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 6.91> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 88 [1/1] (0.00ns)   --->   "%v_7 = partselect i9 @_ssdm_op_PartSelect.i9.i49.i32.i32, i49 %mul_ln770, i32 39, i32 47" [code/zero_dce.cpp:770]   --->   Operation 88 'partselect' 'v_7' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 89 [1/1] (0.00ns)   --->   "%zext_ln770_1 = zext i9 %v_7" [code/zero_dce.cpp:770]   --->   Operation 89 'zext' 'zext_ln770_1' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 90 [1/1] (2.42ns)   --->   "%switch_ln772 = switch i3 %k, void %arrayidx11.exit, i3 0, void %arrayidx11.case.0, i3 1, void %arrayidx11.case.1, i3 2, void %arrayidx11.case.2, i3 3, void %arrayidx11.case.3, i3 4, void %arrayidx11.case.4, i3 5, void %arrayidx11.case.5, i3 6, void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 90 'switch' 'switch_ln772' <Predicate = (!icmp_ln763)> <Delay = 2.42>
+ST_3 : Operation 91 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 91 'br' 'br_ln772' <Predicate = (!icmp_ln763 & k == 5)> <Delay = 2.42>
+ST_3 : Operation 92 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 92 'br' 'br_ln772' <Predicate = (!icmp_ln763 & k == 4)> <Delay = 2.42>
+ST_3 : Operation 93 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 93 'br' 'br_ln772' <Predicate = (!icmp_ln763 & k == 3)> <Delay = 2.42>
+ST_3 : Operation 94 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 94 'br' 'br_ln772' <Predicate = (!icmp_ln763 & k == 2)> <Delay = 2.42>
+ST_3 : Operation 95 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 95 'br' 'br_ln772' <Predicate = (!icmp_ln763 & k == 1)> <Delay = 2.42>
+ST_3 : Operation 96 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc" [code/zero_dce.cpp:772]   --->   Operation 96 'br' 'br_ln772' <Predicate = (!icmp_ln763 & k == 0)> <Delay = 2.42>
+ST_3 : Operation 97 [1/1] (2.42ns)   --->   "%br_ln775 = br i1 %icmp_ln775, void %for.inc, void %if.then" [code/zero_dce.cpp:775]   --->   Operation 97 'br' 'br_ln775' <Predicate = (!icmp_ln763 & k == 7)> <Delay = 2.42>
+ST_3 : Operation 98 [1/1] (2.55ns)   --->   "%word_idx_8 = add i32 %word_idx_7, i32 1" [code/zero_dce.cpp:778]   --->   Operation 98 'add' 'word_idx_8' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 99 [1/1] (0.00ns)   --->   "%sext_ln778_1 = sext i60 %trunc_ln" [code/zero_dce.cpp:778]   --->   Operation 99 'sext' 'sext_ln778_1' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_3 : Operation 100 [1/1] (0.00ns)   --->   "%gmem2_addr = getelementptr i128 %gmem2, i64 %sext_ln778_1" [code/zero_dce.cpp:778]   --->   Operation 100 'getelementptr' 'gmem2_addr' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_3 : Operation 101 [1/1] (14.6ns)   --->   "%gmem2_addr_req = writereq i1 @_ssdm_op_WriteReq.m_axi.i128P1A, i128 %gmem2_addr, i64 1" [code/zero_dce.cpp:778]   --->   Operation 101 'writereq' 'gmem2_addr_req' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_3 : Operation 102 [1/1] (2.42ns)   --->   "%br_ln780 = br void %for.inc" [code/zero_dce.cpp:780]   --->   Operation 102 'br' 'br_ln780' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 2.42>
+ST_3 : Operation 103 [1/1] (0.00ns)   --->   "%word_idx_2 = phi i32 %word_idx_8, void %if.then, i32 %word_idx_7, void %arrayidx11.case.5, i32 %word_idx_7, void %arrayidx11.case.4, i32 %word_idx_7, void %arrayidx11.case.3, i32 %word_idx_7, void %arrayidx11.case.2, i32 %word_idx_7, void %arrayidx11.case.1, i32 %word_idx_7, void %arrayidx11.case.0, i32 %word_idx_7, void %VITIS_LOOP_768_2.split, i32 %word_idx_7, void %arrayidx11.exit"   --->   Operation 103 'phi' 'word_idx_2' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 104 [1/1] (0.00ns)   --->   "%count = phi i3 0, void %if.then, i3 6, void %arrayidx11.case.5, i3 5, void %arrayidx11.case.4, i3 4, void %arrayidx11.case.3, i3 3, void %arrayidx11.case.2, i3 2, void %arrayidx11.case.1, i3 1, void %arrayidx11.case.0, i3 7, void %VITIS_LOOP_768_2.split, i3 %trunc_ln775, void %arrayidx11.exit" [code/zero_dce.cpp:775]   --->   Operation 104 'phi' 'count' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 105 [1/1] (0.00ns)   --->   "%zext_ln757 = zext i3 %count" [code/zero_dce.cpp:757]   --->   Operation 105 'zext' 'zext_ln757' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 106 [1/1] (0.00ns)   --->   "%shl_ln770_2 = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i8.i8, i8 %tmp_s, i8 0" [code/zero_dce.cpp:770]   --->   Operation 106 'bitconcatenate' 'shl_ln770_2' <Predicate = (!icmp_ln763 & !tmp_35)> <Delay = 0.00>
+ST_3 : Operation 107 [1/1] (0.80ns)   --->   "%select_ln770_1 = select i1 %tmp_35, i16 32767, i16 %shl_ln770_2" [code/zero_dce.cpp:770]   --->   Operation 107 'select' 'select_ln770_1' <Predicate = (!icmp_ln763)> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 108 [1/1] (0.00ns)   --->   "%shl_ln770_3 = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i16.i8, i16 %select_ln770_1, i8 0" [code/zero_dce.cpp:770]   --->   Operation 108 'bitconcatenate' 'shl_ln770_3' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 109 [1/1] (0.00ns)   --->   "%zext_ln770_2 = zext i24 %shl_ln770_3" [code/zero_dce.cpp:770]   --->   Operation 109 'zext' 'zext_ln770_2' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 110 [1/1] (6.91ns)   --->   "%mul_ln770_1 = mul i49 %zext_ln770_2, i49 16777729" [code/zero_dce.cpp:770]   --->   Operation 110 'mul' 'mul_ln770_1' <Predicate = (!icmp_ln763)> <Delay = 6.91> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 6.91> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 111 [1/1] (0.00ns)   --->   "%v_6 = partselect i9 @_ssdm_op_PartSelect.i9.i49.i32.i32, i49 %mul_ln770_1, i32 39, i32 47" [code/zero_dce.cpp:770]   --->   Operation 111 'partselect' 'v_6' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 112 [1/1] (1.65ns)   --->   "%count_9 = add i4 %zext_ln757, i4 1" [code/zero_dce.cpp:773]   --->   Operation 112 'add' 'count_9' <Predicate = (!icmp_ln763)> <Delay = 1.65> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.65> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 113 [1/1] (0.00ns)   --->   "%trunc_ln775_1 = trunc i4 %count_9" [code/zero_dce.cpp:775]   --->   Operation 113 'trunc' 'trunc_ln775_1' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_3 : Operation 114 [1/1] (1.73ns)   --->   "%icmp_ln775_1 = icmp_eq  i4 %count_9, i4 8" [code/zero_dce.cpp:775]   --->   Operation 114 'icmp' 'icmp_ln775_1' <Predicate = (!icmp_ln763)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 115 [1/1] (0.00ns)   --->   "%shl_ln778_1 = bitconcatenate i36 @_ssdm_op_BitConcatenate.i36.i32.i4, i32 %word_idx_2, i4 0" [code/zero_dce.cpp:778]   --->   Operation 115 'bitconcatenate' 'shl_ln778_1' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+ST_3 : Operation 116 [1/1] (0.00ns)   --->   "%sext_ln778_2 = sext i36 %shl_ln778_1" [code/zero_dce.cpp:778]   --->   Operation 116 'sext' 'sext_ln778_2' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+ST_3 : Operation 117 [1/1] (3.52ns)   --->   "%add_ln778_2 = add i64 %sext_ln778_2, i64 %img_buf_read" [code/zero_dce.cpp:778]   --->   Operation 117 'add' 'add_ln778_2' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 3.52> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 3.52> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 118 [1/1] (0.00ns)   --->   "%trunc_ln778_1 = partselect i60 @_ssdm_op_PartSelect.i60.i64.i32.i32, i64 %add_ln778_2, i32 4, i32 63" [code/zero_dce.cpp:778]   --->   Operation 118 'partselect' 'trunc_ln778_1' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+
+State 4 <SV = 3> <Delay = 14.6>
+ST_4 : Operation 119 [1/1] (0.00ns)   --->   "%w = bitconcatenate i121 @_ssdm_op_BitConcatenate.i121.i9.i16.i16.i16.i16.i16.i16.i16, i9 %v_7, i16 %chunks_34, i16 %chunks_33, i16 %chunks_32, i16 %chunks_31, i16 %chunks_23, i16 %chunks_15, i16 %chunks_7" [code/zero_dce.cpp:777]   --->   Operation 119 'bitconcatenate' 'w' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_4 : Operation 120 [1/1] (0.00ns)   --->   "%zext_ln776 = zext i121 %w" [code/zero_dce.cpp:776]   --->   Operation 120 'zext' 'zext_ln776' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 0.00>
+ST_4 : Operation 121 [1/1] (14.6ns)   --->   "%write_ln778 = write void @_ssdm_op_Write.m_axi.i128P1A, i128 %gmem2_addr, i128 %zext_ln776, i16 65535" [code/zero_dce.cpp:778]   --->   Operation 121 'write' 'write_ln778' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 5> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_4 : Operation 122 [1/1] (0.00ns)   --->   "%chunks_14 = phi i16 %chunks_34, void %if.then, i16 %chunks_34, void %arrayidx11.case.5, i16 %chunks_34, void %arrayidx11.case.4, i16 %chunks_34, void %arrayidx11.case.3, i16 %chunks_34, void %arrayidx11.case.2, i16 %chunks_34, void %arrayidx11.case.1, i16 %chunks_34, void %arrayidx11.case.0, i16 %zext_ln770_1, void %VITIS_LOOP_768_2.split, i16 %chunks_34, void %arrayidx11.exit"   --->   Operation 122 'phi' 'chunks_14' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 123 [1/1] (0.00ns)   --->   "%chunks_13 = phi i16 %chunks_33, void %if.then, i16 %zext_ln770_1, void %arrayidx11.case.5, i16 %chunks_33, void %arrayidx11.case.4, i16 %chunks_33, void %arrayidx11.case.3, i16 %chunks_33, void %arrayidx11.case.2, i16 %chunks_33, void %arrayidx11.case.1, i16 %chunks_33, void %arrayidx11.case.0, i16 %chunks_33, void %VITIS_LOOP_768_2.split, i16 %chunks_33, void %arrayidx11.exit"   --->   Operation 123 'phi' 'chunks_13' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 124 [1/1] (0.00ns)   --->   "%chunks_12 = phi i16 %chunks_32, void %if.then, i16 %chunks_32, void %arrayidx11.case.5, i16 %zext_ln770_1, void %arrayidx11.case.4, i16 %chunks_32, void %arrayidx11.case.3, i16 %chunks_32, void %arrayidx11.case.2, i16 %chunks_32, void %arrayidx11.case.1, i16 %chunks_32, void %arrayidx11.case.0, i16 %chunks_32, void %VITIS_LOOP_768_2.split, i16 %chunks_32, void %arrayidx11.exit"   --->   Operation 124 'phi' 'chunks_12' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 125 [1/1] (0.00ns)   --->   "%chunks_11 = phi i16 %chunks_31, void %if.then, i16 %chunks_31, void %arrayidx11.case.5, i16 %chunks_31, void %arrayidx11.case.4, i16 %zext_ln770_1, void %arrayidx11.case.3, i16 %chunks_31, void %arrayidx11.case.2, i16 %chunks_31, void %arrayidx11.case.1, i16 %chunks_31, void %arrayidx11.case.0, i16 %chunks_31, void %VITIS_LOOP_768_2.split, i16 %chunks_31, void %arrayidx11.exit"   --->   Operation 125 'phi' 'chunks_11' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 126 [1/1] (0.00ns)   --->   "%chunks_10 = phi i16 %chunks_23, void %if.then, i16 %chunks_23, void %arrayidx11.case.5, i16 %chunks_23, void %arrayidx11.case.4, i16 %chunks_23, void %arrayidx11.case.3, i16 %zext_ln770_1, void %arrayidx11.case.2, i16 %chunks_23, void %arrayidx11.case.1, i16 %chunks_23, void %arrayidx11.case.0, i16 %chunks_23, void %VITIS_LOOP_768_2.split, i16 %chunks_23, void %arrayidx11.exit"   --->   Operation 126 'phi' 'chunks_10' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 127 [1/1] (0.00ns)   --->   "%chunks_9 = phi i16 %chunks_15, void %if.then, i16 %chunks_15, void %arrayidx11.case.5, i16 %chunks_15, void %arrayidx11.case.4, i16 %chunks_15, void %arrayidx11.case.3, i16 %chunks_15, void %arrayidx11.case.2, i16 %zext_ln770_1, void %arrayidx11.case.1, i16 %chunks_15, void %arrayidx11.case.0, i16 %chunks_15, void %VITIS_LOOP_768_2.split, i16 %chunks_15, void %arrayidx11.exit"   --->   Operation 127 'phi' 'chunks_9' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 128 [1/1] (0.00ns)   --->   "%chunks_8 = phi i16 %chunks_7, void %if.then, i16 %chunks_7, void %arrayidx11.case.5, i16 %chunks_7, void %arrayidx11.case.4, i16 %chunks_7, void %arrayidx11.case.3, i16 %chunks_7, void %arrayidx11.case.2, i16 %chunks_7, void %arrayidx11.case.1, i16 %zext_ln770_1, void %arrayidx11.case.0, i16 %chunks_7, void %VITIS_LOOP_768_2.split, i16 %chunks_7, void %arrayidx11.exit"   --->   Operation 128 'phi' 'chunks_8' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 129 [1/1] (0.00ns)   --->   "%p_0_025891 = phi i16 %zext_ln770_1, void %if.then, i16 %p_0_025893_load, void %arrayidx11.case.5, i16 %p_0_025893_load, void %arrayidx11.case.4, i16 %p_0_025893_load, void %arrayidx11.case.3, i16 %p_0_025893_load, void %arrayidx11.case.2, i16 %p_0_025893_load, void %arrayidx11.case.1, i16 %p_0_025893_load, void %arrayidx11.case.0, i16 %p_0_025893_load, void %VITIS_LOOP_768_2.split, i16 %zext_ln770_1, void %arrayidx11.exit" [code/zero_dce.cpp:770]   --->   Operation 129 'phi' 'p_0_025891' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 130 [1/1] (0.00ns)   --->   "%p_0_026080 = phi i16 %chunks_34, void %if.then, i16 %p_0_026082_load, void %arrayidx11.case.5, i16 %p_0_026082_load, void %arrayidx11.case.4, i16 %p_0_026082_load, void %arrayidx11.case.3, i16 %p_0_026082_load, void %arrayidx11.case.2, i16 %p_0_026082_load, void %arrayidx11.case.1, i16 %p_0_026082_load, void %arrayidx11.case.0, i16 %zext_ln770_1, void %VITIS_LOOP_768_2.split, i16 %p_0_026082_load, void %arrayidx11.exit"   --->   Operation 130 'phi' 'p_0_026080' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 131 [1/1] (0.00ns)   --->   "%p_0_026269 = phi i16 %chunks_33, void %if.then, i16 %zext_ln770_1, void %arrayidx11.case.5, i16 %p_0_026271_load, void %arrayidx11.case.4, i16 %p_0_026271_load, void %arrayidx11.case.3, i16 %p_0_026271_load, void %arrayidx11.case.2, i16 %p_0_026271_load, void %arrayidx11.case.1, i16 %p_0_026271_load, void %arrayidx11.case.0, i16 %p_0_026271_load, void %VITIS_LOOP_768_2.split, i16 %p_0_026271_load, void %arrayidx11.exit"   --->   Operation 131 'phi' 'p_0_026269' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 132 [1/1] (0.00ns)   --->   "%p_0_026458 = phi i16 %chunks_32, void %if.then, i16 %p_0_026460_load, void %arrayidx11.case.5, i16 %zext_ln770_1, void %arrayidx11.case.4, i16 %p_0_026460_load, void %arrayidx11.case.3, i16 %p_0_026460_load, void %arrayidx11.case.2, i16 %p_0_026460_load, void %arrayidx11.case.1, i16 %p_0_026460_load, void %arrayidx11.case.0, i16 %p_0_026460_load, void %VITIS_LOOP_768_2.split, i16 %p_0_026460_load, void %arrayidx11.exit"   --->   Operation 132 'phi' 'p_0_026458' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 133 [1/1] (0.00ns)   --->   "%p_0_026647 = phi i16 %chunks_31, void %if.then, i16 %p_0_026649_load, void %arrayidx11.case.5, i16 %p_0_026649_load, void %arrayidx11.case.4, i16 %zext_ln770_1, void %arrayidx11.case.3, i16 %p_0_026649_load, void %arrayidx11.case.2, i16 %p_0_026649_load, void %arrayidx11.case.1, i16 %p_0_026649_load, void %arrayidx11.case.0, i16 %p_0_026649_load, void %VITIS_LOOP_768_2.split, i16 %p_0_026649_load, void %arrayidx11.exit"   --->   Operation 133 'phi' 'p_0_026647' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 134 [1/1] (0.00ns)   --->   "%p_0_026836 = phi i16 %chunks_23, void %if.then, i16 %p_0_026838_load, void %arrayidx11.case.5, i16 %p_0_026838_load, void %arrayidx11.case.4, i16 %p_0_026838_load, void %arrayidx11.case.3, i16 %zext_ln770_1, void %arrayidx11.case.2, i16 %p_0_026838_load, void %arrayidx11.case.1, i16 %p_0_026838_load, void %arrayidx11.case.0, i16 %p_0_026838_load, void %VITIS_LOOP_768_2.split, i16 %p_0_026838_load, void %arrayidx11.exit"   --->   Operation 134 'phi' 'p_0_026836' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 135 [1/1] (0.00ns)   --->   "%p_0_027025 = phi i16 %chunks_15, void %if.then, i16 %p_0_027027_load, void %arrayidx11.case.5, i16 %p_0_027027_load, void %arrayidx11.case.4, i16 %p_0_027027_load, void %arrayidx11.case.3, i16 %p_0_027027_load, void %arrayidx11.case.2, i16 %zext_ln770_1, void %arrayidx11.case.1, i16 %p_0_027027_load, void %arrayidx11.case.0, i16 %p_0_027027_load, void %VITIS_LOOP_768_2.split, i16 %p_0_027027_load, void %arrayidx11.exit"   --->   Operation 135 'phi' 'p_0_027025' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 136 [1/1] (0.00ns)   --->   "%p_0_027214 = phi i16 %chunks_7, void %if.then, i16 %p_0_027216_load, void %arrayidx11.case.5, i16 %p_0_027216_load, void %arrayidx11.case.4, i16 %p_0_027216_load, void %arrayidx11.case.3, i16 %p_0_027216_load, void %arrayidx11.case.2, i16 %p_0_027216_load, void %arrayidx11.case.1, i16 %zext_ln770_1, void %arrayidx11.case.0, i16 %p_0_027216_load, void %VITIS_LOOP_768_2.split, i16 %p_0_027216_load, void %arrayidx11.exit"   --->   Operation 136 'phi' 'p_0_027214' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 137 [1/1] (0.00ns)   --->   "%zext_ln770_3 = zext i9 %v_6" [code/zero_dce.cpp:770]   --->   Operation 137 'zext' 'zext_ln770_3' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 138 [1/1] (2.42ns)   --->   "%switch_ln772 = switch i3 %count, void %arrayidx11.1.exit, i3 0, void %arrayidx11.1.case.0, i3 1, void %arrayidx11.1.case.1, i3 2, void %arrayidx11.1.case.2, i3 3, void %arrayidx11.1.case.3, i3 4, void %arrayidx11.1.case.4, i3 5, void %arrayidx11.1.case.5, i3 6, void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 138 'switch' 'switch_ln772' <Predicate = (!icmp_ln763)> <Delay = 2.42>
+ST_4 : Operation 139 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 139 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count == 5)> <Delay = 2.42>
+ST_4 : Operation 140 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 140 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count == 4)> <Delay = 2.42>
+ST_4 : Operation 141 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 141 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count == 3)> <Delay = 2.42>
+ST_4 : Operation 142 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 142 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count == 2)> <Delay = 2.42>
+ST_4 : Operation 143 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 143 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count == 1)> <Delay = 2.42>
+ST_4 : Operation 144 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.1" [code/zero_dce.cpp:772]   --->   Operation 144 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count == 0)> <Delay = 2.42>
+ST_4 : Operation 145 [1/1] (2.42ns)   --->   "%br_ln775 = br i1 %icmp_ln775_1, void %for.inc.1, void %if.then.1" [code/zero_dce.cpp:775]   --->   Operation 145 'br' 'br_ln775' <Predicate = (!icmp_ln763 & count == 7)> <Delay = 2.42>
+ST_4 : Operation 146 [1/1] (2.55ns)   --->   "%word_idx_9 = add i32 %word_idx_2, i32 1" [code/zero_dce.cpp:778]   --->   Operation 146 'add' 'word_idx_9' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 147 [1/1] (0.00ns)   --->   "%sext_ln778_3 = sext i60 %trunc_ln778_1" [code/zero_dce.cpp:778]   --->   Operation 147 'sext' 'sext_ln778_3' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+ST_4 : Operation 148 [1/1] (0.00ns)   --->   "%gmem2_addr_5 = getelementptr i128 %gmem2, i64 %sext_ln778_3" [code/zero_dce.cpp:778]   --->   Operation 148 'getelementptr' 'gmem2_addr_5' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+ST_4 : Operation 149 [1/1] (14.6ns)   --->   "%gmem2_addr_6_req = writereq i1 @_ssdm_op_WriteReq.m_axi.i128P1A, i128 %gmem2_addr_5, i64 1" [code/zero_dce.cpp:778]   --->   Operation 149 'writereq' 'gmem2_addr_6_req' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_4 : Operation 150 [1/1] (2.42ns)   --->   "%br_ln780 = br void %for.inc.1" [code/zero_dce.cpp:780]   --->   Operation 150 'br' 'br_ln780' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 2.42>
+ST_4 : Operation 151 [1/1] (0.00ns)   --->   "%chunks_22 = phi i16 %chunks_14, void %if.then.1, i16 %chunks_14, void %arrayidx11.1.case.5, i16 %chunks_14, void %arrayidx11.1.case.4, i16 %chunks_14, void %arrayidx11.1.case.3, i16 %chunks_14, void %arrayidx11.1.case.2, i16 %chunks_14, void %arrayidx11.1.case.1, i16 %chunks_14, void %arrayidx11.1.case.0, i16 %zext_ln770_3, void %for.inc, i16 %chunks_14, void %arrayidx11.1.exit"   --->   Operation 151 'phi' 'chunks_22' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 152 [1/1] (0.00ns)   --->   "%chunks_21 = phi i16 %chunks_13, void %if.then.1, i16 %zext_ln770_3, void %arrayidx11.1.case.5, i16 %chunks_13, void %arrayidx11.1.case.4, i16 %chunks_13, void %arrayidx11.1.case.3, i16 %chunks_13, void %arrayidx11.1.case.2, i16 %chunks_13, void %arrayidx11.1.case.1, i16 %chunks_13, void %arrayidx11.1.case.0, i16 %chunks_13, void %for.inc, i16 %chunks_13, void %arrayidx11.1.exit"   --->   Operation 152 'phi' 'chunks_21' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 153 [1/1] (0.00ns)   --->   "%chunks_20 = phi i16 %chunks_12, void %if.then.1, i16 %chunks_12, void %arrayidx11.1.case.5, i16 %zext_ln770_3, void %arrayidx11.1.case.4, i16 %chunks_12, void %arrayidx11.1.case.3, i16 %chunks_12, void %arrayidx11.1.case.2, i16 %chunks_12, void %arrayidx11.1.case.1, i16 %chunks_12, void %arrayidx11.1.case.0, i16 %chunks_12, void %for.inc, i16 %chunks_12, void %arrayidx11.1.exit"   --->   Operation 153 'phi' 'chunks_20' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 154 [1/1] (0.00ns)   --->   "%chunks_19 = phi i16 %chunks_11, void %if.then.1, i16 %chunks_11, void %arrayidx11.1.case.5, i16 %chunks_11, void %arrayidx11.1.case.4, i16 %zext_ln770_3, void %arrayidx11.1.case.3, i16 %chunks_11, void %arrayidx11.1.case.2, i16 %chunks_11, void %arrayidx11.1.case.1, i16 %chunks_11, void %arrayidx11.1.case.0, i16 %chunks_11, void %for.inc, i16 %chunks_11, void %arrayidx11.1.exit"   --->   Operation 154 'phi' 'chunks_19' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 155 [1/1] (0.00ns)   --->   "%chunks_18 = phi i16 %chunks_10, void %if.then.1, i16 %chunks_10, void %arrayidx11.1.case.5, i16 %chunks_10, void %arrayidx11.1.case.4, i16 %chunks_10, void %arrayidx11.1.case.3, i16 %zext_ln770_3, void %arrayidx11.1.case.2, i16 %chunks_10, void %arrayidx11.1.case.1, i16 %chunks_10, void %arrayidx11.1.case.0, i16 %chunks_10, void %for.inc, i16 %chunks_10, void %arrayidx11.1.exit"   --->   Operation 155 'phi' 'chunks_18' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 156 [1/1] (0.00ns)   --->   "%chunks_17 = phi i16 %chunks_9, void %if.then.1, i16 %chunks_9, void %arrayidx11.1.case.5, i16 %chunks_9, void %arrayidx11.1.case.4, i16 %chunks_9, void %arrayidx11.1.case.3, i16 %chunks_9, void %arrayidx11.1.case.2, i16 %zext_ln770_3, void %arrayidx11.1.case.1, i16 %chunks_9, void %arrayidx11.1.case.0, i16 %chunks_9, void %for.inc, i16 %chunks_9, void %arrayidx11.1.exit"   --->   Operation 156 'phi' 'chunks_17' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 157 [1/1] (0.00ns)   --->   "%chunks_16 = phi i16 %chunks_8, void %if.then.1, i16 %chunks_8, void %arrayidx11.1.case.5, i16 %chunks_8, void %arrayidx11.1.case.4, i16 %chunks_8, void %arrayidx11.1.case.3, i16 %chunks_8, void %arrayidx11.1.case.2, i16 %chunks_8, void %arrayidx11.1.case.1, i16 %zext_ln770_3, void %arrayidx11.1.case.0, i16 %chunks_8, void %for.inc, i16 %chunks_8, void %arrayidx11.1.exit"   --->   Operation 157 'phi' 'chunks_16' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 158 [1/1] (0.00ns)   --->   "%p_0_025889 = phi i16 %zext_ln770_3, void %if.then.1, i16 %p_0_025891, void %arrayidx11.1.case.5, i16 %p_0_025891, void %arrayidx11.1.case.4, i16 %p_0_025891, void %arrayidx11.1.case.3, i16 %p_0_025891, void %arrayidx11.1.case.2, i16 %p_0_025891, void %arrayidx11.1.case.1, i16 %p_0_025891, void %arrayidx11.1.case.0, i16 %p_0_025891, void %for.inc, i16 %zext_ln770_3, void %arrayidx11.1.exit" [code/zero_dce.cpp:770]   --->   Operation 158 'phi' 'p_0_025889' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 159 [1/1] (0.00ns)   --->   "%p_0_026078 = phi i16 %chunks_14, void %if.then.1, i16 %p_0_026080, void %arrayidx11.1.case.5, i16 %p_0_026080, void %arrayidx11.1.case.4, i16 %p_0_026080, void %arrayidx11.1.case.3, i16 %p_0_026080, void %arrayidx11.1.case.2, i16 %p_0_026080, void %arrayidx11.1.case.1, i16 %p_0_026080, void %arrayidx11.1.case.0, i16 %zext_ln770_3, void %for.inc, i16 %p_0_026080, void %arrayidx11.1.exit"   --->   Operation 159 'phi' 'p_0_026078' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 160 [1/1] (0.00ns)   --->   "%p_0_026267 = phi i16 %chunks_13, void %if.then.1, i16 %zext_ln770_3, void %arrayidx11.1.case.5, i16 %p_0_026269, void %arrayidx11.1.case.4, i16 %p_0_026269, void %arrayidx11.1.case.3, i16 %p_0_026269, void %arrayidx11.1.case.2, i16 %p_0_026269, void %arrayidx11.1.case.1, i16 %p_0_026269, void %arrayidx11.1.case.0, i16 %p_0_026269, void %for.inc, i16 %p_0_026269, void %arrayidx11.1.exit"   --->   Operation 160 'phi' 'p_0_026267' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 161 [1/1] (0.00ns)   --->   "%p_0_026456 = phi i16 %chunks_12, void %if.then.1, i16 %p_0_026458, void %arrayidx11.1.case.5, i16 %zext_ln770_3, void %arrayidx11.1.case.4, i16 %p_0_026458, void %arrayidx11.1.case.3, i16 %p_0_026458, void %arrayidx11.1.case.2, i16 %p_0_026458, void %arrayidx11.1.case.1, i16 %p_0_026458, void %arrayidx11.1.case.0, i16 %p_0_026458, void %for.inc, i16 %p_0_026458, void %arrayidx11.1.exit"   --->   Operation 161 'phi' 'p_0_026456' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 162 [1/1] (0.00ns)   --->   "%p_0_026645 = phi i16 %chunks_11, void %if.then.1, i16 %p_0_026647, void %arrayidx11.1.case.5, i16 %p_0_026647, void %arrayidx11.1.case.4, i16 %zext_ln770_3, void %arrayidx11.1.case.3, i16 %p_0_026647, void %arrayidx11.1.case.2, i16 %p_0_026647, void %arrayidx11.1.case.1, i16 %p_0_026647, void %arrayidx11.1.case.0, i16 %p_0_026647, void %for.inc, i16 %p_0_026647, void %arrayidx11.1.exit"   --->   Operation 162 'phi' 'p_0_026645' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 163 [1/1] (0.00ns)   --->   "%p_0_026834 = phi i16 %chunks_10, void %if.then.1, i16 %p_0_026836, void %arrayidx11.1.case.5, i16 %p_0_026836, void %arrayidx11.1.case.4, i16 %p_0_026836, void %arrayidx11.1.case.3, i16 %zext_ln770_3, void %arrayidx11.1.case.2, i16 %p_0_026836, void %arrayidx11.1.case.1, i16 %p_0_026836, void %arrayidx11.1.case.0, i16 %p_0_026836, void %for.inc, i16 %p_0_026836, void %arrayidx11.1.exit"   --->   Operation 163 'phi' 'p_0_026834' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 164 [1/1] (0.00ns)   --->   "%p_0_027023 = phi i16 %chunks_9, void %if.then.1, i16 %p_0_027025, void %arrayidx11.1.case.5, i16 %p_0_027025, void %arrayidx11.1.case.4, i16 %p_0_027025, void %arrayidx11.1.case.3, i16 %p_0_027025, void %arrayidx11.1.case.2, i16 %zext_ln770_3, void %arrayidx11.1.case.1, i16 %p_0_027025, void %arrayidx11.1.case.0, i16 %p_0_027025, void %for.inc, i16 %p_0_027025, void %arrayidx11.1.exit"   --->   Operation 164 'phi' 'p_0_027023' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 165 [1/1] (0.00ns)   --->   "%p_0_027212 = phi i16 %chunks_8, void %if.then.1, i16 %p_0_027214, void %arrayidx11.1.case.5, i16 %p_0_027214, void %arrayidx11.1.case.4, i16 %p_0_027214, void %arrayidx11.1.case.3, i16 %p_0_027214, void %arrayidx11.1.case.2, i16 %p_0_027214, void %arrayidx11.1.case.1, i16 %zext_ln770_3, void %arrayidx11.1.case.0, i16 %p_0_027214, void %for.inc, i16 %p_0_027214, void %arrayidx11.1.exit"   --->   Operation 165 'phi' 'p_0_027212' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 166 [1/1] (0.00ns)   --->   "%word_idx_4 = phi i32 %word_idx_9, void %if.then.1, i32 %word_idx_2, void %arrayidx11.1.case.5, i32 %word_idx_2, void %arrayidx11.1.case.4, i32 %word_idx_2, void %arrayidx11.1.case.3, i32 %word_idx_2, void %arrayidx11.1.case.2, i32 %word_idx_2, void %arrayidx11.1.case.1, i32 %word_idx_2, void %arrayidx11.1.case.0, i32 %word_idx_2, void %for.inc, i32 %word_idx_2, void %arrayidx11.1.exit"   --->   Operation 166 'phi' 'word_idx_4' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 167 [1/1] (0.00ns)   --->   "%count_3 = phi i3 0, void %if.then.1, i3 6, void %arrayidx11.1.case.5, i3 5, void %arrayidx11.1.case.4, i3 4, void %arrayidx11.1.case.3, i3 3, void %arrayidx11.1.case.2, i3 2, void %arrayidx11.1.case.1, i3 1, void %arrayidx11.1.case.0, i3 7, void %for.inc, i3 %trunc_ln775_1, void %arrayidx11.1.exit" [code/zero_dce.cpp:775]   --->   Operation 167 'phi' 'count_3' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 168 [1/1] (0.00ns)   --->   "%zext_ln757_1 = zext i3 %count_3" [code/zero_dce.cpp:757]   --->   Operation 168 'zext' 'zext_ln757_1' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 169 [1/1] (0.00ns)   --->   "%shl_ln770_4 = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i8.i8, i8 %tmp_14, i8 0" [code/zero_dce.cpp:770]   --->   Operation 169 'bitconcatenate' 'shl_ln770_4' <Predicate = (!icmp_ln763 & !tmp_36)> <Delay = 0.00>
+ST_4 : Operation 170 [1/1] (0.80ns)   --->   "%select_ln770_2 = select i1 %tmp_36, i16 32767, i16 %shl_ln770_4" [code/zero_dce.cpp:770]   --->   Operation 170 'select' 'select_ln770_2' <Predicate = (!icmp_ln763)> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 171 [1/1] (0.00ns)   --->   "%shl_ln770_5 = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i16.i8, i16 %select_ln770_2, i8 0" [code/zero_dce.cpp:770]   --->   Operation 171 'bitconcatenate' 'shl_ln770_5' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 172 [1/1] (0.00ns)   --->   "%zext_ln770_4 = zext i24 %shl_ln770_5" [code/zero_dce.cpp:770]   --->   Operation 172 'zext' 'zext_ln770_4' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 173 [1/1] (6.91ns)   --->   "%mul_ln770_2 = mul i49 %zext_ln770_4, i49 16777729" [code/zero_dce.cpp:770]   --->   Operation 173 'mul' 'mul_ln770_2' <Predicate = (!icmp_ln763)> <Delay = 6.91> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 6.91> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 174 [1/1] (0.00ns)   --->   "%v = partselect i9 @_ssdm_op_PartSelect.i9.i49.i32.i32, i49 %mul_ln770_2, i32 39, i32 47" [code/zero_dce.cpp:770]   --->   Operation 174 'partselect' 'v' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 175 [1/1] (0.00ns)   --->   "%zext_ln770_5 = zext i9 %v" [code/zero_dce.cpp:770]   --->   Operation 175 'zext' 'zext_ln770_5' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 176 [1/1] (1.65ns)   --->   "%count_10 = add i4 %zext_ln757_1, i4 1" [code/zero_dce.cpp:773]   --->   Operation 176 'add' 'count_10' <Predicate = (!icmp_ln763)> <Delay = 1.65> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.65> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 177 [1/1] (0.00ns)   --->   "%trunc_ln775_2 = trunc i4 %count_10" [code/zero_dce.cpp:775]   --->   Operation 177 'trunc' 'trunc_ln775_2' <Predicate = (!icmp_ln763)> <Delay = 0.00>
+ST_4 : Operation 178 [1/1] (1.73ns)   --->   "%icmp_ln775_2 = icmp_eq  i4 %count_10, i4 8" [code/zero_dce.cpp:775]   --->   Operation 178 'icmp' 'icmp_ln775_2' <Predicate = (!icmp_ln763)> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 179 [1/1] (2.42ns)   --->   "%switch_ln772 = switch i3 %count_3, void %arrayidx11.2.exit, i3 0, void %arrayidx11.2.case.0, i3 1, void %arrayidx11.2.case.1, i3 2, void %arrayidx11.2.case.2, i3 3, void %arrayidx11.2.case.3, i3 4, void %arrayidx11.2.case.4, i3 5, void %arrayidx11.2.case.5, i3 6, void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 179 'switch' 'switch_ln772' <Predicate = (!icmp_ln763)> <Delay = 2.42>
+ST_4 : Operation 180 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 180 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count_3 == 5)> <Delay = 2.42>
+ST_4 : Operation 181 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 181 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count_3 == 4)> <Delay = 2.42>
+ST_4 : Operation 182 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 182 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count_3 == 3)> <Delay = 2.42>
+ST_4 : Operation 183 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 183 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count_3 == 2)> <Delay = 2.42>
+ST_4 : Operation 184 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 184 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count_3 == 1)> <Delay = 2.42>
+ST_4 : Operation 185 [1/1] (2.42ns)   --->   "%br_ln772 = br void %for.inc.2" [code/zero_dce.cpp:772]   --->   Operation 185 'br' 'br_ln772' <Predicate = (!icmp_ln763 & count_3 == 0)> <Delay = 2.42>
+ST_4 : Operation 186 [1/1] (2.42ns)   --->   "%br_ln775 = br i1 %icmp_ln775_2, void %for.inc.2, void %if.then.2" [code/zero_dce.cpp:775]   --->   Operation 186 'br' 'br_ln775' <Predicate = (!icmp_ln763 & count_3 == 7)> <Delay = 2.42>
+ST_4 : Operation 187 [1/1] (2.55ns)   --->   "%word_idx_10 = add i32 %word_idx_4, i32 1" [code/zero_dce.cpp:778]   --->   Operation 187 'add' 'word_idx_10' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 2.55> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 188 [1/1] (0.00ns)   --->   "%shl_ln778_2 = bitconcatenate i36 @_ssdm_op_BitConcatenate.i36.i32.i4, i32 %word_idx_4, i4 0" [code/zero_dce.cpp:778]   --->   Operation 188 'bitconcatenate' 'shl_ln778_2' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_4 : Operation 189 [1/1] (0.00ns)   --->   "%sext_ln778_4 = sext i36 %shl_ln778_2" [code/zero_dce.cpp:778]   --->   Operation 189 'sext' 'sext_ln778_4' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_4 : Operation 190 [1/1] (3.52ns)   --->   "%add_ln778_4 = add i64 %sext_ln778_4, i64 %img_buf_read" [code/zero_dce.cpp:778]   --->   Operation 190 'add' 'add_ln778_4' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 3.52> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 3.52> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 191 [1/1] (0.00ns)   --->   "%trunc_ln778_2 = partselect i60 @_ssdm_op_PartSelect.i60.i64.i32.i32, i64 %add_ln778_4, i32 4, i32 63" [code/zero_dce.cpp:778]   --->   Operation 191 'partselect' 'trunc_ln778_2' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_4 : Operation 192 [1/1] (2.42ns)   --->   "%br_ln780 = br void %for.inc.2" [code/zero_dce.cpp:780]   --->   Operation 192 'br' 'br_ln780' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 2.42>
+ST_4 : Operation 193 [1/1] (0.00ns)   --->   "%word_idx_6 = phi i32 %word_idx_10, void %if.then.2, i32 %word_idx_4, void %arrayidx11.2.case.5, i32 %word_idx_4, void %arrayidx11.2.case.4, i32 %word_idx_4, void %arrayidx11.2.case.3, i32 %word_idx_4, void %arrayidx11.2.case.2, i32 %word_idx_4, void %arrayidx11.2.case.1, i32 %word_idx_4, void %arrayidx11.2.case.0, i32 %word_idx_4, void %for.inc.1, i32 %word_idx_4, void %arrayidx11.2.exit"   --->   Operation 193 'phi' 'word_idx_6' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 194 [1/1] (0.00ns)   --->   "%count_5 = phi i3 0, void %if.then.2, i3 6, void %arrayidx11.2.case.5, i3 5, void %arrayidx11.2.case.4, i3 4, void %arrayidx11.2.case.3, i3 3, void %arrayidx11.2.case.2, i3 2, void %arrayidx11.2.case.1, i3 1, void %arrayidx11.2.case.0, i3 7, void %for.inc.1, i3 %trunc_ln775_2, void %arrayidx11.2.exit" [code/zero_dce.cpp:775]   --->   Operation 194 'phi' 'count_5' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 195 [1/1] (1.58ns)   --->   "%store_ln761 = store i32 %word_idx_6, i32 %word_idx" [code/zero_dce.cpp:761]   --->   Operation 195 'store' 'store_ln761' <Predicate = true> <Delay = 1.58>
+ST_4 : Operation 196 [1/1] (1.58ns)   --->   "%store_ln760 = store i3 %count_5, i3 %count_1" [code/zero_dce.cpp:760]   --->   Operation 196 'store' 'store_ln760' <Predicate = true> <Delay = 1.58>
+
+State 5 <SV = 4> <Delay = 14.6>
+ST_5 : Operation 197 [5/5] (14.6ns)   --->   "%gmem2_addr_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr" [code/zero_dce.cpp:778]   --->   Operation 197 'writeresp' 'gmem2_addr_resp' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_5 : Operation 198 [1/1] (0.00ns)   --->   "%w_6 = bitconcatenate i121 @_ssdm_op_BitConcatenate.i121.i9.i16.i16.i16.i16.i16.i16.i16, i9 %v_6, i16 %chunks_14, i16 %chunks_13, i16 %chunks_12, i16 %chunks_11, i16 %chunks_10, i16 %chunks_9, i16 %chunks_8" [code/zero_dce.cpp:777]   --->   Operation 198 'bitconcatenate' 'w_6' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+ST_5 : Operation 199 [1/1] (0.00ns)   --->   "%zext_ln776_1 = zext i121 %w_6" [code/zero_dce.cpp:776]   --->   Operation 199 'zext' 'zext_ln776_1' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 0.00>
+ST_5 : Operation 200 [1/1] (14.6ns)   --->   "%write_ln778 = write void @_ssdm_op_Write.m_axi.i128P1A, i128 %gmem2_addr_5, i128 %zext_ln776_1, i16 65535" [code/zero_dce.cpp:778]   --->   Operation 200 'write' 'write_ln778' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 5> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_5 : Operation 201 [1/1] (0.00ns)   --->   "%sext_ln778_5 = sext i60 %trunc_ln778_2" [code/zero_dce.cpp:778]   --->   Operation 201 'sext' 'sext_ln778_5' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_5 : Operation 202 [1/1] (0.00ns)   --->   "%gmem2_addr_6 = getelementptr i128 %gmem2, i64 %sext_ln778_5" [code/zero_dce.cpp:778]   --->   Operation 202 'getelementptr' 'gmem2_addr_6' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_5 : Operation 203 [1/1] (14.6ns)   --->   "%gmem2_addr_7_req = writereq i1 @_ssdm_op_WriteReq.m_axi.i128P1A, i128 %gmem2_addr_6, i64 1" [code/zero_dce.cpp:778]   --->   Operation 203 'writereq' 'gmem2_addr_7_req' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_5 : Operation 204 [1/1] (0.00ns)   --->   "%chunks_30 = phi i16 %chunks_22, void %if.then.2, i16 %chunks_22, void %arrayidx11.2.case.5, i16 %chunks_22, void %arrayidx11.2.case.4, i16 %chunks_22, void %arrayidx11.2.case.3, i16 %chunks_22, void %arrayidx11.2.case.2, i16 %chunks_22, void %arrayidx11.2.case.1, i16 %chunks_22, void %arrayidx11.2.case.0, i16 %zext_ln770_5, void %for.inc.1, i16 %chunks_22, void %arrayidx11.2.exit"   --->   Operation 204 'phi' 'chunks_30' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 205 [1/1] (0.00ns)   --->   "%chunks_29 = phi i16 %chunks_21, void %if.then.2, i16 %zext_ln770_5, void %arrayidx11.2.case.5, i16 %chunks_21, void %arrayidx11.2.case.4, i16 %chunks_21, void %arrayidx11.2.case.3, i16 %chunks_21, void %arrayidx11.2.case.2, i16 %chunks_21, void %arrayidx11.2.case.1, i16 %chunks_21, void %arrayidx11.2.case.0, i16 %chunks_21, void %for.inc.1, i16 %chunks_21, void %arrayidx11.2.exit"   --->   Operation 205 'phi' 'chunks_29' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 206 [1/1] (0.00ns)   --->   "%chunks_28 = phi i16 %chunks_20, void %if.then.2, i16 %chunks_20, void %arrayidx11.2.case.5, i16 %zext_ln770_5, void %arrayidx11.2.case.4, i16 %chunks_20, void %arrayidx11.2.case.3, i16 %chunks_20, void %arrayidx11.2.case.2, i16 %chunks_20, void %arrayidx11.2.case.1, i16 %chunks_20, void %arrayidx11.2.case.0, i16 %chunks_20, void %for.inc.1, i16 %chunks_20, void %arrayidx11.2.exit"   --->   Operation 206 'phi' 'chunks_28' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 207 [1/1] (0.00ns)   --->   "%chunks_27 = phi i16 %chunks_19, void %if.then.2, i16 %chunks_19, void %arrayidx11.2.case.5, i16 %chunks_19, void %arrayidx11.2.case.4, i16 %zext_ln770_5, void %arrayidx11.2.case.3, i16 %chunks_19, void %arrayidx11.2.case.2, i16 %chunks_19, void %arrayidx11.2.case.1, i16 %chunks_19, void %arrayidx11.2.case.0, i16 %chunks_19, void %for.inc.1, i16 %chunks_19, void %arrayidx11.2.exit"   --->   Operation 207 'phi' 'chunks_27' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 208 [1/1] (0.00ns)   --->   "%chunks_26 = phi i16 %chunks_18, void %if.then.2, i16 %chunks_18, void %arrayidx11.2.case.5, i16 %chunks_18, void %arrayidx11.2.case.4, i16 %chunks_18, void %arrayidx11.2.case.3, i16 %zext_ln770_5, void %arrayidx11.2.case.2, i16 %chunks_18, void %arrayidx11.2.case.1, i16 %chunks_18, void %arrayidx11.2.case.0, i16 %chunks_18, void %for.inc.1, i16 %chunks_18, void %arrayidx11.2.exit"   --->   Operation 208 'phi' 'chunks_26' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 209 [1/1] (0.00ns)   --->   "%chunks_25 = phi i16 %chunks_17, void %if.then.2, i16 %chunks_17, void %arrayidx11.2.case.5, i16 %chunks_17, void %arrayidx11.2.case.4, i16 %chunks_17, void %arrayidx11.2.case.3, i16 %chunks_17, void %arrayidx11.2.case.2, i16 %zext_ln770_5, void %arrayidx11.2.case.1, i16 %chunks_17, void %arrayidx11.2.case.0, i16 %chunks_17, void %for.inc.1, i16 %chunks_17, void %arrayidx11.2.exit"   --->   Operation 209 'phi' 'chunks_25' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 210 [1/1] (0.00ns)   --->   "%chunks_24 = phi i16 %chunks_16, void %if.then.2, i16 %chunks_16, void %arrayidx11.2.case.5, i16 %chunks_16, void %arrayidx11.2.case.4, i16 %chunks_16, void %arrayidx11.2.case.3, i16 %chunks_16, void %arrayidx11.2.case.2, i16 %chunks_16, void %arrayidx11.2.case.1, i16 %zext_ln770_5, void %arrayidx11.2.case.0, i16 %chunks_16, void %for.inc.1, i16 %chunks_16, void %arrayidx11.2.exit"   --->   Operation 210 'phi' 'chunks_24' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 211 [1/1] (0.00ns)   --->   "%p_0_025887 = phi i16 %zext_ln770_5, void %if.then.2, i16 %p_0_025889, void %arrayidx11.2.case.5, i16 %p_0_025889, void %arrayidx11.2.case.4, i16 %p_0_025889, void %arrayidx11.2.case.3, i16 %p_0_025889, void %arrayidx11.2.case.2, i16 %p_0_025889, void %arrayidx11.2.case.1, i16 %p_0_025889, void %arrayidx11.2.case.0, i16 %p_0_025889, void %for.inc.1, i16 %zext_ln770_5, void %arrayidx11.2.exit" [code/zero_dce.cpp:770]   --->   Operation 211 'phi' 'p_0_025887' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 212 [1/1] (0.00ns)   --->   "%p_0_026076 = phi i16 %chunks_22, void %if.then.2, i16 %p_0_026078, void %arrayidx11.2.case.5, i16 %p_0_026078, void %arrayidx11.2.case.4, i16 %p_0_026078, void %arrayidx11.2.case.3, i16 %p_0_026078, void %arrayidx11.2.case.2, i16 %p_0_026078, void %arrayidx11.2.case.1, i16 %p_0_026078, void %arrayidx11.2.case.0, i16 %zext_ln770_5, void %for.inc.1, i16 %p_0_026078, void %arrayidx11.2.exit"   --->   Operation 212 'phi' 'p_0_026076' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 213 [1/1] (0.00ns)   --->   "%p_0_026265 = phi i16 %chunks_21, void %if.then.2, i16 %zext_ln770_5, void %arrayidx11.2.case.5, i16 %p_0_026267, void %arrayidx11.2.case.4, i16 %p_0_026267, void %arrayidx11.2.case.3, i16 %p_0_026267, void %arrayidx11.2.case.2, i16 %p_0_026267, void %arrayidx11.2.case.1, i16 %p_0_026267, void %arrayidx11.2.case.0, i16 %p_0_026267, void %for.inc.1, i16 %p_0_026267, void %arrayidx11.2.exit"   --->   Operation 213 'phi' 'p_0_026265' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 214 [1/1] (0.00ns)   --->   "%p_0_026454 = phi i16 %chunks_20, void %if.then.2, i16 %p_0_026456, void %arrayidx11.2.case.5, i16 %zext_ln770_5, void %arrayidx11.2.case.4, i16 %p_0_026456, void %arrayidx11.2.case.3, i16 %p_0_026456, void %arrayidx11.2.case.2, i16 %p_0_026456, void %arrayidx11.2.case.1, i16 %p_0_026456, void %arrayidx11.2.case.0, i16 %p_0_026456, void %for.inc.1, i16 %p_0_026456, void %arrayidx11.2.exit"   --->   Operation 214 'phi' 'p_0_026454' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 215 [1/1] (0.00ns)   --->   "%p_0_026643 = phi i16 %chunks_19, void %if.then.2, i16 %p_0_026645, void %arrayidx11.2.case.5, i16 %p_0_026645, void %arrayidx11.2.case.4, i16 %zext_ln770_5, void %arrayidx11.2.case.3, i16 %p_0_026645, void %arrayidx11.2.case.2, i16 %p_0_026645, void %arrayidx11.2.case.1, i16 %p_0_026645, void %arrayidx11.2.case.0, i16 %p_0_026645, void %for.inc.1, i16 %p_0_026645, void %arrayidx11.2.exit"   --->   Operation 215 'phi' 'p_0_026643' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 216 [1/1] (0.00ns)   --->   "%p_0_026832 = phi i16 %chunks_18, void %if.then.2, i16 %p_0_026834, void %arrayidx11.2.case.5, i16 %p_0_026834, void %arrayidx11.2.case.4, i16 %p_0_026834, void %arrayidx11.2.case.3, i16 %zext_ln770_5, void %arrayidx11.2.case.2, i16 %p_0_026834, void %arrayidx11.2.case.1, i16 %p_0_026834, void %arrayidx11.2.case.0, i16 %p_0_026834, void %for.inc.1, i16 %p_0_026834, void %arrayidx11.2.exit"   --->   Operation 216 'phi' 'p_0_026832' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 217 [1/1] (0.00ns)   --->   "%p_0_027021 = phi i16 %chunks_17, void %if.then.2, i16 %p_0_027023, void %arrayidx11.2.case.5, i16 %p_0_027023, void %arrayidx11.2.case.4, i16 %p_0_027023, void %arrayidx11.2.case.3, i16 %p_0_027023, void %arrayidx11.2.case.2, i16 %zext_ln770_5, void %arrayidx11.2.case.1, i16 %p_0_027023, void %arrayidx11.2.case.0, i16 %p_0_027023, void %for.inc.1, i16 %p_0_027023, void %arrayidx11.2.exit"   --->   Operation 217 'phi' 'p_0_027021' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 218 [1/1] (0.00ns)   --->   "%p_0_027210 = phi i16 %chunks_16, void %if.then.2, i16 %p_0_027212, void %arrayidx11.2.case.5, i16 %p_0_027212, void %arrayidx11.2.case.4, i16 %p_0_027212, void %arrayidx11.2.case.3, i16 %p_0_027212, void %arrayidx11.2.case.2, i16 %p_0_027212, void %arrayidx11.2.case.1, i16 %zext_ln770_5, void %arrayidx11.2.case.0, i16 %p_0_027212, void %for.inc.1, i16 %p_0_027212, void %arrayidx11.2.exit"   --->   Operation 218 'phi' 'p_0_027210' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 219 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_025887, i16 %p_0_025893" [code/zero_dce.cpp:770]   --->   Operation 219 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 220 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_026076, i16 %p_0_026082" [code/zero_dce.cpp:770]   --->   Operation 220 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 221 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_026265, i16 %p_0_026271" [code/zero_dce.cpp:770]   --->   Operation 221 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 222 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_026454, i16 %p_0_026460" [code/zero_dce.cpp:770]   --->   Operation 222 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 223 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_026643, i16 %p_0_026649" [code/zero_dce.cpp:770]   --->   Operation 223 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 224 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_026832, i16 %p_0_026838" [code/zero_dce.cpp:770]   --->   Operation 224 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 225 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_027021, i16 %p_0_027027" [code/zero_dce.cpp:770]   --->   Operation 225 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 226 [1/1] (0.00ns)   --->   "%store_ln770 = store i16 %p_0_027210, i16 %p_0_027216" [code/zero_dce.cpp:770]   --->   Operation 226 'store' 'store_ln770' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 227 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_30, i16 %chunks_6" [code/zero_dce.cpp:757]   --->   Operation 227 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 228 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_29, i16 %chunks_5" [code/zero_dce.cpp:757]   --->   Operation 228 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 229 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_28, i16 %chunks_4" [code/zero_dce.cpp:757]   --->   Operation 229 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 230 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_27, i16 %chunks_3" [code/zero_dce.cpp:757]   --->   Operation 230 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 231 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_26, i16 %chunks_2" [code/zero_dce.cpp:757]   --->   Operation 231 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 232 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_25, i16 %chunks_1" [code/zero_dce.cpp:757]   --->   Operation 232 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 233 [1/1] (0.00ns)   --->   "%store_ln757 = store i16 %chunks_24, i16 %chunks" [code/zero_dce.cpp:757]   --->   Operation 233 'store' 'store_ln757' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 234 [1/1] (0.00ns)   --->   "%br_ln763 = br void %VITIS_LOOP_768_2" [code/zero_dce.cpp:763]   --->   Operation 234 'br' 'br_ln763' <Predicate = true> <Delay = 0.00>
+
+State 6 <SV = 5> <Delay = 14.6>
+ST_6 : Operation 235 [4/5] (14.6ns)   --->   "%gmem2_addr_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr" [code/zero_dce.cpp:778]   --->   Operation 235 'writeresp' 'gmem2_addr_resp' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_6 : Operation 236 [5/5] (14.6ns)   --->   "%gmem2_addr_6_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_5" [code/zero_dce.cpp:778]   --->   Operation 236 'writeresp' 'gmem2_addr_6_resp' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_6 : Operation 237 [1/1] (0.00ns)   --->   "%w_7 = bitconcatenate i121 @_ssdm_op_BitConcatenate.i121.i9.i16.i16.i16.i16.i16.i16.i16, i9 %v, i16 %chunks_22, i16 %chunks_21, i16 %chunks_20, i16 %chunks_19, i16 %chunks_18, i16 %chunks_17, i16 %chunks_16" [code/zero_dce.cpp:777]   --->   Operation 237 'bitconcatenate' 'w_7' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_6 : Operation 238 [1/1] (0.00ns)   --->   "%zext_ln776_2 = zext i121 %w_7" [code/zero_dce.cpp:776]   --->   Operation 238 'zext' 'zext_ln776_2' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 0.00>
+ST_6 : Operation 239 [1/1] (14.6ns)   --->   "%write_ln778 = write void @_ssdm_op_Write.m_axi.i128P1A, i128 %gmem2_addr_6, i128 %zext_ln776_2, i16 65535" [code/zero_dce.cpp:778]   --->   Operation 239 'write' 'write_ln778' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 5> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 7 <SV = 6> <Delay = 14.6>
+ST_7 : Operation 240 [3/5] (14.6ns)   --->   "%gmem2_addr_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr" [code/zero_dce.cpp:778]   --->   Operation 240 'writeresp' 'gmem2_addr_resp' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_7 : Operation 241 [4/5] (14.6ns)   --->   "%gmem2_addr_6_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_5" [code/zero_dce.cpp:778]   --->   Operation 241 'writeresp' 'gmem2_addr_6_resp' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_7 : Operation 242 [5/5] (14.6ns)   --->   "%gmem2_addr_7_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_6" [code/zero_dce.cpp:778]   --->   Operation 242 'writeresp' 'gmem2_addr_7_resp' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 8 <SV = 7> <Delay = 14.6>
+ST_8 : Operation 243 [2/5] (14.6ns)   --->   "%gmem2_addr_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr" [code/zero_dce.cpp:778]   --->   Operation 243 'writeresp' 'gmem2_addr_resp' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_8 : Operation 244 [3/5] (14.6ns)   --->   "%gmem2_addr_6_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_5" [code/zero_dce.cpp:778]   --->   Operation 244 'writeresp' 'gmem2_addr_6_resp' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_8 : Operation 245 [4/5] (14.6ns)   --->   "%gmem2_addr_7_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_6" [code/zero_dce.cpp:778]   --->   Operation 245 'writeresp' 'gmem2_addr_7_resp' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_8 : Operation 252 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_025893_out, i16 %p_0_025893_load"   --->   Operation 252 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 253 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_026082_out, i16 %p_0_026082_load"   --->   Operation 253 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 254 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_026271_out, i16 %p_0_026271_load"   --->   Operation 254 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 255 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_026460_out, i16 %p_0_026460_load"   --->   Operation 255 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 256 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_026649_out, i16 %p_0_026649_load"   --->   Operation 256 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 257 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_026838_out, i16 %p_0_026838_load"   --->   Operation 257 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 258 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_027027_out, i16 %p_0_027027_load"   --->   Operation 258 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 259 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %p_0_027216_out, i16 %p_0_027216_load"   --->   Operation 259 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 260 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i3P0A, i3 %k_2_out, i3 %k"   --->   Operation 260 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 261 [1/1] (0.00ns)   --->   "%write_ln778 = write void @_ssdm_op_Write.ap_auto.i32P0A, i32 %word_idx_out, i32 %word_idx_7" [code/zero_dce.cpp:778]   --->   Operation 261 'write' 'write_ln778' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 262 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i3P0A, i3 %zext_ln763_out, i3 %k"   --->   Operation 262 'write' 'write_ln0' <Predicate = (icmp_ln763)> <Delay = 0.00>
+ST_8 : Operation 263 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 263 'ret' 'ret_ln0' <Predicate = (icmp_ln763)> <Delay = 1.58>
+
+State 9 <SV = 8> <Delay = 14.6>
+ST_9 : Operation 246 [1/5] (14.6ns)   --->   "%gmem2_addr_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr" [code/zero_dce.cpp:778]   --->   Operation 246 'writeresp' 'gmem2_addr_resp' <Predicate = (!icmp_ln763 & k == 7 & icmp_ln775)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_9 : Operation 247 [2/5] (14.6ns)   --->   "%gmem2_addr_6_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_5" [code/zero_dce.cpp:778]   --->   Operation 247 'writeresp' 'gmem2_addr_6_resp' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_9 : Operation 248 [3/5] (14.6ns)   --->   "%gmem2_addr_7_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_6" [code/zero_dce.cpp:778]   --->   Operation 248 'writeresp' 'gmem2_addr_7_resp' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 10 <SV = 9> <Delay = 14.6>
+ST_10 : Operation 249 [1/5] (14.6ns)   --->   "%gmem2_addr_6_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_5" [code/zero_dce.cpp:778]   --->   Operation 249 'writeresp' 'gmem2_addr_6_resp' <Predicate = (!icmp_ln763 & count == 7 & icmp_ln775_1)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_10 : Operation 250 [2/5] (14.6ns)   --->   "%gmem2_addr_7_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_6" [code/zero_dce.cpp:778]   --->   Operation 250 'writeresp' 'gmem2_addr_7_resp' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+State 11 <SV = 10> <Delay = 14.6>
+ST_11 : Operation 251 [1/5] (14.6ns)   --->   "%gmem2_addr_7_resp = writeresp i1 @_ssdm_op_WriteResp.m_axi.i128P1A, i128 %gmem2_addr_6" [code/zero_dce.cpp:778]   --->   Operation 251 'writeresp' 'gmem2_addr_7_resp' <Predicate = (!icmp_ln763 & count_3 == 7 & icmp_ln775_2)> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 20.000ns, clock uncertainty: 5.400ns.
+
+ <State 1>: 5.372ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln763', code/zero_dce.cpp:763) of constant 0 on local variable 'i', code/zero_dce.cpp:763 [42]  (1.588 ns)
+	'load' operation 20 bit ('i', code/zero_dce.cpp:763) on local variable 'i', code/zero_dce.cpp:763 [47]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln763', code/zero_dce.cpp:763) [65]  (2.196 ns)
+	'store' operation 0 bit ('store_ln763', code/zero_dce.cpp:763) of variable 'add_ln763', code/zero_dce.cpp:763 on local variable 'i', code/zero_dce.cpp:763 [269]  (1.588 ns)
+
+ <State 2>: 14.600ns
+The critical path consists of the following:
+	'getelementptr' operation 32 bit ('gmem0_addr', code/zero_dce.cpp:763) [70]  (0.000 ns)
+	bus read operation ('px', code/zero_dce.cpp:767) on port 'gmem0' (code/zero_dce.cpp:767) [73]  (14.600 ns)
+
+ <State 3>: 14.600ns
+The critical path consists of the following:
+	'getelementptr' operation 128 bit ('gmem2_addr', code/zero_dce.cpp:778) [110]  (0.000 ns)
+	bus request operation ('gmem2_addr_req', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [111]  (14.600 ns)
+
+ <State 4>: 14.600ns
+The critical path consists of the following:
+	'getelementptr' operation 128 bit ('gmem2_addr_5', code/zero_dce.cpp:778) [170]  (0.000 ns)
+	bus request operation ('gmem2_addr_6_req', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [171]  (14.600 ns)
+
+ <State 5>: 14.600ns
+The critical path consists of the following:
+	'getelementptr' operation 128 bit ('gmem2_addr_6', code/zero_dce.cpp:778) [230]  (0.000 ns)
+	bus request operation ('gmem2_addr_7_req', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [231]  (14.600 ns)
+
+ <State 6>: 14.600ns
+The critical path consists of the following:
+	bus write operation ('write_ln778', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [232]  (14.600 ns)
+
+ <State 7>: 14.600ns
+The critical path consists of the following:
+	bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [113]  (14.600 ns)
+
+ <State 8>: 14.600ns
+The critical path consists of the following:
+	bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [113]  (14.600 ns)
+
+ <State 9>: 14.600ns
+The critical path consists of the following:
+	bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [113]  (14.600 ns)
+
+ <State 10>: 14.600ns
+The critical path consists of the following:
+	bus response operation ('gmem2_addr_6_resp', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [173]  (14.600 ns)
+
+ <State 11>: 14.600ns
+The critical path consists of the following:
+	bus response operation ('gmem2_addr_7_resp', code/zero_dce.cpp:778) on port 'gmem2' (code/zero_dce.cpp:778) [233]  (14.600 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

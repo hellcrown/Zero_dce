@@ -1,0 +1,304 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'depthwise_3x3_stream'" level="0">
+<item name = "Date">Fri Feb  6 08:57:07 2026
+</item>
+<item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
+<item name = "Project">zero_dce_prj</item>
+<item name = "Solution">solution1 (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">20.00 ns, 11.983 ns, 5.40 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">?, ?, ?, ?, ?, ?, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- VITIS_LOOP_412_1">?, ?, 19 ~ ?, -, -, ?, no</column>
+<column name=" + VITIS_LOOP_413_2">17, ?, 17 ~ 745, -, -, 1 ~ ?, no</column>
+<column name="  ++ VITIS_LOOP_434_4">720, 720, 45, -, -, 16, no</column>
+<column name="   +++ VITIS_LOOP_444_5">42, 42, 14, -, -, 3, no</column>
+<column name="    ++++ VITIS_LOOP_445_6">12, 12, 4, -, -, 3, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 764, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, 1, 0, 6, -</column>
+<column name="Memory">0, -, 30, 4, 0</column>
+<column name="Multiplexer">-, -, 0, 700, -</column>
+<column name="Register">-, -, 1254, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, ~0, 1, 2, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="mul_16s_9s_25_1_1_U97">mul_16s_9s_25_1_1, 0, 1, 0, 6, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="outp_U">depthwise_3x3_stream_outp_RAM_AUTO_1R1W, 0, 30, 4, 0, 16, 15, 1, 240</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="acc_23_fu_1677_p2">+, 0, 0, 23, 16, 16</column>
+<column name="add_i_fu_875_p2">+, 0, 0, 39, 32, 1</column>
+<column name="add_ln413_fu_982_p2">+, 0, 0, 38, 31, 1</column>
+<column name="add_ln421_4_fu_992_p2">+, 0, 0, 13, 10, 10</column>
+<column name="add_ln421_fu_961_p2">+, 0, 0, 28, 21, 21</column>
+<column name="add_ln434_fu_1386_p2">+, 0, 0, 13, 5, 1</column>
+<column name="add_ln438_fu_1413_p2">+, 0, 0, 15, 8, 8</column>
+<column name="add_ln444_fu_1437_p2">+, 0, 0, 10, 2, 1</column>
+<column name="add_ln445_fu_1486_p2">+, 0, 0, 10, 2, 1</column>
+<column name="add_ln456_4_fu_1550_p2">+, 0, 0, 10, 10, 2</column>
+<column name="add_ln456_fu_1500_p2">+, 0, 0, 39, 32, 32</column>
+<column name="add_ln462_4_fu_1579_p2">+, 0, 0, 17, 14, 14</column>
+<column name="add_ln462_fu_1565_p2">+, 0, 0, 10, 10, 10</column>
+<column name="add_ln467_4_fu_1532_p2">+, 0, 0, 13, 4, 4</column>
+<column name="add_ln467_fu_1541_p2">+, 0, 0, 15, 8, 8</column>
+<column name="add_ln469_fu_1634_p2">+, 0, 0, 32, 25, 25</column>
+<column name="y_8_fu_926_p2">+, 0, 0, 38, 31, 1</column>
+<column name="empty_142_fu_1455_p2">-, 0, 0, 13, 4, 4</column>
+<column name="and_ln460_fu_1526_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln469_4_fu_1740_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln469_fu_1723_p2">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state3">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state33">and, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_534">and, 0, 0, 2, 1, 1</column>
+<column name="ap_predicate_op147_read_state3">and, 0, 0, 2, 1, 1</column>
+<column name="cmp18_i_fu_971_p2">icmp, 0, 0, 38, 31, 1</column>
+<column name="cmp5_i_fu_932_p2">icmp, 0, 0, 38, 31, 31</column>
+<column name="icmp_ln412_fu_921_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln413_fu_977_p2">icmp, 0, 0, 38, 31, 31</column>
+<column name="icmp_ln41_fu_1465_p2">icmp, 0, 0, 23, 16, 1</column>
+<column name="icmp_ln434_fu_1380_p2">icmp, 0, 0, 14, 5, 6</column>
+<column name="icmp_ln444_fu_1431_p2">icmp, 0, 0, 10, 2, 2</column>
+<column name="icmp_ln445_fu_1480_p2">icmp, 0, 0, 10, 2, 2</column>
+<column name="icmp_ln460_4_fu_1515_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln460_fu_1509_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln469_4_fu_1753_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln469_8_fu_1695_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln469_9_fu_1729_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln469_fu_1717_p2">or, 0, 0, 2, 1, 1</column>
+<column name="acc_24_fu_1759_p3">select, 0, 0, 16, 1, 16</column>
+<column name="select_ln41_fu_1471_p3">select, 0, 0, 15, 1, 15</column>
+<column name="select_ln469_fu_1745_p3">select, 0, 0, 17, 1, 15</column>
+<column name="val_4_fu_1593_p3">select, 0, 0, 16, 1, 16</column>
+<column name="xor_ln460_fu_1520_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln469_13_fu_1701_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln469_14_fu_1706_p2">xor, 0, 0, 2, 1, 1</column>
+<column name="xor_ln469_15_fu_1711_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln469_16_fu_1734_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln469_fu_1690_p2">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="acc_19_reg_827">9, 2, 16, 32</column>
+<column name="acc_21_reg_848">9, 2, 16, 32</column>
+<column name="ap_NS_fsm">151, 34, 1, 34</column>
+<column name="ap_done">9, 2, 1, 2</column>
+<column name="ap_phi_mux_storemerge15_phi_fu_615_p4">14, 3, 16, 48</column>
+<column name="c_reg_803">9, 2, 5, 10</column>
+<column name="idx_bot_fu_272">9, 2, 32, 64</column>
+<column name="idx_mid_4_fu_264">9, 2, 32, 64</column>
+<column name="idx_top_4_fu_268">9, 2, 32, 64</column>
+<column name="kx_reg_837">9, 2, 2, 4</column>
+<column name="ky_reg_815">9, 2, 2, 4</column>
+<column name="line_buf_address0_local">87, 18, 14, 252</column>
+<column name="line_buf_d0_local">81, 17, 16, 272</column>
+<column name="outp_address0_local">53, 10, 4, 40</column>
+<column name="outp_address1_local">48, 9, 4, 36</column>
+<column name="phi_ln412_reg_860">14, 3, 32, 96</column>
+<column name="s_in_blk_n">9, 2, 1, 2</column>
+<column name="storemerge10_reg_671">9, 2, 16, 32</column>
+<column name="storemerge11_reg_659">9, 2, 16, 32</column>
+<column name="storemerge12_reg_647">9, 2, 16, 32</column>
+<column name="storemerge13_reg_635">9, 2, 16, 32</column>
+<column name="storemerge14_reg_623">9, 2, 16, 32</column>
+<column name="storemerge1_reg_779">9, 2, 16, 32</column>
+<column name="storemerge2_reg_767">9, 2, 16, 32</column>
+<column name="storemerge3_reg_755">9, 2, 16, 32</column>
+<column name="storemerge4_reg_743">9, 2, 16, 32</column>
+<column name="storemerge5_reg_731">9, 2, 16, 32</column>
+<column name="storemerge6_reg_719">9, 2, 16, 32</column>
+<column name="storemerge7_reg_707">9, 2, 16, 32</column>
+<column name="storemerge8_reg_695">9, 2, 16, 32</column>
+<column name="storemerge9_reg_683">9, 2, 16, 32</column>
+<column name="storemerge_reg_791">9, 2, 16, 32</column>
+<column name="temp_stream_blk_n">9, 2, 1, 2</column>
+<column name="x_reg_601">9, 2, 31, 62</column>
+<column name="y_fu_260">9, 2, 31, 62</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="acc_19_reg_827">16, 0, 16, 0</column>
+<column name="acc_21_reg_848">16, 0, 16, 0</column>
+<column name="acc_22_reg_2267">16, 0, 16, 0</column>
+<column name="add_i_reg_1892">32, 0, 32, 0</column>
+<column name="add_ln413_reg_2021">31, 0, 31, 0</column>
+<column name="add_ln434_reg_2184">5, 0, 5, 0</column>
+<column name="add_ln438_reg_2204">8, 0, 8, 0</column>
+<column name="add_ln444_reg_2217">2, 0, 2, 0</column>
+<column name="add_ln445_reg_2230">2, 0, 2, 0</column>
+<column name="add_ln467_reg_2245">8, 0, 8, 0</column>
+<column name="and_ln460_reg_2240">1, 0, 1, 0</column>
+<column name="ap_CS_fsm">33, 0, 33, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="c_reg_803">5, 0, 5, 0</column>
+<column name="cmp18_i_reg_2014">1, 0, 1, 0</column>
+<column name="cmp5_i_reg_2005">1, 0, 1, 0</column>
+<column name="empty_142_reg_2222">4, 0, 4, 0</column>
+<column name="height_read_reg_1887">31, 0, 31, 0</column>
+<column name="idx_bot_12_reg_1982">32, 0, 32, 0</column>
+<column name="idx_bot_fu_272">32, 0, 32, 0</column>
+<column name="idx_mid_4_fu_264">32, 0, 32, 0</column>
+<column name="idx_mid_reg_1987">32, 0, 32, 0</column>
+<column name="idx_top_4_fu_268">32, 0, 32, 0</column>
+<column name="idx_top_reg_1992">32, 0, 32, 0</column>
+<column name="kx_reg_837">2, 0, 2, 0</column>
+<column name="ky_reg_815">2, 0, 2, 0</column>
+<column name="line_buf_addr_49_reg_2026">10, 0, 14, 4</column>
+<column name="line_buf_addr_50_reg_2031">10, 0, 14, 4</column>
+<column name="line_buf_addr_51_reg_2036">10, 0, 14, 4</column>
+<column name="line_buf_addr_52_reg_2041">10, 0, 14, 4</column>
+<column name="line_buf_addr_53_reg_2046">10, 0, 14, 4</column>
+<column name="line_buf_addr_54_reg_2051">10, 0, 14, 4</column>
+<column name="line_buf_addr_55_reg_2056">10, 0, 14, 4</column>
+<column name="line_buf_addr_56_reg_2061">10, 0, 14, 4</column>
+<column name="line_buf_addr_57_reg_2066">10, 0, 14, 4</column>
+<column name="line_buf_addr_58_reg_2071">10, 0, 14, 4</column>
+<column name="line_buf_addr_59_reg_2076">10, 0, 14, 4</column>
+<column name="line_buf_addr_60_reg_2081">10, 0, 14, 4</column>
+<column name="line_buf_addr_61_reg_2086">10, 0, 14, 4</column>
+<column name="line_buf_addr_62_reg_2091">10, 0, 14, 4</column>
+<column name="line_buf_addr_63_reg_2096">10, 0, 14, 4</column>
+<column name="outp_load_46_reg_2293">15, 0, 15, 0</column>
+<column name="outp_load_47_reg_2298">15, 0, 15, 0</column>
+<column name="outp_load_48_reg_2303">15, 0, 15, 0</column>
+<column name="outp_load_49_reg_2308">15, 0, 15, 0</column>
+<column name="outp_load_50_reg_2313">15, 0, 15, 0</column>
+<column name="outp_load_51_reg_2318">15, 0, 15, 0</column>
+<column name="outp_load_52_reg_2323">15, 0, 15, 0</column>
+<column name="outp_load_53_reg_2328">15, 0, 15, 0</column>
+<column name="outp_load_54_reg_2333">15, 0, 15, 0</column>
+<column name="outp_load_55_reg_2338">15, 0, 15, 0</column>
+<column name="outp_load_56_reg_2343">15, 0, 15, 0</column>
+<column name="outp_load_57_reg_2348">15, 0, 15, 0</column>
+<column name="outp_load_58_reg_2353">15, 0, 15, 0</column>
+<column name="outp_load_reg_2288">15, 0, 15, 0</column>
+<column name="phi_ln412_reg_860">32, 0, 32, 0</column>
+<column name="storemerge10_reg_671">16, 0, 16, 0</column>
+<column name="storemerge11_reg_659">16, 0, 16, 0</column>
+<column name="storemerge12_reg_647">16, 0, 16, 0</column>
+<column name="storemerge13_reg_635">16, 0, 16, 0</column>
+<column name="storemerge14_reg_623">16, 0, 16, 0</column>
+<column name="storemerge1_reg_779">16, 0, 16, 0</column>
+<column name="storemerge2_reg_767">16, 0, 16, 0</column>
+<column name="storemerge3_reg_755">16, 0, 16, 0</column>
+<column name="storemerge4_reg_743">16, 0, 16, 0</column>
+<column name="storemerge5_reg_731">16, 0, 16, 0</column>
+<column name="storemerge6_reg_719">16, 0, 16, 0</column>
+<column name="storemerge7_reg_707">16, 0, 16, 0</column>
+<column name="storemerge8_reg_695">16, 0, 16, 0</column>
+<column name="storemerge9_reg_683">16, 0, 16, 0</column>
+<column name="storemerge_reg_791">16, 0, 16, 0</column>
+<column name="tmp_75_reg_2260">1, 0, 1, 0</column>
+<column name="tmp_76_reg_2272">1, 0, 1, 0</column>
+<column name="tmp_77_reg_2277">1, 0, 1, 0</column>
+<column name="trunc_ln421_11_reg_2009">4, 0, 10, 6</column>
+<column name="trunc_ln456_reg_2235">10, 0, 10, 0</column>
+<column name="width_read_reg_1882">31, 0, 31, 0</column>
+<column name="x_reg_601">31, 0, 31, 0</column>
+<column name="y_8_reg_2000">31, 0, 31, 0</column>
+<column name="y_fu_260">31, 0, 31, 0</column>
+<column name="zext_ln412_reg_1977">31, 0, 32, 1</column>
+<column name="zext_ln413_reg_2101">31, 0, 32, 1</column>
+<column name="zext_ln434_reg_2189">5, 0, 64, 59</column>
+<column name="zext_ln438_3_reg_2199">5, 0, 14, 9</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="ap_continue">in, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, depthwise_3x3_stream, return value</column>
+<column name="s_in_dout">in, 256, ap_fifo, s_in, pointer</column>
+<column name="s_in_empty_n">in, 1, ap_fifo, s_in, pointer</column>
+<column name="s_in_read">out, 1, ap_fifo, s_in, pointer</column>
+<column name="temp_stream_din">out, 256, ap_fifo, temp_stream, pointer</column>
+<column name="temp_stream_full_n">in, 1, ap_fifo, temp_stream, pointer</column>
+<column name="temp_stream_write">out, 1, ap_fifo, temp_stream, pointer</column>
+<column name="temp_stream_num_data_valid">in, 3, ap_fifo, temp_stream, pointer</column>
+<column name="temp_stream_fifo_cap">in, 3, ap_fifo, temp_stream, pointer</column>
+<column name="weights_address0">out, 9, ap_memory, weights, array</column>
+<column name="weights_ce0">out, 1, ap_memory, weights, array</column>
+<column name="weights_q0">in, 8, ap_memory, weights, array</column>
+<column name="bias_address0">out, 5, ap_memory, bias, array</column>
+<column name="bias_ce0">out, 1, ap_memory, bias, array</column>
+<column name="bias_q0">in, 7, ap_memory, bias, array</column>
+<column name="height">in, 31, ap_none, height, scalar</column>
+<column name="width">in, 31, ap_none, width, scalar</column>
+<column name="line_buf_address0">out, 14, ap_memory, line_buf, array</column>
+<column name="line_buf_ce0">out, 1, ap_memory, line_buf, array</column>
+<column name="line_buf_we0">out, 1, ap_memory, line_buf, array</column>
+<column name="line_buf_d0">out, 16, ap_memory, line_buf, array</column>
+<column name="line_buf_q0">in, 16, ap_memory, line_buf, array</column>
+</table>
+</item>
+</section>
+</profile>

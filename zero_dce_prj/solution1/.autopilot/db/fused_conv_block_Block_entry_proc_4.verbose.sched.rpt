@@ -1,0 +1,111 @@
+
+
+================================================================
+== Vitis HLS Report for 'fused_conv_block_Block_entry_proc_4'
+================================================================
+* Date:           Fri Feb  6 08:57:03 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        zero_dce_prj
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  20.00 ns|  8.244 ns|     5.40 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    0|    0|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 0
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 1
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 8.24>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%width_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %width" [code/zero_dce.cpp:681]   --->   Operation 2 'read' 'width_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%height_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %height" [code/zero_dce.cpp:681]   --->   Operation 3 'read' 'height_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%zext_ln681 = zext i31 %width_read" [code/zero_dce.cpp:681]   --->   Operation 4 'zext' 'zext_ln681' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%zext_ln681_3 = zext i31 %height_read" [code/zero_dce.cpp:681]   --->   Operation 5 'zext' 'zext_ln681_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (8.24ns)   --->   "%mul_ln681 = mul i32 %zext_ln681, i32 %zext_ln681_3" [code/zero_dce.cpp:681]   --->   Operation 6 'mul' 'mul_ln681' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%ret_ln681 = ret i32 %mul_ln681" [code/zero_dce.cpp:681]   --->   Operation 7 'ret' 'ret_ln681' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 20.000ns, clock uncertainty: 5.400ns.
+
+ <State 1>: 8.244ns
+The critical path consists of the following:
+	wire read operation ('width_read', code/zero_dce.cpp:681) on port 'width' (code/zero_dce.cpp:681) [3]  (0.000 ns)
+	'mul' operation 32 bit ('mul_ln681', code/zero_dce.cpp:681) [7]  (8.244 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

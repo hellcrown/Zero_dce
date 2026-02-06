@@ -1,0 +1,169 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'fused_conv_block_3'" level="0">
+<item name = "Date">Fri Feb  6 08:57:07 2026
+</item>
+<item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
+<item name = "Project">zero_dce_prj</item>
+<item name = "Solution">solution1 (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">20.00 ns, 14.233 ns, 5.40 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">?, ?, ?, ?, ?, ?, dataflow</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="depthwise_3x3_stream_U0">depthwise_3x3_stream, ?, ?, ?, ?, ?, ?, no</column>
+<column name="pointwise_1x1_stream_4_U0">pointwise_1x1_stream_4, ?, ?, ?, ?, ?, ?, no</column>
+<column name="fused_conv_block_Block_entry_proc_5_U0">fused_conv_block_Block_entry_proc_5, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
+<column name="fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2_U0">fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 20, -</column>
+<column name="FIFO">-, -, 297, 204, -</column>
+<column name="Instance">0, 8, 2095, 3307, 0</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 27, -</column>
+<column name="Register">-, -, 3, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, 3, 2, 6, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="depthwise_3x3_stream_U0">depthwise_3x3_stream, 0, 1, 1284, 1474, 0</column>
+<column name="fused_conv_block_Block_entry_proc_5_U0">fused_conv_block_Block_entry_proc_5, 0, 3, 34, 43, 0</column>
+<column name="fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2_U0">fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2, 0, 0, 34, 747, 0</column>
+<column name="pointwise_1x1_stream_4_U0">pointwise_1x1_stream_4, 0, 4, 743, 1043, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+<column name="mul_loc_channel_U">0, 99, 0, -, 3, 32, 96</column>
+<column name="temp_stream2_U">0, 99, 0, -, 4, 256, 1024</column>
+<column name="temp_stream_U">0, 99, 0, -, 4, 256, 1024</column>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="ap_idle">and, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_continue">and, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_done">and, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_ready">and, 0, 0, 2, 1, 1</column>
+<column name="depthwise_3x3_stream_U0_ap_start">and, 0, 0, 2, 1, 1</column>
+<column name="fused_conv_block_Block_entry_proc_5_U0_ap_start">and, 0, 0, 2, 1, 1</column>
+<column name="pointwise_1x1_stream_4_U0_ap_start">and, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_depthwise_3x3_stream_U0_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_fused_conv_block_Block_entry_proc_5_U0_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_pointwise_1x1_stream_4_U0_ap_ready">or, 0, 0, 2, 1, 1</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_sync_reg_depthwise_3x3_stream_U0_ap_ready">9, 2, 1, 2</column>
+<column name="ap_sync_reg_fused_conv_block_Block_entry_proc_5_U0_ap_ready">9, 2, 1, 2</column>
+<column name="ap_sync_reg_pointwise_1x1_stream_4_U0_ap_ready">9, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_sync_reg_depthwise_3x3_stream_U0_ap_ready">1, 0, 1, 0</column>
+<column name="ap_sync_reg_fused_conv_block_Block_entry_proc_5_U0_ap_ready">1, 0, 1, 0</column>
+<column name="ap_sync_reg_pointwise_1x1_stream_4_U0_ap_ready">1, 0, 1, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="s_in_dout">in, 256, ap_fifo, s_in, pointer</column>
+<column name="s_in_empty_n">in, 1, ap_fifo, s_in, pointer</column>
+<column name="s_in_read">out, 1, ap_fifo, s_in, pointer</column>
+<column name="s_out_din">out, 256, ap_fifo, s_out, pointer</column>
+<column name="s_out_full_n">in, 1, ap_fifo, s_out, pointer</column>
+<column name="s_out_write">out, 1, ap_fifo, s_out, pointer</column>
+<column name="dw_weights_address0">out, 9, ap_memory, dw_weights, array</column>
+<column name="dw_weights_ce0">out, 1, ap_memory, dw_weights, array</column>
+<column name="dw_weights_d0">out, 8, ap_memory, dw_weights, array</column>
+<column name="dw_weights_q0">in, 8, ap_memory, dw_weights, array</column>
+<column name="dw_weights_we0">out, 1, ap_memory, dw_weights, array</column>
+<column name="dw_bias_address0">out, 5, ap_memory, dw_bias, array</column>
+<column name="dw_bias_ce0">out, 1, ap_memory, dw_bias, array</column>
+<column name="dw_bias_d0">out, 7, ap_memory, dw_bias, array</column>
+<column name="dw_bias_q0">in, 7, ap_memory, dw_bias, array</column>
+<column name="dw_bias_we0">out, 1, ap_memory, dw_bias, array</column>
+<column name="pw_weights_address0">out, 10, ap_memory, pw_weights, array</column>
+<column name="pw_weights_ce0">out, 1, ap_memory, pw_weights, array</column>
+<column name="pw_weights_d0">out, 8, ap_memory, pw_weights, array</column>
+<column name="pw_weights_q0">in, 8, ap_memory, pw_weights, array</column>
+<column name="pw_weights_we0">out, 1, ap_memory, pw_weights, array</column>
+<column name="pw_bias_address0">out, 5, ap_memory, pw_bias, array</column>
+<column name="pw_bias_ce0">out, 1, ap_memory, pw_bias, array</column>
+<column name="pw_bias_d0">out, 7, ap_memory, pw_bias, array</column>
+<column name="pw_bias_q0">in, 7, ap_memory, pw_bias, array</column>
+<column name="pw_bias_we0">out, 1, ap_memory, pw_bias, array</column>
+<column name="height">in, 31, ap_none, height, scalar</column>
+<column name="height_ap_vld">in, 1, ap_none, height, scalar</column>
+<column name="width">in, 31, ap_none, width, scalar</column>
+<column name="width_ap_vld">in, 1, ap_none, width, scalar</column>
+<column name="line_buf_address0">out, 14, ap_memory, line_buf, array</column>
+<column name="line_buf_ce0">out, 1, ap_memory, line_buf, array</column>
+<column name="line_buf_d0">out, 16, ap_memory, line_buf, array</column>
+<column name="line_buf_q0">in, 16, ap_memory, line_buf, array</column>
+<column name="line_buf_we0">out, 1, ap_memory, line_buf, array</column>
+<column name="ap_clk">in, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+<column name="ap_continue">in, 1, ap_ctrl_hs, fused_conv_block.3, return value</column>
+</table>
+</item>
+</section>
+</profile>

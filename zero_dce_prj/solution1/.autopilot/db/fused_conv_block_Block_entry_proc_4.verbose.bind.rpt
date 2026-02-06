@@ -1,0 +1,280 @@
+
+
+================================================================
+== Vitis HLS Report for 'fused_conv_block_Block_entry_proc_4'
+================================================================
+* Date:           Fri Feb  6 08:57:03 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        zero_dce_prj
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  20.00 ns|  8.244 ns|     5.40 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        0|        0|      0 ns|      0 ns|    0|    0|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 0
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 1
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 8.24>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%width_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %width" [code/zero_dce.cpp:681]   --->   Operation 2 'read' 'width_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%height_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %height" [code/zero_dce.cpp:681]   --->   Operation 3 'read' 'height_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%zext_ln681 = zext i31 %width_read" [code/zero_dce.cpp:681]   --->   Operation 4 'zext' 'zext_ln681' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%zext_ln681_3 = zext i31 %height_read" [code/zero_dce.cpp:681]   --->   Operation 5 'zext' 'zext_ln681_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (8.24ns)   --->   "%mul_ln681 = mul i32 %zext_ln681, i32 %zext_ln681_3" [code/zero_dce.cpp:681]   --->   Operation 6 'mul' 'mul_ln681' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%ret_ln681 = ret i32 %mul_ln681" [code/zero_dce.cpp:681]   --->   Operation 7 'ret' 'ret_ln681' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 1
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 0
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ height]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ width]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+width_read   (read) [ 00]
+height_read  (read) [ 00]
+zext_ln681   (zext) [ 00]
+zext_ln681_3 (zext) [ 00]
+mul_ln681    (mul ) [ 00]
+ret_ln681    (ret ) [ 00]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="height">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="height"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="width">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="width"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1001" name="const_4">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i31"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1004" name="width_read_read_fu_6">
+<pin_list>
+<pin id="7" dir="0" index="0" bw="31" slack="0"/>
+<pin id="8" dir="0" index="1" bw="31" slack="0"/>
+<pin id="9" dir="1" index="2" bw="31" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="width_read/1 "/>
+</bind>
+</comp>
+
+<comp id="12" class="1004" name="height_read_read_fu_12">
+<pin_list>
+<pin id="13" dir="0" index="0" bw="31" slack="0"/>
+<pin id="14" dir="0" index="1" bw="31" slack="0"/>
+<pin id="15" dir="1" index="2" bw="31" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="height_read/1 "/>
+</bind>
+</comp>
+
+<comp id="18" class="1004" name="mul_ln681_fu_18">
+<pin_list>
+<pin id="19" dir="0" index="0" bw="31" slack="0"/>
+<pin id="20" dir="0" index="1" bw="31" slack="0"/>
+<pin id="21" dir="1" index="2" bw="32" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="mul(12) " fcode="mul"/>
+<opset="mul_ln681/1 "/>
+</bind>
+</comp>
+
+<comp id="22" class="1004" name="zext_ln681_fu_22">
+<pin_list>
+<pin id="23" dir="0" index="0" bw="31" slack="0"/>
+<pin id="24" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln681/1 "/>
+</bind>
+</comp>
+
+<comp id="27" class="1004" name="zext_ln681_3_fu_27">
+<pin_list>
+<pin id="28" dir="0" index="0" bw="31" slack="0"/>
+<pin id="29" dir="1" index="1" bw="32" slack="0"/>
+</pin_list>
+<bind>
+<opcode="zext(34) " fcode="zext"/>
+<opset="zext_ln681_3/1 "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="10"><net_src comp="4" pin="0"/><net_sink comp="6" pin=0"/></net>
+
+<net id="11"><net_src comp="2" pin="0"/><net_sink comp="6" pin=1"/></net>
+
+<net id="16"><net_src comp="4" pin="0"/><net_sink comp="12" pin=0"/></net>
+
+<net id="17"><net_src comp="0" pin="0"/><net_sink comp="12" pin=1"/></net>
+
+<net id="25"><net_src comp="6" pin="2"/><net_sink comp="22" pin=0"/></net>
+
+<net id="26"><net_src comp="22" pin="1"/><net_sink comp="18" pin=0"/></net>
+
+<net id="30"><net_src comp="12" pin="2"/><net_sink comp="27" pin=0"/></net>
+
+<net id="31"><net_src comp="27" pin="1"/><net_sink comp="18" pin=1"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+	Port: fused_conv_block_Block_entry_proc.4 : height | {1 }
+	Port: fused_conv_block_Block_entry_proc.4 : width | {1 }
+  - Chain level:
+	State 1
+		mul_ln681 : 1
+		ret_ln681 : 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|------------------------|---------|---------|---------|
+| Operation|     Functional Unit    |   DSP   |    FF   |   LUT   |
+|----------|------------------------|---------|---------|---------|
+|    mul   |     mul_ln681_fu_18    |    3    |    0    |    23   |
+|----------|------------------------|---------|---------|---------|
+|   read   |  width_read_read_fu_6  |    0    |    0    |    0    |
+|          | height_read_read_fu_12 |    0    |    0    |    0    |
+|----------|------------------------|---------|---------|---------|
+|   zext   |    zext_ln681_fu_22    |    0    |    0    |    0    |
+|          |   zext_ln681_3_fu_27   |    0    |    0    |    0    |
+|----------|------------------------|---------|---------|---------|
+|   Total  |                        |    3    |    0    |    23   |
+|----------|------------------------|---------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
+N/A
+
+* Multiplexer (MUX) list: 
+|--------|------|------|------|--------|
+|  Comp  |  Pin | Size |  BW  | S x BW |
+|--------|------|------|------|--------|
+|  Total |      |      |      |    0   |
+|--------|------|------|------|--------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+
+|           |   DSP  |   FF   |   LUT  |
++-----------+--------+--------+--------+
+|  Function |    3   |    0   |   23   |
+|   Memory  |    -   |    -   |    -   |
+|Multiplexer|    -   |    -   |    -   |
+|  Register |    -   |    -   |    -   |
++-----------+--------+--------+--------+
+|   Total   |    3   |    0   |   23   |
++-----------+--------+--------+--------+

@@ -1,0 +1,1381 @@
+==============================================================
+Vitis HLS - High-Level Synthesis from C, C++ and OpenCL v2024.2 (64-bit)
+Tool Version Limit: 2024.11
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+==============================================================
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+INFO: [HLS 200-1510] Running: config_rtl -deadlock_detection sim 
+INFO: [HLS 200-1510] Running: set_part xc7z020clg400-1 
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1510] Running: create_clock -period 20 -name default 
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 20ns.
+INFO: [HLS 200-1510] Running: csim_design 
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-2161] Finished Command csim_design Elapsed time: 00:00:19; Allocated memory: 0.250 MB.
+INFO: [HLS 200-1510] Running: csynth_design 
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 0.05 seconds. CPU system time: 0 seconds. Elapsed time: 0.05 seconds; current allocated memory: 311.613 MB.
+INFO: [HLS 200-10] Analyzing design file 'code/zero_dce.cpp' ... 
+WARNING: [HLS 214-114] Since the only kind of statements allowed in a canonical dataflow region are variable declarations and function calls, the compiler may not be able to correctly handle the region (code/zero_dce.cpp:663:9)
+WARNING: [HLS 200-471] Dataflow form checks found 1 issue(s) in file code/zero_dce.cpp
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 29.59 seconds. CPU system time: 1.37 seconds. Elapsed time: 30.99 seconds; current allocated memory: 319.039 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 85,882 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 17,592 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,450 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,221 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 8,135 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 7,580 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 7,504 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 7,572 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 14,610 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 15,085 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 14,808 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 14,477 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 14,862 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 14,478 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 12,851 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+INFO: [HLS 200-1995] There were 13,185 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details: /home/mingya/zero_dce/zero_dce_prj/solution1/syn/report/csynth_design_size.rpt
+WARNING: [HLS 214-275] In 'VITIS_LOOP_256_5', Pragma conflict happens on 'PIPELINE' and 'UNROLL_OFF' pragmas: Pipeline requires unrolling all sub loops (code/zero_dce.cpp:256:31)
+INFO: [HLS 214-131] Inlining function 'relu(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'depthwise_3x3_stream(hls::stream<PixelFM_t<16>, 0>&, hls::stream<PixelFM_t<16>, 0>&, ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0> const*, ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0> const*, int, int, int)' (code/zero_dce.cpp:472:38)
+INFO: [HLS 214-131] Inlining function 'fm_to_bits(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'write_mem_fm(ap_uint<128>*, int, ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' (code/zero_dce.cpp:625:21)
+INFO: [HLS 214-131] Inlining function 'write_mem_fm(ap_uint<128>*, int, ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'fused_conv_block(hls::stream<PixelFM_t<16>, 0>&, hls::stream<PixelFM_t<16>, 0>&, ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0> const*, ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0> const*, ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0> const*, ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0> const*, int, int, int, int, ap_uint<128>*, bool, bool)' (code/zero_dce.cpp:697:17)
+INFO: [HLS 214-131] Inlining function 'fm_to_bits(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'downsample_12x(ap_uint<32>*, ap_uint<128>*, int&, int&, int, int)' (code/zero_dce.cpp:195:34)
+INFO: [HLS 214-131] Inlining function 'bits_to_fm(ap_uint<16>)' into 'read_mem_to_stream(ap_uint<128>*, hls::stream<PixelFM_t<16>, 0>&, int)' (code/zero_dce.cpp:845:27)
+INFO: [HLS 214-131] Inlining function 'fm_to_bits(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'write_stream_to_mem(hls::stream<PixelFM_t<16>, 0>&, ap_uint<128>*, int)' (code/zero_dce.cpp:864:45)
+INFO: [HLS 214-131] Inlining function 'enhance_to_bits(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'write_mem_enhance(ap_uint<128>*, int, ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' (code/zero_dce.cpp:644:21)
+INFO: [HLS 214-131] Inlining function 'write_mem_enhance(ap_uint<128>*, int, ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'curve_to_buf(hls::stream<PixelFM_t<16>, 0>&, ap_uint<128>*, int)' (code/zero_dce.cpp:746:17)
+INFO: [HLS 214-131] Inlining function 'tanh_lut(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'curve_to_buf(hls::stream<PixelFM_t<16>, 0>&, ap_uint<128>*, int)' (code/zero_dce.cpp:738:40)
+INFO: [HLS 214-131] Inlining function 'bits_to_enhance(ap_uint<16>)' into 'read_mem_enhance(ap_uint<128>*, int)' (code/zero_dce.cpp:655:12)
+INFO: [HLS 214-131] Inlining function 'read_mem_enhance(ap_uint<128>*, int)' into 'upsample_curves(ap_uint<128>*, ap_uint<128>*, int, int, int, int)' (code/zero_dce.cpp:241:39)
+INFO: [HLS 214-131] Inlining function 'write_mem_enhance(ap_uint<128>*, int, ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'upsample_curves(ap_uint<128>*, ap_uint<128>*, int, int, int, int)' (code/zero_dce.cpp:259:17)
+INFO: [HLS 214-131] Inlining function 'enhance_to_bits(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'input_to_img_buf(ap_uint<32>*, ap_uint<128>*, int)' (code/zero_dce.cpp:772:29)
+INFO: [HLS 214-131] Inlining function 'enhance_to_bits(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>)' into 'enhance_image(ap_uint<128>*, ap_uint<128>*, int, int)' (code/zero_dce.cpp:589:51)
+INFO: [HLS 214-131] Inlining function 'bits_to_enhance(ap_uint<16>)' into 'enhance_image(ap_uint<128>*, ap_uint<128>*, int, int)' (code/zero_dce.cpp:573:27)
+INFO: [HLS 214-131] Inlining function 'read_mem_enhance(ap_uint<128>*, int)' into 'output_from_buf(ap_uint<128>*, ap_uint<32>*, int, int)' (code/zero_dce.cpp:810:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_768_2' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:768:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_239_3' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:239:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_256_5' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:256:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_745_5' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:745:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_879_2' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:879:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_860_2' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:860:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_863_3' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:863:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_688_2' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:688:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_696_3' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:696:31)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_703_4' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:703:20)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_839_2' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:839:27)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_843_3' is marked as complete unroll implied by the pipeline pragma (code/zero_dce.cpp:843:27)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_768_2' (code/zero_dce.cpp:768:27) in function 'input_to_img_buf' completely with a factor of 3 (code/zero_dce.cpp:752:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_256_5' (code/zero_dce.cpp:256:31) in function 'upsample_curves' completely with a factor of 3 (code/zero_dce.cpp:212:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_879_2' (code/zero_dce.cpp:879:27) in function 'concat_op' completely with a factor of 16 (code/zero_dce.cpp:873:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_860_2' (code/zero_dce.cpp:860:27) in function 'write_stream_to_mem' completely with a factor of 8 (code/zero_dce.cpp:852:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_863_3' (code/zero_dce.cpp:863:27) in function 'write_stream_to_mem' completely with a factor of 8 (code/zero_dce.cpp:852:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_703_4' (code/zero_dce.cpp:703:20) in function 'fused_conv_block' completely with a factor of 16 (code/zero_dce.cpp:661:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_839_2' (code/zero_dce.cpp:839:27) in function 'read_mem_to_stream' completely with a factor of 8 (code/zero_dce.cpp:831:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_843_3' (code/zero_dce.cpp:843:27) in function 'read_mem_to_stream' completely with a factor of 8 (code/zero_dce.cpp:831:0)
+INFO: [HLS 214-178] Inlining function 'output_from_buf(ap_uint<128>*, ap_uint<32>*, int, int)' into 'upsample_and_enhance(ap_uint<128>*, ap_uint<128>*, ap_uint<128>*, ap_uint<32>*, ap_uint<32>*, int, int, int, int)' (code/zero_dce.cpp:969:0)
+INFO: [HLS 214-248] Applying array_partition to 'line_buf': Complete partitioning on dimension 2. (code/zero_dce.cpp:218:15)
+INFO: [HLS 214-248] Applying array_partition to 'chunks': Complete partitioning on dimension 1. (code/zero_dce.cpp:757:17)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_in' with compact=bit mode in 256-bits (code/zero_dce.cpp:893:25)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_out' with compact=bit mode in 256-bits (code/zero_dce.cpp:894:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_main' with compact=bit mode in 256-bits (code/zero_dce.cpp:916:25)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_skip' with compact=bit mode in 256-bits (code/zero_dce.cpp:917:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_sum' with compact=bit mode in 256-bits (code/zero_dce.cpp:918:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_out' with compact=bit mode in 256-bits (code/zero_dce.cpp:919:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_main' with compact=bit mode in 256-bits (code/zero_dce.cpp:946:25)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_skip' with compact=bit mode in 256-bits (code/zero_dce.cpp:947:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_sum' with compact=bit mode in 256-bits (code/zero_dce.cpp:948:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 's_curve_pw' with compact=bit mode in 256-bits (code/zero_dce.cpp:949:28)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'temp_stream' with compact=bit mode in 256-bits (code/zero_dce.cpp:666:25)
+INFO: [HLS 214-241] Aggregating fifo (hls::stream) variable 'temp_stream2' with compact=bit mode in 256-bits (code/zero_dce.cpp:670:25)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_688_2' (code/zero_dce.cpp:688:31) in function 'fused_conv_block' completely with a factor of 16 (code/zero_dce.cpp:661:0)
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_786_3> at code/zero_dce.cpp:786:27 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_524_4> at code/zero_dce.cpp:524:35 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_513_2> at code/zero_dce.cpp:513:20 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_188_3> at code/zero_dce.cpp:188:31 
+INFO: [HLS 214-364] Automatically inlining function 'output_from_buf(ap_uint<128>*, ap_uint<32>*, int, int)::$_0::operator()(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint<128>*, ap_uint<128>*, ap_uint<128>*, ap_uint<32>*, ap_uint<32>*, int, int, int, int)' (code/zero_dce.cpp:814:29)
+INFO: [HLS 214-364] Automatically inlining function 'output_from_buf(ap_uint<128>*, ap_uint<32>*, int, int)::$_0::operator()(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint<128>*, ap_uint<128>*, ap_uint<128>*, ap_uint<32>*, ap_uint<32>*, int, int, int, int)' (code/zero_dce.cpp:815:29)
+INFO: [HLS 214-364] Automatically inlining function 'output_from_buf(ap_uint<128>*, ap_uint<32>*, int, int)::$_0::operator()(ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint<128>*, ap_uint<128>*, ap_uint<128>*, ap_uint<32>*, ap_uint<32>*, int, int, int, int)' (code/zero_dce.cpp:816:29)
+INFO: [HLS 214-437] Automatically disabling loop flattening for loop 'VITIS_LOOP_174_2'. (code/zero_dce.cpp:174:27)
+INFO: [HLS 214-449] Automatically partitioning array 'p' dimension 1 completely based on constant index. (code/zero_dce.cpp:684:19)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'p' due to pipeline pragma (code/zero_dce.cpp:684:19)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'p' due to pipeline pragma (code/zero_dce.cpp:734:9)
+INFO: [HLS 214-248] Applying array_partition to 'p': Complete partitioning on dimension 1. (code/zero_dce.cpp:684:19)
+INFO: [HLS 214-248] Applying array_partition to 'p': Complete partitioning on dimension 1. (code/zero_dce.cpp:732:23)
+WARNING: [HLS 214-209] Ignoring ALLOCATION pragma, because the corresponding call is removed (code/zero_dce.cpp:1036:9)
+INFO: [HLS 214-115] Multiple burst writes of variable length and bit width 128 has been inferred on bundle 'gmem1'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (code/zero_dce.cpp:174:27)
+INFO: [HLS 214-115] Multiple burst reads of variable length and bit width 128 has been inferred on bundle 'gmem1'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (code/zero_dce.cpp:833:20)
+INFO: [HLS 214-115] Multiple burst writes of variable length and bit width 128 has been inferred on bundle 'gmem1'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (code/zero_dce.cpp:854:20)
+INFO: [HLS 214-115] Multiple burst reads of variable length and bit width 32 in loop 'VITIS_LOOP_763_1'(code/zero_dce.cpp:763:23) has been inferred on bundle 'gmem0'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (code/zero_dce.cpp:763:23)
+INFO: [HLS 214-115] Multiple burst writes of variable length and bit width 32 has been inferred on bundle 'gmem0'. These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings. (code/zero_dce.cpp:805:23)
+INFO: [HLS 214-455] Changing loop 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc' (code/zero_dce.cpp:683:23) to a process function for dataflow in function 'fused_conv_block' (code/zero_dce.cpp:683:23)
+WARNING: [HLS 214-187] Cannot unroll loop 'VITIS_LOOP_239_3' (code/zero_dce.cpp:239:20) in function 'upsample_curves' as it has a variable trip count (code/zero_dce.cpp:239:20)
+WARNING: [HLS 214-187] Cannot unroll loop 'VITIS_LOOP_745_5' (code/zero_dce.cpp:745:20) in function 'curve_to_buf' as it has a variable trip count (code/zero_dce.cpp:745:20)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 6.6 seconds. CPU system time: 1.01 seconds. Elapsed time: 8.59 seconds; current allocated memory: 331.496 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 331.496 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.23 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.25 seconds; current allocated memory: 335.309 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+WARNING: [SYNCHK 200-23] code/zero_dce.cpp:654: variable-indexed range selection may cause suboptimal QoR.
+INFO: [SYNCHK 200-10] 0 error(s), 1 warning(s).
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.35 seconds. CPU system time: 0 seconds. Elapsed time: 0.35 seconds; current allocated memory: 339.977 MB.
+WARNING: [XFORM 203-561] Updating loop upper bound from 268435455 to 345600 for loop 'VITIS_LOOP_555_1' (code/zero_dce.cpp:555:32) in function 'enhance_image'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 0 to 1 for loop 'VITIS_LOOP_555_1' (code/zero_dce.cpp:555:32) in function 'enhance_image'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 345600) < AVE (= 134217727)) for loop 'VITIS_LOOP_555_1' (code/zero_dce.cpp:555:32) in function 'enhance_image'.
+WARNING: [XFORM 203-561] Updating loop upper bound from 536870911 to 320 for loop 'VITIS_LOOP_174_2' (code/zero_dce.cpp:174:36) in function 'downsample_12x'.
+WARNING: [XFORM 203-561] Updating loop lower bound from 0 to 1 for loop 'VITIS_LOOP_174_2' (code/zero_dce.cpp:174:36) in function 'downsample_12x'.
+WARNING: [XFORM 203-561] Ignored invalid trip count directive (MAX (= 320) < AVE (= 268435455)) for loop 'VITIS_LOOP_174_2' (code/zero_dce.cpp:174:36) in function 'downsample_12x'.
+INFO: [XFORM 203-712] Applying dataflow to function 'fused_conv_block.5' (code/zero_dce.cpp:674:1), detected/extracted 4 process function(s): 
+	 'depthwise_3x3_stream.6'
+	 'pointwise_1x1_stream.7'
+	 'fused_conv_block_Block_entry_proc.6'
+	 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3'.
+INFO: [XFORM 203-712] Applying dataflow to function 'fused_conv_block.3' (code/zero_dce.cpp:674:1), detected/extracted 4 process function(s): 
+	 'depthwise_3x3_stream'
+	 'pointwise_1x1_stream.4'
+	 'fused_conv_block_Block_entry_proc.5'
+	 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2'.
+INFO: [XFORM 203-712] Applying dataflow to function 'fused_conv_block.1' (code/zero_dce.cpp:674:1), detected/extracted 4 process function(s): 
+	 'depthwise_3x3_stream.86'
+	 'pointwise_1x1_stream.2'
+	 'fused_conv_block_Block_entry_proc.4'
+	 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1'.
+INFO: [XFORM 203-712] Applying dataflow to function 'fused_conv_block' (code/zero_dce.cpp:674:1), detected/extracted 4 process function(s): 
+	 'depthwise_3x3_stream.8'
+	 'pointwise_1x1_stream'
+	 'fused_conv_block_Block_entry_proc'
+	 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc'.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:808:9) to (code/zero_dce.cpp:807:27) in function 'upsample_and_enhance'... converting 7 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:513:29) to (code/zero_dce.cpp:513:20) in function 'pointwise_1x1_stream'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:539:9) to (code/zero_dce.cpp:538:31) in function 'pointwise_1x1_stream'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:412:41) to (code/zero_dce.cpp:445:47) in function 'depthwise_3x3_stream.86'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:412:41) to (code/zero_dce.cpp:445:47) in function 'depthwise_3x3_stream.8'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:412:41) to (code/zero_dce.cpp:445:47) in function 'depthwise_3x3_stream.6'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:412:41) to (code/zero_dce.cpp:445:47) in function 'depthwise_3x3_stream'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (code/zero_dce.cpp:734:9) to (code/zero_dce.cpp:733:31) in function 'curve_to_buf'... converting 7 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.91 seconds. CPU system time: 0.05 seconds. Elapsed time: 0.96 seconds; current allocated memory: 367.430 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_805_1'(code/zero_dce.cpp:805:23) and 'VITIS_LOOP_807_2'(code/zero_dce.cpp:807:27) in function 'upsample_and_enhance' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_519_3'(code/zero_dce.cpp:519:31) and 'VITIS_LOOP_524_4'(code/zero_dce.cpp:524:35) in function 'pointwise_1x1_stream.7' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_519_3'(code/zero_dce.cpp:519:31) and 'VITIS_LOOP_524_4'(code/zero_dce.cpp:524:35) in function 'pointwise_1x1_stream.4' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_519_3'(code/zero_dce.cpp:519:31) and 'VITIS_LOOP_524_4'(code/zero_dce.cpp:524:35) in function 'pointwise_1x1_stream.2' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_519_3'(code/zero_dce.cpp:519:31) and 'VITIS_LOOP_524_4'(code/zero_dce.cpp:524:35) in function 'pointwise_1x1_stream' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_730_2'(code/zero_dce.cpp:730:27) and 'VITIS_LOOP_733_3'(code/zero_dce.cpp:733:31) in function 'curve_to_buf' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_805_1' (code/zero_dce.cpp:805:23) in function 'upsample_and_enhance'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_519_3' (code/zero_dce.cpp:519:31) in function 'pointwise_1x1_stream.7'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_519_3' (code/zero_dce.cpp:519:31) in function 'pointwise_1x1_stream.4'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_519_3' (code/zero_dce.cpp:519:31) in function 'pointwise_1x1_stream.2'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_519_3' (code/zero_dce.cpp:519:31) in function 'pointwise_1x1_stream'.
+WARNING: [HLS 200-960] Cannot flatten loop 'VITIS_LOOP_730_2' (code/zero_dce.cpp:730:27) in function 'curve_to_buf' the outer loop is not a perfect loop.
+WARNING: [HLS 200-1450] Process depthwise_3x3_stream.6 has both a successor and writes an output to its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this output via a successor process.
+WARNING: [HLS 200-1450] Process depthwise_3x3_stream has both a successor and writes an output to its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this output via a successor process.
+WARNING: [HLS 200-1449] Process pointwise_1x1_stream.4 has both a predecessor and reads an input from its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this input via a predecessor process.
+WARNING: [HLS 200-1450] Process depthwise_3x3_stream.86 has both a successor and writes an output to its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this output via a successor process.
+WARNING: [HLS 200-1449] Process pointwise_1x1_stream.2 has both a predecessor and reads an input from its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this input via a predecessor process.
+WARNING: [HLS 200-1450] Process depthwise_3x3_stream.8 has both a successor and writes an output to its caller (see the GUI dataflow viewer). This may lead to lower throughput. Consider copying this output via a successor process.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.86 seconds. CPU system time: 0.12 seconds. Elapsed time: 0.98 seconds; current allocated memory: 853.188 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'zero_dce_accel' ...
+WARNING: [SYN 201-103] Legalizing function name 'depthwise_3x3_stream.6' to 'depthwise_3x3_stream_6'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2' to 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5' to 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.7' to 'pointwise_1x1_stream_7'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block_Block_entry_proc.6' to 'fused_conv_block_Block_entry_proc_6'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3' to 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block.5' to 'fused_conv_block_5'.
+WARNING: [SYN 201-103] Legalizing function name 'run_layer_ddr_to_ddr<3, 16>' to 'run_layer_ddr_to_ddr_3_16_s'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2' to 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5' to 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.4' to 'pointwise_1x1_stream_4'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block_Block_entry_proc.5' to 'fused_conv_block_Block_entry_proc_5'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2' to 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block.3' to 'fused_conv_block_3'.
+WARNING: [SYN 201-103] Legalizing function name 'run_layer_ddr_to_ddr<16, 16>' to 'run_layer_ddr_to_ddr_16_16_s'.
+WARNING: [SYN 201-103] Legalizing function name 'depthwise_3x3_stream.86' to 'depthwise_3x3_stream_86'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2' to 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5' to 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5'.
+WARNING: [SYN 201-103] Legalizing function name 'pointwise_1x1_stream.2' to 'pointwise_1x1_stream_2'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block_Block_entry_proc.4' to 'fused_conv_block_Block_entry_proc_4'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1' to 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1'.
+WARNING: [SYN 201-103] Legalizing function name 'fused_conv_block.1' to 'fused_conv_block_1'.
+WARNING: [SYN 201-103] Legalizing function name 'run_concat_layer_ddr<16, 16>' to 'run_concat_layer_ddr_16_16_s'.
+WARNING: [SYN 201-103] Legalizing function name 'depthwise_3x3_stream.8' to 'depthwise_3x3_stream_8'.
+WARNING: [SYN 201-103] Legalizing function name 'run_curve_layer_ddr<16, 3>' to 'run_curve_layer_ddr_16_3_s'.
+WARNING: [SYN 201-303] Cannot apply memory assignment of 'RAM_1P_BRAM' (code/zero_dce.cpp:406): 'line_buf' does not exist or is optimized away.
+WARNING: [SYN 201-303] Cannot apply memory assignment of 'RAM_1P_BRAM' (code/zero_dce.cpp:406): 'line_buf' does not exist or is optimized away.
+WARNING: [SYN 201-303] Cannot apply memory assignment of 'RAM_1P_BRAM' (code/zero_dce.cpp:406): 'line_buf' does not exist or is optimized away.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'downsample_12x_Pipeline_VITIS_LOOP_188_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_188_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_188_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.09 seconds. CPU system time: 0.1 seconds. Elapsed time: 0.22 seconds; current allocated memory: 855.543 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 855.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'downsample_12x' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 856.289 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 856.289 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'downsample_to_ddr' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.01 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.02 seconds; current allocated memory: 856.289 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 856.289 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_833_1'.
+WARNING: [HLS 200-880] The II Violation in module 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1' (loop 'VITIS_LOOP_833_1'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between bus read operation ('w1', code/zero_dce.cpp:835) on port 'gmem1' (code/zero_dce.cpp:835) and bus read operation ('w0', code/zero_dce.cpp:835) on port 'gmem1' (code/zero_dce.cpp:835).
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 4, loop 'VITIS_LOOP_833_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.01 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 857.254 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 857.254 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'read_mem_to_stream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 857.391 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 857.391 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'depthwise_3x3_stream_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.08 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.09 seconds; current allocated memory: 860.355 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 860.355 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_513_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_513_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 860.355 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 860.355 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_538_5'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_538_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 860.418 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 860.418 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_7' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream_7' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'load' operation 16 bit ('local_out_load', code/zero_dce.cpp:530) on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream_7' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'store' operation 0 bit ('local_out_addr_write_ln530', code/zero_dce.cpp:530) of variable 'add_ln530_1', code/zero_dce.cpp:530 on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 3, Depth = 5, loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 861.930 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'local_out' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 861.930 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Block_entry_proc_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 861.930 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 861.930 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_683_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_683_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.04 seconds; current allocated memory: 862.492 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 862.492 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO mul_loc_channel (from fused_conv_block_Block_entry_proc_6_U0 to fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0) to 3 to improve performance and/or avoid deadlocks.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 863.340 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 863.340 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_854_1'.
+WARNING: [HLS 200-880] The II Violation in module 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1' (loop 'VITIS_LOOP_854_1'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between bus write operation ('gmem1_addr_write_ln854', code/zero_dce.cpp:854) on port 'gmem1' (code/zero_dce.cpp:854) and bus write operation ('gmem1_addr_write_ln854', code/zero_dce.cpp:854) on port 'gmem1' (code/zero_dce.cpp:854).
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 4, loop 'VITIS_LOOP_854_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 863.797 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.01 seconds; current allocated memory: 863.797 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'write_stream_to_mem' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 864.043 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 864.043 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'run_layer_ddr_to_ddr_3_16_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 864.309 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 864.309 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'depthwise_3x3_stream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.08 seconds; current allocated memory: 866.793 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 866.793 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_513_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_513_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.05 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.06 seconds; current allocated memory: 866.980 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 866.980 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_538_5'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_538_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.01 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.02 seconds; current allocated memory: 867.254 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 867.254 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream_4' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'load' operation 16 bit ('local_out_load', code/zero_dce.cpp:530) on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream_4' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'store' operation 0 bit ('local_out_addr_write_ln530', code/zero_dce.cpp:530) of variable 'add_ln530_2', code/zero_dce.cpp:530 on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 3, Depth = 5, loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 868.492 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'local_out' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 868.492 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Block_entry_proc_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 868.492 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 868.492 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_683_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_683_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.04 seconds; current allocated memory: 869.320 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 869.320 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO mul_loc_channel (from fused_conv_block_Block_entry_proc_5_U0 to fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2_U0) to 3 to improve performance and/or avoid deadlocks.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 870.086 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 870.086 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'run_layer_ddr_to_ddr_16_16_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 870.469 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 870.469 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'concat_op' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_874_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_874_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 871.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 871.809 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'depthwise_3x3_stream_86' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.08 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.09 seconds; current allocated memory: 874.656 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.04 seconds; current allocated memory: 874.656 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_513_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_513_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 875.234 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 875.234 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_538_5'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_538_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 875.453 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 875.453 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream_2' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'load' operation 16 bit ('local_out_load', code/zero_dce.cpp:530) on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream_2' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'store' operation 0 bit ('local_out_addr_write_ln530', code/zero_dce.cpp:530) of variable 'add_ln530_3', code/zero_dce.cpp:530 on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 3, Depth = 5, loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.08 seconds; current allocated memory: 876.469 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'local_out' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 876.469 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Block_entry_proc_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 876.477 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 876.539 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_683_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_683_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.05 seconds; current allocated memory: 877.461 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 877.473 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO mul_loc_channel (from fused_conv_block_Block_entry_proc_4_U0 to fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0) to 3 to improve performance and/or avoid deadlocks.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 878.258 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 878.258 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'run_concat_layer_ddr_16_16_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 878.629 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 878.629 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'depthwise_3x3_stream_8' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.08 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.1 seconds; current allocated memory: 880.555 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 880.559 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_513_2'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_513_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 881.598 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 881.598 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_538_5'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_538_5'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 881.910 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 881.910 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'pointwise_1x1_stream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'load' operation 16 bit ('local_out_load', code/zero_dce.cpp:530) on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+WARNING: [HLS 200-885] The II Violation in module 'pointwise_1x1_stream' (loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'): Unable to schedule 'store' operation 0 bit ('local_out_addr_write_ln530', code/zero_dce.cpp:530) of variable 'add_ln530_4', code/zero_dce.cpp:530 on array 'local_out', code/zero_dce.cpp:508 due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'local_out'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 3, Depth = 5, loop 'VITIS_LOOP_519_3_VITIS_LOOP_524_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 883.086 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'local_out' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.05 seconds; current allocated memory: 883.086 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Block_entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 883.086 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 883.246 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_683_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_683_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 883.934 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.02 seconds; current allocated memory: 883.934 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'fused_conv_block' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+WARNING: [HLS 200-1020] Increasing the depth of FIFO mul_loc_channel (from fused_conv_block_Block_entry_proc_U0 to fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0) to 3 to improve performance and/or avoid deadlocks.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 884.070 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 884.070 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'curve_to_buf_Pipeline_VITIS_LOOP_733_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_733_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 7, loop 'VITIS_LOOP_733_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 884.926 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 884.988 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'curve_to_buf' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+WARNING: [SCHED 204-65] Unable to satisfy pipeline directive for loop 'VITIS_LOOP_743_4': contains subloop(s) that are not unrolled or flattened.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.05 seconds; current allocated memory: 886.219 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'local_buf' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.03 seconds; current allocated memory: 886.219 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'run_curve_layer_ddr_16_3_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 886.543 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 886.543 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_247_4'.
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1) between bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 2, distance = 1, offset = 1) between bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 3, distance = 1, offset = 1) between bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 4, distance = 1, offset = 1) between bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 11, distance = 1, offset = 1) between bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 15, distance = 1, offset = 1) between bus response operation ('gmem2_addr_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+WARNING: [HLS 200-880] The II Violation in module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' (loop 'VITIS_LOOP_247_4'): Unable to enforce a carried dependence constraint (II = 17, distance = 1, offset = 1) between bus response operation ('gmem2_addr_2_resp', code/zero_dce.cpp:646->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:646->code/zero_dce.cpp:259) and bus request operation ('w_1_req', code/zero_dce.cpp:643->code/zero_dce.cpp:259) on port 'gmem2' (code/zero_dce.cpp:643->code/zero_dce.cpp:259).
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 18, Depth = 25, loop 'VITIS_LOOP_247_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.11 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.12 seconds; current allocated memory: 887.676 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.04 seconds; current allocated memory: 887.676 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'upsample_curves' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+WARNING: [SCHED 204-65] Unable to satisfy pipeline directive for loop 'VITIS_LOOP_237_2': contains subloop(s) that are not unrolled or flattened.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.06 seconds; current allocated memory: 888.836 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'line_buf_1_1' will be ignored if a simpler one can be used.
+WARNING: [BIND 205-102] The specified resource core for memory 'line_buf_1' will be ignored if a simpler one can be used.
+WARNING: [BIND 205-102] The specified resource core for memory 'line_buf_2' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 888.836 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_763_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 3, Final II = 3, Depth = 11, loop 'VITIS_LOOP_763_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.18 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.2 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'input_to_img_buf_Pipeline_VITIS_LOOP_786_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_786_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'VITIS_LOOP_786_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.06 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'input_to_img_buf' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'enhance_image' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln809) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_805_1_VITIS_LOOP_807_2'.
+WARNING: [HLS 200-885] The II Violation in module 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2' (loop 'VITIS_LOOP_805_1_VITIS_LOOP_807_2'): Unable to schedule bus request operation ('w_7_req', code/zero_dce.cpp:653->code/zero_dce.cpp:811->code/zero_dce.cpp:976) on port 'gmem2' (code/zero_dce.cpp:653->code/zero_dce.cpp:811->code/zero_dce.cpp:976) due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array.
+WARNING: [HLS 200-885] The II Violation in module 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2' (loop 'VITIS_LOOP_805_1_VITIS_LOOP_807_2'): Unable to schedule bus request operation ('w_8_req', code/zero_dce.cpp:653->code/zero_dce.cpp:812->code/zero_dce.cpp:976) on port 'gmem2' (code/zero_dce.cpp:653->code/zero_dce.cpp:812->code/zero_dce.cpp:976) due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 3, Depth = 18, loop 'VITIS_LOOP_805_1_VITIS_LOOP_807_2'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.07 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.09 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'upsample_and_enhance' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.03 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'zero_dce_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.06 seconds; current allocated memory: 898.512 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.04 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.06 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'downsample_12x_Pipeline_VITIS_LOOP_188_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'downsample_12x_Pipeline_VITIS_LOOP_188_3' pipeline 'VITIS_LOOP_188_3' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'partset_128ns_128ns_16ns_32ns_128_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'downsample_12x_Pipeline_VITIS_LOOP_188_3'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.1 seconds. CPU system time: 0 seconds. Elapsed time: 0.11 seconds; current allocated memory: 898.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'downsample_12x' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_10ns_12ns_21_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_11ns_10ns_20_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'downsample_12x'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 898.785 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'downsample_to_ddr' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'downsample_to_ddr'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 901.766 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1' pipeline 'VITIS_LOOP_833_1' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1/m_axi_gmem1_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'read_mem_to_stream_Pipeline_VITIS_LOOP_833_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.11 seconds; current allocated memory: 902.605 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'read_mem_to_stream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'read_mem_to_stream'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.04 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 903.660 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'depthwise_3x3_stream_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_8s_24_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'depthwise_3x3_stream_6'.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_depthwise_3x3_stream_6_e_conv1_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_depthwise_3x3_stream_6_e_conv1_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_depthwise_3x3_stream_6_outp_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.1 seconds; current allocated memory: 906.410 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2' pipeline 'VITIS_LOOP_513_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2'.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2_e_conv1_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.12 seconds; current allocated memory: 911.688 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5' pipeline 'VITIS_LOOP_538_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.05 seconds; current allocated memory: 912.383 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_7' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_9s_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_7'.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_7_e_conv1_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_7_p_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_7_local_out_RAM_1P_LUTRAM_1R1W' using distributed RAMs.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_7_o_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.09 seconds; current allocated memory: 914.363 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Block_entry_proc_6' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Block_entry_proc_6'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.08 seconds; current allocated memory: 917.508 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3' pipeline 'VITIS_LOOP_683_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.08 seconds; current allocated memory: 918.684 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_5'.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream_U(zero_dce_accel_fifo_w256_d4_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'height_c_U(zero_dce_accel_fifo_w31_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'width_c_U(zero_dce_accel_fifo_w31_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream2_U(zero_dce_accel_fifo_w256_d4_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'mul_loc_channel_U(zero_dce_accel_fifo_w32_d3_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_pointwise_1x1_stream_7_U0_U(zero_dce_accel_start_for_pointwise_1x1_stream_7_U0)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.1 seconds; current allocated memory: 921.121 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1' pipeline 'VITIS_LOOP_854_1' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1/m_axi_gmem1_0_BREADY' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'write_stream_to_mem_Pipeline_VITIS_LOOP_854_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.05 seconds. Elapsed time: 0.13 seconds; current allocated memory: 922.102 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'write_stream_to_mem' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'write_stream_to_mem'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.03 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.05 seconds; current allocated memory: 923.242 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'run_layer_ddr_to_ddr_3_16_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'run_layer_ddr_to_ddr_3_16_s'.
+INFO: [RTMG 210-285] Implementing FIFO 's_in_U(zero_dce_accel_fifo_w256_d16_A)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_out_U(zero_dce_accel_fifo_w256_d16_A)' using Vivado Default RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.04 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.06 seconds; current allocated memory: 924.637 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'depthwise_3x3_stream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_9s_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'depthwise_3x3_stream'.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_depthwise_3x3_stream_outp_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 927.211 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2' pipeline 'VITIS_LOOP_513_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.12 seconds; current allocated memory: 932.492 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5' pipeline 'VITIS_LOOP_538_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.02 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.06 seconds; current allocated memory: 933.211 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_9s_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 935.164 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Block_entry_proc_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Block_entry_proc_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 938.371 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2' pipeline 'VITIS_LOOP_683_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.08 seconds; current allocated memory: 939.570 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w256_d4_S' is changed to 'fifo_w256_d4_S_x' due to conflict.
+WARNING: [RTGEN 206-101] RTL name 'fifo_w32_d3_S' is changed to 'fifo_w32_d3_S_x' due to conflict.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_3'.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream_U(zero_dce_accel_fifo_w256_d4_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream2_U(zero_dce_accel_fifo_w256_d4_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'mul_loc_channel_U(zero_dce_accel_fifo_w32_d3_S_x)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.09 seconds; current allocated memory: 941.992 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'run_layer_ddr_to_ddr_16_16_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w256_d16_A' is changed to 'fifo_w256_d16_A_x' due to conflict.
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'run_layer_ddr_to_ddr_16_16_s'.
+INFO: [RTMG 210-285] Implementing FIFO 's_in_U(zero_dce_accel_fifo_w256_d16_A_x)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_out_U(zero_dce_accel_fifo_w256_d16_A_x)' using Vivado Default RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 943.539 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'concat_op' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'concat_op' pipeline 'VITIS_LOOP_874_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'concat_op'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.1 seconds; current allocated memory: 945.652 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'depthwise_3x3_stream_86' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_9s_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'depthwise_3x3_stream_86'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.12 seconds; current allocated memory: 951.566 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2' pipeline 'VITIS_LOOP_513_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.1 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.14 seconds; current allocated memory: 956.840 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5' pipeline 'VITIS_LOOP_538_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.03 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.06 seconds; current allocated memory: 957.566 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_9s_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.08 seconds; current allocated memory: 959.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Block_entry_proc_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Block_entry_proc_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.1 seconds; current allocated memory: 962.742 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1' pipeline 'VITIS_LOOP_683_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.09 seconds; current allocated memory: 963.918 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w256_d4_S' is changed to 'fifo_w256_d4_S_x0' due to conflict.
+WARNING: [RTGEN 206-101] RTL name 'fifo_w32_d3_S' is changed to 'fifo_w32_d3_S_x0' due to conflict.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_1'.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream_U(zero_dce_accel_fifo_w256_d4_S_x0)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream2_U(zero_dce_accel_fifo_w256_d4_S_x0)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'mul_loc_channel_U(zero_dce_accel_fifo_w32_d3_S_x0)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 966.332 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'run_concat_layer_ddr_16_16_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w256_d16_A' is changed to 'fifo_w256_d16_A_x0' due to conflict.
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'run_concat_layer_ddr_16_16_s'.
+INFO: [RTMG 210-285] Implementing FIFO 's_main_U(zero_dce_accel_fifo_w256_d16_A_x0)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_skip_U(zero_dce_accel_fifo_w256_d16_A_x0)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_sum_U(zero_dce_accel_fifo_w256_d16_A_x0)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_out_U(zero_dce_accel_fifo_w256_d16_A_x0)' using Vivado Default RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.1 seconds; current allocated memory: 968.035 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'depthwise_3x3_stream_8' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_8s_24_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'depthwise_3x3_stream_8'.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_depthwise_3x3_stream_8_e_conv7_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_depthwise_3x3_stream_8_e_conv7_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.1 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.11 seconds; current allocated memory: 970.895 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2' pipeline 'VITIS_LOOP_513_2' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2'.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2_e_conv7_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.05 seconds. Elapsed time: 0.14 seconds; current allocated memory: 976.312 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5' pipeline 'VITIS_LOOP_538_5' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.04 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.06 seconds; current allocated memory: 977.340 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'pointwise_1x1_stream' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_7s_23_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'pointwise_1x1_stream'.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_pointwise_1x1_stream_e_conv7_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.09 seconds; current allocated memory: 979.141 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Block_entry_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Block_entry_proc'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.1 seconds; current allocated memory: 982.352 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc' pipeline 'VITIS_LOOP_683_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.05 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.07 seconds; current allocated memory: 983.590 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'fused_conv_block' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w256_d4_S' is changed to 'fifo_w256_d4_S_x1' due to conflict.
+WARNING: [RTGEN 206-101] RTL name 'fifo_w31_d2_S' is changed to 'fifo_w31_d2_S_x' due to conflict.
+WARNING: [RTGEN 206-101] RTL name 'fifo_w32_d3_S' is changed to 'fifo_w32_d3_S_x1' due to conflict.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'fused_conv_block'.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream_U(zero_dce_accel_fifo_w256_d4_S_x1)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'height_c_U(zero_dce_accel_fifo_w31_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'width_c_U(zero_dce_accel_fifo_w31_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'temp_stream2_U(zero_dce_accel_fifo_w256_d4_S_x1)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'mul_loc_channel_U(zero_dce_accel_fifo_w32_d3_S_x1)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_pointwise_1x1_stream_U0_U(zero_dce_accel_start_for_pointwise_1x1_stream_U0)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.07 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.11 seconds; current allocated memory: 984.137 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'curve_to_buf_Pipeline_VITIS_LOOP_733_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'curve_to_buf_Pipeline_VITIS_LOOP_733_3' pipeline 'VITIS_LOOP_733_3' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_10s_26_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_9ns_25_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_16_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_16_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'curve_to_buf_Pipeline_VITIS_LOOP_733_3'.
+INFO: [HLS 200-2168] Implementing memory 'zero_dce_accel_curve_to_buf_Pipeline_VITIS_LOOP_733_3_tanh_table_ROM_2P_BRAM_1R' using block ROMs with 2 copies to ensure enough ports to satisfy II or latency constraints.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_curve_to_buf_Pipeline_VITIS_LOOP_733_3_rgb_gain_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.12 seconds; current allocated memory: 985.875 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'curve_to_buf' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'partset_128ns_128ns_16ns_32ns_128_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'curve_to_buf'.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_curve_to_buf_local_buf_RAM_1P_LUTRAM_1R1W' using distributed RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.1 seconds; current allocated memory: 989.254 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'run_curve_layer_ddr_16_3_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w256_d16_A' is changed to 'fifo_w256_d16_A_x1' due to conflict.
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_31ns_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'run_curve_layer_ddr_16_3_s'.
+INFO: [RTMG 210-285] Implementing FIFO 's_main_U(zero_dce_accel_fifo_w256_d16_A_x1)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_skip_U(zero_dce_accel_fifo_w256_d16_A_x1)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_sum_U(zero_dce_accel_fifo_w256_d16_A_x1)' using Vivado Default RAMs.
+INFO: [RTMG 210-285] Implementing FIFO 's_curve_pw_U(zero_dce_accel_fifo_w256_d16_A_x1)' using Vivado Default RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.12 seconds; current allocated memory: 991.773 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'upsample_curves_Pipeline_VITIS_LOOP_247_4' pipeline 'VITIS_LOOP_247_4' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'partset_128ns_128ns_16ns_32ns_128_1_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sdiv_12ns_32ns_32_16_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'upsample_curves_Pipeline_VITIS_LOOP_247_4'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.13 seconds; current allocated memory: 993.926 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'upsample_curves' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_31ns_11s_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'partselect_16ns_128ns_32ns_16_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sdiv_11ns_32ns_32_15_seq_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sdiv_32ns_32ns_32_36_seq_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'upsample_curves'.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_upsample_curves_line_buf_1_1_RAM_1P_BRAM_1R1W' using block RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.08 seconds. CPU system time: 0.04 seconds. Elapsed time: 0.13 seconds; current allocated memory: 997.754 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1' pipeline 'VITIS_LOOP_763_1' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1/m_axi_gmem0_0_ARUSER' to 0.
+INFO: [RTGEN 206-100] Generating core module 'mul_24ns_26ns_49_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'input_to_img_buf_Pipeline_VITIS_LOOP_763_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.2 seconds. CPU system time: 0.05 seconds. Elapsed time: 0.25 seconds; current allocated memory: 1002.895 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'input_to_img_buf_Pipeline_VITIS_LOOP_786_3' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'input_to_img_buf_Pipeline_VITIS_LOOP_786_3'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.11 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.14 seconds; current allocated memory: 1008.418 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'input_to_img_buf' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'input_to_img_buf'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.06 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.07 seconds; current allocated memory: 1010.816 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'enhance_image' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_12ns_11ns_23_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_16s_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_17s_49_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'partselect_16ns_128ns_32ns_16_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'partset_128ns_128ns_16ns_32ns_128_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'enhance_image'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.09 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.11 seconds; current allocated memory: 1013.188 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2' pipeline 'VITIS_LOOP_805_1_VITIS_LOOP_807_2' pipeline type 'loop pipeline'
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWVALID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWADDR' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWID' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWLEN' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWSIZE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWBURST' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWLOCK' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWCACHE' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWPROT' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWQOS' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWREGION' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_AWUSER' to 0.
+WARNING: [RTGEN 206-101] Setting dangling out port 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2/m_axi_gmem0_0_BREADY' to 0.
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_11ns_10ns_11ns_20_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'partselect_16ns_128ns_32ns_16_1_1': 3 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.15 seconds. CPU system time: 0.07 seconds. Elapsed time: 0.22 seconds; current allocated memory: 1017.172 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'upsample_and_enhance' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_11ns_10ns_20_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_11ns_10ns_21_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'upsample_and_enhance'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.1 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.12 seconds; current allocated memory: 1022.113 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'zero_dce_accel' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/gmem0' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/gmem1' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/gmem2' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/in_img' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/out_img' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/lowres_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/x1_store_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/x2_store_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/x3_store_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/x4_store_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/x5_store_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/x6_store_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/curve_buf_low_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/curve_buf_high_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/img_buf_ddr' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/height' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'zero_dce_accel/width' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'zero_dce_accel' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'in_img', 'out_img', 'lowres_ddr', 'x1_store_ddr', 'x2_store_ddr', 'x3_store_ddr', 'x4_store_ddr', 'x5_store_ddr', 'x6_store_ddr', 'curve_buf_low_ddr', 'curve_buf_high_ddr', 'img_buf_ddr', 'height' and 'width' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Generating core module 'mul_10ns_12ns_21_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'zero_dce_accel'.
+INFO: [RTMG 210-278] Implementing memory 'zero_dce_accel_line_buf_RAM_1P_BRAM_1R1W' using block RAMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv2_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv2_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv2_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv2_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv3_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv3_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv3_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv3_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv4_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv4_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv4_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv4_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv5_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv5_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv5_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv5_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv6_depth_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv6_depth_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv6_point_w_ROM_AUTO_1R' using auto ROMs.
+INFO: [RTMG 210-279] Implementing memory 'zero_dce_accel_e_conv6_point_b_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.31 seconds. CPU system time: 0.1 seconds. Elapsed time: 0.41 seconds; current allocated memory: 1.003 GB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.3 seconds. CPU system time: 0.11 seconds. Elapsed time: 0.43 seconds; current allocated memory: 1.006 GB.
+INFO: [HLS 200-1603] Design has inferred MAXI bursts and missed bursts, see Vitis HLS GUI synthesis summary report for detailed information.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 2.47 seconds. CPU system time: 0.15 seconds. Elapsed time: 2.62 seconds; current allocated memory: 1.037 GB.
+INFO: [VHDL 208-304] Generating VHDL RTL for zero_dce_accel.
+INFO: [VLOG 209-307] Generating Verilog RTL for zero_dce_accel.
+INFO: [HLS 200-789] **** Estimated Fmax: 68.49 MHz
+INFO: [HLS 200-2161] Finished Command csynth_design Elapsed time: 00:00:55; Allocated memory: 751.242 MB.

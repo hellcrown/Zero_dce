@@ -1,0 +1,338 @@
+
+
+================================================================
+== Vitis HLS Report for 'curve_to_buf_Pipeline_VITIS_LOOP_733_3'
+================================================================
+* Date:           Fri Feb  6 08:57:04 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        zero_dce_prj
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+-----------+------------+
+    |  Clock |  Target  | Estimated | Uncertainty|
+    +--------+----------+-----------+------------+
+    |ap_clk  |  20.00 ns|  14.257 ns|     5.40 ns|
+    +--------+----------+-----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |       10|       10|  0.200 us|  0.200 us|    4|    4|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                    |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |      Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_733_3  |        8|        8|         7|          1|          1|     3|       yes|
+        +--------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 7
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 7
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 7, States = { 1 2 3 4 5 6 7 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 4.74>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%c = alloca i32 1" [code/zero_dce.cpp:733]   --->   Operation 10 'alloca' 'c' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%p_182 = alloca i32 1"   --->   Operation 11 'alloca' 'p_182' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%p_174 = alloca i32 1"   --->   Operation 12 'alloca' 'p_174' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%p_166 = alloca i32 1"   --->   Operation 13 'alloca' 'p_166' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%zext_ln733_read = read i4 @_ssdm_op_Read.ap_auto.i4, i4 %zext_ln733"   --->   Operation 14 'read' 'zext_ln733_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%zext_ln733_cast = zext i4 %zext_ln733_read"   --->   Operation 15 'zext' 'zext_ln733_cast' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i9 %tanh_table, i64 666, i64 36, i64 18446744073709551615"   --->   Operation 16 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i16 %local_buf, i64 666, i64 19, i64 18446744073709551615"   --->   Operation 17 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s_curve_pw, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 18 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (1.58ns)   --->   "%store_ln733 = store i2 0, i2 %c" [code/zero_dce.cpp:733]   --->   Operation 19 'store' 'store_ln733' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%br_ln733 = br void %for.body10" [code/zero_dce.cpp:733]   --->   Operation 20 'br' 'br_ln733' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%c_3 = load i2 %c" [code/zero_dce.cpp:733]   --->   Operation 21 'load' 'c_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (1.56ns)   --->   "%icmp_ln733 = icmp_eq  i2 %c_3, i2 3" [code/zero_dce.cpp:733]   --->   Operation 22 'icmp' 'icmp_ln733' <Predicate = true> <Delay = 1.56> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.56> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 23 [1/1] (1.56ns)   --->   "%add_ln733 = add i2 %c_3, i2 1" [code/zero_dce.cpp:733]   --->   Operation 23 'add' 'add_ln733' <Predicate = true> <Delay = 1.56> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.56> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%br_ln733 = br i1 %icmp_ln733, void %new.body.for.body10, void %for.inc23.exitStub" [code/zero_dce.cpp:733]   --->   Operation 24 'br' 'br_ln733' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (1.56ns)   --->   "%first_iter_0 = icmp_eq  i2 %c_3, i2 0" [code/zero_dce.cpp:733]   --->   Operation 25 'icmp' 'first_iter_0' <Predicate = (!icmp_ln733)> <Delay = 1.56> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.56> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln733 = br i1 %first_iter_0, void %for.body10.split_ifconv, void %for.first.iter.for.body10" [code/zero_dce.cpp:733]   --->   Operation 26 'br' 'br_ln733' <Predicate = (!icmp_ln733)> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (1.58ns)   --->   "%store_ln733 = store i2 %add_ln733, i2 %c" [code/zero_dce.cpp:733]   --->   Operation 27 'store' 'store_ln733' <Predicate = (!icmp_ln733)> <Delay = 1.58>
+
+State 2 <SV = 1> <Delay = 3.70>
+ST_2 : Operation 28 [1/1] ( I:3.70ns O:3.70ns )   --->   "%s_curve_pw_read = read i256 @_ssdm_op_Read.ap_fifo.volatile.i256P0A, i256 %s_curve_pw" [code/zero_dce.cpp:732]   --->   Operation 28 'read' 's_curve_pw_read' <Predicate = (first_iter_0)> <Delay = 3.70> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.70> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 16> <FIFO>
+ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%p = trunc i256 %s_curve_pw_read" [code/zero_dce.cpp:732]   --->   Operation 29 'trunc' 'p' <Predicate = (first_iter_0)> <Delay = 0.00>
+ST_2 : Operation 30 [1/1] (0.00ns)   --->   "%p_1 = partselect i16 @_ssdm_op_PartSelect.i16.i256.i32.i32, i256 %s_curve_pw_read, i32 16, i32 31" [code/zero_dce.cpp:732]   --->   Operation 30 'partselect' 'p_1' <Predicate = (first_iter_0)> <Delay = 0.00>
+ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%p_2 = partselect i16 @_ssdm_op_PartSelect.i16.i256.i32.i32, i256 %s_curve_pw_read, i32 32, i32 47" [code/zero_dce.cpp:732]   --->   Operation 31 'partselect' 'p_2' <Predicate = (first_iter_0)> <Delay = 0.00>
+ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%store_ln732 = store i16 %p, i16 %p_166" [code/zero_dce.cpp:732]   --->   Operation 32 'store' 'store_ln732' <Predicate = (first_iter_0)> <Delay = 0.00>
+ST_2 : Operation 33 [1/1] (0.00ns)   --->   "%store_ln732 = store i16 %p_1, i16 %p_174" [code/zero_dce.cpp:732]   --->   Operation 33 'store' 'store_ln732' <Predicate = (first_iter_0)> <Delay = 0.00>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%store_ln732 = store i16 %p_2, i16 %p_182" [code/zero_dce.cpp:732]   --->   Operation 34 'store' 'store_ln732' <Predicate = (first_iter_0)> <Delay = 0.00>
+ST_2 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln733 = br void %for.body10.split_ifconv" [code/zero_dce.cpp:733]   --->   Operation 35 'br' 'br_ln733' <Predicate = (first_iter_0)> <Delay = 0.00>
+
+State 3 <SV = 2> <Delay = 6.54>
+ST_3 : Operation 36 [1/1] (0.00ns)   --->   "%p_182_load = load i16 %p_182" [code/zero_dce.cpp:735]   --->   Operation 36 'load' 'p_182_load' <Predicate = (c_3 == 2)> <Delay = 0.00>
+ST_3 : Operation 37 [1/1] (0.00ns)   --->   "%p_174_load = load i16 %p_174" [code/zero_dce.cpp:735]   --->   Operation 37 'load' 'p_174_load' <Predicate = (c_3 == 1)> <Delay = 0.00>
+ST_3 : Operation 38 [1/1] (0.00ns)   --->   "%p_166_load = load i16 %p_166" [code/zero_dce.cpp:735]   --->   Operation 38 'load' 'p_166_load' <Predicate = (c_3 == 0)> <Delay = 0.00>
+ST_3 : Operation 39 [1/1] (1.58ns)   --->   "%x = sparsemux i16 @_ssdm_op_SparseMux.ap_auto.3i16.i16.i2, i2 0, i16 %p_166_load, i2 1, i16 %p_174_load, i2 2, i16 %p_182_load, i16 0, i2 %c_3" [code/zero_dce.cpp:735]   --->   Operation 39 'sparsemux' 'x' <Predicate = true> <Delay = 1.58> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.58> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 40 [1/1] (2.07ns)   --->   "%icmp_ln736 = icmp_sgt  i16 %x, i16 512" [code/zero_dce.cpp:736]   --->   Operation 40 'icmp' 'icmp_ln736' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 41 [1/1] (0.80ns)   --->   "%x_3 = select i1 %icmp_ln736, i16 512, i16 %x" [code/zero_dce.cpp:736]   --->   Operation 41 'select' 'x_3' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 42 [1/1] (0.00ns)   --->   "%trunc_ln735 = trunc i16 %x_3" [code/zero_dce.cpp:735]   --->   Operation 42 'trunc' 'trunc_ln735' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 43 [1/1] (2.07ns)   --->   "%icmp_ln737 = icmp_slt  i16 %x_3, i16 65024" [code/zero_dce.cpp:737]   --->   Operation 43 'icmp' 'icmp_ln737' <Predicate = true> <Delay = 2.07> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+
+State 4 <SV = 3> <Delay = 12.1>
+ST_4 : Operation 44 [1/1] (0.69ns)   --->   "%x_4 = select i1 %icmp_ln737, i11 1536, i11 %trunc_ln735" [code/zero_dce.cpp:737]   --->   Operation 44 'select' 'x_4' <Predicate = true> <Delay = 0.69> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 45 [1/1] (1.63ns)   --->   "%icmp_ln144 = icmp_slt  i11 %x_4, i11 1537" [code/zero_dce.cpp:144->code/zero_dce.cpp:738]   --->   Operation 45 'icmp' 'icmp_ln144' <Predicate = true> <Delay = 1.63> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.63> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 46 [1/1] (0.00ns)   --->   "%tmp_79 = partselect i2 @_ssdm_op_PartSelect.i2.i11.i32.i32, i11 %x_4, i32 9, i32 10" [code/zero_dce.cpp:145->code/zero_dce.cpp:738]   --->   Operation 46 'partselect' 'tmp_79' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 47 [1/1] (1.56ns)   --->   "%icmp_ln145 = icmp_eq  i2 %tmp_79, i2 1" [code/zero_dce.cpp:145->code/zero_dce.cpp:738]   --->   Operation 47 'icmp' 'icmp_ln145' <Predicate = true> <Delay = 1.56> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.56> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 48 [1/1] (0.00ns)   --->   "%bit_sel = bitselect i1 @_ssdm_op_BitSelect.i1.i11.i32, i11 %x_4, i32 9" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 48 'bitselect' 'bit_sel' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 49 [1/1] (0.97ns)   --->   "%xor_ln147_1 = xor i1 %bit_sel, i1 1" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 49 'xor' 'xor_ln147_1' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 50 [1/1] (0.00ns)   --->   "%trunc_ln147 = trunc i11 %x_4" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 50 'trunc' 'trunc_ln147' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 51 [1/1] (0.00ns)   --->   "%p_shl = bitconcatenate i24 @_ssdm_op_BitConcatenate.i24.i1.i9.i14, i1 %xor_ln147_1, i9 %trunc_ln147, i14 0" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 51 'bitconcatenate' 'p_shl' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 52 [1/1] (0.00ns)   --->   "%tmp_80 = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i1.i9.i6, i1 %xor_ln147_1, i9 %trunc_ln147, i6 0" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 52 'bitconcatenate' 'tmp_80' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 53 [1/1] (0.00ns)   --->   "%zext_ln147_1 = zext i16 %tmp_80" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 53 'zext' 'zext_ln147_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 54 [1/1] (2.31ns)   --->   "%sub_ln147 = sub i24 %p_shl, i24 %zext_ln147_1" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 54 'sub' 'sub_ln147' <Predicate = true> <Delay = 2.31> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.31> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 55 [1/1] (0.00ns)   --->   "%pos = partselect i16 @_ssdm_op_PartSelect.i16.i24.i32.i32, i24 %sub_ln147, i32 8, i32 23" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 55 'partselect' 'pos' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 56 [1/1] (0.00ns)   --->   "%tmp_81 = bitselect i1 @_ssdm_op_BitSelect.i1.i24.i32, i24 %sub_ln147, i32 7" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 56 'bitselect' 'tmp_81' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 57 [1/1] (0.00ns) (grouped into LUT with out node pos_2)   --->   "%tmp_82 = bitselect i1 @_ssdm_op_BitSelect.i1.i24.i32, i24 %sub_ln147, i32 23" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 57 'bitselect' 'tmp_82' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 58 [1/1] (0.00ns)   --->   "%zext_ln147 = zext i1 %tmp_81" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 58 'zext' 'zext_ln147' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 59 [1/1] (2.07ns)   --->   "%pos_1 = add i16 %pos, i16 %zext_ln147" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 59 'add' 'pos_1' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 60 [1/1] (0.00ns) (grouped into LUT with out node pos_2)   --->   "%trunc_ln147_1 = trunc i16 %pos_1" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 60 'trunc' 'trunc_ln147_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 61 [1/1] (0.00ns)   --->   "%tmp_83 = bitselect i1 @_ssdm_op_BitSelect.i1.i16.i32, i16 %pos_1, i32 15" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 61 'bitselect' 'tmp_83' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 62 [1/1] (0.00ns) (grouped into LUT with out node pos_2)   --->   "%xor_ln147 = xor i1 %tmp_83, i1 1" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 62 'xor' 'xor_ln147' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 63 [1/1] (0.00ns) (grouped into LUT with out node pos_2)   --->   "%and_ln147 = and i1 %tmp_82, i1 %xor_ln147" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 63 'and' 'and_ln147' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 64 [1/1] (0.00ns) (grouped into LUT with out node pos_2)   --->   "%or_ln147 = or i1 %tmp_83, i1 %and_ln147" [code/zero_dce.cpp:147->code/zero_dce.cpp:738]   --->   Operation 64 'or' 'or_ln147' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 65 [1/1] (0.97ns) (out node of the LUT)   --->   "%pos_2 = select i1 %or_ln147, i15 32767, i15 %trunc_ln147_1" [code/zero_dce.cpp:152->code/zero_dce.cpp:738]   --->   Operation 65 'select' 'pos_2' <Predicate = true> <Delay = 0.97> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.75> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_4 : Operation 66 [1/1] (0.00ns)   --->   "%idx = partselect i7 @_ssdm_op_PartSelect.i7.i15.i32.i32, i15 %pos_2, i32 8, i32 14" [code/zero_dce.cpp:148->code/zero_dce.cpp:738]   --->   Operation 66 'partselect' 'idx' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 67 [1/1] (0.00ns)   --->   "%zext_ln148 = zext i7 %idx" [code/zero_dce.cpp:148->code/zero_dce.cpp:738]   --->   Operation 67 'zext' 'zext_ln148' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 68 [1/1] (0.00ns)   --->   "%shl_ln = bitconcatenate i15 @_ssdm_op_BitConcatenate.i15.i7.i8, i7 %idx, i8 0" [code/zero_dce.cpp:152->code/zero_dce.cpp:738]   --->   Operation 68 'bitconcatenate' 'shl_ln' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 69 [1/1] (0.00ns)   --->   "%zext_ln152 = zext i15 %pos_2" [code/zero_dce.cpp:152->code/zero_dce.cpp:738]   --->   Operation 69 'zext' 'zext_ln152' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 70 [1/1] (0.00ns)   --->   "%zext_ln152_1 = zext i15 %shl_ln" [code/zero_dce.cpp:152->code/zero_dce.cpp:738]   --->   Operation 70 'zext' 'zext_ln152_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 71 [1/1] (1.94ns)   --->   "%frac = sub i16 %zext_ln152, i16 %zext_ln152_1" [code/zero_dce.cpp:152->code/zero_dce.cpp:738]   --->   Operation 71 'sub' 'frac' <Predicate = true> <Delay = 1.94> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.94> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 72 [1/1] (0.00ns)   --->   "%zext_ln154 = zext i7 %idx" [code/zero_dce.cpp:154->code/zero_dce.cpp:738]   --->   Operation 72 'zext' 'zext_ln154' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 73 [1/1] (0.00ns)   --->   "%tanh_table_addr = getelementptr i9 %tanh_table, i64 0, i64 %zext_ln154" [code/zero_dce.cpp:154->code/zero_dce.cpp:738]   --->   Operation 73 'getelementptr' 'tanh_table_addr' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 74 [2/2] (3.25ns)   --->   "%v0 = load i8 %tanh_table_addr" [code/zero_dce.cpp:154->code/zero_dce.cpp:738]   --->   Operation 74 'load' 'v0' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM_2P_BRAM">   --->   Core 100 'ROM_2P_BRAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 2> <Width = 9> <Depth = 256> <ROM>
+ST_4 : Operation 75 [1/1] (1.87ns)   --->   "%add_ln155 = add i8 %zext_ln148, i8 1" [code/zero_dce.cpp:155->code/zero_dce.cpp:738]   --->   Operation 75 'add' 'add_ln155' <Predicate = true> <Delay = 1.87> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.87> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_4 : Operation 76 [1/1] (0.00ns)   --->   "%zext_ln155 = zext i8 %add_ln155" [code/zero_dce.cpp:155->code/zero_dce.cpp:738]   --->   Operation 76 'zext' 'zext_ln155' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 77 [1/1] (0.00ns)   --->   "%tanh_table_addr_1 = getelementptr i9 %tanh_table, i64 0, i64 %zext_ln155" [code/zero_dce.cpp:155->code/zero_dce.cpp:738]   --->   Operation 77 'getelementptr' 'tanh_table_addr_1' <Predicate = true> <Delay = 0.00>
+ST_4 : Operation 78 [2/2] (3.25ns)   --->   "%v1 = load i8 %tanh_table_addr_1" [code/zero_dce.cpp:155->code/zero_dce.cpp:738]   --->   Operation 78 'load' 'v1' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM_2P_BRAM">   --->   Core 100 'ROM_2P_BRAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 2> <Width = 9> <Depth = 256> <ROM>
+
+State 5 <SV = 4> <Delay = 13.0>
+ST_5 : Operation 79 [1/2] ( I:3.25ns O:3.25ns )   --->   "%v0 = load i8 %tanh_table_addr" [code/zero_dce.cpp:154->code/zero_dce.cpp:738]   --->   Operation 79 'load' 'v0' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM_2P_BRAM">   --->   Core 100 'ROM_2P_BRAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 2> <Width = 9> <Depth = 256> <ROM>
+ST_5 : Operation 80 [1/2] ( I:3.25ns O:3.25ns )   --->   "%v1 = load i8 %tanh_table_addr_1" [code/zero_dce.cpp:155->code/zero_dce.cpp:738]   --->   Operation 80 'load' 'v1' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM_2P_BRAM">   --->   Core 100 'ROM_2P_BRAM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 2> <Width = 9> <Depth = 256> <ROM>
+ST_5 : Operation 81 [1/1] (0.00ns)   --->   "%sext_ln156 = sext i9 %v1" [code/zero_dce.cpp:156->code/zero_dce.cpp:738]   --->   Operation 81 'sext' 'sext_ln156' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 82 [1/1] (0.00ns)   --->   "%sext_ln156_1 = sext i9 %v0" [code/zero_dce.cpp:156->code/zero_dce.cpp:738]   --->   Operation 82 'sext' 'sext_ln156_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 83 [1/1] (1.82ns)   --->   "%diff = sub i10 %sext_ln156, i10 %sext_ln156_1" [code/zero_dce.cpp:156->code/zero_dce.cpp:738]   --->   Operation 83 'sub' 'diff' <Predicate = true> <Delay = 1.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 84 [1/1] (0.00ns)   --->   "%sext_ln157 = sext i10 %diff" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 84 'sext' 'sext_ln157' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 85 [1/1] (0.00ns)   --->   "%sext_ln157_1 = sext i16 %frac" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 85 'sext' 'sext_ln157_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 86 [1/1] (5.58ns)   --->   "%mul_ln157 = mul i26 %sext_ln157_1, i26 %sext_ln157" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 86 'mul' 'mul_ln157' <Predicate = true> <Delay = 5.58> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.58> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 87 [1/1] (0.00ns)   --->   "%trunc_ln157 = trunc i26 %mul_ln157" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 87 'trunc' 'trunc_ln157' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 88 [1/1] (0.00ns)   --->   "%shl_ln10 = bitconcatenate i17 @_ssdm_op_BitConcatenate.i17.i9.i8, i9 %v0, i8 0" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 88 'bitconcatenate' 'shl_ln10' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 89 [1/1] (0.00ns)   --->   "%sext_ln157_2 = sext i17 %shl_ln10" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 89 'sext' 'sext_ln157_2' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 90 [1/1] (2.34ns)   --->   "%add_ln157 = add i25 %trunc_ln157, i25 %sext_ln157_2" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 90 'add' 'add_ln157' <Predicate = true> <Delay = 2.34> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.34> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_5 : Operation 91 [1/1] (0.00ns)   --->   "%tmp_84 = bitselect i1 @_ssdm_op_BitSelect.i1.i25.i32, i25 %add_ln157, i32 24" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 91 'bitselect' 'tmp_84' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 92 [1/1] (0.00ns)   --->   "%interp = partselect i16 @_ssdm_op_PartSelect.i16.i25.i32.i32, i25 %add_ln157, i32 8, i32 23" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 92 'partselect' 'interp' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 93 [1/1] (0.00ns)   --->   "%tmp_85 = bitselect i1 @_ssdm_op_BitSelect.i1.i26.i32, i26 %mul_ln157, i32 7" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 93 'bitselect' 'tmp_85' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 94 [1/1] (0.00ns)   --->   "%tmp_86 = bitselect i1 @_ssdm_op_BitSelect.i1.i25.i32, i25 %add_ln157, i32 23" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 94 'bitselect' 'tmp_86' <Predicate = true> <Delay = 0.00>
+
+State 6 <SV = 5> <Delay = 5.74>
+ST_6 : Operation 95 [1/1] (0.00ns)   --->   "%zext_ln733_1 = zext i2 %c_3" [code/zero_dce.cpp:733]   --->   Operation 95 'zext' 'zext_ln733_1' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 96 [1/1] (0.00ns)   --->   "%zext_ln157 = zext i1 %tmp_85" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 96 'zext' 'zext_ln157' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 97 [1/1] (2.07ns)   --->   "%interp_1 = add i16 %interp, i16 %zext_ln157" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 97 'add' 'interp_1' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 98 [1/1] (0.00ns)   --->   "%tmp_87 = bitselect i1 @_ssdm_op_BitSelect.i1.i16.i32, i16 %interp_1, i32 15" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 98 'bitselect' 'tmp_87' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 99 [1/1] (0.00ns) (grouped into LUT with out node or_ln157_1)   --->   "%xor_ln157 = xor i1 %tmp_87, i1 1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 99 'xor' 'xor_ln157' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 100 [1/1] (0.00ns) (grouped into LUT with out node or_ln157_1)   --->   "%and_ln157 = and i1 %tmp_86, i1 %xor_ln157" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 100 'and' 'and_ln157' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 101 [1/1] (0.00ns) (grouped into LUT with out node and_ln157_1)   --->   "%xor_ln157_2 = xor i1 %tmp_86, i1 1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 101 'xor' 'xor_ln157_2' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 102 [1/1] (0.00ns) (grouped into LUT with out node and_ln157_1)   --->   "%or_ln157_2 = or i1 %tmp_87, i1 %xor_ln157_2" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 102 'or' 'or_ln157_2' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 103 [1/1] (0.00ns) (grouped into LUT with out node and_ln157_1)   --->   "%xor_ln157_4 = xor i1 %tmp_84, i1 %or_ln157_2" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 103 'xor' 'xor_ln157_4' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 104 [1/1] (0.00ns) (grouped into LUT with out node and_ln157_1)   --->   "%xor_ln157_1 = xor i1 %tmp_84, i1 1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 104 'xor' 'xor_ln157_1' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 105 [1/1] (0.00ns) (grouped into LUT with out node and_ln157_1)   --->   "%xor_ln157_3 = xor i1 %xor_ln157_4, i1 1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 105 'xor' 'xor_ln157_3' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 106 [1/1] (0.00ns) (grouped into LUT with out node and_ln157_1)   --->   "%or_ln157 = or i1 %tmp_87, i1 %xor_ln157_3" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 106 'or' 'or_ln157' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 107 [1/1] (0.97ns) (out node of the LUT)   --->   "%and_ln157_1 = and i1 %or_ln157, i1 %xor_ln157_1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 107 'and' 'and_ln157_1' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 108 [1/1] (0.00ns) (grouped into LUT with out node or_ln157_1)   --->   "%or_ln157_3 = or i1 %and_ln157, i1 %tmp_87" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 108 'or' 'or_ln157_3' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 109 [1/1] (0.00ns) (grouped into LUT with out node or_ln157_1)   --->   "%xor_ln157_5 = xor i1 %or_ln157_3, i1 1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 109 'xor' 'xor_ln157_5' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 110 [1/1] (0.00ns) (grouped into LUT with out node or_ln157_1)   --->   "%and_ln157_2 = and i1 %tmp_84, i1 %xor_ln157_5" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 110 'and' 'and_ln157_2' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 111 [1/1] (0.97ns) (out node of the LUT)   --->   "%or_ln157_1 = or i1 %and_ln157_2, i1 %and_ln157_1" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 111 'or' 'or_ln157_1' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 112 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%select_ln157 = select i1 %and_ln157_1, i16 32767, i16 32768" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 112 'select' 'select_ln157' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_6 : Operation 113 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%xor_ln144 = xor i1 %icmp_ln144, i1 1" [code/zero_dce.cpp:144->code/zero_dce.cpp:738]   --->   Operation 113 'xor' 'xor_ln144' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 114 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%and_ln145 = and i1 %icmp_ln145, i1 %xor_ln144" [code/zero_dce.cpp:145->code/zero_dce.cpp:738]   --->   Operation 114 'and' 'and_ln145' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 115 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%or_ln145 = or i1 %icmp_ln144, i1 %icmp_ln145" [code/zero_dce.cpp:145->code/zero_dce.cpp:738]   --->   Operation 115 'or' 'or_ln145' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 116 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%xor_ln145 = xor i1 %or_ln145, i1 1" [code/zero_dce.cpp:145->code/zero_dce.cpp:738]   --->   Operation 116 'xor' 'xor_ln145' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 117 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%and_ln157_3 = and i1 %or_ln157_1, i1 %xor_ln145" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 117 'and' 'and_ln157_3' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 118 [1/1] (0.00ns) (grouped into LUT with out node tmp)   --->   "%sel_tmp8 = bitconcatenate i3 @_ssdm_op_BitConcatenate.i3.i1.i1.i1, i1 %icmp_ln144, i1 %and_ln145, i1 %and_ln157_3" [code/zero_dce.cpp:144->code/zero_dce.cpp:738]   --->   Operation 118 'bitconcatenate' 'sel_tmp8' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 119 [1/1] (1.70ns) (out node of the LUT)   --->   "%tmp = sparsemux i16 @_ssdm_op_SparseMux.ap_auto.4i16.i16.i3, i3 4, i16 65289, i3 2, i16 247, i3 1, i16 %select_ln157, i3 0, i16 %interp_1, i16 0, i3 %sel_tmp8" [code/zero_dce.cpp:157->code/zero_dce.cpp:738]   --->   Operation 119 'sparsemux' 'tmp' <Predicate = true> <Delay = 1.70> <CoreInst = "OneHotSparseMux_HasDef">   --->   Core 140 'OneHotSparseMux_HasDef' <Latency = 0> <II = 1> <Delay = 1.70> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 120 [1/1] (0.00ns)   --->   "%rgb_gain_addr = getelementptr i9 %rgb_gain, i64 0, i64 %zext_ln733_1" [code/zero_dce.cpp:738]   --->   Operation 120 'getelementptr' 'rgb_gain_addr' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 121 [2/2] (2.32ns)   --->   "%rgb_gain_load = load i2 %rgb_gain_addr" [code/zero_dce.cpp:738]   --->   Operation 121 'load' 'rgb_gain_load' <Predicate = true> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 9> <Depth = 3> <ROM>
+ST_6 : Operation 157 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 157 'ret' 'ret_ln0' <Predicate = (icmp_ln733)> <Delay = 1.58>
+
+State 7 <SV = 6> <Delay = 14.2>
+ST_7 : Operation 122 [1/1] (0.00ns)   --->   "%p_shl15 = bitconcatenate i6 @_ssdm_op_BitConcatenate.i6.i4.i2, i4 %zext_ln733_read, i2 0" [code/zero_dce.cpp:733]   --->   Operation 122 'bitconcatenate' 'p_shl15' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 123 [1/1] (0.00ns) (grouped into TernaryAdder)   --->   "%sub_ln733 = sub i6 %p_shl15, i6 %zext_ln733_cast" [code/zero_dce.cpp:733]   --->   Operation 123 'sub' 'sub_ln733' <Predicate = true> <Delay = 0.00> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.74> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_7 : Operation 124 [1/1] (0.00ns)   --->   "%zext_ln733_2 = zext i2 %c_3" [code/zero_dce.cpp:733]   --->   Operation 124 'zext' 'zext_ln733_2' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 125 [1/1] (0.00ns)   --->   "%specpipeline_ln734 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_11" [code/zero_dce.cpp:734]   --->   Operation 125 'specpipeline' 'specpipeline_ln734' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 126 [1/1] (0.00ns)   --->   "%speclooptripcount_ln733 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 3, i64 3, i64 3" [code/zero_dce.cpp:733]   --->   Operation 126 'speclooptripcount' 'speclooptripcount_ln733' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 127 [1/1] (0.00ns)   --->   "%specloopname_ln733 = specloopname void @_ssdm_op_SpecLoopName, void @empty_28" [code/zero_dce.cpp:733]   --->   Operation 127 'specloopname' 'specloopname_ln733' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 128 [1/1] (0.00ns)   --->   "%sext_ln738 = sext i16 %tmp" [code/zero_dce.cpp:738]   --->   Operation 128 'sext' 'sext_ln738' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 129 [1/2] ( I:2.32ns O:2.32ns )   --->   "%rgb_gain_load = load i2 %rgb_gain_addr" [code/zero_dce.cpp:738]   --->   Operation 129 'load' 'rgb_gain_load' <Predicate = true> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 9> <Depth = 3> <ROM>
+ST_7 : Operation 130 [1/1] (0.00ns)   --->   "%zext_ln738_1 = zext i9 %rgb_gain_load" [code/zero_dce.cpp:738]   --->   Operation 130 'zext' 'zext_ln738_1' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 131 [1/1] (5.58ns)   --->   "%mul_ln738 = mul i25 %sext_ln738, i25 %zext_ln738_1" [code/zero_dce.cpp:738]   --->   Operation 131 'mul' 'mul_ln738' <Predicate = true> <Delay = 5.58> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.58> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 132 [1/1] (0.00ns)   --->   "%tmp_88 = bitselect i1 @_ssdm_op_BitSelect.i1.i25.i32, i25 %mul_ln738, i32 24" [code/zero_dce.cpp:738]   --->   Operation 132 'bitselect' 'tmp_88' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 133 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i16 @_ssdm_op_PartSelect.i16.i25.i32.i32, i25 %mul_ln738, i32 8, i32 23" [code/zero_dce.cpp:738]   --->   Operation 133 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 134 [1/1] (0.00ns)   --->   "%tmp_89 = bitselect i1 @_ssdm_op_BitSelect.i1.i25.i32, i25 %mul_ln738, i32 7" [code/zero_dce.cpp:738]   --->   Operation 134 'bitselect' 'tmp_89' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 135 [1/1] (0.00ns)   --->   "%tmp_90 = bitselect i1 @_ssdm_op_BitSelect.i1.i25.i32, i25 %mul_ln738, i32 23" [code/zero_dce.cpp:738]   --->   Operation 135 'bitselect' 'tmp_90' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 136 [1/1] (0.00ns)   --->   "%zext_ln738 = zext i1 %tmp_89" [code/zero_dce.cpp:738]   --->   Operation 136 'zext' 'zext_ln738' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 137 [1/1] (2.07ns)   --->   "%add_ln738 = add i16 %trunc_ln, i16 %zext_ln738" [code/zero_dce.cpp:738]   --->   Operation 137 'add' 'add_ln738' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 138 [1/1] (0.00ns)   --->   "%tmp_91 = bitselect i1 @_ssdm_op_BitSelect.i1.i16.i32, i16 %add_ln738, i32 15" [code/zero_dce.cpp:738]   --->   Operation 138 'bitselect' 'tmp_91' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 139 [1/1] (0.00ns) (grouped into LUT with out node and_ln738)   --->   "%xor_ln738 = xor i1 %tmp_90, i1 1" [code/zero_dce.cpp:738]   --->   Operation 139 'xor' 'xor_ln738' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 140 [1/1] (0.00ns) (grouped into LUT with out node and_ln738)   --->   "%or_ln738_2 = or i1 %tmp_91, i1 %xor_ln738" [code/zero_dce.cpp:738]   --->   Operation 140 'or' 'or_ln738_2' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 141 [1/1] (0.00ns) (grouped into LUT with out node and_ln738)   --->   "%xor_ln738_1 = xor i1 %tmp_88, i1 1" [code/zero_dce.cpp:738]   --->   Operation 141 'xor' 'xor_ln738_1' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 142 [1/1] (0.00ns) (grouped into LUT with out node and_ln738)   --->   "%xor_ln738_2 = xor i1 %tmp_88, i1 %or_ln738_2" [code/zero_dce.cpp:738]   --->   Operation 142 'xor' 'xor_ln738_2' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 143 [1/1] (0.00ns) (grouped into LUT with out node and_ln738)   --->   "%xor_ln738_3 = xor i1 %xor_ln738_2, i1 1" [code/zero_dce.cpp:738]   --->   Operation 143 'xor' 'xor_ln738_3' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 144 [1/1] (0.00ns) (grouped into LUT with out node and_ln738)   --->   "%or_ln738 = or i1 %tmp_91, i1 %xor_ln738_3" [code/zero_dce.cpp:738]   --->   Operation 144 'or' 'or_ln738' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 145 [1/1] (0.97ns) (out node of the LUT)   --->   "%and_ln738 = and i1 %or_ln738, i1 %xor_ln738_1" [code/zero_dce.cpp:738]   --->   Operation 145 'and' 'and_ln738' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 146 [1/1] (0.00ns) (grouped into LUT with out node select_ln738_1)   --->   "%or_ln738_3 = or i1 %tmp_90, i1 %tmp_91" [code/zero_dce.cpp:738]   --->   Operation 146 'or' 'or_ln738_3' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 147 [1/1] (0.00ns) (grouped into LUT with out node select_ln738_1)   --->   "%xor_ln738_4 = xor i1 %or_ln738_3, i1 1" [code/zero_dce.cpp:738]   --->   Operation 147 'xor' 'xor_ln738_4' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 148 [1/1] (0.00ns) (grouped into LUT with out node select_ln738_1)   --->   "%and_ln738_1 = and i1 %tmp_88, i1 %xor_ln738_4" [code/zero_dce.cpp:738]   --->   Operation 148 'and' 'and_ln738_1' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 149 [1/1] (0.00ns) (grouped into LUT with out node select_ln738_1)   --->   "%select_ln738 = select i1 %and_ln738, i16 32767, i16 32768" [code/zero_dce.cpp:738]   --->   Operation 149 'select' 'select_ln738' <Predicate = true> <Delay = 0.00> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 150 [1/1] (0.00ns) (grouped into LUT with out node select_ln738_1)   --->   "%or_ln738_1 = or i1 %and_ln738, i1 %and_ln738_1" [code/zero_dce.cpp:738]   --->   Operation 150 'or' 'or_ln738_1' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_7 : Operation 151 [1/1] (0.97ns) (out node of the LUT)   --->   "%select_ln738_1 = select i1 %or_ln738_1, i16 %select_ln738, i16 %add_ln738" [code/zero_dce.cpp:738]   --->   Operation 151 'select' 'select_ln738_1' <Predicate = true> <Delay = 0.97> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_7 : Operation 152 [1/1] (3.49ns) (root node of TernaryAdder)   --->   "%add_ln738_1 = add i6 %sub_ln733, i6 %zext_ln733_2" [code/zero_dce.cpp:738]   --->   Operation 152 'add' 'add_ln738_1' <Predicate = true> <Delay = 3.49> <CoreInst = "TAddSub">   --->   Core 10 'TAddSub' <Latency = 0> <II = 1> <Delay = 1.74> <IPBlock> <Opcode : '' 'add' 'sub'> <InPorts = 3> <OutPorts = 1> <Sync> <CReg>
+ST_7 : Operation 153 [1/1] (0.00ns)   --->   "%zext_ln738_2 = zext i6 %add_ln738_1" [code/zero_dce.cpp:738]   --->   Operation 153 'zext' 'zext_ln738_2' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 154 [1/1] (0.00ns)   --->   "%local_buf_addr = getelementptr i16 %local_buf, i64 0, i64 %zext_ln738_2" [code/zero_dce.cpp:738]   --->   Operation 154 'getelementptr' 'local_buf_addr' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 155 [1/1] ( I:2.32ns O:2.32ns )   --->   "%store_ln738 = store i16 %select_ln738_1, i6 %local_buf_addr" [code/zero_dce.cpp:738]   --->   Operation 155 'store' 'store_ln738' <Predicate = true> <Delay = 2.32> <CoreInst = "RAM_1P_LUTRAM">   --->   Core 86 'RAM_1P_LUTRAM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 1> <Width = 16> <Depth = 48> <RAM>
+ST_7 : Operation 156 [1/1] (0.00ns)   --->   "%br_ln733 = br void %for.body10" [code/zero_dce.cpp:733]   --->   Operation 156 'br' 'br_ln733' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 20.000ns, clock uncertainty: 5.400ns.
+
+ <State 1>: 4.741ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln733', code/zero_dce.cpp:733) of constant 0 on local variable 'c', code/zero_dce.cpp:733 [15]  (1.588 ns)
+	'load' operation 2 bit ('c', code/zero_dce.cpp:733) on local variable 'c', code/zero_dce.cpp:733 [18]  (0.000 ns)
+	'add' operation 2 bit ('add_ln733', code/zero_dce.cpp:733) [20]  (1.565 ns)
+	'store' operation 0 bit ('store_ln733', code/zero_dce.cpp:733) of variable 'add_ln733', code/zero_dce.cpp:733 on local variable 'c', code/zero_dce.cpp:733 [152]  (1.588 ns)
+
+ <State 2>: 3.707ns
+The critical path consists of the following:
+	fifo read operation ('s_curve_pw_read', code/zero_dce.cpp:732) on port 's_curve_pw' (code/zero_dce.cpp:732) [26]  (3.707 ns)
+
+ <State 3>: 6.547ns
+The critical path consists of the following:
+	'load' operation 16 bit ('p_182_load', code/zero_dce.cpp:735) on local variable 'p_182' [35]  (0.000 ns)
+	'sparsemux' operation 16 bit ('x', code/zero_dce.cpp:735) [45]  (1.588 ns)
+	'icmp' operation 1 bit ('icmp_ln736', code/zero_dce.cpp:736) [46]  (2.077 ns)
+	'select' operation 16 bit ('x', code/zero_dce.cpp:736) [47]  (0.805 ns)
+	'icmp' operation 1 bit ('icmp_ln737', code/zero_dce.cpp:737) [49]  (2.077 ns)
+
+ <State 4>: 12.163ns
+The critical path consists of the following:
+	'select' operation 11 bit ('x', code/zero_dce.cpp:737) [50]  (0.692 ns)
+	'xor' operation 1 bit ('xor_ln147_1', code/zero_dce.cpp:147->code/zero_dce.cpp:738) [55]  (0.978 ns)
+	'sub' operation 24 bit ('sub_ln147', code/zero_dce.cpp:147->code/zero_dce.cpp:738) [60]  (2.314 ns)
+	'add' operation 16 bit ('pos', code/zero_dce.cpp:147->code/zero_dce.cpp:738) [65]  (2.077 ns)
+	'select' operation 15 bit ('pos', code/zero_dce.cpp:152->code/zero_dce.cpp:738) [71]  (0.978 ns)
+	'add' operation 8 bit ('add_ln155', code/zero_dce.cpp:155->code/zero_dce.cpp:738) [81]  (1.870 ns)
+	'getelementptr' operation 8 bit ('tanh_table_addr_1', code/zero_dce.cpp:155->code/zero_dce.cpp:738) [83]  (0.000 ns)
+	'load' operation 9 bit ('v1', code/zero_dce.cpp:155->code/zero_dce.cpp:738) on array 'tanh_table' [84]  (3.254 ns)
+
+ <State 5>: 13.001ns
+The critical path consists of the following:
+	'load' operation 9 bit ('v0', code/zero_dce.cpp:154->code/zero_dce.cpp:738) on array 'tanh_table' [80]  (3.254 ns)
+	'sub' operation 10 bit ('diff', code/zero_dce.cpp:156->code/zero_dce.cpp:738) [87]  (1.823 ns)
+	'mul' operation 26 bit ('mul_ln157', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [90]  (5.580 ns)
+	'add' operation 25 bit ('add_ln157', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [94]  (2.344 ns)
+
+ <State 6>: 5.740ns
+The critical path consists of the following:
+	'add' operation 16 bit ('interp', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [100]  (2.077 ns)
+	'or' operation 1 bit ('or_ln157', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [109]  (0.000 ns)
+	'and' operation 1 bit ('and_ln157_1', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [110]  (0.978 ns)
+	'or' operation 1 bit ('or_ln157_1', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [114]  (0.978 ns)
+	'and' operation 1 bit ('and_ln157_3', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [120]  (0.000 ns)
+	'sparsemux' operation 16 bit ('tmp', code/zero_dce.cpp:157->code/zero_dce.cpp:738) [122]  (1.707 ns)
+
+ <State 7>: 14.257ns
+The critical path consists of the following:
+	'load' operation 9 bit ('rgb_gain_load', code/zero_dce.cpp:738) on array 'rgb_gain' [125]  (2.322 ns)
+	'mul' operation 25 bit ('mul_ln738', code/zero_dce.cpp:738) [127]  (5.580 ns)
+	'add' operation 16 bit ('add_ln738', code/zero_dce.cpp:738) [133]  (2.077 ns)
+	'or' operation 1 bit ('or_ln738', code/zero_dce.cpp:738) [140]  (0.000 ns)
+	'and' operation 1 bit ('and_ln738', code/zero_dce.cpp:738) [141]  (0.978 ns)
+	'select' operation 16 bit ('select_ln738', code/zero_dce.cpp:738) [145]  (0.000 ns)
+	'select' operation 16 bit ('select_ln738_1', code/zero_dce.cpp:738) [147]  (0.978 ns)
+	'store' operation 0 bit ('store_ln738', code/zero_dce.cpp:738) of variable 'select_ln738_1', code/zero_dce.cpp:738 on array 'local_buf' [151]  (2.322 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

@@ -1,0 +1,21 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../code/main.cpp in debug mode
+   Compiling ../../../../code/zero_dce.cpp in debug mode
+   Generating csim.exe
+Testbench started (No OpenCV version).
+Attempting to load image: /home/mingya/zero_dce/images/1.png
+Image loaded successfully: 72x72
+Loaded image: 72x72 = 5184 pixels
+Buffers allocated.
+Input data packed.
+Calling zero_dce_accel...
+zero_dce_accel completed.
+Processing time: 969 ms
+Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260206_085617_970.png
+Input image intensity range: [5.631, 51.546]
+Enhanced image intensity range: [10.116, 76.044]
+Testbench completed.
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 432
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************
