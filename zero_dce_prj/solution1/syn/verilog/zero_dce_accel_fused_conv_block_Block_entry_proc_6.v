@@ -41,14 +41,14 @@ reg    ap_done_reg;
 (* fsm_encoding = "none" *) reg   [0:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
 reg    ap_block_state1;
-wire   [30:0] mul_ln681_fu_18_p0;
-wire   [30:0] mul_ln681_fu_18_p1;
-wire   [31:0] mul_ln681_fu_18_p2;
+wire   [30:0] mul_ln683_fu_18_p0;
+wire   [30:0] mul_ln683_fu_18_p1;
+wire   [31:0] mul_ln683_fu_18_p2;
 reg   [31:0] ap_return_preg;
 reg   [0:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
-wire   [31:0] mul_ln681_fu_18_p00;
-wire   [31:0] mul_ln681_fu_18_p10;
+wire   [31:0] mul_ln683_fu_18_p00;
+wire   [31:0] mul_ln683_fu_18_p10;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -65,9 +65,9 @@ zero_dce_accel_mul_31ns_31ns_32_1_1 #(
     .din1_WIDTH( 31 ),
     .dout_WIDTH( 32 ))
 mul_31ns_31ns_32_1_1_U63(
-    .din0(mul_ln681_fu_18_p0),
-    .din1(mul_ln681_fu_18_p1),
-    .dout(mul_ln681_fu_18_p2)
+    .din0(mul_ln683_fu_18_p0),
+    .din1(mul_ln683_fu_18_p1),
+    .dout(mul_ln683_fu_18_p2)
 );
 
 always @ (posedge ap_clk) begin
@@ -95,7 +95,7 @@ always @ (posedge ap_clk) begin
         ap_return_preg <= 32'd0;
     end else begin
         if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-            ap_return_preg <= mul_ln681_fu_18_p2;
+            ap_return_preg <= mul_ln683_fu_18_p2;
         end
     end
 end
@@ -134,7 +134,7 @@ end
 
 always @ (*) begin
     if (((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1))) begin
-        ap_return = mul_ln681_fu_18_p2;
+        ap_return = mul_ln683_fu_18_p2;
     end else begin
         ap_return = ap_return_preg;
     end
@@ -157,12 +157,12 @@ always @ (*) begin
     ap_block_state1 = ((ap_start == 1'b0) | (ap_done_reg == 1'b1));
 end
 
-assign mul_ln681_fu_18_p0 = mul_ln681_fu_18_p00;
+assign mul_ln683_fu_18_p0 = mul_ln683_fu_18_p00;
 
-assign mul_ln681_fu_18_p00 = width;
+assign mul_ln683_fu_18_p00 = width;
 
-assign mul_ln681_fu_18_p1 = mul_ln681_fu_18_p10;
+assign mul_ln683_fu_18_p1 = mul_ln683_fu_18_p10;
 
-assign mul_ln681_fu_18_p10 = height;
+assign mul_ln683_fu_18_p10 = height;
 
 endmodule //zero_dce_accel_fused_conv_block_Block_entry_proc_6

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'pointwise_1x1_stream_4'" level="0">
-<item name = "Date">Fri Feb  6 08:57:02 2026
+<item name = "Date">Fri Feb  6 09:29:51 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -31,14 +31,14 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2_fu_584">pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp (delay=0 clock cycles(s))</column>
-<column name="grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5_fu_591">pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2_fu_584">pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5_fu_591">pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5, 18, 18, 0.360 us, 0.360 us, 17, 17, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_498_1">?, ?, 825, -, -, ?, no</column>
-<column name=" + VITIS_LOOP_519_3_VITIS_LOOP_524_4">769, 769, 5, 3, 1, 256, yes</column>
+<column name="- VITIS_LOOP_500_1">?, ?, 825, -, -, ?, no</column>
+<column name=" + VITIS_LOOP_521_3_VITIS_LOOP_526_4">769, 769, 5, 3, 1, 256, yes</column>
 </table>
 </item>
 </section>

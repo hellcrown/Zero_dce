@@ -39,14 +39,14 @@ attribute shreg_extract : string;
     signal ap_CS_fsm_state1 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state1 : signal is "none";
     signal ap_block_state1 : BOOLEAN;
-    signal mul_ln681_fu_18_p0 : STD_LOGIC_VECTOR (30 downto 0);
-    signal mul_ln681_fu_18_p1 : STD_LOGIC_VECTOR (30 downto 0);
-    signal mul_ln681_fu_18_p2 : STD_LOGIC_VECTOR (31 downto 0);
+    signal mul_ln683_fu_18_p0 : STD_LOGIC_VECTOR (30 downto 0);
+    signal mul_ln683_fu_18_p1 : STD_LOGIC_VECTOR (30 downto 0);
+    signal mul_ln683_fu_18_p2 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_return_preg : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     signal ap_NS_fsm : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_ST_fsm_state1_blk : STD_LOGIC;
-    signal mul_ln681_fu_18_p00 : STD_LOGIC_VECTOR (31 downto 0);
-    signal mul_ln681_fu_18_p10 : STD_LOGIC_VECTOR (31 downto 0);
+    signal mul_ln683_fu_18_p00 : STD_LOGIC_VECTOR (31 downto 0);
+    signal mul_ln683_fu_18_p10 : STD_LOGIC_VECTOR (31 downto 0);
     signal ap_ce_reg : STD_LOGIC;
 
     component zero_dce_accel_mul_31ns_31ns_32_1_1 IS
@@ -73,9 +73,9 @@ begin
         din1_WIDTH => 31,
         dout_WIDTH => 32)
     port map (
-        din0 => mul_ln681_fu_18_p0,
-        din1 => mul_ln681_fu_18_p1,
-        dout => mul_ln681_fu_18_p2);
+        din0 => mul_ln683_fu_18_p0,
+        din1 => mul_ln683_fu_18_p1,
+        dout => mul_ln683_fu_18_p2);
 
 
 
@@ -116,7 +116,7 @@ begin
                 ap_return_preg <= ap_const_lv32_0;
             else
                 if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-                    ap_return_preg <= mul_ln681_fu_18_p2;
+                    ap_return_preg <= mul_ln683_fu_18_p2;
                 end if; 
             end if;
         end if;
@@ -180,17 +180,17 @@ begin
     end process;
 
 
-    ap_return_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, mul_ln681_fu_18_p2, ap_return_preg)
+    ap_return_assign_proc : process(ap_CS_fsm_state1, ap_block_state1, mul_ln683_fu_18_p2, ap_return_preg)
     begin
         if (((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then 
-            ap_return <= mul_ln681_fu_18_p2;
+            ap_return <= mul_ln683_fu_18_p2;
         else 
             ap_return <= ap_return_preg;
         end if; 
     end process;
 
-    mul_ln681_fu_18_p0 <= mul_ln681_fu_18_p00(31 - 1 downto 0);
-    mul_ln681_fu_18_p00 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(width),32));
-    mul_ln681_fu_18_p1 <= mul_ln681_fu_18_p10(31 - 1 downto 0);
-    mul_ln681_fu_18_p10 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(height),32));
+    mul_ln683_fu_18_p0 <= mul_ln683_fu_18_p00(31 - 1 downto 0);
+    mul_ln683_fu_18_p00 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(width),32));
+    mul_ln683_fu_18_p1 <= mul_ln683_fu_18_p10(31 - 1 downto 0);
+    mul_ln683_fu_18_p10 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(height),32));
 end behav;

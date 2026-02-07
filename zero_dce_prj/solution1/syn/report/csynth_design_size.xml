@@ -32,108 +32,108 @@
         <hiertable>
             <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
             <rows>
-                <row id="0" col0="zero_dce_accel" col1="zero_dce.cpp:980" col2="85882" col3="8135" col4="15085" col5="14478" col6="13185">
-                    <row id="7" col0="downsample_to_ddr" col1="zero_dce.cpp:205" col2="5225" col3="186" col4="190" col5="189" col6="200">
-                        <row id="43" col0="downsample_12x" col1="zero_dce.cpp:163" col2="5223" col3="184" col4="188" col5="187" col6="197">
-                            <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="8" col2_disp="    8 (2 calls)" col3="" col4="" col5="" col6=""/>
+                <row id="0" col0="zero_dce_accel" col1="zero_dce.cpp:982" col2="85882" col3="8135" col4="15085" col5="14478" col6="13185">
+                    <row id="35" col0="downsample_to_ddr" col1="zero_dce.cpp:207" col2="5225" col3="186" col4="190" col5="189" col6="200">
+                        <row id="32" col0="downsample_12x" col1="zero_dce.cpp:165" col2="5223" col3="184" col4="188" col5="187" col6="197">
+                            <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="8" col2_disp="    8 (2 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
                     </row>
-                    <row id="14" col0="run_layer_ddr_to_ddr&lt;3, 16&gt;" col1="zero_dce.cpp:886" col2="6643" col3="791" col4="1611" col5="1506" col6="1359">
-                        <row id="56" col0="read_mem_to_stream" col1="zero_dce.cpp:831" col2="818" col3="50" col4="166" col5="167" col6="145">
-                            <row id="44" col0="bits_to_fm" col1="zero_dce.cpp:601" col2="616" col2_disp="  616 (2 calls)" col3="" col4="" col5="" col6=""/>
+                    <row id="40" col0="run_layer_ddr_to_ddr&lt;3, 16&gt;" col1="zero_dce.cpp:888" col2="6643" col3="791" col4="1611" col5="1506" col6="1359">
+                        <row id="10" col0="read_mem_to_stream" col1="zero_dce.cpp:833" col2="818" col3="50" col4="166" col5="167" col6="145">
+                            <row id="14" col0="bits_to_fm" col1="zero_dce.cpp:603" col2="616" col2_disp="  616 (2 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="12" col0="fused_conv_block" col1="zero_dce.cpp:659" col2="5556" col3="694" col4="1298" col5="1191" col6="1099">
-                            <row id="33" col0="depthwise_3x3_stream" col1="zero_dce.cpp:399" col2="2863" col3="269" col4="477" col5="473" col6="442">
-                                <row id="3" col0="relu" col1="zero_dce.cpp:39" col2="632" col3="" col4="" col5="" col6=""/>
+                        <row id="37" col0="fused_conv_block" col1="zero_dce.cpp:661" col2="5556" col3="694" col4="1298" col5="1191" col6="1099">
+                            <row id="34" col0="depthwise_3x3_stream" col1="zero_dce.cpp:401" col2="2863" col3="269" col4="477" col5="473" col6="442">
+                                <row id="20" col0="relu" col1="zero_dce.cpp:41" col2="632" col3="" col4="" col5="" col6=""/>
                             </row>
-                            <row id="23" col0="pointwise_1x1_stream" col1="zero_dce.cpp:490" col2="1543" col3="233" col4="426" col5="425" col6="391"/>
-                            <row id="39" col0="write_mem_fm" col1="zero_dce.cpp:620" col2="88" col3="" col4="" col5="" col6="">
-                                <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="4" col3="" col4="" col5="" col6=""/>
+                            <row id="43" col0="pointwise_1x1_stream" col1="zero_dce.cpp:492" col2="1543" col3="233" col4="426" col5="425" col6="391"/>
+                            <row id="8" col0="write_mem_fm" col1="zero_dce.cpp:622" col2="88" col3="" col4="" col5="" col6="">
+                                <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="4" col3="" col4="" col5="" col6=""/>
                             </row>
                         </row>
-                        <row id="11" col0="write_stream_to_mem" col1="zero_dce.cpp:852" col2="248" col3="36" col4="136" col5="137" col6="103">
-                            <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="8" col2_disp="    8 (2 calls)" col3="" col4="" col5="" col6=""/>
+                        <row id="29" col0="write_stream_to_mem" col1="zero_dce.cpp:854" col2="248" col3="36" col4="136" col5="137" col6="103">
+                            <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="8" col2_disp="    8 (2 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
                     </row>
-                    <row id="17" col0="run_layer_ddr_to_ddr&lt;16, 16&gt;" col1="zero_dce.cpp:886" col2="19929" col2_disp="19,929 (3 calls)" col3="2373" col3_disp="2,373 (3 calls)" col4="4815" col4_disp="4,815 (3 calls)" col5="4500" col5_disp="4,500 (3 calls)" col6="4059" col6_disp="4,059 (3 calls)">
-                        <row id="56" col0="read_mem_to_stream" col1="zero_dce.cpp:831" col2="2454" col2_disp="2,454 (3 calls)" col3="150" col3_disp=" 150 (3 calls)" col4="498" col4_disp="  498 (3 calls)" col5="501" col5_disp="  501 (3 calls)" col6="435" col6_disp="  435 (3 calls)">
-                            <row id="44" col0="bits_to_fm" col1="zero_dce.cpp:601" col2="1848" col2_disp="1,848 (6 calls)" col3="" col4="" col5="" col6=""/>
+                    <row id="39" col0="run_layer_ddr_to_ddr&lt;16, 16&gt;" col1="zero_dce.cpp:888" col2="19929" col2_disp="19,929 (3 calls)" col3="2373" col3_disp="2,373 (3 calls)" col4="4815" col4_disp="4,815 (3 calls)" col5="4500" col5_disp="4,500 (3 calls)" col6="4059" col6_disp="4,059 (3 calls)">
+                        <row id="10" col0="read_mem_to_stream" col1="zero_dce.cpp:833" col2="2454" col2_disp="2,454 (3 calls)" col3="150" col3_disp=" 150 (3 calls)" col4="498" col4_disp="  498 (3 calls)" col5="501" col5_disp="  501 (3 calls)" col6="435" col6_disp="  435 (3 calls)">
+                            <row id="14" col0="bits_to_fm" col1="zero_dce.cpp:603" col2="1848" col2_disp="1,848 (6 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="12" col0="fused_conv_block" col1="zero_dce.cpp:659" col2="16668" col2_disp="16,668 (3 calls)" col3="2082" col3_disp="2,082 (3 calls)" col4="3876" col4_disp="3,876 (3 calls)" col5="3555" col5_disp="3,555 (3 calls)" col6="3279" col6_disp="3,279 (3 calls)">
-                            <row id="33" col0="depthwise_3x3_stream" col1="zero_dce.cpp:399" col2="8589" col2_disp="8,589 (3 calls)" col3="807" col3_disp=" 807 (3 calls)" col4="1413" col4_disp="1,413 (3 calls)" col5="1401" col5_disp="1,401 (3 calls)" col6="1308" col6_disp="1,308 (3 calls)">
-                                <row id="3" col0="relu" col1="zero_dce.cpp:39" col2="1896" col2_disp="1,896 (3 calls)" col3="" col4="" col5="" col6=""/>
+                        <row id="37" col0="fused_conv_block" col1="zero_dce.cpp:661" col2="16668" col2_disp="16,668 (3 calls)" col3="2082" col3_disp="2,082 (3 calls)" col4="3876" col4_disp="3,876 (3 calls)" col5="3555" col5_disp="3,555 (3 calls)" col6="3279" col6_disp="3,279 (3 calls)">
+                            <row id="34" col0="depthwise_3x3_stream" col1="zero_dce.cpp:401" col2="8589" col2_disp="8,589 (3 calls)" col3="807" col3_disp=" 807 (3 calls)" col4="1413" col4_disp="1,413 (3 calls)" col5="1401" col5_disp="1,401 (3 calls)" col6="1308" col6_disp="1,308 (3 calls)">
+                                <row id="20" col0="relu" col1="zero_dce.cpp:41" col2="1896" col2_disp="1,896 (3 calls)" col3="" col4="" col5="" col6=""/>
                             </row>
-                            <row id="23" col0="pointwise_1x1_stream" col1="zero_dce.cpp:490" col2="4629" col2_disp="4,629 (3 calls)" col3="699" col3_disp=" 699 (3 calls)" col4="1278" col4_disp="1,278 (3 calls)" col5="1275" col5_disp="1,275 (3 calls)" col6="1173" col6_disp="1,173 (3 calls)"/>
-                            <row id="39" col0="write_mem_fm" col1="zero_dce.cpp:620" col2="264" col2_disp="  264 (3 calls)" col3="" col4="" col5="" col6="">
-                                <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="12" col2_disp="   12 (3 calls)" col3="" col4="" col5="" col6=""/>
+                            <row id="43" col0="pointwise_1x1_stream" col1="zero_dce.cpp:492" col2="4629" col2_disp="4,629 (3 calls)" col3="699" col3_disp=" 699 (3 calls)" col4="1278" col4_disp="1,278 (3 calls)" col5="1275" col5_disp="1,275 (3 calls)" col6="1173" col6_disp="1,173 (3 calls)"/>
+                            <row id="8" col0="write_mem_fm" col1="zero_dce.cpp:622" col2="264" col2_disp="  264 (3 calls)" col3="" col4="" col5="" col6="">
+                                <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="12" col2_disp="   12 (3 calls)" col3="" col4="" col5="" col6=""/>
                             </row>
                         </row>
-                        <row id="11" col0="write_stream_to_mem" col1="zero_dce.cpp:852" col2="744" col2_disp="  744 (3 calls)" col3="108" col3_disp=" 108 (3 calls)" col4="408" col4_disp="  408 (3 calls)" col5="411" col5_disp="  411 (3 calls)" col6="309" col6_disp="  309 (3 calls)">
-                            <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="24" col2_disp="   24 (6 calls)" col3="" col4="" col5="" col6=""/>
+                        <row id="29" col0="write_stream_to_mem" col1="zero_dce.cpp:854" col2="744" col2_disp="  744 (3 calls)" col3="108" col3_disp=" 108 (3 calls)" col4="408" col4_disp="  408 (3 calls)" col5="411" col5_disp="  411 (3 calls)" col6="309" col6_disp="  309 (3 calls)">
+                            <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="24" col2_disp="   24 (6 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
                     </row>
-                    <row id="19" col0="run_concat_layer_ddr&lt;16, 16&gt;" col1="zero_dce.cpp:909" col2="15742" col2_disp="15,742 (2 calls)" col3="2496" col3_disp="2,496 (2 calls)" col4="4964" col4_disp="4,964 (2 calls)" col5="4754" col5_disp="4,754 (2 calls)" col6="4300" col6_disp="4,300 (2 calls)">
-                        <row id="56" col0="read_mem_to_stream" col1="zero_dce.cpp:831" col2="3272" col2_disp="3,272 (4 calls)" col3="200" col3_disp=" 200 (4 calls)" col4="664" col4_disp="  664 (4 calls)" col5="668" col5_disp="  668 (4 calls)" col6="580" col6_disp="  580 (4 calls)">
-                            <row id="44" col0="bits_to_fm" col1="zero_dce.cpp:601" col2="2464" col2_disp="2,464 (8 calls)" col3="" col4="" col5="" col6=""/>
+                    <row id="51" col0="run_concat_layer_ddr&lt;16, 16&gt;" col1="zero_dce.cpp:911" col2="15742" col2_disp="15,742 (2 calls)" col3="2496" col3_disp="2,496 (2 calls)" col4="4964" col4_disp="4,964 (2 calls)" col5="4754" col5_disp="4,754 (2 calls)" col6="4300" col6_disp="4,300 (2 calls)">
+                        <row id="10" col0="read_mem_to_stream" col1="zero_dce.cpp:833" col2="3272" col2_disp="3,272 (4 calls)" col3="200" col3_disp=" 200 (4 calls)" col4="664" col4_disp="  664 (4 calls)" col5="668" col5_disp="  668 (4 calls)" col6="580" col6_disp="  580 (4 calls)">
+                            <row id="14" col0="bits_to_fm" col1="zero_dce.cpp:603" col2="2464" col2_disp="2,464 (8 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="57" col0="concat_op" col1="zero_dce.cpp:873" col2="784" col2_disp="  784 (2 calls)" col3="798" col3_disp=" 798 (2 calls)" col4="1406" col4_disp="1,406 (2 calls)" col5="1404" col5_disp="1,404 (2 calls)" col6="1288" col6_disp="1,288 (2 calls)"/>
-                        <row id="12" col0="fused_conv_block" col1="zero_dce.cpp:659" col2="11112" col2_disp="11,112 (2 calls)" col3="1388" col3_disp="1,388 (2 calls)" col4="2584" col4_disp="2,584 (2 calls)" col5="2370" col5_disp="2,370 (2 calls)" col6="2186" col6_disp="2,186 (2 calls)">
-                            <row id="33" col0="depthwise_3x3_stream" col1="zero_dce.cpp:399" col2="5726" col2_disp="5,726 (2 calls)" col3="538" col3_disp=" 538 (2 calls)" col4="942" col4_disp="  942 (2 calls)" col5="934" col5_disp="  934 (2 calls)" col6="872" col6_disp="  872 (2 calls)">
-                                <row id="3" col0="relu" col1="zero_dce.cpp:39" col2="1264" col2_disp="1,264 (2 calls)" col3="" col4="" col5="" col6=""/>
+                        <row id="27" col0="concat_op" col1="zero_dce.cpp:875" col2="784" col2_disp="  784 (2 calls)" col3="798" col3_disp=" 798 (2 calls)" col4="1406" col4_disp="1,406 (2 calls)" col5="1404" col5_disp="1,404 (2 calls)" col6="1288" col6_disp="1,288 (2 calls)"/>
+                        <row id="37" col0="fused_conv_block" col1="zero_dce.cpp:661" col2="11112" col2_disp="11,112 (2 calls)" col3="1388" col3_disp="1,388 (2 calls)" col4="2584" col4_disp="2,584 (2 calls)" col5="2370" col5_disp="2,370 (2 calls)" col6="2186" col6_disp="2,186 (2 calls)">
+                            <row id="34" col0="depthwise_3x3_stream" col1="zero_dce.cpp:401" col2="5726" col2_disp="5,726 (2 calls)" col3="538" col3_disp=" 538 (2 calls)" col4="942" col4_disp="  942 (2 calls)" col5="934" col5_disp="  934 (2 calls)" col6="872" col6_disp="  872 (2 calls)">
+                                <row id="20" col0="relu" col1="zero_dce.cpp:41" col2="1264" col2_disp="1,264 (2 calls)" col3="" col4="" col5="" col6=""/>
                             </row>
-                            <row id="23" col0="pointwise_1x1_stream" col1="zero_dce.cpp:490" col2="3086" col2_disp="3,086 (2 calls)" col3="466" col3_disp=" 466 (2 calls)" col4="852" col4_disp="  852 (2 calls)" col5="850" col5_disp="  850 (2 calls)" col6="782" col6_disp="  782 (2 calls)"/>
-                            <row id="39" col0="write_mem_fm" col1="zero_dce.cpp:620" col2="176" col2_disp="  176 (2 calls)" col3="" col4="" col5="" col6="">
-                                <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="8" col2_disp="    8 (2 calls)" col3="" col4="" col5="" col6=""/>
+                            <row id="43" col0="pointwise_1x1_stream" col1="zero_dce.cpp:492" col2="3086" col2_disp="3,086 (2 calls)" col3="466" col3_disp=" 466 (2 calls)" col4="852" col4_disp="  852 (2 calls)" col5="850" col5_disp="  850 (2 calls)" col6="782" col6_disp="  782 (2 calls)"/>
+                            <row id="8" col0="write_mem_fm" col1="zero_dce.cpp:622" col2="176" col2_disp="  176 (2 calls)" col3="" col4="" col5="" col6="">
+                                <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="8" col2_disp="    8 (2 calls)" col3="" col4="" col5="" col6=""/>
                             </row>
                         </row>
-                        <row id="11" col0="write_stream_to_mem" col1="zero_dce.cpp:852" col2="496" col2_disp="  496 (2 calls)" col3="72" col3_disp="  72 (2 calls)" col4="272" col4_disp="  272 (2 calls)" col5="274" col5_disp="  274 (2 calls)" col6="206" col6_disp="  206 (2 calls)">
-                            <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="16" col2_disp="   16 (4 calls)" col3="" col4="" col5="" col6=""/>
+                        <row id="29" col0="write_stream_to_mem" col1="zero_dce.cpp:854" col2="496" col2_disp="  496 (2 calls)" col3="72" col3_disp="  72 (2 calls)" col4="272" col4_disp="  272 (2 calls)" col5="274" col5_disp="  274 (2 calls)" col6="206" col6_disp="  206 (2 calls)">
+                            <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="16" col2_disp="   16 (4 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
                     </row>
-                    <row id="32" col0="run_curve_layer_ddr&lt;16, 3&gt;" col1="zero_dce.cpp:939" col2="18851" col3="1548" col4="2636" col5="2705" col6="2400">
-                        <row id="56" col0="read_mem_to_stream" col1="zero_dce.cpp:831" col2="1636" col2_disp="1,636 (2 calls)" col3="100" col3_disp=" 100 (2 calls)" col4="332" col4_disp="  332 (2 calls)" col5="334" col5_disp="  334 (2 calls)" col6="290" col6_disp="  290 (2 calls)">
-                            <row id="44" col0="bits_to_fm" col1="zero_dce.cpp:601" col2="1232" col2_disp="1,232 (4 calls)" col3="" col4="" col5="" col6=""/>
+                    <row id="1" col0="run_curve_layer_ddr&lt;16, 3&gt;" col1="zero_dce.cpp:941" col2="18851" col3="1548" col4="2636" col5="2705" col6="2400">
+                        <row id="10" col0="read_mem_to_stream" col1="zero_dce.cpp:833" col2="1636" col2_disp="1,636 (2 calls)" col3="100" col3_disp=" 100 (2 calls)" col4="332" col4_disp="  332 (2 calls)" col5="334" col5_disp="  334 (2 calls)" col6="290" col6_disp="  290 (2 calls)">
+                            <row id="14" col0="bits_to_fm" col1="zero_dce.cpp:603" col2="1232" col2_disp="1,232 (4 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="57" col0="concat_op" col1="zero_dce.cpp:873" col2="392" col3="399" col4="703" col5="702" col6="644"/>
-                        <row id="12" col0="fused_conv_block" col1="zero_dce.cpp:659" col2="5556" col3="694" col4="1148" col5="1143" col6="1023">
-                            <row id="33" col0="depthwise_3x3_stream" col1="zero_dce.cpp:399" col2="2863" col3="269" col4="471" col5="467" col6="436">
-                                <row id="3" col0="relu" col1="zero_dce.cpp:39" col2="632" col3="" col4="" col5="" col6=""/>
+                        <row id="27" col0="concat_op" col1="zero_dce.cpp:875" col2="392" col3="399" col4="703" col5="702" col6="644"/>
+                        <row id="37" col0="fused_conv_block" col1="zero_dce.cpp:661" col2="5556" col3="694" col4="1148" col5="1143" col6="1023">
+                            <row id="34" col0="depthwise_3x3_stream" col1="zero_dce.cpp:401" col2="2863" col3="269" col4="471" col5="467" col6="436">
+                                <row id="20" col0="relu" col1="zero_dce.cpp:41" col2="632" col3="" col4="" col5="" col6=""/>
                             </row>
-                            <row id="23" col0="pointwise_1x1_stream" col1="zero_dce.cpp:490" col2="1543" col3="233" col4="434" col5="433" col6="399"/>
-                            <row id="39" col0="write_mem_fm" col1="zero_dce.cpp:620" col2="88" col3="" col4="" col5="" col6="">
-                                <row id="13" col0="fm_to_bits" col1="zero_dce.cpp:596" col2="4" col3="" col4="" col5="" col6=""/>
+                            <row id="43" col0="pointwise_1x1_stream" col1="zero_dce.cpp:492" col2="1543" col3="233" col4="434" col5="433" col6="399"/>
+                            <row id="8" col0="write_mem_fm" col1="zero_dce.cpp:622" col2="88" col3="" col4="" col5="" col6="">
+                                <row id="57" col0="fm_to_bits" col1="zero_dce.cpp:598" col2="4" col3="" col4="" col5="" col6=""/>
                             </row>
                         </row>
-                        <row id="37" col0="curve_to_buf" col1="zero_dce.cpp:718" col2="11228" col3="336" col4="434" col5="507" col6="423">
-                            <row id="52" col0="tanh_lut" col1="zero_dce.cpp:139" col2="5478" col3="" col4="" col5="" col6=""/>
-                            <row id="24" col0="write_mem_enhance" col1="zero_dce.cpp:639" col2="88" col3="" col4="" col5="" col6="">
-                                <row id="29" col0="enhance_to_bits" col1="zero_dce.cpp:608" col2="4" col3="" col4="" col5="" col6=""/>
+                        <row id="6" col0="curve_to_buf" col1="zero_dce.cpp:720" col2="11228" col3="336" col4="434" col5="507" col6="423">
+                            <row id="12" col0="tanh_lut" col1="zero_dce.cpp:141" col2="5478" col3="" col4="" col5="" col6=""/>
+                            <row id="46" col0="write_mem_enhance" col1="zero_dce.cpp:641" col2="88" col3="" col4="" col5="" col6="">
+                                <row id="44" col0="enhance_to_bits" col1="zero_dce.cpp:610" col2="4" col3="" col4="" col5="" col6=""/>
                             </row>
                         </row>
                     </row>
-                    <row id="2" col0="upsample_and_enhance" col1="zero_dce.cpp:969" col2="19400" col3="673" col4="789" col5="744" col6="795">
-                        <row id="18" col0="upsample_curves" col1="zero_dce.cpp:212" col2="573" col3="104" col4="123" col5="119" col6="138">
-                            <row id="21" col0="read_mem_enhance" col1="zero_dce.cpp:649" col2="381" col3="" col4="" col5="" col6="">
-                                <row id="40" col0="bits_to_enhance" col1="zero_dce.cpp:613" col2="308" col3="" col4="" col5="" col6=""/>
+                    <row id="25" col0="upsample_and_enhance" col1="zero_dce.cpp:971" col2="19400" col3="673" col4="789" col5="744" col6="795">
+                        <row id="52" col0="upsample_curves" col1="zero_dce.cpp:214" col2="573" col3="104" col4="123" col5="119" col6="138">
+                            <row id="47" col0="read_mem_enhance" col1="zero_dce.cpp:651" col2="381" col3="" col4="" col5="" col6="">
+                                <row id="22" col0="bits_to_enhance" col1="zero_dce.cpp:615" col2="308" col3="" col4="" col5="" col6=""/>
                             </row>
-                            <row id="24" col0="write_mem_enhance" col1="zero_dce.cpp:639" col2="88" col3="" col4="" col5="" col6="">
-                                <row id="29" col0="enhance_to_bits" col1="zero_dce.cpp:608" col2="4" col3="" col4="" col5="" col6=""/>
+                            <row id="46" col0="write_mem_enhance" col1="zero_dce.cpp:641" col2="88" col3="" col4="" col5="" col6="">
+                                <row id="44" col0="enhance_to_bits" col1="zero_dce.cpp:610" col2="4" col3="" col4="" col5="" col6=""/>
                             </row>
                         </row>
-                        <row id="25" col0="input_to_img_buf" col1="zero_dce.cpp:752" col2="3088" col3="235" col4="320" col5="302" col6="313">
-                            <row id="29" col0="enhance_to_bits" col1="zero_dce.cpp:608" col2="4" col3="" col4="" col5="" col6=""/>
+                        <row id="56" col0="input_to_img_buf" col1="zero_dce.cpp:754" col2="3088" col3="235" col4="320" col5="302" col6="313">
+                            <row id="44" col0="enhance_to_bits" col1="zero_dce.cpp:610" col2="4" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="41" col0="enhance_image" col1="zero_dce.cpp:548" col2="3511" col3="95" col4="98" col5="97" col6="108">
-                            <row id="40" col0="bits_to_enhance" col1="zero_dce.cpp:613" col2="616" col2_disp="  616 (2 calls)" col3="" col4="" col5="" col6=""/>
-                            <row id="29" col0="enhance_to_bits" col1="zero_dce.cpp:608" col2="4" col3="" col4="" col5="" col6=""/>
+                        <row id="54" col0="enhance_image" col1="zero_dce.cpp:550" col2="3511" col3="95" col4="98" col5="97" col6="108">
+                            <row id="22" col0="bits_to_enhance" col1="zero_dce.cpp:615" col2="616" col2_disp="  616 (2 calls)" col3="" col4="" col5="" col6=""/>
+                            <row id="44" col0="enhance_to_bits" col1="zero_dce.cpp:610" col2="4" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="51" col0="output_from_buf" col1="zero_dce.cpp:792" col2="12222" col3="" col4="" col5="" col6="">
-                            <row id="21" col0="read_mem_enhance" col1="zero_dce.cpp:649" col2="1143" col2_disp="1,143 (3 calls)" col3="" col4="" col5="" col6="">
-                                <row id="40" col0="bits_to_enhance" col1="zero_dce.cpp:613" col2="924" col2_disp="  924 (3 calls)" col3="" col4="" col5="" col6=""/>
+                        <row id="23" col0="output_from_buf" col1="zero_dce.cpp:794" col2="12222" col3="" col4="" col5="" col6="">
+                            <row id="47" col0="read_mem_enhance" col1="zero_dce.cpp:651" col2="1143" col2_disp="1,143 (3 calls)" col3="" col4="" col5="" col6="">
+                                <row id="22" col0="bits_to_enhance" col1="zero_dce.cpp:615" col2="924" col2_disp="  924 (3 calls)" col3="" col4="" col5="" col6=""/>
                             </row>
-                            <row id="38" col0="operator()" col1="zero_dce.cpp:797" col2="10803" col2_disp="10,803 (3 calls)" col3="" col4="" col5="" col6=""/>
+                            <row id="42" col0="operator()" col1="zero_dce.cpp:799" col2="10803" col2_disp="10,803 (3 calls)" col3="" col4="" col5="" col6=""/>
                         </row>
-                        <row id="38" col0="operator()" col1="zero_dce.cpp:797" col2="" col3="168" col3_disp=" 168 (3 calls)" col4="168" col4_disp="  168 (3 calls)" col5="" col6=""/>
+                        <row id="42" col0="operator()" col1="zero_dce.cpp:799" col2="" col3="168" col3_disp=" 168 (3 calls)" col4="168" col4_disp="  168 (3 calls)" col5="" col6=""/>
                     </row>
                 </row>
             </rows>

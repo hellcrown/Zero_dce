@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'fused_conv_block_3'
 ================================================================
-* Date:           Fri Feb  6 08:57:02 2026
+* Date:           Fri Feb  6 09:29:52 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -85,20 +85,20 @@ ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%width_read = read i31 @_ssdm_op_Rea
 ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%height_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %height"   --->   Operation 8 'read' 'height_read' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%temp_stream = alloca i64 1"   --->   Operation 9 'alloca' 'temp_stream' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 4> <FIFO>
 ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%temp_stream2 = alloca i64 1"   --->   Operation 10 'alloca' 'temp_stream2' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 4> <FIFO>
-ST_1 : Operation 11 [2/2] (2.52ns)   --->   "%call_ln674 = call void @depthwise_3x3_stream, i256 %s_in, i256 %temp_stream, i8 %dw_weights, i7 %dw_bias, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:674]   --->   Operation 11 'call' 'call_ln674' <Predicate = true> <Delay = 2.52> <CoreType = "Generic">   --->   Generic Core
+ST_1 : Operation 11 [2/2] (2.52ns)   --->   "%call_ln676 = call void @depthwise_3x3_stream, i256 %s_in, i256 %temp_stream, i8 %dw_weights, i7 %dw_bias, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:676]   --->   Operation 11 'call' 'call_ln676' <Predicate = true> <Delay = 2.52> <CoreType = "Generic">   --->   Generic Core
 
 State 2 <SV = 1> <Delay = 2.55>
-ST_2 : Operation 12 [1/2] (2.55ns)   --->   "%call_ln674 = call void @depthwise_3x3_stream, i256 %s_in, i256 %temp_stream, i8 %dw_weights, i7 %dw_bias, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:674]   --->   Operation 12 'call' 'call_ln674' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 12 [1/2] (2.55ns)   --->   "%call_ln676 = call void @depthwise_3x3_stream, i256 %s_in, i256 %temp_stream, i8 %dw_weights, i7 %dw_bias, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:676]   --->   Operation 12 'call' 'call_ln676' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Generic Core
 
 State 3 <SV = 2> <Delay = 8.24>
-ST_3 : Operation 13 [2/2] (8.24ns)   --->   "%call_ln677 = call void @pointwise_1x1_stream.4, i256 %temp_stream, i256 %temp_stream2, i8 %pw_weights, i7 %pw_bias, i31 %height_read, i31 %width_read" [code/zero_dce.cpp:677]   --->   Operation 13 'call' 'call_ln677' <Predicate = true> <Delay = 8.24> <CoreType = "Generic">   --->   Generic Core
-ST_3 : Operation 14 [1/1] (8.24ns)   --->   "%mul_loc_channel = call i32 @fused_conv_block_Block_entry_proc.5, i31 %height_read, i31 %width_read" [code/zero_dce.cpp:681]   --->   Operation 14 'call' 'mul_loc_channel' <Predicate = true> <Delay = 8.24> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
+ST_3 : Operation 13 [2/2] (8.24ns)   --->   "%call_ln679 = call void @pointwise_1x1_stream.4, i256 %temp_stream, i256 %temp_stream2, i8 %pw_weights, i7 %pw_bias, i31 %height_read, i31 %width_read" [code/zero_dce.cpp:679]   --->   Operation 13 'call' 'call_ln679' <Predicate = true> <Delay = 8.24> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 14 [1/1] (8.24ns)   --->   "%mul_loc_channel = call i32 @fused_conv_block_Block_entry_proc.5, i31 %height_read, i31 %width_read" [code/zero_dce.cpp:683]   --->   Operation 14 'call' 'mul_loc_channel' <Predicate = true> <Delay = 8.24> <CoreInst = "FIFO_SRL">   --->   Core 80 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 32> <Depth = 2> <FIFO>
 
 State 4 <SV = 3> <Delay = 2.55>
-ST_4 : Operation 15 [1/2] (2.55ns)   --->   "%call_ln677 = call void @pointwise_1x1_stream.4, i256 %temp_stream, i256 %temp_stream2, i8 %pw_weights, i7 %pw_bias, i31 %height_read, i31 %width_read" [code/zero_dce.cpp:677]   --->   Operation 15 'call' 'call_ln677' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Generic Core
+ST_4 : Operation 15 [1/2] (2.55ns)   --->   "%call_ln679 = call void @pointwise_1x1_stream.4, i256 %temp_stream, i256 %temp_stream2, i8 %pw_weights, i7 %pw_bias, i31 %height_read, i31 %width_read" [code/zero_dce.cpp:679]   --->   Operation 15 'call' 'call_ln679' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Generic Core
 
 State 5 <SV = 4> <Delay = 7.77>
-ST_5 : Operation 16 [2/2] (7.77ns)   --->   "%call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out" [code/zero_dce.cpp:683]   --->   Operation 16 'call' 'call_ln683' <Predicate = true> <Delay = 7.77> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 16 [2/2] (7.77ns)   --->   "%call_ln685 = call void @fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out" [code/zero_dce.cpp:685]   --->   Operation 16 'call' 'call_ln685' <Predicate = true> <Delay = 7.77> <CoreType = "Generic">   --->   Generic Core
 
 State 6 <SV = 5> <Delay = 7.77>
 ST_6 : Operation 17 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i16 %line_buf, i64 666, i64 18, i64 18446744073709551615"   --->   Operation 17 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
@@ -109,8 +109,8 @@ ST_6 : Operation 21 [1/1] (0.00ns)   --->   "%empty_124 = specchannel i32 @_ssdm
 ST_6 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %temp_stream, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 23 [1/1] (0.00ns)   --->   "%empty_125 = specchannel i32 @_ssdm_op_SpecChannel, void @temp_stream2_str, i32 1, void @p_str, void @p_str, i32 4, i32 4, i256 %temp_stream2, i256 %temp_stream2"   --->   Operation 23 'specchannel' 'empty_125' <Predicate = true> <Delay = 0.00>
 ST_6 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %temp_stream2, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 25 [1/2] (7.77ns)   --->   "%call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out" [code/zero_dce.cpp:683]   --->   Operation 25 'call' 'call_ln683' <Predicate = true> <Delay = 7.77> <CoreType = "Generic">   --->   Generic Core
-ST_6 : Operation 26 [1/1] (0.00ns)   --->   "%ret_ln714 = ret" [code/zero_dce.cpp:714]   --->   Operation 26 'ret' 'ret_ln714' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 25 [1/2] (7.77ns)   --->   "%call_ln685 = call void @fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out" [code/zero_dce.cpp:685]   --->   Operation 25 'call' 'call_ln685' <Predicate = true> <Delay = 7.77> <CoreType = "Generic">   --->   Generic Core
+ST_6 : Operation 26 [1/1] (0.00ns)   --->   "%ret_ln716 = ret" [code/zero_dce.cpp:716]   --->   Operation 26 'ret' 'ret_ln716' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -121,27 +121,27 @@ Target clock period: 20.000ns, clock uncertainty: 5.400ns.
  <State 1>: 2.522ns
 The critical path consists of the following:
 	wire read operation ('width_read') on port 'width' [12]  (0.000 ns)
-	'call' operation 0 bit ('call_ln674', code/zero_dce.cpp:674) to 'depthwise_3x3_stream' [22]  (2.522 ns)
+	'call' operation 0 bit ('call_ln676', code/zero_dce.cpp:676) to 'depthwise_3x3_stream' [22]  (2.522 ns)
 
  <State 2>: 2.552ns
 The critical path consists of the following:
-	'call' operation 0 bit ('call_ln674', code/zero_dce.cpp:674) to 'depthwise_3x3_stream' [22]  (2.552 ns)
+	'call' operation 0 bit ('call_ln676', code/zero_dce.cpp:676) to 'depthwise_3x3_stream' [22]  (2.552 ns)
 
  <State 3>: 8.244ns
 The critical path consists of the following:
-	'call' operation 0 bit ('call_ln677', code/zero_dce.cpp:677) to 'pointwise_1x1_stream.4' [23]  (8.244 ns)
+	'call' operation 0 bit ('call_ln679', code/zero_dce.cpp:679) to 'pointwise_1x1_stream.4' [23]  (8.244 ns)
 
  <State 4>: 2.552ns
 The critical path consists of the following:
-	'call' operation 0 bit ('call_ln677', code/zero_dce.cpp:677) to 'pointwise_1x1_stream.4' [23]  (2.552 ns)
+	'call' operation 0 bit ('call_ln679', code/zero_dce.cpp:679) to 'pointwise_1x1_stream.4' [23]  (2.552 ns)
 
  <State 5>: 7.774ns
 The critical path consists of the following:
-	'call' operation 0 bit ('call_ln683', code/zero_dce.cpp:683) to 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2' [25]  (7.774 ns)
+	'call' operation 0 bit ('call_ln685', code/zero_dce.cpp:685) to 'fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2' [25]  (7.774 ns)
 
  <State 6>: 7.774ns
 The critical path consists of the following:
-	'call' operation 0 bit ('call_ln683', code/zero_dce.cpp:683) to 'fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2' [25]  (7.774 ns)
+	'call' operation 0 bit ('call_ln685', code/zero_dce.cpp:685) to 'fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2' [25]  (7.774 ns)
 
 
 ============================================================

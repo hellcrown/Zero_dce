@@ -29,9 +29,9 @@ using mem_t = ap_uint<128>;
 #define MAX_LOW_H ((MAX_HEIGHT + 2) / 3)
 #define MAX_LOW_W ((MAX_WIDTH + 3) / 4)
 
-// Depth constants for m_axi interfaces (calculated as num_elements / 8 for mem_t packed)
-// lowres_ddr, x*_store_ddr: low_npix * MAX_CHANNELS
-#define DEPTH_LOWRES ((MAX_LOW_H * MAX_LOW_W * MAX_CHANNELS + 7) / 8)
+// Depth constants for m_axi interfaces (mem_t = 128-bit)
+// lowres_ddr, x*_store_ddr: packed 16ch => 2 mem_t per pixel
+#define DEPTH_LOWRES (MAX_LOW_H * MAX_LOW_W * 2)
 // curve_buf_low_ddr: low_npix * IMG_CHANNELS
 #define DEPTH_CURVE_LOW ((MAX_LOW_H * MAX_LOW_W * IMG_CHANNELS + 7) / 8)
 // curve_buf_high_ddr, img_buf_ddr: height * width * IMG_CHANNELS

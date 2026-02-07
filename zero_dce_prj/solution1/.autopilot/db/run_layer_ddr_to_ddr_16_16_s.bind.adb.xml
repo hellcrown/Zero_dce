@@ -178,10 +178,10 @@ entry:3 %in_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_ddr
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="256" op_4_bw="32">
 <![CDATA[
-entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
+entry:14 %call_ln902 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln900"/></StgValue>
+<StgValue><ssdm name="call_ln902"/></StgValue>
 </operation>
 </state>
 
@@ -196,10 +196,10 @@ entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_r
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="256" op_4_bw="32">
 <![CDATA[
-entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
+entry:14 %call_ln902 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln900"/></StgValue>
+<StgValue><ssdm name="call_ln902"/></StgValue>
 </operation>
 </state>
 
@@ -214,10 +214,10 @@ entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_r
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="8" op_4_bw="7" op_5_bw="8" op_6_bw="7" op_7_bw="31" op_8_bw="31" op_9_bw="16" op_10_bw="0" op_11_bw="0">
 <![CDATA[
-entry:15 %call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
+entry:15 %call_ln904 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
 
 ]]></Node>
-<StgValue><ssdm name="call_ln902"/></StgValue>
+<StgValue><ssdm name="call_ln904"/></StgValue>
 </operation>
 </state>
 
@@ -232,10 +232,10 @@ entry:15 %call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="8" op_4_bw="7" op_5_bw="8" op_6_bw="7" op_7_bw="31" op_8_bw="31" op_9_bw="16" op_10_bw="0" op_11_bw="0">
 <![CDATA[
-entry:15 %call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
+entry:15 %call_ln904 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
 
 ]]></Node>
-<StgValue><ssdm name="call_ln902"/></StgValue>
+<StgValue><ssdm name="call_ln904"/></StgValue>
 </operation>
 </state>
 
@@ -265,10 +265,10 @@ entry:2 %out_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_ddr
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="128" op_3_bw="64" op_4_bw="32" op_5_bw="0" op_6_bw="0">
 <![CDATA[
-entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
+entry:16 %call_ln906 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln904"/></StgValue>
+<StgValue><ssdm name="call_ln906"/></StgValue>
 </operation>
 </state>
 
@@ -283,7 +283,7 @@ entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1,
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -358,10 +358,10 @@ entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="128" op_3_bw="64" op_4_bw="32" op_5_bw="0" op_6_bw="0">
 <![CDATA[
-entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
+entry:16 %call_ln906 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln904"/></StgValue>
+<StgValue><ssdm name="call_ln906"/></StgValue>
 </operation>
 
 <operation id="28" st_id="7" stage="1" lat="1">
@@ -373,10 +373,10 @@ entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1,
 
 <Node id="28" bw="0">
 <![CDATA[
-entry:17 %ret_ln905 = ret
+entry:17 %ret_ln907 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln905"/></StgValue>
+<StgValue><ssdm name="ret_ln907"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -447,79 +447,79 @@ entry:17 %ret_ln905 = ret
 </dataflow>
 <dataflow id="59" from="in_ddr" to="in_ddr_read" fromId="36" toId="15">
 </dataflow>
-<dataflow id="61" from="read_mem_to_stream" to="call_ln900" fromId="60" toId="16">
+<dataflow id="61" from="read_mem_to_stream" to="call_ln902" fromId="60" toId="16">
 </dataflow>
-<dataflow id="62" from="gmem1" to="call_ln900" fromId="35" toId="16">
+<dataflow id="62" from="gmem1" to="call_ln902" fromId="35" toId="16">
 </dataflow>
-<dataflow id="63" from="in_ddr_read" to="call_ln900" fromId="15" toId="16">
+<dataflow id="63" from="in_ddr_read" to="call_ln902" fromId="15" toId="16">
 </dataflow>
-<dataflow id="64" from="s_in" to="call_ln900" fromId="12" toId="16">
+<dataflow id="64" from="s_in" to="call_ln902" fromId="12" toId="16">
 </dataflow>
-<dataflow id="65" from="npix" to="call_ln900" fromId="14" toId="16">
+<dataflow id="65" from="npix" to="call_ln902" fromId="14" toId="16">
 </dataflow>
-<dataflow id="66" from="read_mem_to_stream" to="call_ln900" fromId="60" toId="17">
+<dataflow id="66" from="read_mem_to_stream" to="call_ln902" fromId="60" toId="17">
 </dataflow>
-<dataflow id="67" from="gmem1" to="call_ln900" fromId="35" toId="17">
+<dataflow id="67" from="gmem1" to="call_ln902" fromId="35" toId="17">
 </dataflow>
-<dataflow id="68" from="in_ddr_read" to="call_ln900" fromId="15" toId="17">
+<dataflow id="68" from="in_ddr_read" to="call_ln902" fromId="15" toId="17">
 </dataflow>
-<dataflow id="69" from="s_in" to="call_ln900" fromId="12" toId="17">
+<dataflow id="69" from="s_in" to="call_ln902" fromId="12" toId="17">
 </dataflow>
-<dataflow id="70" from="npix" to="call_ln900" fromId="14" toId="17">
+<dataflow id="70" from="npix" to="call_ln902" fromId="14" toId="17">
 </dataflow>
-<dataflow id="72" from="fused_conv_block.3" to="call_ln902" fromId="71" toId="18">
+<dataflow id="72" from="fused_conv_block.3" to="call_ln904" fromId="71" toId="18">
 </dataflow>
-<dataflow id="73" from="s_in" to="call_ln902" fromId="12" toId="18">
+<dataflow id="73" from="s_in" to="call_ln904" fromId="12" toId="18">
 </dataflow>
-<dataflow id="74" from="s_out" to="call_ln902" fromId="13" toId="18">
+<dataflow id="74" from="s_out" to="call_ln904" fromId="13" toId="18">
 </dataflow>
-<dataflow id="75" from="dw_w" to="call_ln902" fromId="38" toId="18">
+<dataflow id="75" from="dw_w" to="call_ln904" fromId="38" toId="18">
 </dataflow>
-<dataflow id="76" from="dw_b" to="call_ln902" fromId="39" toId="18">
+<dataflow id="76" from="dw_b" to="call_ln904" fromId="39" toId="18">
 </dataflow>
-<dataflow id="77" from="pw_w" to="call_ln902" fromId="40" toId="18">
+<dataflow id="77" from="pw_w" to="call_ln904" fromId="40" toId="18">
 </dataflow>
-<dataflow id="78" from="pw_b" to="call_ln902" fromId="41" toId="18">
+<dataflow id="78" from="pw_b" to="call_ln904" fromId="41" toId="18">
 </dataflow>
-<dataflow id="79" from="height_read" to="call_ln902" fromId="9" toId="18">
+<dataflow id="79" from="height_read" to="call_ln904" fromId="9" toId="18">
 </dataflow>
-<dataflow id="80" from="width_read" to="call_ln902" fromId="8" toId="18">
+<dataflow id="80" from="width_read" to="call_ln904" fromId="8" toId="18">
 </dataflow>
-<dataflow id="81" from="line_buf" to="call_ln902" fromId="44" toId="18">
+<dataflow id="81" from="line_buf" to="call_ln904" fromId="44" toId="18">
 </dataflow>
-<dataflow id="82" from="fused_conv_block.3" to="call_ln902" fromId="71" toId="19">
+<dataflow id="82" from="fused_conv_block.3" to="call_ln904" fromId="71" toId="19">
 </dataflow>
-<dataflow id="83" from="s_in" to="call_ln902" fromId="12" toId="19">
+<dataflow id="83" from="s_in" to="call_ln904" fromId="12" toId="19">
 </dataflow>
-<dataflow id="84" from="s_out" to="call_ln902" fromId="13" toId="19">
+<dataflow id="84" from="s_out" to="call_ln904" fromId="13" toId="19">
 </dataflow>
-<dataflow id="85" from="dw_w" to="call_ln902" fromId="38" toId="19">
+<dataflow id="85" from="dw_w" to="call_ln904" fromId="38" toId="19">
 </dataflow>
-<dataflow id="86" from="dw_b" to="call_ln902" fromId="39" toId="19">
+<dataflow id="86" from="dw_b" to="call_ln904" fromId="39" toId="19">
 </dataflow>
-<dataflow id="87" from="pw_w" to="call_ln902" fromId="40" toId="19">
+<dataflow id="87" from="pw_w" to="call_ln904" fromId="40" toId="19">
 </dataflow>
-<dataflow id="88" from="pw_b" to="call_ln902" fromId="41" toId="19">
+<dataflow id="88" from="pw_b" to="call_ln904" fromId="41" toId="19">
 </dataflow>
-<dataflow id="89" from="height_read" to="call_ln902" fromId="9" toId="19">
+<dataflow id="89" from="height_read" to="call_ln904" fromId="9" toId="19">
 </dataflow>
-<dataflow id="90" from="width_read" to="call_ln902" fromId="8" toId="19">
+<dataflow id="90" from="width_read" to="call_ln904" fromId="8" toId="19">
 </dataflow>
-<dataflow id="91" from="line_buf" to="call_ln902" fromId="44" toId="19">
+<dataflow id="91" from="line_buf" to="call_ln904" fromId="44" toId="19">
 </dataflow>
 <dataflow id="92" from="_ssdm_op_Read.ap_auto.i64" to="out_ddr_read" fromId="57" toId="20">
 </dataflow>
 <dataflow id="93" from="out_ddr" to="out_ddr_read" fromId="37" toId="20">
 </dataflow>
-<dataflow id="95" from="write_stream_to_mem" to="call_ln904" fromId="94" toId="21">
+<dataflow id="95" from="write_stream_to_mem" to="call_ln906" fromId="94" toId="21">
 </dataflow>
-<dataflow id="96" from="s_out" to="call_ln904" fromId="13" toId="21">
+<dataflow id="96" from="s_out" to="call_ln906" fromId="13" toId="21">
 </dataflow>
-<dataflow id="97" from="gmem1" to="call_ln904" fromId="35" toId="21">
+<dataflow id="97" from="gmem1" to="call_ln906" fromId="35" toId="21">
 </dataflow>
-<dataflow id="98" from="out_ddr_read" to="call_ln904" fromId="20" toId="21">
+<dataflow id="98" from="out_ddr_read" to="call_ln906" fromId="20" toId="21">
 </dataflow>
-<dataflow id="99" from="npix" to="call_ln904" fromId="14" toId="21">
+<dataflow id="99" from="npix" to="call_ln906" fromId="14" toId="21">
 </dataflow>
 <dataflow id="101" from="_ssdm_op_SpecInterface" to="specinterface_ln0" fromId="100" toId="22">
 </dataflow>
@@ -677,15 +677,15 @@ entry:17 %ret_ln905 = ret
 </dataflow>
 <dataflow id="192" from="StgValue_105" to="specinterface_ln0" fromId="105" toId="26">
 </dataflow>
-<dataflow id="193" from="write_stream_to_mem" to="call_ln904" fromId="94" toId="27">
+<dataflow id="193" from="write_stream_to_mem" to="call_ln906" fromId="94" toId="27">
 </dataflow>
-<dataflow id="194" from="s_out" to="call_ln904" fromId="13" toId="27">
+<dataflow id="194" from="s_out" to="call_ln906" fromId="13" toId="27">
 </dataflow>
-<dataflow id="195" from="gmem1" to="call_ln904" fromId="35" toId="27">
+<dataflow id="195" from="gmem1" to="call_ln906" fromId="35" toId="27">
 </dataflow>
-<dataflow id="196" from="out_ddr_read" to="call_ln904" fromId="20" toId="27">
+<dataflow id="196" from="out_ddr_read" to="call_ln906" fromId="20" toId="27">
 </dataflow>
-<dataflow id="197" from="npix" to="call_ln904" fromId="14" toId="27">
+<dataflow id="197" from="npix" to="call_ln906" fromId="14" toId="27">
 </dataflow>
 </dataflows>
 

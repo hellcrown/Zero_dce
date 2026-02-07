@@ -34,7 +34,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:957</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:959</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 

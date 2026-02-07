@@ -389,15 +389,15 @@ reg    gmem0_blk_n_AW;
 wire    ap_CS_fsm_state7;
 reg    gmem0_blk_n_B;
 wire    ap_CS_fsm_state14;
-wire   [19:0] mul_ln971_fu_197_p2;
-reg   [19:0] mul_ln971_reg_283;
+wire   [19:0] mul_ln973_fu_197_p2;
+reg   [19:0] mul_ln973_reg_283;
 wire    ap_CS_fsm_state2;
 wire    ap_CS_fsm_state3;
-wire   [20:0] mul_ln805_fu_209_p2;
-reg   [20:0] mul_ln805_reg_300;
+wire   [20:0] mul_ln807_fu_209_p2;
+reg   [20:0] mul_ln807_reg_300;
 wire    ap_CS_fsm_state6;
-wire   [19:0] trunc_ln805_fu_215_p1;
-reg   [19:0] trunc_ln805_reg_305;
+wire   [19:0] trunc_ln807_fu_215_p1;
+reg   [19:0] trunc_ln807_reg_305;
 wire  signed [61:0] trunc_ln_fu_223_p4;
 reg   [61:0] trunc_ln_reg_310;
 wire    grp_upsample_curves_fu_135_ap_start;
@@ -572,90 +572,90 @@ wire   [3:0] grp_enhance_image_fu_168_m_axi_gmem2_0_ARREGION;
 wire   [0:0] grp_enhance_image_fu_168_m_axi_gmem2_0_ARUSER;
 wire    grp_enhance_image_fu_168_m_axi_gmem2_0_RREADY;
 wire    grp_enhance_image_fu_168_m_axi_gmem2_0_BREADY;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_done;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_idle;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_ready;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWVALID;
-wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWADDR;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWID;
-wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWLEN;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWSIZE;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWBURST;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWLOCK;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWCACHE;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWPROT;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWQOS;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWREGION;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWUSER;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WVALID;
-wire   [127:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WDATA;
-wire   [15:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WSTRB;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WLAST;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WID;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WUSER;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARVALID;
-wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARADDR;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARID;
-wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARLEN;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARSIZE;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARBURST;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARLOCK;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARCACHE;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARPROT;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARQOS;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARREGION;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARUSER;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_RREADY;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_BREADY;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWVALID;
-wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWADDR;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWID;
-wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWLEN;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWSIZE;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWBURST;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWLOCK;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWCACHE;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWPROT;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWQOS;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWREGION;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWUSER;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WVALID;
-wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WDATA;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WSTRB;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WLAST;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WID;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WUSER;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARVALID;
-wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARADDR;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARID;
-wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARLEN;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARSIZE;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARBURST;
-wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARLOCK;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARCACHE;
-wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARPROT;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARQOS;
-wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARREGION;
-wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARUSER;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_RREADY;
-wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_BREADY;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_done;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_idle;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_ready;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWVALID;
+wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWADDR;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWID;
+wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWLEN;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWSIZE;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWBURST;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWLOCK;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWCACHE;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWPROT;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWQOS;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWREGION;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWUSER;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WVALID;
+wire   [127:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WDATA;
+wire   [15:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WSTRB;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WLAST;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WID;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WUSER;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARVALID;
+wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARADDR;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARID;
+wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARLEN;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARSIZE;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARBURST;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARLOCK;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARCACHE;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARPROT;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARQOS;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARREGION;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARUSER;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_RREADY;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_BREADY;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWVALID;
+wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWADDR;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWID;
+wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWLEN;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWSIZE;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWBURST;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWLOCK;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWCACHE;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWPROT;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWQOS;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWREGION;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWUSER;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WVALID;
+wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WDATA;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WSTRB;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WLAST;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WID;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WUSER;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARVALID;
+wire   [63:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARADDR;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARID;
+wire   [31:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARLEN;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARSIZE;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARBURST;
+wire   [1:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARLOCK;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARCACHE;
+wire   [2:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARPROT;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARQOS;
+wire   [3:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARREGION;
+wire   [0:0] grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARUSER;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_RREADY;
+wire    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_BREADY;
 reg    grp_upsample_curves_fu_135_ap_start_reg;
 reg    grp_input_to_img_buf_fu_155_ap_start_reg;
 wire    ap_CS_fsm_state4;
 reg    grp_enhance_image_fu_168_ap_start_reg;
 wire    ap_CS_fsm_state5;
-reg    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg;
+reg    grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg;
 reg   [13:0] ap_NS_fsm;
 wire    ap_NS_fsm_state8;
 wire    ap_CS_fsm_state9;
 wire    ap_CS_fsm_state8;
-wire  signed [63:0] sext_ln805_fu_233_p1;
-wire   [63:0] zext_ln805_1_fu_219_p1;
-wire   [10:0] mul_ln971_fu_197_p0;
-wire   [9:0] mul_ln971_fu_197_p1;
-wire   [10:0] mul_ln805_fu_209_p0;
-wire   [9:0] mul_ln805_fu_209_p1;
+wire  signed [63:0] sext_ln807_fu_233_p1;
+wire   [63:0] zext_ln807_1_fu_219_p1;
+wire   [10:0] mul_ln973_fu_197_p0;
+wire   [9:0] mul_ln973_fu_197_p1;
+wire   [10:0] mul_ln807_fu_209_p0;
+wire   [9:0] mul_ln807_fu_209_p1;
 reg    ap_ST_fsm_state1_blk;
 reg    ap_ST_fsm_state2_blk;
 wire    ap_ST_fsm_state3_blk;
@@ -670,10 +670,10 @@ wire    ap_ST_fsm_state11_blk;
 wire    ap_ST_fsm_state12_blk;
 wire    ap_ST_fsm_state13_blk;
 reg    ap_ST_fsm_state14_blk;
-wire   [20:0] mul_ln805_fu_209_p00;
-wire   [20:0] mul_ln805_fu_209_p10;
-wire   [19:0] mul_ln971_fu_197_p00;
-wire   [19:0] mul_ln971_fu_197_p10;
+wire   [20:0] mul_ln807_fu_209_p00;
+wire   [20:0] mul_ln807_fu_209_p10;
+wire   [19:0] mul_ln973_fu_197_p00;
+wire   [19:0] mul_ln973_fu_197_p10;
 wire    ap_ce_reg;
 
 // power-on initialization
@@ -682,7 +682,7 @@ initial begin
 #0 grp_upsample_curves_fu_135_ap_start_reg = 1'b0;
 #0 grp_input_to_img_buf_fu_155_ap_start_reg = 1'b0;
 #0 grp_enhance_image_fu_168_ap_start_reg = 1'b0;
-#0 grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg = 1'b0;
+#0 grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg = 1'b0;
 end
 
 zero_dce_accel_upsample_curves grp_upsample_curves_fu_135(
@@ -893,7 +893,7 @@ zero_dce_accel_input_to_img_buf grp_input_to_img_buf_fu_155(
     .m_axi_gmem2_0_BID(m_axi_gmem2_0_BID),
     .m_axi_gmem2_0_BUSER(m_axi_gmem2_0_BUSER),
     .img_buf(img_buf),
-    .npix(mul_ln971_reg_283)
+    .npix(mul_ln973_reg_283)
 );
 
 zero_dce_accel_enhance_image grp_enhance_image_fu_168(
@@ -955,48 +955,48 @@ zero_dce_accel_enhance_image grp_enhance_image_fu_168(
     .width(high_w)
 );
 
-zero_dce_accel_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2 grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178(
+zero_dce_accel_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2 grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start),
-    .ap_done(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_done),
-    .ap_idle(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_idle),
-    .ap_ready(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_ready),
-    .m_axi_gmem2_0_AWVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWVALID),
+    .ap_start(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start),
+    .ap_done(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_done),
+    .ap_idle(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_idle),
+    .ap_ready(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_ready),
+    .m_axi_gmem2_0_AWVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWVALID),
     .m_axi_gmem2_0_AWREADY(1'b0),
-    .m_axi_gmem2_0_AWADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWADDR),
-    .m_axi_gmem2_0_AWID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWID),
-    .m_axi_gmem2_0_AWLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWLEN),
-    .m_axi_gmem2_0_AWSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWSIZE),
-    .m_axi_gmem2_0_AWBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWBURST),
-    .m_axi_gmem2_0_AWLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWLOCK),
-    .m_axi_gmem2_0_AWCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWCACHE),
-    .m_axi_gmem2_0_AWPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWPROT),
-    .m_axi_gmem2_0_AWQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWQOS),
-    .m_axi_gmem2_0_AWREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWREGION),
-    .m_axi_gmem2_0_AWUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_AWUSER),
-    .m_axi_gmem2_0_WVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WVALID),
+    .m_axi_gmem2_0_AWADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWADDR),
+    .m_axi_gmem2_0_AWID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWID),
+    .m_axi_gmem2_0_AWLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWLEN),
+    .m_axi_gmem2_0_AWSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWSIZE),
+    .m_axi_gmem2_0_AWBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWBURST),
+    .m_axi_gmem2_0_AWLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWLOCK),
+    .m_axi_gmem2_0_AWCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWCACHE),
+    .m_axi_gmem2_0_AWPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWPROT),
+    .m_axi_gmem2_0_AWQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWQOS),
+    .m_axi_gmem2_0_AWREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWREGION),
+    .m_axi_gmem2_0_AWUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_AWUSER),
+    .m_axi_gmem2_0_WVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WVALID),
     .m_axi_gmem2_0_WREADY(1'b0),
-    .m_axi_gmem2_0_WDATA(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WDATA),
-    .m_axi_gmem2_0_WSTRB(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WSTRB),
-    .m_axi_gmem2_0_WLAST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WLAST),
-    .m_axi_gmem2_0_WID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WID),
-    .m_axi_gmem2_0_WUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_WUSER),
-    .m_axi_gmem2_0_ARVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARVALID),
+    .m_axi_gmem2_0_WDATA(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WDATA),
+    .m_axi_gmem2_0_WSTRB(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WSTRB),
+    .m_axi_gmem2_0_WLAST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WLAST),
+    .m_axi_gmem2_0_WID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WID),
+    .m_axi_gmem2_0_WUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_WUSER),
+    .m_axi_gmem2_0_ARVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARVALID),
     .m_axi_gmem2_0_ARREADY(m_axi_gmem2_0_ARREADY),
-    .m_axi_gmem2_0_ARADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARADDR),
-    .m_axi_gmem2_0_ARID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARID),
-    .m_axi_gmem2_0_ARLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARLEN),
-    .m_axi_gmem2_0_ARSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARSIZE),
-    .m_axi_gmem2_0_ARBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARBURST),
-    .m_axi_gmem2_0_ARLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARLOCK),
-    .m_axi_gmem2_0_ARCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARCACHE),
-    .m_axi_gmem2_0_ARPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARPROT),
-    .m_axi_gmem2_0_ARQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARQOS),
-    .m_axi_gmem2_0_ARREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARREGION),
-    .m_axi_gmem2_0_ARUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARUSER),
+    .m_axi_gmem2_0_ARADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARADDR),
+    .m_axi_gmem2_0_ARID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARID),
+    .m_axi_gmem2_0_ARLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARLEN),
+    .m_axi_gmem2_0_ARSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARSIZE),
+    .m_axi_gmem2_0_ARBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARBURST),
+    .m_axi_gmem2_0_ARLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARLOCK),
+    .m_axi_gmem2_0_ARCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARCACHE),
+    .m_axi_gmem2_0_ARPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARPROT),
+    .m_axi_gmem2_0_ARQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARQOS),
+    .m_axi_gmem2_0_ARREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARREGION),
+    .m_axi_gmem2_0_ARUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARUSER),
     .m_axi_gmem2_0_RVALID(m_axi_gmem2_0_RVALID),
-    .m_axi_gmem2_0_RREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_RREADY),
+    .m_axi_gmem2_0_RREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_RREADY),
     .m_axi_gmem2_0_RDATA(m_axi_gmem2_0_RDATA),
     .m_axi_gmem2_0_RLAST(m_axi_gmem2_0_RLAST),
     .m_axi_gmem2_0_RID(m_axi_gmem2_0_RID),
@@ -1004,45 +1004,45 @@ zero_dce_accel_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2 g
     .m_axi_gmem2_0_RUSER(m_axi_gmem2_0_RUSER),
     .m_axi_gmem2_0_RRESP(m_axi_gmem2_0_RRESP),
     .m_axi_gmem2_0_BVALID(1'b0),
-    .m_axi_gmem2_0_BREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_BREADY),
+    .m_axi_gmem2_0_BREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_BREADY),
     .m_axi_gmem2_0_BRESP(2'd0),
     .m_axi_gmem2_0_BID(1'd0),
     .m_axi_gmem2_0_BUSER(1'd0),
-    .m_axi_gmem0_0_AWVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWVALID),
+    .m_axi_gmem0_0_AWVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWVALID),
     .m_axi_gmem0_0_AWREADY(m_axi_gmem0_0_AWREADY),
-    .m_axi_gmem0_0_AWADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWADDR),
-    .m_axi_gmem0_0_AWID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWID),
-    .m_axi_gmem0_0_AWLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWLEN),
-    .m_axi_gmem0_0_AWSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWSIZE),
-    .m_axi_gmem0_0_AWBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWBURST),
-    .m_axi_gmem0_0_AWLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWLOCK),
-    .m_axi_gmem0_0_AWCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWCACHE),
-    .m_axi_gmem0_0_AWPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWPROT),
-    .m_axi_gmem0_0_AWQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWQOS),
-    .m_axi_gmem0_0_AWREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWREGION),
-    .m_axi_gmem0_0_AWUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWUSER),
-    .m_axi_gmem0_0_WVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WVALID),
+    .m_axi_gmem0_0_AWADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWADDR),
+    .m_axi_gmem0_0_AWID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWID),
+    .m_axi_gmem0_0_AWLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWLEN),
+    .m_axi_gmem0_0_AWSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWSIZE),
+    .m_axi_gmem0_0_AWBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWBURST),
+    .m_axi_gmem0_0_AWLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWLOCK),
+    .m_axi_gmem0_0_AWCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWCACHE),
+    .m_axi_gmem0_0_AWPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWPROT),
+    .m_axi_gmem0_0_AWQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWQOS),
+    .m_axi_gmem0_0_AWREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWREGION),
+    .m_axi_gmem0_0_AWUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWUSER),
+    .m_axi_gmem0_0_WVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WVALID),
     .m_axi_gmem0_0_WREADY(m_axi_gmem0_0_WREADY),
-    .m_axi_gmem0_0_WDATA(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WDATA),
-    .m_axi_gmem0_0_WSTRB(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WSTRB),
-    .m_axi_gmem0_0_WLAST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WLAST),
-    .m_axi_gmem0_0_WID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WID),
-    .m_axi_gmem0_0_WUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WUSER),
-    .m_axi_gmem0_0_ARVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARVALID),
+    .m_axi_gmem0_0_WDATA(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WDATA),
+    .m_axi_gmem0_0_WSTRB(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WSTRB),
+    .m_axi_gmem0_0_WLAST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WLAST),
+    .m_axi_gmem0_0_WID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WID),
+    .m_axi_gmem0_0_WUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WUSER),
+    .m_axi_gmem0_0_ARVALID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARVALID),
     .m_axi_gmem0_0_ARREADY(1'b0),
-    .m_axi_gmem0_0_ARADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARADDR),
-    .m_axi_gmem0_0_ARID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARID),
-    .m_axi_gmem0_0_ARLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARLEN),
-    .m_axi_gmem0_0_ARSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARSIZE),
-    .m_axi_gmem0_0_ARBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARBURST),
-    .m_axi_gmem0_0_ARLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARLOCK),
-    .m_axi_gmem0_0_ARCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARCACHE),
-    .m_axi_gmem0_0_ARPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARPROT),
-    .m_axi_gmem0_0_ARQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARQOS),
-    .m_axi_gmem0_0_ARREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARREGION),
-    .m_axi_gmem0_0_ARUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_ARUSER),
+    .m_axi_gmem0_0_ARADDR(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARADDR),
+    .m_axi_gmem0_0_ARID(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARID),
+    .m_axi_gmem0_0_ARLEN(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARLEN),
+    .m_axi_gmem0_0_ARSIZE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARSIZE),
+    .m_axi_gmem0_0_ARBURST(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARBURST),
+    .m_axi_gmem0_0_ARLOCK(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARLOCK),
+    .m_axi_gmem0_0_ARCACHE(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARCACHE),
+    .m_axi_gmem0_0_ARPROT(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARPROT),
+    .m_axi_gmem0_0_ARQOS(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARQOS),
+    .m_axi_gmem0_0_ARREGION(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARREGION),
+    .m_axi_gmem0_0_ARUSER(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_ARUSER),
     .m_axi_gmem0_0_RVALID(1'b0),
-    .m_axi_gmem0_0_RREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_RREADY),
+    .m_axi_gmem0_0_RREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_RREADY),
     .m_axi_gmem0_0_RDATA(32'd0),
     .m_axi_gmem0_0_RLAST(1'b0),
     .m_axi_gmem0_0_RID(1'd0),
@@ -1050,14 +1050,14 @@ zero_dce_accel_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2 g
     .m_axi_gmem0_0_RUSER(1'd0),
     .m_axi_gmem0_0_RRESP(2'd0),
     .m_axi_gmem0_0_BVALID(m_axi_gmem0_0_BVALID),
-    .m_axi_gmem0_0_BREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_BREADY),
+    .m_axi_gmem0_0_BREADY(grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_BREADY),
     .m_axi_gmem0_0_BRESP(m_axi_gmem0_0_BRESP),
     .m_axi_gmem0_0_BID(m_axi_gmem0_0_BID),
     .m_axi_gmem0_0_BUSER(m_axi_gmem0_0_BUSER),
-    .mul_ln805(trunc_ln805_reg_305),
-    .sext_ln805(trunc_ln_reg_310),
+    .mul_ln807(trunc_ln807_reg_305),
+    .sext_ln807(trunc_ln_reg_310),
     .high_w(high_w),
-    .zext_ln971_1(high_w),
+    .zext_ln973_1(high_w),
     .img_buf(img_buf)
 );
 
@@ -1068,9 +1068,9 @@ zero_dce_accel_mul_11ns_10ns_20_1_1 #(
     .din1_WIDTH( 10 ),
     .dout_WIDTH( 20 ))
 mul_11ns_10ns_20_1_1_U375(
-    .din0(mul_ln971_fu_197_p0),
-    .din1(mul_ln971_fu_197_p1),
-    .dout(mul_ln971_fu_197_p2)
+    .din0(mul_ln973_fu_197_p0),
+    .din1(mul_ln973_fu_197_p1),
+    .dout(mul_ln973_fu_197_p2)
 );
 
 zero_dce_accel_mul_11ns_10ns_21_1_1 #(
@@ -1080,9 +1080,9 @@ zero_dce_accel_mul_11ns_10ns_21_1_1 #(
     .din1_WIDTH( 10 ),
     .dout_WIDTH( 21 ))
 mul_11ns_10ns_21_1_1_U376(
-    .din0(mul_ln805_fu_209_p0),
-    .din1(mul_ln805_fu_209_p1),
-    .dout(mul_ln805_fu_209_p2)
+    .din0(mul_ln807_fu_209_p0),
+    .din1(mul_ln807_fu_209_p1),
+    .dout(mul_ln807_fu_209_p2)
 );
 
 always @ (posedge ap_clk) begin
@@ -1119,12 +1119,12 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg <= 1'b0;
+        grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg <= 1'b0;
     end else begin
         if (((1'b1 == ap_NS_fsm_state8) & (1'b1 == ap_CS_fsm_state7))) begin
-            grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg <= 1'b1;
-        end else if ((grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_ready == 1'b1)) begin
-            grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg <= 1'b0;
+            grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg <= 1'b1;
+        end else if ((grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_ready == 1'b1)) begin
+            grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg <= 1'b0;
         end
     end
 end
@@ -1143,14 +1143,14 @@ end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state6)) begin
-        mul_ln805_reg_300 <= mul_ln805_fu_209_p2;
-        trunc_ln805_reg_305 <= trunc_ln805_fu_215_p1;
+        mul_ln807_reg_300 <= mul_ln807_fu_209_p2;
+        trunc_ln807_reg_305 <= trunc_ln807_fu_215_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
-        mul_ln971_reg_283 <= mul_ln971_fu_197_p2;
+        mul_ln973_reg_283 <= mul_ln973_fu_197_p2;
     end
 end
 
@@ -1223,7 +1223,7 @@ end
 assign ap_ST_fsm_state8_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_done == 1'b0)) begin
+    if ((grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_done == 1'b0)) begin
         ap_ST_fsm_state9_blk = 1'b1;
     end else begin
         ap_ST_fsm_state9_blk = 1'b0;
@@ -1280,9 +1280,9 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state7) & (m_axi_gmem0_0_AWREADY == 1'b1))) begin
-        m_axi_gmem0_0_AWADDR = sext_ln805_fu_233_p1;
+        m_axi_gmem0_0_AWADDR = sext_ln807_fu_233_p1;
     end else if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWADDR = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWADDR;
+        m_axi_gmem0_0_AWADDR = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWADDR;
     end else begin
         m_axi_gmem0_0_AWADDR = 'bx;
     end
@@ -1290,7 +1290,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWBURST = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWBURST;
+        m_axi_gmem0_0_AWBURST = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWBURST;
     end else begin
         m_axi_gmem0_0_AWBURST = 2'd0;
     end
@@ -1298,7 +1298,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWCACHE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWCACHE;
+        m_axi_gmem0_0_AWCACHE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWCACHE;
     end else begin
         m_axi_gmem0_0_AWCACHE = 4'd0;
     end
@@ -1306,7 +1306,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWID;
+        m_axi_gmem0_0_AWID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWID;
     end else begin
         m_axi_gmem0_0_AWID = 1'd0;
     end
@@ -1314,9 +1314,9 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state7) & (m_axi_gmem0_0_AWREADY == 1'b1))) begin
-        m_axi_gmem0_0_AWLEN = zext_ln805_1_fu_219_p1;
+        m_axi_gmem0_0_AWLEN = zext_ln807_1_fu_219_p1;
     end else if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWLEN = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWLEN;
+        m_axi_gmem0_0_AWLEN = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWLEN;
     end else begin
         m_axi_gmem0_0_AWLEN = 'bx;
     end
@@ -1324,7 +1324,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWLOCK = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWLOCK;
+        m_axi_gmem0_0_AWLOCK = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWLOCK;
     end else begin
         m_axi_gmem0_0_AWLOCK = 2'd0;
     end
@@ -1332,7 +1332,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWPROT = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWPROT;
+        m_axi_gmem0_0_AWPROT = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWPROT;
     end else begin
         m_axi_gmem0_0_AWPROT = 3'd0;
     end
@@ -1340,7 +1340,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWQOS = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWQOS;
+        m_axi_gmem0_0_AWQOS = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWQOS;
     end else begin
         m_axi_gmem0_0_AWQOS = 4'd0;
     end
@@ -1348,7 +1348,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWREGION = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWREGION;
+        m_axi_gmem0_0_AWREGION = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWREGION;
     end else begin
         m_axi_gmem0_0_AWREGION = 4'd0;
     end
@@ -1356,7 +1356,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWSIZE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWSIZE;
+        m_axi_gmem0_0_AWSIZE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWSIZE;
     end else begin
         m_axi_gmem0_0_AWSIZE = 3'd0;
     end
@@ -1364,7 +1364,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWUSER = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWUSER;
+        m_axi_gmem0_0_AWUSER = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWUSER;
     end else begin
         m_axi_gmem0_0_AWUSER = 1'd0;
     end
@@ -1374,7 +1374,7 @@ always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state7) & (m_axi_gmem0_0_AWREADY == 1'b1))) begin
         m_axi_gmem0_0_AWVALID = 1'b1;
     end else if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_AWVALID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_AWVALID;
+        m_axi_gmem0_0_AWVALID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_AWVALID;
     end else begin
         m_axi_gmem0_0_AWVALID = 1'b0;
     end
@@ -1384,7 +1384,7 @@ always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state14) & (m_axi_gmem0_0_BVALID == 1'b1))) begin
         m_axi_gmem0_0_BREADY = 1'b1;
     end else if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_BREADY = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_BREADY;
+        m_axi_gmem0_0_BREADY = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_BREADY;
     end else begin
         m_axi_gmem0_0_BREADY = 1'b0;
     end
@@ -1400,7 +1400,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem0_0_WVALID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WVALID;
+        m_axi_gmem0_0_WVALID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WVALID;
     end else begin
         m_axi_gmem0_0_WVALID = 1'b0;
     end
@@ -1408,7 +1408,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARADDR = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARADDR;
+        m_axi_gmem2_0_ARADDR = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARADDR;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARADDR = grp_enhance_image_fu_168_m_axi_gmem2_0_ARADDR;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1420,7 +1420,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARBURST = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARBURST;
+        m_axi_gmem2_0_ARBURST = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARBURST;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARBURST = grp_enhance_image_fu_168_m_axi_gmem2_0_ARBURST;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1432,7 +1432,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARCACHE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARCACHE;
+        m_axi_gmem2_0_ARCACHE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARCACHE;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARCACHE = grp_enhance_image_fu_168_m_axi_gmem2_0_ARCACHE;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1444,7 +1444,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARID;
+        m_axi_gmem2_0_ARID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARID;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARID = grp_enhance_image_fu_168_m_axi_gmem2_0_ARID;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1456,7 +1456,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARLEN = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARLEN;
+        m_axi_gmem2_0_ARLEN = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARLEN;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARLEN = grp_enhance_image_fu_168_m_axi_gmem2_0_ARLEN;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1468,7 +1468,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARLOCK = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARLOCK;
+        m_axi_gmem2_0_ARLOCK = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARLOCK;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARLOCK = grp_enhance_image_fu_168_m_axi_gmem2_0_ARLOCK;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1480,7 +1480,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARPROT = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARPROT;
+        m_axi_gmem2_0_ARPROT = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARPROT;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARPROT = grp_enhance_image_fu_168_m_axi_gmem2_0_ARPROT;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1492,7 +1492,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARQOS = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARQOS;
+        m_axi_gmem2_0_ARQOS = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARQOS;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARQOS = grp_enhance_image_fu_168_m_axi_gmem2_0_ARQOS;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1504,7 +1504,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARREGION = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARREGION;
+        m_axi_gmem2_0_ARREGION = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARREGION;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARREGION = grp_enhance_image_fu_168_m_axi_gmem2_0_ARREGION;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1516,7 +1516,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARSIZE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARSIZE;
+        m_axi_gmem2_0_ARSIZE = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARSIZE;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARSIZE = grp_enhance_image_fu_168_m_axi_gmem2_0_ARSIZE;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1528,7 +1528,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARUSER = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARUSER;
+        m_axi_gmem2_0_ARUSER = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARUSER;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARUSER = grp_enhance_image_fu_168_m_axi_gmem2_0_ARUSER;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1540,7 +1540,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_ARVALID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_ARVALID;
+        m_axi_gmem2_0_ARVALID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_ARVALID;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_ARVALID = grp_enhance_image_fu_168_m_axi_gmem2_0_ARVALID;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1708,7 +1708,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state8) | (1'b1 == ap_CS_fsm_state9))) begin
-        m_axi_gmem2_0_RREADY = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem2_0_RREADY;
+        m_axi_gmem2_0_RREADY = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem2_0_RREADY;
     end else if (((1'b1 == ap_CS_fsm_state5) | (1'b1 == ap_CS_fsm_state6))) begin
         m_axi_gmem2_0_RREADY = grp_enhance_image_fu_168_m_axi_gmem2_0_RREADY;
     end else if (((1'b1 == ap_CS_fsm_state1) | (1'b1 == ap_CS_fsm_state2))) begin
@@ -1837,7 +1837,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state9;
         end
         ap_ST_fsm_state9 : begin
-            if (((grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
+            if (((grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
                 ap_NS_fsm = ap_ST_fsm_state10;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state9;
@@ -1894,7 +1894,7 @@ assign grp_enhance_image_fu_168_ap_start = grp_enhance_image_fu_168_ap_start_reg
 
 assign grp_input_to_img_buf_fu_155_ap_start = grp_input_to_img_buf_fu_155_ap_start_reg;
 
-assign grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg;
+assign grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg;
 
 assign grp_upsample_curves_fu_135_ap_start = grp_upsample_curves_fu_135_ap_start_reg;
 
@@ -1920,15 +1920,15 @@ assign m_axi_gmem0_0_ARSIZE = grp_input_to_img_buf_fu_155_m_axi_gmem0_0_ARSIZE;
 
 assign m_axi_gmem0_0_ARUSER = grp_input_to_img_buf_fu_155_m_axi_gmem0_0_ARUSER;
 
-assign m_axi_gmem0_0_WDATA = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WDATA;
+assign m_axi_gmem0_0_WDATA = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WDATA;
 
-assign m_axi_gmem0_0_WID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WID;
+assign m_axi_gmem0_0_WID = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WID;
 
-assign m_axi_gmem0_0_WLAST = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WLAST;
+assign m_axi_gmem0_0_WLAST = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WLAST;
 
-assign m_axi_gmem0_0_WSTRB = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WSTRB;
+assign m_axi_gmem0_0_WSTRB = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WSTRB;
 
-assign m_axi_gmem0_0_WUSER = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_m_axi_gmem0_0_WUSER;
+assign m_axi_gmem0_0_WUSER = grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_m_axi_gmem0_0_WUSER;
 
 assign m_axi_gmem1_0_ARADDR = grp_upsample_curves_fu_135_m_axi_gmem1_0_ARADDR;
 
@@ -1994,28 +1994,28 @@ assign m_axi_gmem1_0_WUSER = 1'd0;
 
 assign m_axi_gmem1_0_WVALID = 1'b0;
 
-assign mul_ln805_fu_209_p0 = mul_ln805_fu_209_p00;
+assign mul_ln807_fu_209_p0 = mul_ln807_fu_209_p00;
 
-assign mul_ln805_fu_209_p00 = high_w;
+assign mul_ln807_fu_209_p00 = high_w;
 
-assign mul_ln805_fu_209_p1 = mul_ln805_fu_209_p10;
+assign mul_ln807_fu_209_p1 = mul_ln807_fu_209_p10;
 
-assign mul_ln805_fu_209_p10 = high_h;
+assign mul_ln807_fu_209_p10 = high_h;
 
-assign mul_ln971_fu_197_p0 = mul_ln971_fu_197_p00;
+assign mul_ln973_fu_197_p0 = mul_ln973_fu_197_p00;
 
-assign mul_ln971_fu_197_p00 = high_w;
+assign mul_ln973_fu_197_p00 = high_w;
 
-assign mul_ln971_fu_197_p1 = mul_ln971_fu_197_p10;
+assign mul_ln973_fu_197_p1 = mul_ln973_fu_197_p10;
 
-assign mul_ln971_fu_197_p10 = high_h;
+assign mul_ln973_fu_197_p10 = high_h;
 
-assign sext_ln805_fu_233_p1 = trunc_ln_fu_223_p4;
+assign sext_ln807_fu_233_p1 = trunc_ln_fu_223_p4;
 
-assign trunc_ln805_fu_215_p1 = mul_ln805_fu_209_p2[19:0];
+assign trunc_ln807_fu_215_p1 = mul_ln807_fu_209_p2[19:0];
 
 assign trunc_ln_fu_223_p4 = {{out_img[63:2]}};
 
-assign zext_ln805_1_fu_219_p1 = mul_ln805_reg_300;
+assign zext_ln807_1_fu_219_p1 = mul_ln807_reg_300;
 
 endmodule //zero_dce_accel_upsample_and_enhance

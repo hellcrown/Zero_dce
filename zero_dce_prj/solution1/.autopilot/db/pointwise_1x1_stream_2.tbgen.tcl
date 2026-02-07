@@ -118,19 +118,19 @@ set RtlHierarchyInfo {[
 			{"Name" : "weights", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "bias", "Type" : "Memory", "Direction" : "I",
 				"SubConnect" : [
-					{"ID" : "4", "SubInstance" : "grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584", "Port" : "bias", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
+					{"ID" : "4", "SubInstance" : "grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584", "Port" : "bias", "Inst_start_state" : "2", "Inst_end_state" : "3"}]},
 			{"Name" : "height", "Type" : "None", "Direction" : "I"},
 			{"Name" : "width", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_519_3_VITIS_LOOP_524_4", "PipelineType" : "pipeline",
+			{"Name" : "VITIS_LOOP_521_3_VITIS_LOOP_526_4", "PipelineType" : "pipeline",
 				"LoopDec" : {"FSMBitwidth" : "23", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "PreState" : ["ap_ST_fsm_state9"], "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "PostState" : ["ap_ST_fsm_state14"]}},
-			{"Name" : "VITIS_LOOP_498_1", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_500_1", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "23", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state24"], "QuitState" : ["ap_ST_fsm_pp0_stage2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_pp0_stage0"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
 	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.p_U", "Parent" : "0"},
 	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.local_out_U", "Parent" : "0"},
 	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.o_U", "Parent" : "0"},
-	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584", "Parent" : "0", "Child" : ["5"],
-		"CDFG" : "pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2",
+	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584", "Parent" : "0", "Child" : ["5"],
+		"CDFG" : "pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -147,11 +147,11 @@ set RtlHierarchyInfo {[
 			{"Name" : "bias", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "local_out", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_513_2", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_515_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584.flow_control_loop_pipe_sequential_init_U", "Parent" : "4"},
-	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5_fu_591", "Parent" : "0", "Child" : ["7"],
-		"CDFG" : "pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5",
+	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584.flow_control_loop_pipe_sequential_init_U", "Parent" : "4"},
+	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5_fu_591", "Parent" : "0", "Child" : ["7"],
+		"CDFG" : "pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -168,9 +168,9 @@ set RtlHierarchyInfo {[
 			{"Name" : "local_out", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "o", "Type" : "Memory", "Direction" : "O"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_538_5", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_540_5", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "7", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5_fu_591.flow_control_loop_pipe_sequential_init_U", "Parent" : "6"},
+	{"ID" : "7", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5_fu_591.flow_control_loop_pipe_sequential_init_U", "Parent" : "6"},
 	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_31ns_31ns_32_1_1_U165", "Parent" : "0"},
 	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_16s_9s_25_1_1_U166", "Parent" : "0"}]}
 
@@ -183,10 +183,10 @@ set ArgLastReadFirstWriteLatency {
 		bias {Type I LastRead 0 FirstWrite -1}
 		height {Type I LastRead 0 FirstWrite -1}
 		width {Type I LastRead 0 FirstWrite -1}}
-	pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2 {
+	pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2 {
 		bias {Type I LastRead 0 FirstWrite -1}
 		local_out {Type O LastRead -1 FirstWrite 1}}
-	pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5 {
+	pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5 {
 		local_out {Type I LastRead 0 FirstWrite -1}
 		o {Type O LastRead -1 FirstWrite 1}}}
 

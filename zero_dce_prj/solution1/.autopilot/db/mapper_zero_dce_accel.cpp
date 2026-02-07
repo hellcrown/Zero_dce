@@ -249,82 +249,82 @@ extern "C" void apatb_zero_dce_accel_hw(volatile void * __xlx_apatb_param_in_img
 using hls::sim::createStream;
   // Collect __xlx_in_img_out_img__tmp_vec
 std::vector<Byte<4>> __xlx_in_img_out_img__tmp_vec;
-for (size_t i = 0; i < 691200; ++i){
+for (size_t i = 0; i < 345600; ++i){
 __xlx_in_img_out_img__tmp_vec.push_back(((Byte<4>*)__xlx_apatb_param_in_img)[i]);
 }
-  int __xlx_size_param_in_img = 691200;
+  int __xlx_size_param_in_img = 345600;
   int __xlx_offset_param_in_img = 0;
   int __xlx_offset_byte_param_in_img = 0*4;
-for (size_t i = 0; i < 691200; ++i){
+for (size_t i = 0; i < 345600; ++i){
 __xlx_in_img_out_img__tmp_vec.push_back(((Byte<4>*)__xlx_apatb_param_out_img)[i]);
 }
-  int __xlx_size_param_out_img = 691200;
-  int __xlx_offset_param_out_img = 691200;
-  int __xlx_offset_byte_param_out_img = 691200*4;
+  int __xlx_size_param_out_img = 345600;
+  int __xlx_offset_param_out_img = 345600;
+  int __xlx_offset_byte_param_out_img = 345600*4;
   // Collect __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec
 std::vector<Byte<16>> __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec;
-for (size_t i = 0; i < 307200; ++i){
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_lowres_ddr)[i]);
 }
-  int __xlx_size_param_lowres_ddr = 307200;
+  int __xlx_size_param_lowres_ddr = 153600;
   int __xlx_offset_param_lowres_ddr = 0;
   int __xlx_offset_byte_param_lowres_ddr = 0*16;
-for (size_t i = 0; i < 307200; ++i){
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_x1_store_ddr)[i]);
 }
-  int __xlx_size_param_x1_store_ddr = 307200;
-  int __xlx_offset_param_x1_store_ddr = 307200;
-  int __xlx_offset_byte_param_x1_store_ddr = 307200*16;
-for (size_t i = 0; i < 307200; ++i){
+  int __xlx_size_param_x1_store_ddr = 153600;
+  int __xlx_offset_param_x1_store_ddr = 153600;
+  int __xlx_offset_byte_param_x1_store_ddr = 153600*16;
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_x2_store_ddr)[i]);
 }
-  int __xlx_size_param_x2_store_ddr = 307200;
-  int __xlx_offset_param_x2_store_ddr = 614400;
-  int __xlx_offset_byte_param_x2_store_ddr = 614400*16;
-for (size_t i = 0; i < 307200; ++i){
+  int __xlx_size_param_x2_store_ddr = 153600;
+  int __xlx_offset_param_x2_store_ddr = 307200;
+  int __xlx_offset_byte_param_x2_store_ddr = 307200*16;
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_x3_store_ddr)[i]);
 }
-  int __xlx_size_param_x3_store_ddr = 307200;
-  int __xlx_offset_param_x3_store_ddr = 921600;
-  int __xlx_offset_byte_param_x3_store_ddr = 921600*16;
-for (size_t i = 0; i < 307200; ++i){
+  int __xlx_size_param_x3_store_ddr = 153600;
+  int __xlx_offset_param_x3_store_ddr = 460800;
+  int __xlx_offset_byte_param_x3_store_ddr = 460800*16;
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_x4_store_ddr)[i]);
 }
-  int __xlx_size_param_x4_store_ddr = 307200;
-  int __xlx_offset_param_x4_store_ddr = 1228800;
-  int __xlx_offset_byte_param_x4_store_ddr = 1228800*16;
-for (size_t i = 0; i < 307200; ++i){
+  int __xlx_size_param_x4_store_ddr = 153600;
+  int __xlx_offset_param_x4_store_ddr = 614400;
+  int __xlx_offset_byte_param_x4_store_ddr = 614400*16;
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_x5_store_ddr)[i]);
 }
-  int __xlx_size_param_x5_store_ddr = 307200;
-  int __xlx_offset_param_x5_store_ddr = 1536000;
-  int __xlx_offset_byte_param_x5_store_ddr = 1536000*16;
-for (size_t i = 0; i < 307200; ++i){
+  int __xlx_size_param_x5_store_ddr = 153600;
+  int __xlx_offset_param_x5_store_ddr = 768000;
+  int __xlx_offset_byte_param_x5_store_ddr = 768000*16;
+for (size_t i = 0; i < 153600; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_x6_store_ddr)[i]);
 }
-  int __xlx_size_param_x6_store_ddr = 307200;
-  int __xlx_offset_param_x6_store_ddr = 1843200;
-  int __xlx_offset_byte_param_x6_store_ddr = 1843200*16;
-for (size_t i = 0; i < 307200; ++i){
+  int __xlx_size_param_x6_store_ddr = 153600;
+  int __xlx_offset_param_x6_store_ddr = 921600;
+  int __xlx_offset_byte_param_x6_store_ddr = 921600*16;
+for (size_t i = 0; i < 28800; ++i){
 __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_curve_buf_low_ddr)[i]);
 }
-  int __xlx_size_param_curve_buf_low_ddr = 307200;
-  int __xlx_offset_param_curve_buf_low_ddr = 2150400;
-  int __xlx_offset_byte_param_curve_buf_low_ddr = 2150400*16;
+  int __xlx_size_param_curve_buf_low_ddr = 28800;
+  int __xlx_offset_param_curve_buf_low_ddr = 1075200;
+  int __xlx_offset_byte_param_curve_buf_low_ddr = 1075200*16;
   // Collect __xlx_curve_buf_high_ddr_img_buf_ddr__tmp_vec
 std::vector<Byte<16>> __xlx_curve_buf_high_ddr_img_buf_ddr__tmp_vec;
-for (size_t i = 0; i < 691200; ++i){
+for (size_t i = 0; i < 345600; ++i){
 __xlx_curve_buf_high_ddr_img_buf_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_curve_buf_high_ddr)[i]);
 }
-  int __xlx_size_param_curve_buf_high_ddr = 691200;
+  int __xlx_size_param_curve_buf_high_ddr = 345600;
   int __xlx_offset_param_curve_buf_high_ddr = 0;
   int __xlx_offset_byte_param_curve_buf_high_ddr = 0*16;
-for (size_t i = 0; i < 691200; ++i){
+for (size_t i = 0; i < 345600; ++i){
 __xlx_curve_buf_high_ddr_img_buf_ddr__tmp_vec.push_back(((Byte<16>*)__xlx_apatb_param_img_buf_ddr)[i]);
 }
-  int __xlx_size_param_img_buf_ddr = 691200;
-  int __xlx_offset_param_img_buf_ddr = 691200;
-  int __xlx_offset_byte_param_img_buf_ddr = 691200*16;
+  int __xlx_size_param_img_buf_ddr = 345600;
+  int __xlx_offset_param_img_buf_ddr = 345600;
+  int __xlx_offset_byte_param_img_buf_ddr = 345600*16;
   // DUT call
   zero_dce_accel(__xlx_in_img_out_img__tmp_vec.data(), __xlx_lowres_ddr_x1_store_ddr_x2_store_ddr_x3_store_ddr_x4_store_ddr_x5_store_ddr_x6_store_ddr_curve_buf_low_ddr__tmp_vec.data(), __xlx_curve_buf_high_ddr_img_buf_ddr__tmp_vec.data(), __xlx_offset_byte_param_in_img, __xlx_offset_byte_param_out_img, __xlx_offset_byte_param_lowres_ddr, __xlx_offset_byte_param_x1_store_ddr, __xlx_offset_byte_param_x2_store_ddr, __xlx_offset_byte_param_x3_store_ddr, __xlx_offset_byte_param_x4_store_ddr, __xlx_offset_byte_param_x5_store_ddr, __xlx_offset_byte_param_x6_store_ddr, __xlx_offset_byte_param_curve_buf_low_ddr, __xlx_offset_byte_param_curve_buf_high_ddr, __xlx_offset_byte_param_img_buf_ddr, __xlx_apatb_param_height, __xlx_apatb_param_width);
 // print __xlx_apatb_param_in_img

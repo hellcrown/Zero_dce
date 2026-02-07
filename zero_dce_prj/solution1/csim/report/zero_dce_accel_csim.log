@@ -11,8 +11,8 @@ Buffers allocated.
 Input data packed.
 Calling zero_dce_accel...
 zero_dce_accel completed.
-Processing time: 969 ms
-Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260206_085617_970.png
+Processing time: 948 ms
+Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260206_092906_180.png
 Input image intensity range: [5.631, 51.546]
 Enhanced image intensity range: [10.116, 76.044]
 Testbench completed.

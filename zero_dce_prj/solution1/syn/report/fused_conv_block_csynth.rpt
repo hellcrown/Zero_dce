@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'fused_conv_block'
 ================================================================
-* Date:           Fri Feb  6 08:57:09 2026
+* Date:           Fri Feb  6 09:29:58 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -41,7 +41,7 @@
         |depthwise_3x3_stream_8_U0                       |depthwise_3x3_stream_8                       |        ?|        ?|         ?|         ?|    ?|    ?|                                              no|
         |fused_conv_block_Block_entry_proc_U0            |fused_conv_block_Block_entry_proc            |        0|        0|      0 ns|      0 ns|    0|    0|                                              no|
         |pointwise_1x1_stream_U0                         |pointwise_1x1_stream                         |        ?|        ?|         ?|         ?|    ?|    ?|                                              no|
-        |fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0  |fused_conv_block_Loop_VITIS_LOOP_683_1_proc  |        ?|        ?|         ?|         ?|    0|    0|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0  |fused_conv_block_Loop_VITIS_LOOP_685_1_proc  |        ?|        ?|         ?|         ?|    0|    0|  loop auto-rewind stp (delay=0 clock cycles(s))|
         +------------------------------------------------+---------------------------------------------+---------+---------+----------+----------+-----+-----+------------------------------------------------+
 
         * Loop: 
@@ -78,7 +78,7 @@
     +------------------------------------------------+---------------------------------------------+---------+----+------+------+-----+
     |depthwise_3x3_stream_8_U0                       |depthwise_3x3_stream_8                       |        1|   1|  1291|  1539|    0|
     |fused_conv_block_Block_entry_proc_U0            |fused_conv_block_Block_entry_proc            |        0|   3|    34|    43|    0|
-    |fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0  |fused_conv_block_Loop_VITIS_LOOP_683_1_proc  |        0|   0|    34|   139|    0|
+    |fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0  |fused_conv_block_Loop_VITIS_LOOP_685_1_proc  |        0|   0|    34|   139|    0|
     |pointwise_1x1_stream_U0                         |pointwise_1x1_stream                         |        1|   4|   734|  1100|    0|
     +------------------------------------------------+---------------------------------------------+---------+----+------+------+-----+
     |Total                                           |                                             |        2|   8|  2093|  2821|    0|

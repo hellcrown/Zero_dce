@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'upsample_curves'" level="0">
-<item name = "Date">Fri Feb  6 08:57:04 2026
+<item name = "Date">Fri Feb  6 09:29:53 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -35,9 +35,9 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_227_1">44, ?, 44 ~ ?, -, -, 1 ~ 720, no</column>
-<column name=" + VITIS_LOOP_237_2">39, ?, 13 ~ ?, -, -, 3, no</column>
-<column name="  ++ VITIS_LOOP_239_3">11, ?, 11, -, -, 1 ~ ?, no</column>
+<column name="- VITIS_LOOP_229_1">44, ?, 44 ~ ?, -, -, 1 ~ 720, no</column>
+<column name=" + VITIS_LOOP_239_2">39, ?, 13 ~ ?, -, -, 3, no</column>
+<column name="  ++ VITIS_LOOP_241_3">11, ?, 11, -, -, 1 ~ ?, no</column>
 </table>
 </item>
 </section>

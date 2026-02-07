@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'run_layer_ddr_to_ddr_16_16_s'
 ================================================================
-* Date:           Fri Feb  6 08:57:07 2026
+* Date:           Fri Feb  6 09:29:56 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -273,33 +273,33 @@ ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%width_cast = zext i31 %width_read"
 ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%height_cast = zext i31 %height_read"   --->   Operation 11 'zext' 'height_cast' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%s_in = alloca i64 1"   --->   Operation 12 'alloca' 's_in' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.70> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 16> <FIFO>
 ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%s_out = alloca i64 1"   --->   Operation 13 'alloca' 's_out' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.70> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 16> <FIFO>
-ST_1 : Operation 14 [1/1] (8.24ns)   --->   "%npix = mul i32 %width_cast, i32 %height_cast" [code/zero_dce.cpp:899]   --->   Operation 14 'mul' 'npix' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 14 [1/1] (8.24ns)   --->   "%npix = mul i32 %width_cast, i32 %height_cast" [code/zero_dce.cpp:901]   --->   Operation 14 'mul' 'npix' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 2 <SV = 1> <Delay = 14.6>
 ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%in_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_ddr"   --->   Operation 15 'read' 'in_ddr_read' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 16 [2/2] (14.6ns)   --->   "%call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix" [code/zero_dce.cpp:900]   --->   Operation 16 'call' 'call_ln900' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 16 [2/2] (14.6ns)   --->   "%call_ln902 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix" [code/zero_dce.cpp:902]   --->   Operation 16 'call' 'call_ln902' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 17 [1/2] (0.00ns)   --->   "%call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix" [code/zero_dce.cpp:900]   --->   Operation 17 'call' 'call_ln900' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 17 [1/2] (0.00ns)   --->   "%call_ln902 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix" [code/zero_dce.cpp:902]   --->   Operation 17 'call' 'call_ln902' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 4 <SV = 3> <Delay = 2.52>
-ST_4 : Operation 18 [2/2] (2.52ns)   --->   "%call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:902]   --->   Operation 18 'call' 'call_ln902' <Predicate = true> <Delay = 2.52> <CoreType = "Generic">   --->   Generic Core
+ST_4 : Operation 18 [2/2] (2.52ns)   --->   "%call_ln904 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:904]   --->   Operation 18 'call' 'call_ln904' <Predicate = true> <Delay = 2.52> <CoreType = "Generic">   --->   Generic Core
 
 State 5 <SV = 4> <Delay = 0.00>
-ST_5 : Operation 19 [1/2] (0.00ns)   --->   "%call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:902]   --->   Operation 19 'call' 'call_ln902' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 19 [1/2] (0.00ns)   --->   "%call_ln904 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf" [code/zero_dce.cpp:904]   --->   Operation 19 'call' 'call_ln904' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 6 <SV = 5> <Delay = 14.6>
 ST_6 : Operation 20 [1/1] (0.00ns)   --->   "%out_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_ddr"   --->   Operation 20 'read' 'out_ddr_read' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 21 [2/2] (14.6ns)   --->   "%call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix" [code/zero_dce.cpp:904]   --->   Operation 21 'call' 'call_ln904' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_6 : Operation 21 [2/2] (14.6ns)   --->   "%call_ln906 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix" [code/zero_dce.cpp:906]   --->   Operation 21 'call' 'call_ln906' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 7 <SV = 6> <Delay = 0.00>
-ST_7 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 23 [1/1] (0.00ns)   --->   "%empty_101 = specchannel i32 @_ssdm_op_SpecChannel, void @s_in_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i256 %s_in, i256 %s_in"   --->   Operation 23 'specchannel' 'empty_101' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s_in, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 25 [1/1] (0.00ns)   --->   "%empty_102 = specchannel i32 @_ssdm_op_SpecChannel, void @s_out_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i256 %s_out, i256 %s_out"   --->   Operation 25 'specchannel' 'empty_102' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s_out, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 27 [1/2] (0.00ns)   --->   "%call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix" [code/zero_dce.cpp:904]   --->   Operation 27 'call' 'call_ln904' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
-ST_7 : Operation 28 [1/1] (0.00ns)   --->   "%ret_ln905 = ret" [code/zero_dce.cpp:905]   --->   Operation 28 'ret' 'ret_ln905' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 27 [1/2] (0.00ns)   --->   "%call_ln906 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix" [code/zero_dce.cpp:906]   --->   Operation 27 'call' 'call_ln906' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_7 : Operation 28 [1/1] (0.00ns)   --->   "%ret_ln907 = ret" [code/zero_dce.cpp:907]   --->   Operation 28 'ret' 'ret_ln907' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -337,16 +337,16 @@ s_in              (alloca       ) [ 00111111]
 s_out             (alloca       ) [ 00111111]
 npix              (mul          ) [ 00111111]
 in_ddr_read       (read         ) [ 00010000]
-call_ln900        (call         ) [ 00000000]
 call_ln902        (call         ) [ 00000000]
+call_ln904        (call         ) [ 00000000]
 out_ddr_read      (read         ) [ 00000001]
 specinterface_ln0 (specinterface) [ 00000000]
 empty_101         (specchannel  ) [ 00000000]
 specinterface_ln0 (specinterface) [ 00000000]
 empty_102         (specchannel  ) [ 00000000]
 specinterface_ln0 (specinterface) [ 00000000]
-call_ln904        (call         ) [ 00000000]
-ret_ln905         (ret          ) [ 00000000]
+call_ln906        (call         ) [ 00000000]
+ret_ln907         (ret          ) [ 00000000]
 </LifeTime>
 
 <model>
@@ -718,7 +718,7 @@ ret_ln905         (ret          ) [ 00000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln900/2 "/>
+<opset="call_ln902/2 "/>
 </bind>
 </comp>
 
@@ -738,7 +738,7 @@ ret_ln905         (ret          ) [ 00000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln902/4 "/>
+<opset="call_ln904/4 "/>
 </bind>
 </comp>
 
@@ -753,7 +753,7 @@ ret_ln905         (ret          ) [ 00000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln904/6 "/>
+<opset="call_ln906/6 "/>
 </bind>
 </comp>
 

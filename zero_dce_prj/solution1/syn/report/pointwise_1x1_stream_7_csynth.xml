@@ -32,7 +32,7 @@
 <Interval-max>undef</Interval-max>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_498_1>
+<VITIS_LOOP_500_1>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -40,7 +40,7 @@
 <IterationLatency>201</IterationLatency>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
 <Slack>14.60</Slack>
 <TripCount>48</TripCount>
 <Latency>145</Latency>
@@ -49,26 +49,26 @@
 <PipelineDepth>5</PipelineDepth>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:499</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:501</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:498</SourceLocation>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<SourceLocation>code/zero_dce.cpp:500</SourceLocation>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>code/zero_dce.cpp:519</SourceLocation>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<SourceLocation>code/zero_dce.cpp:521</SourceLocation>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>

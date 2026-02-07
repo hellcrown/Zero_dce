@@ -187,10 +187,10 @@ entry:8 %curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="31" op_6_bw="31" op_7_bw="10" op_8_bw="11">
 <![CDATA[
-entry:15 %call_ln973 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
+entry:15 %call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln973"/></StgValue>
+<StgValue><ssdm name="call_ln975"/></StgValue>
 </operation>
 </state>
 
@@ -205,10 +205,10 @@ entry:15 %call_ln973 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_r
 
 <Node id="22" bw="20" op_0_bw="10">
 <![CDATA[
-entry:9 %zext_ln971 = zext i10 %high_h_read
+entry:9 %zext_ln973 = zext i10 %high_h_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln971"/></StgValue>
+<StgValue><ssdm name="zext_ln973"/></StgValue>
 </operation>
 
 <operation id="23" st_id="2" stage="1" lat="1">
@@ -220,10 +220,10 @@ entry:9 %zext_ln971 = zext i10 %high_h_read
 
 <Node id="23" bw="20" op_0_bw="11">
 <![CDATA[
-entry:10 %zext_ln971_1 = zext i11 %high_w_read
+entry:10 %zext_ln973_1 = zext i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln971_1"/></StgValue>
+<StgValue><ssdm name="zext_ln973_1"/></StgValue>
 </operation>
 
 <operation id="24" st_id="2" stage="1" lat="1">
@@ -235,10 +235,10 @@ entry:10 %zext_ln971_1 = zext i11 %high_w_read
 
 <Node id="27" bw="20" op_0_bw="20" op_1_bw="20">
 <![CDATA[
-entry:14 %mul_ln971 = mul i20 %zext_ln971_1, i20 %zext_ln971
+entry:14 %mul_ln973 = mul i20 %zext_ln973_1, i20 %zext_ln973
 
 ]]></Node>
-<StgValue><ssdm name="mul_ln971"/></StgValue>
+<StgValue><ssdm name="mul_ln973"/></StgValue>
 </operation>
 
 <operation id="25" st_id="2" stage="1" lat="2">
@@ -250,10 +250,10 @@ entry:14 %mul_ln971 = mul i20 %zext_ln971_1, i20 %zext_ln971
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="31" op_6_bw="31" op_7_bw="10" op_8_bw="11">
 <![CDATA[
-entry:15 %call_ln973 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
+entry:15 %call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln973"/></StgValue>
+<StgValue><ssdm name="call_ln975"/></StgValue>
 </operation>
 </state>
 
@@ -298,10 +298,10 @@ entry:6 %img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="20" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:16 %call_ln974 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln971
+entry:16 %call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973
 
 ]]></Node>
-<StgValue><ssdm name="call_ln974"/></StgValue>
+<StgValue><ssdm name="call_ln976"/></StgValue>
 </operation>
 </state>
 
@@ -316,10 +316,10 @@ entry:16 %call_ln974 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="20" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:16 %call_ln974 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln971
+entry:16 %call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973
 
 ]]></Node>
-<StgValue><ssdm name="call_ln974"/></StgValue>
+<StgValue><ssdm name="call_ln976"/></StgValue>
 </operation>
 </state>
 
@@ -334,10 +334,10 @@ entry:16 %call_ln974 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="10" op_5_bw="11" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:17 %call_ln975 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
+entry:17 %call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln975"/></StgValue>
+<StgValue><ssdm name="call_ln977"/></StgValue>
 </operation>
 </state>
 
@@ -352,10 +352,10 @@ entry:17 %call_ln975 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read,
 
 <Node id="30" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="10" op_5_bw="11" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:17 %call_ln975 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
+entry:17 %call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln975"/></StgValue>
+<StgValue><ssdm name="call_ln977"/></StgValue>
 </operation>
 
 <operation id="32" st_id="6" stage="1" lat="1">
@@ -382,10 +382,10 @@ entry:18 %high_w_cast1 = zext i11 %high_w_read
 
 <Node id="32" bw="21" op_0_bw="10">
 <![CDATA[
-entry:19 %zext_ln805 = zext i10 %high_h_read
+entry:19 %zext_ln807 = zext i10 %high_h_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln805"/></StgValue>
+<StgValue><ssdm name="zext_ln807"/></StgValue>
 </operation>
 
 <operation id="34" st_id="6" stage="1" lat="1">
@@ -397,10 +397,10 @@ entry:19 %zext_ln805 = zext i10 %high_h_read
 
 <Node id="33" bw="21" op_0_bw="21" op_1_bw="21">
 <![CDATA[
-entry:20 %mul_ln805 = mul i21 %high_w_cast1, i21 %zext_ln805
+entry:20 %mul_ln807 = mul i21 %high_w_cast1, i21 %zext_ln807
 
 ]]></Node>
-<StgValue><ssdm name="mul_ln805"/></StgValue>
+<StgValue><ssdm name="mul_ln807"/></StgValue>
 </operation>
 
 <operation id="35" st_id="6" stage="1" lat="1">
@@ -412,10 +412,10 @@ entry:20 %mul_ln805 = mul i21 %high_w_cast1, i21 %zext_ln805
 
 <Node id="34" bw="20" op_0_bw="21">
 <![CDATA[
-entry:21 %trunc_ln805 = trunc i21 %mul_ln805
+entry:21 %trunc_ln807 = trunc i21 %mul_ln807
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln805"/></StgValue>
+<StgValue><ssdm name="trunc_ln807"/></StgValue>
 </operation>
 </state>
 
@@ -445,10 +445,10 @@ entry:4 %out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img
 
 <Node id="35" bw="64" op_0_bw="21">
 <![CDATA[
-entry:22 %zext_ln805_1 = zext i21 %mul_ln805
+entry:22 %zext_ln807_1 = zext i21 %mul_ln807
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln805_1"/></StgValue>
+<StgValue><ssdm name="zext_ln807_1"/></StgValue>
 </operation>
 
 <operation id="38" st_id="7" stage="1" lat="1">
@@ -475,10 +475,10 @@ entry:23 %trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %o
 
 <Node id="37" bw="64" op_0_bw="62">
 <![CDATA[
-entry:24 %sext_ln805 = sext i62 %trunc_ln
+entry:24 %sext_ln807 = sext i62 %trunc_ln
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln805"/></StgValue>
+<StgValue><ssdm name="sext_ln807"/></StgValue>
 </operation>
 
 <operation id="40" st_id="7" stage="1" lat="1">
@@ -490,7 +490,7 @@ entry:24 %sext_ln805 = sext i62 %trunc_ln
 
 <Node id="38" bw="32" op_0_bw="32" op_1_bw="64">
 <![CDATA[
-entry:25 %gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln805
+entry:25 %gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln807
 
 ]]></Node>
 <StgValue><ssdm name="gmem0_addr"/></StgValue>
@@ -505,7 +505,7 @@ entry:25 %gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln805
 
 <Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="64" op_3_bw="0">
 <![CDATA[
-entry:26 %empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln805_1
+entry:26 %empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln807_1
 
 ]]></Node>
 <StgValue><ssdm name="empty_95"/></StgValue>
@@ -523,10 +523,10 @@ entry:26 %empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr
 
 <Node id="40" bw="0" op_0_bw="0" op_1_bw="20" op_2_bw="32" op_3_bw="62" op_4_bw="11" op_5_bw="11" op_6_bw="64" op_7_bw="128" op_8_bw="0" op_9_bw="0" op_10_bw="0">
 <![CDATA[
-entry:27 %call_ln805 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2, i20 %trunc_ln805, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
+entry:27 %call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln805"/></StgValue>
+<StgValue><ssdm name="call_ln807"/></StgValue>
 </operation>
 </state>
 
@@ -541,10 +541,10 @@ entry:27 %call_ln805 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_805_1
 
 <Node id="40" bw="0" op_0_bw="0" op_1_bw="20" op_2_bw="32" op_3_bw="62" op_4_bw="11" op_5_bw="11" op_6_bw="64" op_7_bw="128" op_8_bw="0" op_9_bw="0" op_10_bw="0">
 <![CDATA[
-entry:27 %call_ln805 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2, i20 %trunc_ln805, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
+entry:27 %call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln805"/></StgValue>
+<StgValue><ssdm name="call_ln807"/></StgValue>
 </operation>
 </state>
 
@@ -631,7 +631,7 @@ entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_ad
 
 <Node id="24" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -646,7 +646,7 @@ entry:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -661,7 +661,7 @@ entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:13 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:13 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -691,10 +691,10 @@ entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_ad
 
 <Node id="42" bw="0">
 <![CDATA[
-entry:29 %ret_ln977 = ret
+entry:29 %ret_ln979 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln977"/></StgValue>
+<StgValue><ssdm name="ret_ln979"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -768,49 +768,49 @@ entry:29 %ret_ln977 = ret
 </dataflow>
 <dataflow id="93" from="curve_low" to="curve_low_read" fromId="67" toId="20">
 </dataflow>
-<dataflow id="95" from="upsample_curves" to="call_ln973" fromId="94" toId="21">
+<dataflow id="95" from="upsample_curves" to="call_ln975" fromId="94" toId="21">
 </dataflow>
-<dataflow id="96" from="gmem1" to="call_ln973" fromId="66" toId="21">
+<dataflow id="96" from="gmem1" to="call_ln975" fromId="66" toId="21">
 </dataflow>
-<dataflow id="97" from="curve_low_read" to="call_ln973" fromId="20" toId="21">
+<dataflow id="97" from="curve_low_read" to="call_ln975" fromId="20" toId="21">
 </dataflow>
-<dataflow id="98" from="gmem2" to="call_ln973" fromId="68" toId="21">
+<dataflow id="98" from="gmem2" to="call_ln975" fromId="68" toId="21">
 </dataflow>
-<dataflow id="99" from="curve_high_read" to="call_ln973" fromId="19" toId="21">
+<dataflow id="99" from="curve_high_read" to="call_ln975" fromId="19" toId="21">
 </dataflow>
-<dataflow id="100" from="low_h_read" to="call_ln973" fromId="18" toId="21">
+<dataflow id="100" from="low_h_read" to="call_ln975" fromId="18" toId="21">
 </dataflow>
-<dataflow id="101" from="low_w_read" to="call_ln973" fromId="17" toId="21">
+<dataflow id="101" from="low_w_read" to="call_ln975" fromId="17" toId="21">
 </dataflow>
-<dataflow id="102" from="high_h_read" to="call_ln973" fromId="16" toId="21">
+<dataflow id="102" from="high_h_read" to="call_ln975" fromId="16" toId="21">
 </dataflow>
-<dataflow id="103" from="high_w_read" to="call_ln973" fromId="15" toId="21">
+<dataflow id="103" from="high_w_read" to="call_ln975" fromId="15" toId="21">
 </dataflow>
-<dataflow id="104" from="high_h_read" to="zext_ln971" fromId="16" toId="22">
+<dataflow id="104" from="high_h_read" to="zext_ln973" fromId="16" toId="22">
 </dataflow>
-<dataflow id="105" from="high_w_read" to="zext_ln971_1" fromId="15" toId="23">
+<dataflow id="105" from="high_w_read" to="zext_ln973_1" fromId="15" toId="23">
 </dataflow>
-<dataflow id="106" from="zext_ln971_1" to="mul_ln971" fromId="23" toId="24">
+<dataflow id="106" from="zext_ln973_1" to="mul_ln973" fromId="23" toId="24">
 </dataflow>
-<dataflow id="107" from="zext_ln971" to="mul_ln971" fromId="22" toId="24">
+<dataflow id="107" from="zext_ln973" to="mul_ln973" fromId="22" toId="24">
 </dataflow>
-<dataflow id="108" from="upsample_curves" to="call_ln973" fromId="94" toId="25">
+<dataflow id="108" from="upsample_curves" to="call_ln975" fromId="94" toId="25">
 </dataflow>
-<dataflow id="109" from="gmem1" to="call_ln973" fromId="66" toId="25">
+<dataflow id="109" from="gmem1" to="call_ln975" fromId="66" toId="25">
 </dataflow>
-<dataflow id="110" from="curve_low_read" to="call_ln973" fromId="20" toId="25">
+<dataflow id="110" from="curve_low_read" to="call_ln975" fromId="20" toId="25">
 </dataflow>
-<dataflow id="111" from="gmem2" to="call_ln973" fromId="68" toId="25">
+<dataflow id="111" from="gmem2" to="call_ln975" fromId="68" toId="25">
 </dataflow>
-<dataflow id="112" from="curve_high_read" to="call_ln973" fromId="19" toId="25">
+<dataflow id="112" from="curve_high_read" to="call_ln975" fromId="19" toId="25">
 </dataflow>
-<dataflow id="113" from="low_h_read" to="call_ln973" fromId="18" toId="25">
+<dataflow id="113" from="low_h_read" to="call_ln975" fromId="18" toId="25">
 </dataflow>
-<dataflow id="114" from="low_w_read" to="call_ln973" fromId="17" toId="25">
+<dataflow id="114" from="low_w_read" to="call_ln975" fromId="17" toId="25">
 </dataflow>
-<dataflow id="115" from="high_h_read" to="call_ln973" fromId="16" toId="25">
+<dataflow id="115" from="high_h_read" to="call_ln975" fromId="16" toId="25">
 </dataflow>
-<dataflow id="116" from="high_w_read" to="call_ln973" fromId="15" toId="25">
+<dataflow id="116" from="high_w_read" to="call_ln975" fromId="15" toId="25">
 </dataflow>
 <dataflow id="117" from="_ssdm_op_Read.ap_auto.i64" to="in_img_read" fromId="89" toId="26">
 </dataflow>
@@ -820,69 +820,69 @@ entry:29 %ret_ln977 = ret
 </dataflow>
 <dataflow id="120" from="img_buf" to="img_buf_read" fromId="70" toId="27">
 </dataflow>
-<dataflow id="122" from="input_to_img_buf" to="call_ln974" fromId="121" toId="28">
+<dataflow id="122" from="input_to_img_buf" to="call_ln976" fromId="121" toId="28">
 </dataflow>
-<dataflow id="123" from="gmem0" to="call_ln974" fromId="71" toId="28">
+<dataflow id="123" from="gmem0" to="call_ln976" fromId="71" toId="28">
 </dataflow>
-<dataflow id="124" from="in_img_read" to="call_ln974" fromId="26" toId="28">
+<dataflow id="124" from="in_img_read" to="call_ln976" fromId="26" toId="28">
 </dataflow>
-<dataflow id="125" from="gmem2" to="call_ln974" fromId="68" toId="28">
+<dataflow id="125" from="gmem2" to="call_ln976" fromId="68" toId="28">
 </dataflow>
-<dataflow id="126" from="img_buf_read" to="call_ln974" fromId="27" toId="28">
+<dataflow id="126" from="img_buf_read" to="call_ln976" fromId="27" toId="28">
 </dataflow>
-<dataflow id="127" from="mul_ln971" to="call_ln974" fromId="24" toId="28">
+<dataflow id="127" from="mul_ln973" to="call_ln976" fromId="24" toId="28">
 </dataflow>
-<dataflow id="128" from="input_to_img_buf" to="call_ln974" fromId="121" toId="29">
+<dataflow id="128" from="input_to_img_buf" to="call_ln976" fromId="121" toId="29">
 </dataflow>
-<dataflow id="129" from="gmem0" to="call_ln974" fromId="71" toId="29">
+<dataflow id="129" from="gmem0" to="call_ln976" fromId="71" toId="29">
 </dataflow>
-<dataflow id="130" from="in_img_read" to="call_ln974" fromId="26" toId="29">
+<dataflow id="130" from="in_img_read" to="call_ln976" fromId="26" toId="29">
 </dataflow>
-<dataflow id="131" from="gmem2" to="call_ln974" fromId="68" toId="29">
+<dataflow id="131" from="gmem2" to="call_ln976" fromId="68" toId="29">
 </dataflow>
-<dataflow id="132" from="img_buf_read" to="call_ln974" fromId="27" toId="29">
+<dataflow id="132" from="img_buf_read" to="call_ln976" fromId="27" toId="29">
 </dataflow>
-<dataflow id="133" from="mul_ln971" to="call_ln974" fromId="24" toId="29">
+<dataflow id="133" from="mul_ln973" to="call_ln976" fromId="24" toId="29">
 </dataflow>
-<dataflow id="135" from="enhance_image" to="call_ln975" fromId="134" toId="30">
+<dataflow id="135" from="enhance_image" to="call_ln977" fromId="134" toId="30">
 </dataflow>
-<dataflow id="136" from="gmem2" to="call_ln975" fromId="68" toId="30">
+<dataflow id="136" from="gmem2" to="call_ln977" fromId="68" toId="30">
 </dataflow>
-<dataflow id="137" from="img_buf_read" to="call_ln975" fromId="27" toId="30">
+<dataflow id="137" from="img_buf_read" to="call_ln977" fromId="27" toId="30">
 </dataflow>
-<dataflow id="138" from="curve_high_read" to="call_ln975" fromId="19" toId="30">
+<dataflow id="138" from="curve_high_read" to="call_ln977" fromId="19" toId="30">
 </dataflow>
-<dataflow id="139" from="high_h_read" to="call_ln975" fromId="16" toId="30">
+<dataflow id="139" from="high_h_read" to="call_ln977" fromId="16" toId="30">
 </dataflow>
-<dataflow id="140" from="high_w_read" to="call_ln975" fromId="15" toId="30">
+<dataflow id="140" from="high_w_read" to="call_ln977" fromId="15" toId="30">
 </dataflow>
-<dataflow id="141" from="enhance_image" to="call_ln975" fromId="134" toId="31">
+<dataflow id="141" from="enhance_image" to="call_ln977" fromId="134" toId="31">
 </dataflow>
-<dataflow id="142" from="gmem2" to="call_ln975" fromId="68" toId="31">
+<dataflow id="142" from="gmem2" to="call_ln977" fromId="68" toId="31">
 </dataflow>
-<dataflow id="143" from="img_buf_read" to="call_ln975" fromId="27" toId="31">
+<dataflow id="143" from="img_buf_read" to="call_ln977" fromId="27" toId="31">
 </dataflow>
-<dataflow id="144" from="curve_high_read" to="call_ln975" fromId="19" toId="31">
+<dataflow id="144" from="curve_high_read" to="call_ln977" fromId="19" toId="31">
 </dataflow>
-<dataflow id="145" from="high_h_read" to="call_ln975" fromId="16" toId="31">
+<dataflow id="145" from="high_h_read" to="call_ln977" fromId="16" toId="31">
 </dataflow>
-<dataflow id="146" from="high_w_read" to="call_ln975" fromId="15" toId="31">
+<dataflow id="146" from="high_w_read" to="call_ln977" fromId="15" toId="31">
 </dataflow>
 <dataflow id="147" from="high_w_read" to="high_w_cast1" fromId="15" toId="32">
 </dataflow>
-<dataflow id="148" from="high_h_read" to="zext_ln805" fromId="16" toId="33">
+<dataflow id="148" from="high_h_read" to="zext_ln807" fromId="16" toId="33">
 </dataflow>
-<dataflow id="149" from="high_w_cast1" to="mul_ln805" fromId="32" toId="34">
+<dataflow id="149" from="high_w_cast1" to="mul_ln807" fromId="32" toId="34">
 </dataflow>
-<dataflow id="150" from="zext_ln805" to="mul_ln805" fromId="33" toId="34">
+<dataflow id="150" from="zext_ln807" to="mul_ln807" fromId="33" toId="34">
 </dataflow>
-<dataflow id="151" from="mul_ln805" to="trunc_ln805" fromId="34" toId="35">
+<dataflow id="151" from="mul_ln807" to="trunc_ln807" fromId="34" toId="35">
 </dataflow>
 <dataflow id="152" from="_ssdm_op_Read.ap_auto.i64" to="out_img_read" fromId="89" toId="36">
 </dataflow>
 <dataflow id="153" from="out_img" to="out_img_read" fromId="73" toId="36">
 </dataflow>
-<dataflow id="154" from="mul_ln805" to="zext_ln805_1" fromId="34" toId="37">
+<dataflow id="154" from="mul_ln807" to="zext_ln807_1" fromId="34" toId="37">
 </dataflow>
 <dataflow id="156" from="_ssdm_op_PartSelect.i62.i64.i32.i32" to="trunc_ln" fromId="155" toId="38">
 </dataflow>
@@ -892,49 +892,49 @@ entry:29 %ret_ln977 = ret
 </dataflow>
 <dataflow id="161" from="StgValue_160" to="trunc_ln" fromId="160" toId="38">
 </dataflow>
-<dataflow id="162" from="trunc_ln" to="sext_ln805" fromId="38" toId="39">
+<dataflow id="162" from="trunc_ln" to="sext_ln807" fromId="38" toId="39">
 </dataflow>
 <dataflow id="163" from="gmem0" to="gmem0_addr" fromId="71" toId="40">
 </dataflow>
-<dataflow id="164" from="sext_ln805" to="gmem0_addr" fromId="39" toId="40">
+<dataflow id="164" from="sext_ln807" to="gmem0_addr" fromId="39" toId="40">
 </dataflow>
 <dataflow id="166" from="_ssdm_op_WriteReq.m_axi.p1i32" to="empty_95" fromId="165" toId="41">
 </dataflow>
 <dataflow id="167" from="gmem0_addr" to="empty_95" fromId="40" toId="41">
 </dataflow>
-<dataflow id="168" from="zext_ln805_1" to="empty_95" fromId="37" toId="41">
+<dataflow id="168" from="zext_ln807_1" to="empty_95" fromId="37" toId="41">
 </dataflow>
-<dataflow id="170" from="upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2" to="call_ln805" fromId="169" toId="42">
+<dataflow id="170" from="upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2" to="call_ln807" fromId="169" toId="42">
 </dataflow>
-<dataflow id="171" from="trunc_ln805" to="call_ln805" fromId="35" toId="42">
+<dataflow id="171" from="trunc_ln807" to="call_ln807" fromId="35" toId="42">
 </dataflow>
-<dataflow id="172" from="gmem0" to="call_ln805" fromId="71" toId="42">
+<dataflow id="172" from="gmem0" to="call_ln807" fromId="71" toId="42">
 </dataflow>
-<dataflow id="173" from="trunc_ln" to="call_ln805" fromId="38" toId="42">
+<dataflow id="173" from="trunc_ln" to="call_ln807" fromId="38" toId="42">
 </dataflow>
-<dataflow id="174" from="high_w_read" to="call_ln805" fromId="15" toId="42">
+<dataflow id="174" from="high_w_read" to="call_ln807" fromId="15" toId="42">
 </dataflow>
-<dataflow id="175" from="high_w_read" to="call_ln805" fromId="15" toId="42">
+<dataflow id="175" from="high_w_read" to="call_ln807" fromId="15" toId="42">
 </dataflow>
-<dataflow id="176" from="img_buf_read" to="call_ln805" fromId="27" toId="42">
+<dataflow id="176" from="img_buf_read" to="call_ln807" fromId="27" toId="42">
 </dataflow>
-<dataflow id="177" from="gmem2" to="call_ln805" fromId="68" toId="42">
+<dataflow id="177" from="gmem2" to="call_ln807" fromId="68" toId="42">
 </dataflow>
-<dataflow id="178" from="upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2" to="call_ln805" fromId="169" toId="43">
+<dataflow id="178" from="upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2" to="call_ln807" fromId="169" toId="43">
 </dataflow>
-<dataflow id="179" from="trunc_ln805" to="call_ln805" fromId="35" toId="43">
+<dataflow id="179" from="trunc_ln807" to="call_ln807" fromId="35" toId="43">
 </dataflow>
-<dataflow id="180" from="gmem0" to="call_ln805" fromId="71" toId="43">
+<dataflow id="180" from="gmem0" to="call_ln807" fromId="71" toId="43">
 </dataflow>
-<dataflow id="181" from="trunc_ln" to="call_ln805" fromId="38" toId="43">
+<dataflow id="181" from="trunc_ln" to="call_ln807" fromId="38" toId="43">
 </dataflow>
-<dataflow id="182" from="high_w_read" to="call_ln805" fromId="15" toId="43">
+<dataflow id="182" from="high_w_read" to="call_ln807" fromId="15" toId="43">
 </dataflow>
-<dataflow id="183" from="high_w_read" to="call_ln805" fromId="15" toId="43">
+<dataflow id="183" from="high_w_read" to="call_ln807" fromId="15" toId="43">
 </dataflow>
-<dataflow id="184" from="img_buf_read" to="call_ln805" fromId="27" toId="43">
+<dataflow id="184" from="img_buf_read" to="call_ln807" fromId="27" toId="43">
 </dataflow>
-<dataflow id="185" from="gmem2" to="call_ln805" fromId="68" toId="43">
+<dataflow id="185" from="gmem2" to="call_ln807" fromId="68" toId="43">
 </dataflow>
 <dataflow id="187" from="_ssdm_op_WriteResp.m_axi.p1i32" to="empty_96" fromId="186" toId="44">
 </dataflow>

@@ -139,10 +139,10 @@ entry:15 %temp_stream2 = alloca i64 1
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="16" op_6_bw="31" op_7_bw="31" op_8_bw="7" op_9_bw="7">
 <![CDATA[
-entry:18 %call_ln674 = call void @depthwise_3x3_stream.8, i256 %s_sum, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w
+entry:18 %call_ln676 = call void @depthwise_3x3_stream.8, i256 %s_sum, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln674"/></StgValue>
+<StgValue><ssdm name="call_ln676"/></StgValue>
 </operation>
 
 <operation id="14" st_id="1" stage="1" lat="1">
@@ -172,10 +172,10 @@ entry:20 %mul_loc_channel = call i32 @fused_conv_block_Block_entry_proc, i31 %he
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="16" op_6_bw="31" op_7_bw="31" op_8_bw="7" op_9_bw="7">
 <![CDATA[
-entry:18 %call_ln674 = call void @depthwise_3x3_stream.8, i256 %s_sum, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w
+entry:18 %call_ln676 = call void @depthwise_3x3_stream.8, i256 %s_sum, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln674"/></StgValue>
+<StgValue><ssdm name="call_ln676"/></StgValue>
 </operation>
 </state>
 
@@ -190,10 +190,10 @@ entry:18 %call_ln674 = call void @depthwise_3x3_stream.8, i256 %s_sum, i256 %tem
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="5" op_6_bw="6" op_7_bw="0" op_8_bw="0" op_9_bw="0">
 <![CDATA[
-entry:19 %call_ln677 = call void @pointwise_1x1_stream, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i5 %e_conv7_point_b, i6 %e_conv7_point_w
+entry:19 %call_ln679 = call void @pointwise_1x1_stream, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i5 %e_conv7_point_b, i6 %e_conv7_point_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln677"/></StgValue>
+<StgValue><ssdm name="call_ln679"/></StgValue>
 </operation>
 </state>
 
@@ -208,10 +208,10 @@ entry:19 %call_ln677 = call void @pointwise_1x1_stream, i256 %temp_stream, i256 
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="5" op_6_bw="6" op_7_bw="0" op_8_bw="0" op_9_bw="0">
 <![CDATA[
-entry:19 %call_ln677 = call void @pointwise_1x1_stream, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i5 %e_conv7_point_b, i6 %e_conv7_point_w
+entry:19 %call_ln679 = call void @pointwise_1x1_stream, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i5 %e_conv7_point_b, i6 %e_conv7_point_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln677"/></StgValue>
+<StgValue><ssdm name="call_ln679"/></StgValue>
 </operation>
 </state>
 
@@ -226,10 +226,10 @@ entry:19 %call_ln677 = call void @pointwise_1x1_stream, i256 %temp_stream, i256 
 
 <Node id="31" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="256" op_3_bw="256" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:21 %call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_curve_pw
+entry:21 %call_ln685 = call void @fused_conv_block_Loop_VITIS_LOOP_685_1_proc, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_curve_pw
 
 ]]></Node>
-<StgValue><ssdm name="call_ln683"/></StgValue>
+<StgValue><ssdm name="call_ln685"/></StgValue>
 </operation>
 </state>
 
@@ -424,10 +424,10 @@ entry:17 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %
 
 <Node id="31" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="256" op_3_bw="256" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:21 %call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_curve_pw
+entry:21 %call_ln685 = call void @fused_conv_block_Loop_VITIS_LOOP_685_1_proc, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_curve_pw
 
 ]]></Node>
-<StgValue><ssdm name="call_ln683"/></StgValue>
+<StgValue><ssdm name="call_ln685"/></StgValue>
 </operation>
 
 <operation id="32" st_id="6" stage="1" lat="1">
@@ -439,10 +439,10 @@ entry:21 %call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc, i
 
 <Node id="32" bw="0">
 <![CDATA[
-entry:22 %ret_ln714 = ret
+entry:22 %ret_ln716 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln714"/></StgValue>
+<StgValue><ssdm name="ret_ln716"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -501,25 +501,25 @@ entry:22 %ret_ln714 = ret
 </dataflow>
 <dataflow id="57" from="StgValue_53" to="temp_stream2" fromId="53" toId="12">
 </dataflow>
-<dataflow id="59" from="depthwise_3x3_stream.8" to="call_ln674" fromId="58" toId="13">
+<dataflow id="59" from="depthwise_3x3_stream.8" to="call_ln676" fromId="58" toId="13">
 </dataflow>
-<dataflow id="60" from="s_sum" to="call_ln674" fromId="39" toId="13">
+<dataflow id="60" from="s_sum" to="call_ln676" fromId="39" toId="13">
 </dataflow>
-<dataflow id="61" from="temp_stream" to="call_ln674" fromId="11" toId="13">
+<dataflow id="61" from="temp_stream" to="call_ln676" fromId="11" toId="13">
 </dataflow>
-<dataflow id="62" from="height_read" to="call_ln674" fromId="8" toId="13">
+<dataflow id="62" from="height_read" to="call_ln676" fromId="8" toId="13">
 </dataflow>
-<dataflow id="63" from="width_read" to="call_ln674" fromId="7" toId="13">
+<dataflow id="63" from="width_read" to="call_ln676" fromId="7" toId="13">
 </dataflow>
-<dataflow id="64" from="line_buf" to="call_ln674" fromId="45" toId="13">
+<dataflow id="64" from="line_buf" to="call_ln676" fromId="45" toId="13">
 </dataflow>
-<dataflow id="65" from="height_c" to="call_ln674" fromId="10" toId="13">
+<dataflow id="65" from="height_c" to="call_ln676" fromId="10" toId="13">
 </dataflow>
-<dataflow id="66" from="width_c" to="call_ln674" fromId="9" toId="13">
+<dataflow id="66" from="width_c" to="call_ln676" fromId="9" toId="13">
 </dataflow>
-<dataflow id="67" from="e_conv7_depth_b" to="call_ln674" fromId="43" toId="13">
+<dataflow id="67" from="e_conv7_depth_b" to="call_ln676" fromId="43" toId="13">
 </dataflow>
-<dataflow id="68" from="e_conv7_depth_w" to="call_ln674" fromId="44" toId="13">
+<dataflow id="68" from="e_conv7_depth_w" to="call_ln676" fromId="44" toId="13">
 </dataflow>
 <dataflow id="70" from="fused_conv_block_Block_entry_proc" to="mul_loc_channel" fromId="69" toId="14">
 </dataflow>
@@ -527,61 +527,61 @@ entry:22 %ret_ln714 = ret
 </dataflow>
 <dataflow id="72" from="width_read" to="mul_loc_channel" fromId="7" toId="14">
 </dataflow>
-<dataflow id="73" from="depthwise_3x3_stream.8" to="call_ln674" fromId="58" toId="15">
+<dataflow id="73" from="depthwise_3x3_stream.8" to="call_ln676" fromId="58" toId="15">
 </dataflow>
-<dataflow id="74" from="s_sum" to="call_ln674" fromId="39" toId="15">
+<dataflow id="74" from="s_sum" to="call_ln676" fromId="39" toId="15">
 </dataflow>
-<dataflow id="75" from="temp_stream" to="call_ln674" fromId="11" toId="15">
+<dataflow id="75" from="temp_stream" to="call_ln676" fromId="11" toId="15">
 </dataflow>
-<dataflow id="76" from="height_read" to="call_ln674" fromId="8" toId="15">
+<dataflow id="76" from="height_read" to="call_ln676" fromId="8" toId="15">
 </dataflow>
-<dataflow id="77" from="width_read" to="call_ln674" fromId="7" toId="15">
+<dataflow id="77" from="width_read" to="call_ln676" fromId="7" toId="15">
 </dataflow>
-<dataflow id="78" from="line_buf" to="call_ln674" fromId="45" toId="15">
+<dataflow id="78" from="line_buf" to="call_ln676" fromId="45" toId="15">
 </dataflow>
-<dataflow id="79" from="height_c" to="call_ln674" fromId="10" toId="15">
+<dataflow id="79" from="height_c" to="call_ln676" fromId="10" toId="15">
 </dataflow>
-<dataflow id="80" from="width_c" to="call_ln674" fromId="9" toId="15">
+<dataflow id="80" from="width_c" to="call_ln676" fromId="9" toId="15">
 </dataflow>
-<dataflow id="81" from="e_conv7_depth_b" to="call_ln674" fromId="43" toId="15">
+<dataflow id="81" from="e_conv7_depth_b" to="call_ln676" fromId="43" toId="15">
 </dataflow>
-<dataflow id="82" from="e_conv7_depth_w" to="call_ln674" fromId="44" toId="15">
+<dataflow id="82" from="e_conv7_depth_w" to="call_ln676" fromId="44" toId="15">
 </dataflow>
-<dataflow id="84" from="pointwise_1x1_stream" to="call_ln677" fromId="83" toId="16">
+<dataflow id="84" from="pointwise_1x1_stream" to="call_ln679" fromId="83" toId="16">
 </dataflow>
-<dataflow id="85" from="temp_stream" to="call_ln677" fromId="11" toId="16">
+<dataflow id="85" from="temp_stream" to="call_ln679" fromId="11" toId="16">
 </dataflow>
-<dataflow id="86" from="temp_stream2" to="call_ln677" fromId="12" toId="16">
+<dataflow id="86" from="temp_stream2" to="call_ln679" fromId="12" toId="16">
 </dataflow>
-<dataflow id="87" from="height_c" to="call_ln677" fromId="10" toId="16">
+<dataflow id="87" from="height_c" to="call_ln679" fromId="10" toId="16">
 </dataflow>
-<dataflow id="88" from="width_c" to="call_ln677" fromId="9" toId="16">
+<dataflow id="88" from="width_c" to="call_ln679" fromId="9" toId="16">
 </dataflow>
-<dataflow id="89" from="e_conv7_point_b" to="call_ln677" fromId="46" toId="16">
+<dataflow id="89" from="e_conv7_point_b" to="call_ln679" fromId="46" toId="16">
 </dataflow>
-<dataflow id="90" from="e_conv7_point_w" to="call_ln677" fromId="47" toId="16">
+<dataflow id="90" from="e_conv7_point_w" to="call_ln679" fromId="47" toId="16">
 </dataflow>
-<dataflow id="91" from="pointwise_1x1_stream" to="call_ln677" fromId="83" toId="17">
+<dataflow id="91" from="pointwise_1x1_stream" to="call_ln679" fromId="83" toId="17">
 </dataflow>
-<dataflow id="92" from="temp_stream" to="call_ln677" fromId="11" toId="17">
+<dataflow id="92" from="temp_stream" to="call_ln679" fromId="11" toId="17">
 </dataflow>
-<dataflow id="93" from="temp_stream2" to="call_ln677" fromId="12" toId="17">
+<dataflow id="93" from="temp_stream2" to="call_ln679" fromId="12" toId="17">
 </dataflow>
-<dataflow id="94" from="height_c" to="call_ln677" fromId="10" toId="17">
+<dataflow id="94" from="height_c" to="call_ln679" fromId="10" toId="17">
 </dataflow>
-<dataflow id="95" from="width_c" to="call_ln677" fromId="9" toId="17">
+<dataflow id="95" from="width_c" to="call_ln679" fromId="9" toId="17">
 </dataflow>
-<dataflow id="96" from="e_conv7_point_b" to="call_ln677" fromId="46" toId="17">
+<dataflow id="96" from="e_conv7_point_b" to="call_ln679" fromId="46" toId="17">
 </dataflow>
-<dataflow id="97" from="e_conv7_point_w" to="call_ln677" fromId="47" toId="17">
+<dataflow id="97" from="e_conv7_point_w" to="call_ln679" fromId="47" toId="17">
 </dataflow>
-<dataflow id="99" from="fused_conv_block_Loop_VITIS_LOOP_683_1_proc" to="call_ln683" fromId="98" toId="18">
+<dataflow id="99" from="fused_conv_block_Loop_VITIS_LOOP_685_1_proc" to="call_ln685" fromId="98" toId="18">
 </dataflow>
-<dataflow id="100" from="mul_loc_channel" to="call_ln683" fromId="14" toId="18">
+<dataflow id="100" from="mul_loc_channel" to="call_ln685" fromId="14" toId="18">
 </dataflow>
-<dataflow id="101" from="temp_stream2" to="call_ln683" fromId="12" toId="18">
+<dataflow id="101" from="temp_stream2" to="call_ln685" fromId="12" toId="18">
 </dataflow>
-<dataflow id="102" from="s_curve_pw" to="call_ln683" fromId="40" toId="18">
+<dataflow id="102" from="s_curve_pw" to="call_ln685" fromId="40" toId="18">
 </dataflow>
 <dataflow id="104" from="_ssdm_op_SpecChannel" to="empty" fromId="103" toId="19">
 </dataflow>
@@ -913,13 +913,13 @@ entry:22 %ret_ln714 = ret
 </dataflow>
 <dataflow id="288" from="StgValue_114" to="specinterface_ln0" fromId="114" toId="30">
 </dataflow>
-<dataflow id="289" from="fused_conv_block_Loop_VITIS_LOOP_683_1_proc" to="call_ln683" fromId="98" toId="31">
+<dataflow id="289" from="fused_conv_block_Loop_VITIS_LOOP_685_1_proc" to="call_ln685" fromId="98" toId="31">
 </dataflow>
-<dataflow id="290" from="mul_loc_channel" to="call_ln683" fromId="14" toId="31">
+<dataflow id="290" from="mul_loc_channel" to="call_ln685" fromId="14" toId="31">
 </dataflow>
-<dataflow id="291" from="temp_stream2" to="call_ln683" fromId="12" toId="31">
+<dataflow id="291" from="temp_stream2" to="call_ln685" fromId="12" toId="31">
 </dataflow>
-<dataflow id="292" from="s_curve_pw" to="call_ln683" fromId="40" toId="31">
+<dataflow id="292" from="s_curve_pw" to="call_ln685" fromId="40" toId="31">
 </dataflow>
 </dataflows>
 

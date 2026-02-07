@@ -77,14 +77,14 @@ attribute shreg_extract : string;
     signal fused_conv_block_Block_entry_proc_U0_ap_ready : STD_LOGIC;
     signal fused_conv_block_Block_entry_proc_U0_ap_return : STD_LOGIC_VECTOR (31 downto 0);
     signal mul_loc_channel_full_n : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_start : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_done : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_continue : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_idle : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_ready : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_temp_stream2_read : STD_LOGIC;
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_s_curve_pw_din : STD_LOGIC_VECTOR (255 downto 0);
-    signal fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_s_curve_pw_write : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_start : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_done : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_continue : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_idle : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_ready : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_temp_stream2_read : STD_LOGIC;
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_s_curve_pw_din : STD_LOGIC_VECTOR (255 downto 0);
+    signal fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_s_curve_pw_write : STD_LOGIC;
     signal temp_stream_full_n : STD_LOGIC;
     signal temp_stream_dout : STD_LOGIC_VECTOR (255 downto 0);
     signal temp_stream_empty_n : STD_LOGIC;
@@ -208,7 +208,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component zero_dce_accel_fused_conv_block_Loop_VITIS_LOOP_683_1_proc IS
+    component zero_dce_accel_fused_conv_block_Loop_VITIS_LOOP_685_1_proc IS
     port (
         ap_clk : IN STD_LOGIC;
         ap_rst : IN STD_LOGIC;
@@ -378,23 +378,23 @@ begin
         width => width,
         ap_return => fused_conv_block_Block_entry_proc_U0_ap_return);
 
-    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0 : component zero_dce_accel_fused_conv_block_Loop_VITIS_LOOP_683_1_proc
+    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0 : component zero_dce_accel_fused_conv_block_Loop_VITIS_LOOP_685_1_proc
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst,
-        ap_start => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_start,
-        ap_done => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_done,
-        ap_continue => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_continue,
-        ap_idle => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_idle,
-        ap_ready => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_ready,
+        ap_start => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_start,
+        ap_done => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_done,
+        ap_continue => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_continue,
+        ap_idle => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_idle,
+        ap_ready => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_ready,
         temp_stream2_dout => temp_stream2_dout,
         temp_stream2_empty_n => temp_stream2_empty_n,
-        temp_stream2_read => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_temp_stream2_read,
+        temp_stream2_read => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_temp_stream2_read,
         temp_stream2_num_data_valid => temp_stream2_num_data_valid,
         temp_stream2_fifo_cap => temp_stream2_fifo_cap,
-        s_curve_pw_din => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_s_curve_pw_din,
+        s_curve_pw_din => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_s_curve_pw_din,
         s_curve_pw_full_n => s_curve_pw_full_n,
-        s_curve_pw_write => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_s_curve_pw_write,
+        s_curve_pw_write => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_s_curve_pw_write,
         p_read => mul_loc_channel_dout);
 
     temp_stream_U : component zero_dce_accel_fifo_w256_d4_S_x1
@@ -453,7 +453,7 @@ begin
         if_write => pointwise_1x1_stream_U0_temp_stream2_write,
         if_dout => temp_stream2_dout,
         if_empty_n => temp_stream2_empty_n,
-        if_read => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_temp_stream2_read,
+        if_read => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_temp_stream2_read,
         if_num_data_valid => temp_stream2_num_data_valid,
         if_fifo_cap => temp_stream2_fifo_cap);
 
@@ -468,7 +468,7 @@ begin
         if_write => fused_conv_block_Block_entry_proc_U0_ap_done,
         if_dout => mul_loc_channel_dout,
         if_empty_n => mul_loc_channel_empty_n,
-        if_read => fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_ready,
+        if_read => fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_ready,
         if_num_data_valid => mul_loc_channel_num_data_valid,
         if_fifo_cap => mul_loc_channel_fifo_cap);
 
@@ -521,27 +521,27 @@ begin
     end process;
 
     ap_done <= ap_sync_done;
-    ap_idle <= (pointwise_1x1_stream_U0_ap_idle and fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_idle and fused_conv_block_Block_entry_proc_U0_ap_idle and (mul_loc_channel_empty_n xor ap_const_logic_1) and depthwise_3x3_stream_8_U0_ap_idle);
+    ap_idle <= (pointwise_1x1_stream_U0_ap_idle and fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_idle and fused_conv_block_Block_entry_proc_U0_ap_idle and (mul_loc_channel_empty_n xor ap_const_logic_1) and depthwise_3x3_stream_8_U0_ap_idle);
     ap_ready <= ap_sync_ready;
     ap_sync_continue <= (ap_sync_done and ap_continue);
     ap_sync_depthwise_3x3_stream_8_U0_ap_ready <= (depthwise_3x3_stream_8_U0_ap_ready or ap_sync_reg_depthwise_3x3_stream_8_U0_ap_ready);
-    ap_sync_done <= (fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_done and depthwise_3x3_stream_8_U0_ap_done);
+    ap_sync_done <= (fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_done and depthwise_3x3_stream_8_U0_ap_done);
     ap_sync_fused_conv_block_Block_entry_proc_U0_ap_ready <= (fused_conv_block_Block_entry_proc_U0_ap_ready or ap_sync_reg_fused_conv_block_Block_entry_proc_U0_ap_ready);
     ap_sync_ready <= (ap_sync_fused_conv_block_Block_entry_proc_U0_ap_ready and ap_sync_depthwise_3x3_stream_8_U0_ap_ready);
     depthwise_3x3_stream_8_U0_ap_continue <= ap_sync_continue;
     depthwise_3x3_stream_8_U0_ap_start <= ((ap_sync_reg_depthwise_3x3_stream_8_U0_ap_ready xor ap_const_logic_1) and ap_start);
     fused_conv_block_Block_entry_proc_U0_ap_continue <= mul_loc_channel_full_n;
     fused_conv_block_Block_entry_proc_U0_ap_start <= ((ap_sync_reg_fused_conv_block_Block_entry_proc_U0_ap_ready xor ap_const_logic_1) and ap_start);
-    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_continue <= ap_sync_continue;
-    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_ap_start <= mul_loc_channel_empty_n;
+    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_continue <= ap_sync_continue;
+    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_ap_start <= mul_loc_channel_empty_n;
     line_buf_address0 <= depthwise_3x3_stream_8_U0_line_buf_address0;
     line_buf_ce0 <= depthwise_3x3_stream_8_U0_line_buf_ce0;
     line_buf_d0 <= depthwise_3x3_stream_8_U0_line_buf_d0;
     line_buf_we0 <= depthwise_3x3_stream_8_U0_line_buf_we0;
     pointwise_1x1_stream_U0_ap_continue <= ap_const_logic_1;
     pointwise_1x1_stream_U0_ap_start <= start_for_pointwise_1x1_stream_U0_empty_n;
-    s_curve_pw_din <= fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_s_curve_pw_din;
-    s_curve_pw_write <= fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_s_curve_pw_write;
+    s_curve_pw_din <= fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_s_curve_pw_din;
+    s_curve_pw_write <= fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_s_curve_pw_write;
     s_sum_read <= depthwise_3x3_stream_8_U0_s_sum_read;
     start_for_pointwise_1x1_stream_U0_din <= (0=>ap_const_logic_1, others=>'-');
 end behav;

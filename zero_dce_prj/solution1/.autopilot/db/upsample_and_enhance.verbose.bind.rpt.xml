@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'upsample_and_enhance'" level="0">
-<item name = "Date">Fri Feb  6 08:57:05 2026
+<item name = "Date">Fri Feb  6 09:29:54 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -34,7 +34,7 @@
 <column name="grp_upsample_curves_fu_135">upsample_curves, 80, ?, 1.600 us, ?, 80, ?, no</column>
 <column name="grp_input_to_img_buf_fu_155">input_to_img_buf, ?, ?, ?, ?, ?, ?, no</column>
 <column name="grp_enhance_image_fu_168">enhance_image, 20, 56332801, 0.400 us, 1.127 sec, 20, 56332801, no</column>
-<column name="grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178">upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2, 18, 2764815, 0.360 us, 55.296 ms, 6, 2764803, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178">upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, 18, 2764815, 0.360 us, 55.296 ms, 6, 2764803, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

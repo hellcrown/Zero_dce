@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'zero_dce_accel'" level="0">
-<item name = "Date">Fri Feb  6 08:57:11 2026
+<item name = "Date">Fri Feb  6 09:30:00 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -115,20 +115,20 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln1042_fu_475_p2">+, 0, 0, 13, 10, 2</column>
-<column name="add_ln1043_fu_501_p2">+, 0, 0, 12, 11, 2</column>
-<column name="and_ln1048_fu_545_p2">and, 0, 0, 2, 1, 1</column>
+<column name="add_ln1044_fu_475_p2">+, 0, 0, 13, 10, 2</column>
+<column name="add_ln1045_fu_501_p2">+, 0, 0, 12, 11, 2</column>
+<column name="and_ln1050_fu_545_p2">and, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state19_on_subcall_done">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op113_call_state19">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln1038_fu_421_p2">icmp, 0, 0, 39, 32, 10</column>
-<column name="icmp_ln1039_fu_439_p2">icmp, 0, 0, 39, 32, 11</column>
-<column name="icmp_ln1040_1_fu_463_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln1040_fu_457_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln1048_1_fu_539_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln1048_fu_533_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="or_ln1040_fu_469_p2">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln1038_fu_427_p3">select, 0, 0, 32, 1, 10</column>
-<column name="select_ln1039_fu_445_p3">select, 0, 0, 32, 1, 11</column>
+<column name="icmp_ln1040_fu_421_p2">icmp, 0, 0, 39, 32, 10</column>
+<column name="icmp_ln1041_fu_439_p2">icmp, 0, 0, 39, 32, 11</column>
+<column name="icmp_ln1042_1_fu_463_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln1042_fu_457_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln1050_1_fu_539_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln1050_fu_533_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="or_ln1042_fu_469_p2">or, 0, 0, 2, 1, 1</column>
+<column name="select_ln1040_fu_427_p3">select, 0, 0, 32, 1, 10</column>
+<column name="select_ln1041_fu_445_p3">select, 0, 0, 32, 1, 11</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -198,7 +198,7 @@
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="and_ln1048_reg_668">1, 0, 1, 0</column>
+<column name="and_ln1050_reg_668">1, 0, 1, 0</column>
 <column name="ap_CS_fsm">19, 0, 19, 0</column>
 <column name="curve_buf_high_ddr_read_reg_556">64, 0, 64, 0</column>
 <column name="curve_buf_low_ddr_read_reg_561">64, 0, 64, 0</column>
@@ -212,13 +212,13 @@
 <column name="in_img_read_reg_617">64, 0, 64, 0</column>
 <column name="low_width_reg_645">9, 0, 9, 0</column>
 <column name="lowres_ddr_read_reg_606">64, 0, 64, 0</column>
-<column name="or_ln1040_reg_636">1, 0, 1, 0</column>
+<column name="or_ln1042_reg_636">1, 0, 1, 0</column>
 <column name="out_img_read_reg_612">64, 0, 64, 0</column>
-<column name="trunc_ln1046_1_reg_659">31, 0, 31, 0</column>
-<column name="trunc_ln1046_reg_650">31, 0, 31, 0</column>
+<column name="trunc_ln1048_1_reg_659">31, 0, 31, 0</column>
+<column name="trunc_ln1048_reg_650">31, 0, 31, 0</column>
 <column name="trunc_ln1_reg_640">8, 0, 8, 0</column>
-<column name="trunc_ln993_1_reg_629">11, 0, 11, 0</column>
-<column name="trunc_ln993_reg_623">10, 0, 10, 0</column>
+<column name="trunc_ln995_1_reg_629">11, 0, 11, 0</column>
+<column name="trunc_ln995_reg_623">10, 0, 10, 0</column>
 <column name="x1_store_ddr_read_reg_599">64, 0, 64, 0</column>
 <column name="x2_store_ddr_read_reg_592">64, 0, 64, 0</column>
 <column name="x3_store_ddr_read_reg_585">64, 0, 64, 0</column>

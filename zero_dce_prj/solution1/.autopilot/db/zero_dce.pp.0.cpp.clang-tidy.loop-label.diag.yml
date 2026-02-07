@@ -1294,595 +1294,595 @@ Diagnostics:
         ReplacementText: 'VITIS_LOOP_169_3: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, rom_2p + bram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      142
+    FileOffset:      144
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_170_1:  '
-    FileOffset:      170
+    Message:         'Added loop label VITIS_LOOP_172_1:  '
+    FileOffset:      172
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2381438
         Length:          0
-        ReplacementText: 'VITIS_LOOP_170_1: '
+        ReplacementText: 'VITIS_LOOP_172_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_174_2:  '
-    FileOffset:      174
+    Message:         'Added loop label VITIS_LOOP_176_2:  '
+    FileOffset:      176
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2381519
         Length:          0
-        ReplacementText: 'VITIS_LOOP_174_2: '
+        ReplacementText: 'VITIS_LOOP_176_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_188_3:  '
-    FileOffset:      188
+    Message:         'Added loop label VITIS_LOOP_190_3:  '
+    FileOffset:      190
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2382017
         Length:          0
-        ReplacementText: 'VITIS_LOOP_188_3: '
+        ReplacementText: 'VITIS_LOOP_190_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_193_4:  '
-    FileOffset:      193
+    Message:         'Added loop label VITIS_LOOP_195_4:  '
+    FileOffset:      195
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2382230
         Length:          0
-        ReplacementText: 'VITIS_LOOP_193_4: '
+        ReplacementText: 'VITIS_LOOP_195_4: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      219
+    FileOffset:      221
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_227_1:  '
-    FileOffset:      227
+    Message:         'Added loop label VITIS_LOOP_229_1:  '
+    FileOffset:      229
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2383198
         Length:          0
-        ReplacementText: 'VITIS_LOOP_227_1: '
+        ReplacementText: 'VITIS_LOOP_229_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_237_2:  '
-    FileOffset:      237
+    Message:         'Added loop label VITIS_LOOP_239_2:  '
+    FileOffset:      239
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2383440
         Length:          0
-        ReplacementText: 'VITIS_LOOP_237_2: '
+        ReplacementText: 'VITIS_LOOP_239_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_239_3:  '
-    FileOffset:      239
+    Message:         'Added loop label VITIS_LOOP_241_3:  '
+    FileOffset:      241
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2383500
         Length:          0
-        ReplacementText: 'VITIS_LOOP_239_3: '
+        ReplacementText: 'VITIS_LOOP_241_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_247_4:  '
-    FileOffset:      247
+    Message:         'Added loop label VITIS_LOOP_249_4:  '
+    FileOffset:      249
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2383736
         Length:          0
-        ReplacementText: 'VITIS_LOOP_247_4: '
+        ReplacementText: 'VITIS_LOOP_249_4: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_256_5:  '
-    FileOffset:      256
+    Message:         'Added loop label VITIS_LOOP_258_5:  '
+    FileOffset:      258
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2383979
         Length:          0
-        ReplacementText: 'VITIS_LOOP_256_5: '
+        ReplacementText: 'VITIS_LOOP_258_5: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      285
+    FileOffset:      287
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_290_1:  '
-    FileOffset:      290
+    Message:         'Added loop label VITIS_LOOP_292_1:  '
+    FileOffset:      292
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2384705
         Length:          0
-        ReplacementText: 'VITIS_LOOP_290_1: '
+        ReplacementText: 'VITIS_LOOP_292_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_292_2:  '
-    FileOffset:      292
+    Message:         'Added loop label VITIS_LOOP_294_2:  '
+    FileOffset:      294
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2384764
         Length:          0
-        ReplacementText: 'VITIS_LOOP_292_2: '
+        ReplacementText: 'VITIS_LOOP_294_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_293_3:  '
-    FileOffset:      293
+    Message:         'Added loop label VITIS_LOOP_295_3:  '
+    FileOffset:      295
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2384810
         Length:          0
-        ReplacementText: 'VITIS_LOOP_293_3: '
+        ReplacementText: 'VITIS_LOOP_295_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_302_4:  '
-    FileOffset:      302
+    Message:         'Added loop label VITIS_LOOP_304_4:  '
+    FileOffset:      304
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2384964
         Length:          0
-        ReplacementText: 'VITIS_LOOP_302_4: '
+        ReplacementText: 'VITIS_LOOP_304_4: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_304_5:  '
-    FileOffset:      304
+    Message:         'Added loop label VITIS_LOOP_306_5:  '
+    FileOffset:      306
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385030
         Length:          0
-        ReplacementText: 'VITIS_LOOP_304_5: '
+        ReplacementText: 'VITIS_LOOP_306_5: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_313_6:  '
-    FileOffset:      313
+    Message:         'Added loop label VITIS_LOOP_315_6:  '
+    FileOffset:      315
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385241
         Length:          0
-        ReplacementText: 'VITIS_LOOP_313_6: '
+        ReplacementText: 'VITIS_LOOP_315_6: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_315_7:  '
-    FileOffset:      315
+    Message:         'Added loop label VITIS_LOOP_317_7:  '
+    FileOffset:      317
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385307
         Length:          0
-        ReplacementText: 'VITIS_LOOP_315_7: '
+        ReplacementText: 'VITIS_LOOP_317_7: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_323_8:  '
-    FileOffset:      323
+    Message:         'Added loop label VITIS_LOOP_325_8:  '
+    FileOffset:      325
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385491
         Length:          0
-        ReplacementText: 'VITIS_LOOP_323_8: '
+        ReplacementText: 'VITIS_LOOP_325_8: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_324_9:  '
-    FileOffset:      324
+    Message:         'Added loop label VITIS_LOOP_326_9:  '
+    FileOffset:      326
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385534
         Length:          0
-        ReplacementText: 'VITIS_LOOP_324_9: '
+        ReplacementText: 'VITIS_LOOP_326_9: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_333_10:  '
-    FileOffset:      333
+    Message:         'Added loop label VITIS_LOOP_335_10:  '
+    FileOffset:      335
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385631
         Length:          0
-        ReplacementText: 'VITIS_LOOP_333_10: '
+        ReplacementText: 'VITIS_LOOP_335_10: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_341_11:  '
-    FileOffset:      341
+    Message:         'Added loop label VITIS_LOOP_343_11:  '
+    FileOffset:      343
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385779
         Length:          0
-        ReplacementText: 'VITIS_LOOP_341_11: '
+        ReplacementText: 'VITIS_LOOP_343_11: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_342_12:  '
-    FileOffset:      342
+    Message:         'Added loop label VITIS_LOOP_344_12:  '
+    FileOffset:      344
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2385832
         Length:          0
-        ReplacementText: 'VITIS_LOOP_342_12: '
+        ReplacementText: 'VITIS_LOOP_344_12: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_364_13:  '
-    FileOffset:      364
+    Message:         'Added loop label VITIS_LOOP_366_13:  '
+    FileOffset:      366
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2386576
         Length:          0
-        ReplacementText: 'VITIS_LOOP_364_13: '
+        ReplacementText: 'VITIS_LOOP_366_13: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_373_14:  '
-    FileOffset:      373
+    Message:         'Added loop label VITIS_LOOP_375_14:  '
+    FileOffset:      375
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2386806
         Length:          0
-        ReplacementText: 'VITIS_LOOP_373_14: '
+        ReplacementText: 'VITIS_LOOP_375_14: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_375_15:  '
-    FileOffset:      375
+    Message:         'Added loop label VITIS_LOOP_377_15:  '
+    FileOffset:      377
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2386888
         Length:          0
-        ReplacementText: 'VITIS_LOOP_375_15: '
+        ReplacementText: 'VITIS_LOOP_377_15: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_380_16:  '
-    FileOffset:      380
+    Message:         'Added loop label VITIS_LOOP_382_16:  '
+    FileOffset:      382
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2387093
         Length:          0
-        ReplacementText: 'VITIS_LOOP_380_16: '
+        ReplacementText: 'VITIS_LOOP_382_16: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_381_17:  '
-    FileOffset:      381
+    Message:         'Added loop label VITIS_LOOP_383_17:  '
+    FileOffset:      383
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2387143
         Length:          0
-        ReplacementText: 'VITIS_LOOP_381_17: '
+        ReplacementText: 'VITIS_LOOP_383_17: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      406
+    FileOffset:      408
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_412_1:  '
-    FileOffset:      412
+    Message:         'Added loop label VITIS_LOOP_414_1:  '
+    FileOffset:      414
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2387757
         Length:          0
-        ReplacementText: 'VITIS_LOOP_412_1: '
+        ReplacementText: 'VITIS_LOOP_414_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_413_2:  '
-    FileOffset:      413
+    Message:         'Added loop label VITIS_LOOP_415_2:  '
+    FileOffset:      415
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2387804
         Length:          0
-        ReplacementText: 'VITIS_LOOP_413_2: '
+        ReplacementText: 'VITIS_LOOP_415_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_425_3:  '
-    FileOffset:      425
+    Message:         'Added loop label VITIS_LOOP_427_3:  '
+    FileOffset:      427
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2388045
         Length:          0
-        ReplacementText: 'VITIS_LOOP_425_3: '
+        ReplacementText: 'VITIS_LOOP_427_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_434_4:  '
-    FileOffset:      434
+    Message:         'Added loop label VITIS_LOOP_436_4:  '
+    FileOffset:      436
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2388237
         Length:          0
-        ReplacementText: 'VITIS_LOOP_434_4: '
+        ReplacementText: 'VITIS_LOOP_436_4: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_444_5:  '
-    FileOffset:      444
+    Message:         'Added loop label VITIS_LOOP_446_5:  '
+    FileOffset:      446
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2388456
         Length:          0
-        ReplacementText: 'VITIS_LOOP_444_5: '
+        ReplacementText: 'VITIS_LOOP_446_5: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_445_6:  '
-    FileOffset:      445
+    Message:         'Added loop label VITIS_LOOP_447_6:  '
+    FileOffset:      447
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2388517
         Length:          0
-        ReplacementText: 'VITIS_LOOP_445_6: '
+        ReplacementText: 'VITIS_LOOP_447_6: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_498_1:  '
-    FileOffset:      498
+    Message:         'Added loop label VITIS_LOOP_500_1:  '
+    FileOffset:      500
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2390074
         Length:          0
-        ReplacementText: 'VITIS_LOOP_498_1: '
+        ReplacementText: 'VITIS_LOOP_500_1: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, ram_1p + lutram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      510
+    FileOffset:      512
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_513_2:  '
-    FileOffset:      513
+    Message:         'Added loop label VITIS_LOOP_515_2:  '
+    FileOffset:      515
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2390273
         Length:          0
-        ReplacementText: 'VITIS_LOOP_513_2: '
+        ReplacementText: 'VITIS_LOOP_515_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_519_3:  '
-    FileOffset:      519
+    Message:         'Added loop label VITIS_LOOP_521_3:  '
+    FileOffset:      521
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2390424
         Length:          0
-        ReplacementText: 'VITIS_LOOP_519_3: '
+        ReplacementText: 'VITIS_LOOP_521_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_524_4:  '
-    FileOffset:      524
+    Message:         'Added loop label VITIS_LOOP_526_4:  '
+    FileOffset:      526
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2390527
         Length:          0
-        ReplacementText: 'VITIS_LOOP_524_4: '
+        ReplacementText: 'VITIS_LOOP_526_4: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_538_5:  '
-    FileOffset:      538
+    Message:         'Added loop label VITIS_LOOP_540_5:  '
+    FileOffset:      540
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2390789
         Length:          0
-        ReplacementText: 'VITIS_LOOP_538_5: '
+        ReplacementText: 'VITIS_LOOP_540_5: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_555_1:  '
-    FileOffset:      555
+    Message:         'Added loop label VITIS_LOOP_557_1:  '
+    FileOffset:      557
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2391180
         Length:          0
-        ReplacementText: 'VITIS_LOOP_555_1: '
+        ReplacementText: 'VITIS_LOOP_557_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_560_2:  '
-    FileOffset:      560
+    Message:         'Added loop label VITIS_LOOP_562_2:  '
+    FileOffset:      562
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2391352
         Length:          0
-        ReplacementText: 'VITIS_LOOP_560_2: '
+        ReplacementText: 'VITIS_LOOP_562_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_575_3:  '
-    FileOffset:      575
+    Message:         'Added loop label VITIS_LOOP_577_3:  '
+    FileOffset:      577
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2391714
         Length:          0
-        ReplacementText: 'VITIS_LOOP_575_3: '
+        ReplacementText: 'VITIS_LOOP_577_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_683_1:  '
-    FileOffset:      683
+    Message:         'Added loop label VITIS_LOOP_685_1:  '
+    FileOffset:      685
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2394343
         Length:          0
-        ReplacementText: 'VITIS_LOOP_683_1: '
+        ReplacementText: 'VITIS_LOOP_685_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_688_2:  '
-    FileOffset:      688
+    Message:         'Added loop label VITIS_LOOP_690_2:  '
+    FileOffset:      690
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2394459
         Length:          0
-        ReplacementText: 'VITIS_LOOP_688_2: '
+        ReplacementText: 'VITIS_LOOP_690_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_696_3:  '
-    FileOffset:      696
+    Message:         'Added loop label VITIS_LOOP_698_3:  '
+    FileOffset:      698
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2394664
         Length:          0
-        ReplacementText: 'VITIS_LOOP_696_3: '
+        ReplacementText: 'VITIS_LOOP_698_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_703_4:  '
-    FileOffset:      703
+    Message:         'Added loop label VITIS_LOOP_705_4:  '
+    FileOffset:      705
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2394814
         Length:          0
-        ReplacementText: 'VITIS_LOOP_703_4: '
+        ReplacementText: 'VITIS_LOOP_705_4: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, ram_1p + lutram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      723
+    FileOffset:      725
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_725_1:  '
-    FileOffset:      725
+    Message:         'Added loop label VITIS_LOOP_727_1:  '
+    FileOffset:      727
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2395242
         Length:          0
-        ReplacementText: 'VITIS_LOOP_725_1: '
+        ReplacementText: 'VITIS_LOOP_727_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_730_2:  '
-    FileOffset:      730
+    Message:         'Added loop label VITIS_LOOP_732_2:  '
+    FileOffset:      732
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2395351
         Length:          0
-        ReplacementText: 'VITIS_LOOP_730_2: '
+        ReplacementText: 'VITIS_LOOP_732_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_733_3:  '
-    FileOffset:      733
+    Message:         'Added loop label VITIS_LOOP_735_3:  '
+    FileOffset:      735
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2395443
         Length:          0
-        ReplacementText: 'VITIS_LOOP_733_3: '
+        ReplacementText: 'VITIS_LOOP_735_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_743_4:  '
-    FileOffset:      743
+    Message:         'Added loop label VITIS_LOOP_745_4:  '
+    FileOffset:      745
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2395722
         Length:          0
-        ReplacementText: 'VITIS_LOOP_743_4: '
+        ReplacementText: 'VITIS_LOOP_745_4: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_745_5:  '
-    FileOffset:      745
+    Message:         'Added loop label VITIS_LOOP_747_5:  '
+    FileOffset:      747
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2395781
         Length:          0
-        ReplacementText: 'VITIS_LOOP_745_5: '
+        ReplacementText: 'VITIS_LOOP_747_5: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_763_1:  '
-    FileOffset:      763
+    Message:         'Added loop label VITIS_LOOP_765_1:  '
+    FileOffset:      765
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2396134
         Length:          0
-        ReplacementText: 'VITIS_LOOP_763_1: '
+        ReplacementText: 'VITIS_LOOP_765_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_768_2:  '
-    FileOffset:      768
+    Message:         'Added loop label VITIS_LOOP_770_2:  '
+    FileOffset:      770
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2396234
         Length:          0
-        ReplacementText: 'VITIS_LOOP_768_2: '
+        ReplacementText: 'VITIS_LOOP_770_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_786_3:  '
-    FileOffset:      786
+    Message:         'Added loop label VITIS_LOOP_788_3:  '
+    FileOffset:      788
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2396761
         Length:          0
-        ReplacementText: 'VITIS_LOOP_786_3: '
+        ReplacementText: 'VITIS_LOOP_788_3: '
   - DiagnosticName:  clang-diagnostic-error
     Message:         'Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE''s option ''type + impl'''
-    FileOffset:      795
+    FileOffset:      797
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_805_1:  '
-    FileOffset:      805
+    Message:         'Added loop label VITIS_LOOP_807_1:  '
+    FileOffset:      807
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2397514
         Length:          0
-        ReplacementText: 'VITIS_LOOP_805_1: '
+        ReplacementText: 'VITIS_LOOP_807_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_807_2:  '
-    FileOffset:      807
+    Message:         'Added loop label VITIS_LOOP_809_2:  '
+    FileOffset:      809
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2397587
         Length:          0
-        ReplacementText: 'VITIS_LOOP_807_2: '
+        ReplacementText: 'VITIS_LOOP_809_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_833_1:  '
-    FileOffset:      833
+    Message:         'Added loop label VITIS_LOOP_835_1:  '
+    FileOffset:      835
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2398329
         Length:          0
-        ReplacementText: 'VITIS_LOOP_833_1: '
+        ReplacementText: 'VITIS_LOOP_835_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_839_2:  '
-    FileOffset:      839
+    Message:         'Added loop label VITIS_LOOP_841_2:  '
+    FileOffset:      841
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2398497
         Length:          0
-        ReplacementText: 'VITIS_LOOP_839_2: '
+        ReplacementText: 'VITIS_LOOP_841_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_843_3:  '
-    FileOffset:      843
+    Message:         'Added loop label VITIS_LOOP_845_3:  '
+    FileOffset:      845
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2398641
         Length:          0
-        ReplacementText: 'VITIS_LOOP_843_3: '
+        ReplacementText: 'VITIS_LOOP_845_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_854_1:  '
-    FileOffset:      854
+    Message:         'Added loop label VITIS_LOOP_856_1:  '
+    FileOffset:      856
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2398918
         Length:          0
-        ReplacementText: 'VITIS_LOOP_854_1: '
+        ReplacementText: 'VITIS_LOOP_856_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_860_2:  '
-    FileOffset:      860
+    Message:         'Added loop label VITIS_LOOP_862_2:  '
+    FileOffset:      862
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2399070
         Length:          0
-        ReplacementText: 'VITIS_LOOP_860_2: '
+        ReplacementText: 'VITIS_LOOP_862_2: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_863_3:  '
-    FileOffset:      863
+    Message:         'Added loop label VITIS_LOOP_865_3:  '
+    FileOffset:      865
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2399183
         Length:          0
-        ReplacementText: 'VITIS_LOOP_863_3: '
+        ReplacementText: 'VITIS_LOOP_865_3: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_874_1:  '
-    FileOffset:      874
+    Message:         'Added loop label VITIS_LOOP_876_1:  '
+    FileOffset:      876
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2399478
         Length:          0
-        ReplacementText: 'VITIS_LOOP_874_1: '
+        ReplacementText: 'VITIS_LOOP_876_1: '
   - DiagnosticName:  xilinx-label-all-loops
-    Message:         'Added loop label VITIS_LOOP_879_2:  '
-    FileOffset:      879
+    Message:         'Added loop label VITIS_LOOP_881_2:  '
+    FileOffset:      881
     FilePath:        /home/mingya/zero_dce/code/zero_dce.cpp
     Replacements:    
       - FilePath:        /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp
         Offset:          2399620
         Length:          0
-        ReplacementText: 'VITIS_LOOP_879_2: '
+        ReplacementText: 'VITIS_LOOP_881_2: '
 ...

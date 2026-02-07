@@ -3,6 +3,6 @@ MainSourceFile:  /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero
 Diagnostics:     
   - DiagnosticName:  clang-diagnostic-warning
     Message:         '[xlx-df-check-11] Since the only kind of statements allowed in a canonical dataflow region are variable declarations and function calls, the compiler may not be able to correctly handle the region'
-    FileOffset:      '663:9'
+    FileOffset:      '665:9'
     FilePath:        code/zero_dce.cpp
 ...

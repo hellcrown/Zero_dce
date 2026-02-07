@@ -1455,7 +1455,7 @@ void apatb_zero_dce_accel_hw(void* __xlx_apatb_param_in_img, void* __xlx_apatb_p
   };
   port14.param = { __xlx_apatb_param_in_img, __xlx_apatb_param_out_img };
   port14.mname = { "in_img", "out_img" };
-  port14.nbytes = { 2764800, 2764800 };
+  port14.nbytes = { 1382400, 1382400 };
   for (size_t off = 0, i = 0; i < port14.nbytes.size(); ++i) {
     port14.offset.push_back(off);
     off += hls::sim::divide_ceil(port14.nbytes[i], port14.asize);
@@ -1494,7 +1494,7 @@ void apatb_zero_dce_accel_hw(void* __xlx_apatb_param_in_img, void* __xlx_apatb_p
   };
   port15.param = { __xlx_apatb_param_lowres_ddr, __xlx_apatb_param_x1_store_ddr, __xlx_apatb_param_x2_store_ddr, __xlx_apatb_param_x3_store_ddr, __xlx_apatb_param_x4_store_ddr, __xlx_apatb_param_x5_store_ddr, __xlx_apatb_param_x6_store_ddr, __xlx_apatb_param_curve_buf_low_ddr };
   port15.mname = { "lowres_ddr", "x1_store_ddr", "x2_store_ddr", "x3_store_ddr", "x4_store_ddr", "x5_store_ddr", "x6_store_ddr", "curve_buf_low_ddr" };
-  port15.nbytes = { 4915200, 4915200, 4915200, 4915200, 4915200, 4915200, 4915200, 4915200 };
+  port15.nbytes = { 2457600, 2457600, 2457600, 2457600, 2457600, 2457600, 2457600, 460800 };
   for (size_t off = 0, i = 0; i < port15.nbytes.size(); ++i) {
     port15.offset.push_back(off);
     off += hls::sim::divide_ceil(port15.nbytes[i], port15.asize);
@@ -1539,7 +1539,7 @@ void apatb_zero_dce_accel_hw(void* __xlx_apatb_param_in_img, void* __xlx_apatb_p
   };
   port16.param = { __xlx_apatb_param_curve_buf_high_ddr, __xlx_apatb_param_img_buf_ddr };
   port16.mname = { "curve_buf_high_ddr", "img_buf_ddr" };
-  port16.nbytes = { 11059200, 11059200 };
+  port16.nbytes = { 5529600, 5529600 };
   for (size_t off = 0, i = 0; i < port16.nbytes.size(); ++i) {
     port16.offset.push_back(off);
     off += hls::sim::divide_ceil(port16.nbytes[i], port16.asize);

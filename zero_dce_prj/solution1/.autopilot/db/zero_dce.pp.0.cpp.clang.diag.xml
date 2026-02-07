@@ -3225,7 +3225,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>40</integer>
+      <integer>42</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3241,7 +3241,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>140</integer>
+      <integer>142</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3257,7 +3257,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>142</integer>
+      <integer>144</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3273,7 +3273,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>164</integer>
+      <integer>166</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3289,7 +3289,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>189</integer>
+      <integer>191</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3305,7 +3305,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>194</integer>
+      <integer>196</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3321,7 +3321,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>207</integer>
+      <integer>209</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3337,7 +3337,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>213</integer>
+      <integer>215</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3353,7 +3353,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>219</integer>
+      <integer>221</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3369,7 +3369,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>220</integer>
+      <integer>222</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3385,7 +3385,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>238</integer>
+      <integer>240</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3401,7 +3401,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>248</integer>
+      <integer>250</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3417,7 +3417,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>257</integer>
+      <integer>259</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3433,7 +3433,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>276</integer>
+      <integer>278</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3449,7 +3449,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>285</integer>
+      <integer>287</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3465,7 +3465,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>291</integer>
+      <integer>293</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3481,27 +3481,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>294</integer>
+      <integer>296</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
       <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=factor = 1_XLX_SEP_</string>
-      <key>ID</key>
-      <integer>5471</integer>
-      <key>WarningOption</key>
-      <string>dump-hls-pragmas</string>
-    </dict>
-    <dict>
-      <key>level</key>
-      <string>warning</string>
-      <key>filename</key>
-      <string>code/zero_dce.cpp</string>
-      <key>line</key>
-      <integer>303</integer>
-      <key>column</key>
-      <integer>9</integer>
-      <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -3517,7 +3501,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=factor = 1_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=II = 1_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -3529,11 +3513,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>314</integer>
+      <integer>307</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=II = 8_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=factor = 1_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -3549,6 +3533,22 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=II = 8_XLX_SEP_</string>
+      <key>ID</key>
+      <integer>5471</integer>
+      <key>WarningOption</key>
+      <string>dump-hls-pragmas</string>
+    </dict>
+    <dict>
+      <key>level</key>
+      <string>warning</string>
+      <key>filename</key>
+      <string>code/zero_dce.cpp</string>
+      <key>line</key>
+      <integer>318</integer>
+      <key>column</key>
+      <integer>9</integer>
+      <key>message</key>
       <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=depthwise_3x3_ddr_XLX_SEP_ PragmaOptions=factor = 1_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
@@ -3561,7 +3561,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>325</integer>
+      <integer>327</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3577,7 +3577,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>334</integer>
+      <integer>336</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3593,7 +3593,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>374</integer>
+      <integer>376</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3609,7 +3609,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>401</integer>
+      <integer>403</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3625,7 +3625,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>406</integer>
+      <integer>408</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3641,7 +3641,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>416</integer>
+      <integer>418</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3657,7 +3657,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>436</integer>
+      <integer>438</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3673,7 +3673,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>446</integer>
+      <integer>448</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3689,7 +3689,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>492</integer>
+      <integer>494</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3705,7 +3705,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>510</integer>
+      <integer>512</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3721,7 +3721,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>514</integer>
+      <integer>516</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3737,7 +3737,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>520</integer>
+      <integer>522</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3753,7 +3753,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>539</integer>
+      <integer>541</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3769,7 +3769,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>549</integer>
+      <integer>551</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3785,7 +3785,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>564</integer>
+      <integer>566</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3801,7 +3801,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>580</integer>
+      <integer>582</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3817,7 +3817,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>597</integer>
+      <integer>599</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3833,7 +3833,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>602</integer>
+      <integer>604</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3849,7 +3849,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>609</integer>
+      <integer>611</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3865,7 +3865,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>614</integer>
+      <integer>616</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3881,7 +3881,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>621</integer>
+      <integer>623</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3897,7 +3897,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>631</integer>
+      <integer>633</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3913,7 +3913,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>640</integer>
+      <integer>642</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3929,7 +3929,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>650</integer>
+      <integer>652</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3945,7 +3945,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>662</integer>
+      <integer>664</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3961,7 +3961,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>663</integer>
+      <integer>665</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3977,7 +3977,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>667</integer>
+      <integer>669</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -3993,7 +3993,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>671</integer>
+      <integer>673</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4009,7 +4009,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>702</integer>
+      <integer>704</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4025,7 +4025,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>723</integer>
+      <integer>725</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4041,7 +4041,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>734</integer>
+      <integer>736</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4057,7 +4057,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>744</integer>
+      <integer>746</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4073,7 +4073,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>758</integer>
+      <integer>760</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4089,7 +4089,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>766</integer>
+      <integer>768</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4105,7 +4105,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>795</integer>
+      <integer>797</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4121,7 +4121,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>808</integer>
+      <integer>810</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4137,7 +4137,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>832</integer>
+      <integer>834</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4153,7 +4153,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>834</integer>
+      <integer>836</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4169,7 +4169,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>853</integer>
+      <integer>855</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4185,7 +4185,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>855</integer>
+      <integer>857</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4201,7 +4201,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>875</integer>
+      <integer>877</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4217,7 +4217,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>890</integer>
+      <integer>892</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4233,7 +4233,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>896</integer>
+      <integer>898</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4249,7 +4249,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>897</integer>
+      <integer>899</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4265,7 +4265,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>913</integer>
+      <integer>915</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4281,7 +4281,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>921</integer>
+      <integer>923</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4297,7 +4297,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>922</integer>
+      <integer>924</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4313,7 +4313,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>923</integer>
+      <integer>925</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4329,7 +4329,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>924</integer>
+      <integer>926</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4345,7 +4345,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>943</integer>
+      <integer>945</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4361,7 +4361,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>952</integer>
+      <integer>954</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4377,7 +4377,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>953</integer>
+      <integer>955</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4393,7 +4393,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>954</integer>
+      <integer>956</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4409,7 +4409,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>955</integer>
+      <integer>957</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4425,7 +4425,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>970</integer>
+      <integer>972</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4457,7 +4457,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>994</integer>
+      <integer>996</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4473,7 +4473,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>996</integer>
+      <integer>998</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4489,7 +4489,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>997</integer>
+      <integer>999</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4505,27 +4505,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>999</integer>
+      <integer>1001</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=in_img offset=slave bundle=gmem0 depth=((720 * 1280 * 3 + 7) / 8 * 2)_XLX_SEP_</string>
-      <key>ID</key>
-      <integer>5471</integer>
-      <key>WarningOption</key>
-      <string>dump-hls-pragmas</string>
-    </dict>
-    <dict>
-      <key>level</key>
-      <string>warning</string>
-      <key>filename</key>
-      <string>code/zero_dce.cpp</string>
-      <key>line</key>
-      <integer>1000</integer>
-      <key>column</key>
-      <integer>9</integer>
-      <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=in_img bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=in_img offset=slave bundle=gmem0 depth=((720 * 1280 * 3 + 7) / 8)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4541,7 +4525,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=out_img offset=slave bundle=gmem0 depth=((720 * 1280 * 3 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=in_img bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4553,11 +4537,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1003</integer>
+      <integer>1004</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=out_img bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=out_img offset=slave bundle=gmem0 depth=((720 * 1280 * 3 + 7) / 8)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4573,7 +4557,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=lowres_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=out_img bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4585,11 +4569,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1006</integer>
+      <integer>1007</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=lowres_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=lowres_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4605,7 +4589,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x1_store_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=lowres_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4617,11 +4601,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1009</integer>
+      <integer>1010</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x1_store_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x1_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4637,7 +4621,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x2_store_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x1_store_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4649,11 +4633,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1012</integer>
+      <integer>1013</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x2_store_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x2_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4669,7 +4653,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x3_store_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x2_store_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4681,11 +4665,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1015</integer>
+      <integer>1016</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x3_store_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x3_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4701,7 +4685,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x4_store_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x3_store_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4713,11 +4697,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1018</integer>
+      <integer>1019</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x4_store_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x4_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4733,7 +4717,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x5_store_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x4_store_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4745,11 +4729,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1021</integer>
+      <integer>1022</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x5_store_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x5_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4765,7 +4749,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x6_store_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x5_store_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4777,11 +4761,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1024</integer>
+      <integer>1025</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x6_store_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=x6_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4797,7 +4781,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=curve_buf_low_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 16 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=x6_store_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4809,11 +4793,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1027</integer>
+      <integer>1028</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=curve_buf_low_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=curve_buf_low_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 3 + 7) / 8)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4829,7 +4813,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=curve_buf_high_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=curve_buf_low_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4841,11 +4825,11 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1030</integer>
+      <integer>1031</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=curve_buf_high_ddr bundle=control_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=curve_buf_high_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8)_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4861,7 +4845,7 @@
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
-      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=img_buf_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8 * 2)_XLX_SEP_</string>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=s_axilite port=curve_buf_high_ddr bundle=control_XLX_SEP_</string>
       <key>ID</key>
       <integer>5471</integer>
       <key>WarningOption</key>
@@ -4873,7 +4857,23 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1033</integer>
+      <integer>1034</integer>
+      <key>column</key>
+      <integer>9</integer>
+      <key>message</key>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=_XLX_SEP_ PragmaFunction=zero_dce_accel_XLX_SEP_ PragmaOptions=m_axi port=img_buf_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8)_XLX_SEP_</string>
+      <key>ID</key>
+      <integer>5471</integer>
+      <key>WarningOption</key>
+      <string>dump-hls-pragmas</string>
+    </dict>
+    <dict>
+      <key>level</key>
+      <string>warning</string>
+      <key>filename</key>
+      <string>code/zero_dce.cpp</string>
+      <key>line</key>
+      <integer>1035</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>
@@ -4889,7 +4889,7 @@
       <key>filename</key>
       <string>code/zero_dce.cpp</string>
       <key>line</key>
-      <integer>1036</integer>
+      <integer>1038</integer>
       <key>column</key>
       <integer>9</integer>
       <key>message</key>

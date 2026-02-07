@@ -167,7 +167,7 @@
               <name>npix_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>852</lineNumber>
+              <lineNumber>854</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -183,7 +183,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>852</second>
+                      <second>854</second>
                     </item>
                   </second>
                 </item>
@@ -224,7 +224,7 @@
               <name>out_ddr_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>852</lineNumber>
+              <lineNumber>854</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -240,7 +240,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>852</second>
+                      <second>854</second>
                     </item>
                   </second>
                 </item>
@@ -278,10 +278,10 @@
             <Obj>
               <type>0</type>
               <id>9</id>
-              <name>icmp_ln854</name>
+              <name>icmp_ln856</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -297,13 +297,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>icmp_ln854_fu_75_p2</rtlName>
+              <rtlName>icmp_ln856_fu_75_p2</rtlName>
               <control>auto</control>
               <opType>setgt</opType>
               <implIndex>auto</implIndex>
@@ -335,10 +335,10 @@
             <Obj>
               <type>0</type>
               <id>10</id>
-              <name>shl_ln854</name>
+              <name>shl_ln856</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -354,13 +354,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>shl_ln854_fu_81_p2</rtlName>
+              <rtlName>shl_ln856_fu_81_p2</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -395,7 +395,7 @@
               <name>trunc_ln</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -411,7 +411,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
@@ -451,10 +451,10 @@
             <Obj>
               <type>0</type>
               <id>12</id>
-              <name>sext_ln854</name>
+              <name>sext_ln856</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -470,13 +470,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>sext_ln854_fu_105_p1</rtlName>
+              <rtlName>sext_ln856_fu_105_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -510,7 +510,7 @@
               <name>gmem1_addr</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -526,7 +526,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
@@ -567,7 +567,7 @@
               <name>empty</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -583,7 +583,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
@@ -622,10 +622,10 @@
             <Obj>
               <type>0</type>
               <id>15</id>
-              <name>zext_ln854</name>
+              <name>zext_ln856</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -641,13 +641,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>zext_ln854_fu_116_p1</rtlName>
+              <rtlName>zext_ln856_fu_116_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -681,7 +681,7 @@
               <name>empty_90</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>854</lineNumber>
+              <lineNumber>856</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -697,7 +697,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>854</second>
+                      <second>856</second>
                     </item>
                   </second>
                 </item>
@@ -736,10 +736,10 @@
             <Obj>
               <type>0</type>
               <id>17</id>
-              <name>_ln852</name>
+              <name>_ln854</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>852</lineNumber>
+              <lineNumber>854</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -755,13 +755,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>852</second>
+                      <second>854</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65</rtlName>
+              <rtlName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -800,7 +800,7 @@
               <name>empty_91</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>870</lineNumber>
+              <lineNumber>872</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -816,7 +816,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>870</second>
+                      <second>872</second>
                     </item>
                   </second>
                 </item>
@@ -855,10 +855,10 @@
             <Obj>
               <type>0</type>
               <id>19</id>
-              <name>_ln870</name>
+              <name>_ln872</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>870</lineNumber>
+              <lineNumber>872</lineNumber>
               <contextFuncName>write_stream_to_mem</contextFuncName>
               <contextNormFuncName>write_stream_to_mem</contextNormFuncName>
               <inlineStackInfo>
@@ -874,7 +874,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>write_stream_to_mem</second>
                       </first>
-                      <second>870</second>
+                      <second>872</second>
                     </item>
                   </second>
                 </item>
@@ -1038,7 +1038,7 @@
             <Obj>
               <type>2</type>
               <id>51</id>
-              <name>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</name>
+              <name>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -1062,7 +1062,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:write_stream_to_mem_Pipeline_VITIS_LOOP_854_1&gt;</content>
+          <content>&lt;constant:write_stream_to_mem_Pipeline_VITIS_LOOP_856_1&gt;</content>
         </item>
       </consts>
       <blocks class_id="17" tracking_level="0" version="0">
@@ -1624,7 +1624,7 @@
         <count>1</count>
         <item_version>0</item_version>
         <item class_id="36" tracking_level="0" version="0">
-          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65 (write_stream_to_mem_Pipeline_VITIS_LOOP_854_1)</first>
+          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65 (write_stream_to_mem_Pipeline_VITIS_LOOP_856_1)</first>
           <second class_id="37" tracking_level="0" version="0">
             <count>2</count>
             <item_version>0</item_version>
@@ -1670,7 +1670,7 @@
           </second>
         </item>
         <item>
-          <first>icmp_ln854_fu_75_p2 ( icmp ) </first>
+          <first>icmp_ln856_fu_75_p2 ( icmp ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -2206,7 +2206,7 @@
           </second>
         </item>
         <item>
-          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg</first>
+          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -2248,7 +2248,7 @@
         <count>1</count>
         <item_version>0</item_version>
         <item>
-          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65</first>
+          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -2259,7 +2259,7 @@
         <count>1</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65 (write_stream_to_mem_Pipeline_VITIS_LOOP_854_1)</first>
+          <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65 (write_stream_to_mem_Pipeline_VITIS_LOOP_856_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2279,7 +2279,7 @@
           </second>
         </item>
         <item>
-          <first>icmp_ln854_fu_75_p2 ( icmp ) </first>
+          <first>icmp_ln856_fu_75_p2 ( icmp ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2524,7 +2524,7 @@
         </second>
       </item>
       <item>
-        <first>icmp_ln854_fu_75</first>
+        <first>icmp_ln856_fu_75</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2532,7 +2532,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln854_fu_105</first>
+        <first>sext_ln856_fu_105</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2540,7 +2540,7 @@
         </second>
       </item>
       <item>
-        <first>shl_ln854_fu_81</first>
+        <first>shl_ln856_fu_81</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2556,7 +2556,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln854_fu_116</first>
+        <first>zext_ln856_fu_116</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2568,7 +2568,7 @@
       <count>1</count>
       <item_version>0</item_version>
       <item>
-        <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65</first>
+        <first>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>

@@ -724,331 +724,331 @@
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46039:55: error: Invalid Directive: for current device, rom_2p + bram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS bind_storage variable = tanh_table type = rom_2p impl = bram
                                                       ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46067:5: warning: Added loop label VITIS_LOOP_170_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46067:5: warning: Added loop label VITIS_LOOP_172_1:   [xilinx-label-all-loops]
     for (int i = 0; i < height; i += 3) {
     ^~~
-    VITIS_LOOP_170_1: 
+    VITIS_LOOP_172_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46067:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46071:9: warning: Added loop label VITIS_LOOP_174_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46071:9: warning: Added loop label VITIS_LOOP_176_2:   [xilinx-label-all-loops]
         for (int j = 0; j < out_width; j++) {
         ^~~
-        VITIS_LOOP_174_2: 
+        VITIS_LOOP_176_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46071:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46085:13: warning: Added loop label VITIS_LOOP_188_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46085:13: warning: Added loop label VITIS_LOOP_190_3:   [xilinx-label-all-loops]
             for (int c = 0; c < 8; c++) {
             ^~~
-            VITIS_LOOP_188_3: 
+            VITIS_LOOP_190_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46085:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46090:13: warning: Added loop label VITIS_LOOP_193_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46090:13: warning: Added loop label VITIS_LOOP_195_4:   [xilinx-label-all-loops]
             for (int c = 0; c < 8; c++) {
             ^~~
-            VITIS_LOOP_193_4: 
+            VITIS_LOOP_195_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46090:13: note: FIX-IT applied suggested code changes
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46116:53: error: Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
                                                     ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46124:5: warning: Added loop label VITIS_LOOP_227_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46124:5: warning: Added loop label VITIS_LOOP_229_1:   [xilinx-label-all-loops]
     for (int hi = 0; hi < high_h; hi++) {
     ^~~
-    VITIS_LOOP_227_1: 
+    VITIS_LOOP_229_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46124:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46134:13: warning: Added loop label VITIS_LOOP_237_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46134:13: warning: Added loop label VITIS_LOOP_239_2:   [xilinx-label-all-loops]
             for (int c = 0; c < CH; c++) {
             ^~~
-            VITIS_LOOP_237_2: 
+            VITIS_LOOP_239_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46134:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46136:2: warning: Added loop label VITIS_LOOP_239_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46136:2: warning: Added loop label VITIS_LOOP_241_3:   [xilinx-label-all-loops]
  for (int lw = 0; lw < low_w; lw++) {
  ^~~
- VITIS_LOOP_239_3: 
+ VITIS_LOOP_241_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46136:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46144:9: warning: Added loop label VITIS_LOOP_247_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46144:9: warning: Added loop label VITIS_LOOP_249_4:   [xilinx-label-all-loops]
         for (int hj = 0; hj < high_w; hj++) {
         ^~~
-        VITIS_LOOP_247_4: 
+        VITIS_LOOP_249_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46144:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46153:13: warning: Added loop label VITIS_LOOP_256_5:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46153:13: warning: Added loop label VITIS_LOOP_258_5:   [xilinx-label-all-loops]
             for (int c = 0; c < CH; c++) {
             ^~~
-            VITIS_LOOP_256_5: 
+            VITIS_LOOP_258_5: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46153:13: note: FIX-IT applied suggested code changes
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46173:53: error: Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
                                                     ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46178:5: warning: Added loop label VITIS_LOOP_290_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46178:5: warning: Added loop label VITIS_LOOP_292_1:   [xilinx-label-all-loops]
     for (int r = 0; r < 3; r++) {
     ^~~
-    VITIS_LOOP_290_1: 
+    VITIS_LOOP_292_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46178:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46180:2: warning: Added loop label VITIS_LOOP_292_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46180:2: warning: Added loop label VITIS_LOOP_294_2:   [xilinx-label-all-loops]
  for (int x = 0; x < width; x++) {
  ^~~
- VITIS_LOOP_292_2: 
+ VITIS_LOOP_294_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46180:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46181:13: warning: Added loop label VITIS_LOOP_293_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46181:13: warning: Added loop label VITIS_LOOP_295_3:   [xilinx-label-all-loops]
             for (int c = 0; c < 16; c++) {
             ^~~
-            VITIS_LOOP_293_3: 
+            VITIS_LOOP_295_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46181:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46190:9: warning: Added loop label VITIS_LOOP_302_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46190:9: warning: Added loop label VITIS_LOOP_304_4:   [xilinx-label-all-loops]
         for (int c = 0; c < channels; c++) {
         ^~~
-        VITIS_LOOP_302_4: 
+        VITIS_LOOP_304_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46190:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46192:2: warning: Added loop label VITIS_LOOP_304_5:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46192:2: warning: Added loop label VITIS_LOOP_306_5:   [xilinx-label-all-loops]
  for (int x = 0; x < width; x++) {
  ^~~
- VITIS_LOOP_304_5: 
+ VITIS_LOOP_306_5: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46192:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46201:9: warning: Added loop label VITIS_LOOP_313_6:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46201:9: warning: Added loop label VITIS_LOOP_315_6:   [xilinx-label-all-loops]
         for (int c = 0; c < channels; c++) {
         ^~~
-        VITIS_LOOP_313_6: 
+        VITIS_LOOP_315_6: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46201:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46203:2: warning: Added loop label VITIS_LOOP_315_7:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46203:2: warning: Added loop label VITIS_LOOP_317_7:   [xilinx-label-all-loops]
  for (int x = 0; x < width; x++) {
  ^~~
- VITIS_LOOP_315_7: 
+ VITIS_LOOP_317_7: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46203:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46211:5: warning: Added loop label VITIS_LOOP_323_8:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46211:5: warning: Added loop label VITIS_LOOP_325_8:   [xilinx-label-all-loops]
     for (int y = 0; y < height; y++) {
     ^~~
-    VITIS_LOOP_323_8: 
+    VITIS_LOOP_325_8: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46211:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46212:9: warning: Added loop label VITIS_LOOP_324_9:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46212:9: warning: Added loop label VITIS_LOOP_326_9:   [xilinx-label-all-loops]
         for (int x = 0; x < width; x++) {
         ^~~
-        VITIS_LOOP_324_9: 
+        VITIS_LOOP_326_9: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46212:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46221:13: warning: Added loop label VITIS_LOOP_333_10:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46221:13: warning: Added loop label VITIS_LOOP_335_10:   [xilinx-label-all-loops]
             for (int c = 0; c < channels; c++) {
             ^~~
-            VITIS_LOOP_333_10: 
+            VITIS_LOOP_335_10: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46221:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46229:17: warning: Added loop label VITIS_LOOP_341_11:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46229:17: warning: Added loop label VITIS_LOOP_343_11:   [xilinx-label-all-loops]
                 for (int ky = 0; ky < 3; ky++) {
                 ^~~
-                VITIS_LOOP_341_11: 
+                VITIS_LOOP_343_11: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46229:17: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46230:21: warning: Added loop label VITIS_LOOP_342_12:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46230:21: warning: Added loop label VITIS_LOOP_344_12:   [xilinx-label-all-loops]
                     for (int kx = 0; kx < 3; kx++) {
                     ^~~
-                    VITIS_LOOP_342_12: 
+                    VITIS_LOOP_344_12: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46230:21: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46252:13: warning: Added loop label VITIS_LOOP_364_13:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46252:13: warning: Added loop label VITIS_LOOP_366_13:   [xilinx-label-all-loops]
             for (int c = 0; c < 16; c++) {
             ^~~
-            VITIS_LOOP_364_13: 
+            VITIS_LOOP_366_13: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46252:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46261:13: warning: Added loop label VITIS_LOOP_373_14:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46261:13: warning: Added loop label VITIS_LOOP_375_14:   [xilinx-label-all-loops]
             for (int c = 0; c < channels; c++) {
             ^~~
-            VITIS_LOOP_373_14: 
+            VITIS_LOOP_375_14: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46261:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46263:2: warning: Added loop label VITIS_LOOP_375_15:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46263:2: warning: Added loop label VITIS_LOOP_377_15:   [xilinx-label-all-loops]
  for (int x = 0; x < width; x++) {
  ^~~
- VITIS_LOOP_375_15: 
+ VITIS_LOOP_377_15: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46263:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46268:13: warning: Added loop label VITIS_LOOP_380_16:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46268:13: warning: Added loop label VITIS_LOOP_382_16:   [xilinx-label-all-loops]
             for (int x = 0; x < width; x++) {
             ^~~
-            VITIS_LOOP_380_16: 
+            VITIS_LOOP_382_16: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46268:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46269:17: warning: Added loop label VITIS_LOOP_381_17:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46269:17: warning: Added loop label VITIS_LOOP_383_17:   [xilinx-label-all-loops]
                 for (int c = 0; c < channels; c++) line_buf[idx_top][x][c] = fm_t(0);
                 ^~~
-                VITIS_LOOP_381_17: 
+                VITIS_LOOP_383_17: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46269:17: note: FIX-IT applied suggested code changes
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46294:53: error: Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
                                                     ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46300:5: warning: Added loop label VITIS_LOOP_412_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46300:5: warning: Added loop label VITIS_LOOP_414_1:   [xilinx-label-all-loops]
     for (int y = 0; y < height + 1; y++) {
     ^~~
-    VITIS_LOOP_412_1: 
+    VITIS_LOOP_414_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46300:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46301:9: warning: Added loop label VITIS_LOOP_413_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46301:9: warning: Added loop label VITIS_LOOP_415_2:   [xilinx-label-all-loops]
         for (int x = 0; x < width; x++) {
         ^~~
-        VITIS_LOOP_413_2: 
+        VITIS_LOOP_415_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46301:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46313:17: warning: Added loop label VITIS_LOOP_425_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46313:17: warning: Added loop label VITIS_LOOP_427_3:   [xilinx-label-all-loops]
                 for (int c = 0; c < 16; c++) zero_p.ch[c] = fm_t(0);
                 ^~~
-                VITIS_LOOP_425_3: 
+                VITIS_LOOP_427_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46313:17: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46322:17: warning: Added loop label VITIS_LOOP_434_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46322:17: warning: Added loop label VITIS_LOOP_436_4:   [xilinx-label-all-loops]
                 for (int c = 0; c < 16; c++) {
                 ^~~
-                VITIS_LOOP_434_4: 
+                VITIS_LOOP_436_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46322:17: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46332:25: warning: Added loop label VITIS_LOOP_444_5:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46332:25: warning: Added loop label VITIS_LOOP_446_5:   [xilinx-label-all-loops]
                         for (int ky = 0; ky < 3; ky++) {
                         ^~~
-                        VITIS_LOOP_444_5: 
+                        VITIS_LOOP_446_5: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46332:25: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46333:29: warning: Added loop label VITIS_LOOP_445_6:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46333:29: warning: Added loop label VITIS_LOOP_447_6:   [xilinx-label-all-loops]
                             for (int kx = 0; kx < 3; kx++) {
                             ^~~
-                            VITIS_LOOP_445_6: 
+                            VITIS_LOOP_447_6: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46333:29: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46386:5: warning: Added loop label VITIS_LOOP_498_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46386:5: warning: Added loop label VITIS_LOOP_500_1:   [xilinx-label-all-loops]
     for (int pix = 0; pix < npix; pix++) {
     ^~~
-    VITIS_LOOP_498_1: 
+    VITIS_LOOP_500_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46386:5: note: FIX-IT applied suggested code changes
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46398:54: error: Invalid Directive: for current device, ram_1p + lutram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS BIND_STORAGE variable = local_out type = ram_1p impl = lutram
                                                      ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46401:2: warning: Added loop label VITIS_LOOP_513_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46401:2: warning: Added loop label VITIS_LOOP_515_2:   [xilinx-label-all-loops]
  for (int oc = 0; oc < 16; oc++) {
  ^~~
- VITIS_LOOP_513_2: 
+ VITIS_LOOP_515_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46401:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46407:13: warning: Added loop label VITIS_LOOP_519_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46407:13: warning: Added loop label VITIS_LOOP_521_3:   [xilinx-label-all-loops]
             for (int ic = 0; ic < in_ch; ic++) {
             ^~~
-            VITIS_LOOP_519_3: 
+            VITIS_LOOP_521_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46407:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46412:17: warning: Added loop label VITIS_LOOP_524_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46412:17: warning: Added loop label VITIS_LOOP_526_4:   [xilinx-label-all-loops]
                 for (int oc = 0; oc < out_ch; oc++) {
                 ^~~
-                VITIS_LOOP_524_4: 
+                VITIS_LOOP_526_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46412:17: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46426:13: warning: Added loop label VITIS_LOOP_538_5:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46426:13: warning: Added loop label VITIS_LOOP_540_5:   [xilinx-label-all-loops]
             for (int oc = 0; oc < 16; oc++) {
             ^~~
-            VITIS_LOOP_538_5: 
+            VITIS_LOOP_540_5: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46426:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46443:5: warning: Added loop label VITIS_LOOP_555_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46443:5: warning: Added loop label VITIS_LOOP_557_1:   [xilinx-label-all-loops]
     for (int w = 0; w < num_words; w++) {
     ^~~
-    VITIS_LOOP_555_1: 
+    VITIS_LOOP_557_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46443:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46448:9: warning: Added loop label VITIS_LOOP_560_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46448:9: warning: Added loop label VITIS_LOOP_562_2:   [xilinx-label-all-loops]
         for (int k = 0; k < 8; k++) {
         ^~~
-        VITIS_LOOP_560_2: 
+        VITIS_LOOP_562_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46448:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46463:13: warning: Added loop label VITIS_LOOP_575_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46463:13: warning: Added loop label VITIS_LOOP_577_3:   [xilinx-label-all-loops]
             for (int iter = 0; iter < 8; iter++) {
             ^~~
-            VITIS_LOOP_575_3: 
+            VITIS_LOOP_577_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46463:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46571:5: warning: Added loop label VITIS_LOOP_683_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46571:5: warning: Added loop label VITIS_LOOP_685_1:   [xilinx-label-all-loops]
     for (int i = 0; i < npix; i++) {
     ^~~
-    VITIS_LOOP_683_1: 
+    VITIS_LOOP_685_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46571:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46576:13: warning: Added loop label VITIS_LOOP_688_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46576:13: warning: Added loop label VITIS_LOOP_690_2:   [xilinx-label-all-loops]
             for (int c = 0; c < out_ch; c++) {
             ^~~
-            VITIS_LOOP_688_2: 
+            VITIS_LOOP_690_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46576:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46584:13: warning: Added loop label VITIS_LOOP_696_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46584:13: warning: Added loop label VITIS_LOOP_698_3:   [xilinx-label-all-loops]
             for (int c = 0; c < out_ch; c++) {
             ^~~
-            VITIS_LOOP_696_3: 
+            VITIS_LOOP_698_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46584:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46591:2: warning: Added loop label VITIS_LOOP_703_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46591:2: warning: Added loop label VITIS_LOOP_705_4:   [xilinx-label-all-loops]
  for (int c = 0; c < 16; c++) p.ch[c] = (c < out_ch) ? p.ch[c] : fm_t(0);
  ^~~
- VITIS_LOOP_703_4: 
+ VITIS_LOOP_705_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46591:2: note: FIX-IT applied suggested code changes
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46611:54: error: Invalid Directive: for current device, ram_1p + lutram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS BIND_STORAGE variable = local_buf type = ram_1p impl = lutram
                                                      ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46613:2: warning: Added loop label VITIS_LOOP_725_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46613:2: warning: Added loop label VITIS_LOOP_727_1:   [xilinx-label-all-loops]
  for (int i = 0; i < npix; i += TILE) {
  ^~~
- VITIS_LOOP_725_1: 
+ VITIS_LOOP_727_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46613:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46618:9: warning: Added loop label VITIS_LOOP_730_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46618:9: warning: Added loop label VITIS_LOOP_732_2:   [xilinx-label-all-loops]
         for (int j = 0; j < chunk; j++) {
         ^~~
-        VITIS_LOOP_730_2: 
+        VITIS_LOOP_732_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46618:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46621:13: warning: Added loop label VITIS_LOOP_733_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46621:13: warning: Added loop label VITIS_LOOP_735_3:   [xilinx-label-all-loops]
             for (int c = 0; c < 3; c++) {
             ^~~
-            VITIS_LOOP_733_3: 
+            VITIS_LOOP_735_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46621:13: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46631:9: warning: Added loop label VITIS_LOOP_743_4:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46631:9: warning: Added loop label VITIS_LOOP_745_4:   [xilinx-label-all-loops]
         for (int c = 0; c < 3; c++) {
         ^~~
-        VITIS_LOOP_743_4: 
+        VITIS_LOOP_745_4: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46631:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46633:2: warning: Added loop label VITIS_LOOP_745_5:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46633:2: warning: Added loop label VITIS_LOOP_747_5:   [xilinx-label-all-loops]
  for (int j = 0; j < chunk; j++) {
  ^~~
- VITIS_LOOP_745_5: 
+ VITIS_LOOP_747_5: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46633:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46651:5: warning: Added loop label VITIS_LOOP_763_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46651:5: warning: Added loop label VITIS_LOOP_765_1:   [xilinx-label-all-loops]
     for (int i = 0; i < npix; i++) {
     ^~~
-    VITIS_LOOP_763_1: 
+    VITIS_LOOP_765_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46651:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46656:9: warning: Added loop label VITIS_LOOP_768_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46656:9: warning: Added loop label VITIS_LOOP_770_2:   [xilinx-label-all-loops]
         for (int c = 0; c < 3; c++) {
         ^~~
-        VITIS_LOOP_768_2: 
+        VITIS_LOOP_770_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46656:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46674:9: warning: Added loop label VITIS_LOOP_786_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46674:9: warning: Added loop label VITIS_LOOP_788_3:   [xilinx-label-all-loops]
         for (int k = count; k < 8; k++) chunks[k] = 0;
         ^~~
-        VITIS_LOOP_786_3: 
+        VITIS_LOOP_788_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46674:9: note: FIX-IT applied suggested code changes
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46683:53: error: Invalid Directive: for current device, ram_1p + bram is invalid combination for BIND_STORAGE's option 'type + impl' [clang-diagnostic-error]
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
                                                     ^
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46693:5: warning: Added loop label VITIS_LOOP_805_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46693:5: warning: Added loop label VITIS_LOOP_807_1:   [xilinx-label-all-loops]
     for (int r = 0; r < height; r++) {
     ^~~
-    VITIS_LOOP_805_1: 
+    VITIS_LOOP_807_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46693:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46695:9: warning: Added loop label VITIS_LOOP_807_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46695:9: warning: Added loop label VITIS_LOOP_809_2:   [xilinx-label-all-loops]
         for (int c = 0; c < width; c++) {
         ^~~
-        VITIS_LOOP_807_2: 
+        VITIS_LOOP_809_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46695:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46721:2: warning: Added loop label VITIS_LOOP_833_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46721:2: warning: Added loop label VITIS_LOOP_835_1:   [xilinx-label-all-loops]
  for (int i = 0; i < npix; i++) {
  ^~~
- VITIS_LOOP_833_1: 
+ VITIS_LOOP_835_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46721:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46727:9: warning: Added loop label VITIS_LOOP_839_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46727:9: warning: Added loop label VITIS_LOOP_841_2:   [xilinx-label-all-loops]
         for (int c = 0; c < 8; c++) {
         ^~~
-        VITIS_LOOP_839_2: 
+        VITIS_LOOP_841_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46727:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46731:9: warning: Added loop label VITIS_LOOP_843_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46731:9: warning: Added loop label VITIS_LOOP_845_3:   [xilinx-label-all-loops]
         for (int c = 0; c < 8; c++) {
         ^~~
-        VITIS_LOOP_843_3: 
+        VITIS_LOOP_845_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46731:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46742:2: warning: Added loop label VITIS_LOOP_854_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46742:2: warning: Added loop label VITIS_LOOP_856_1:   [xilinx-label-all-loops]
  for (int i = 0; i < npix; i++) {
  ^~~
- VITIS_LOOP_854_1: 
+ VITIS_LOOP_856_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46742:2: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46748:9: warning: Added loop label VITIS_LOOP_860_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46748:9: warning: Added loop label VITIS_LOOP_862_2:   [xilinx-label-all-loops]
         for (int c = 0; c < 8; c++) {
         ^~~
-        VITIS_LOOP_860_2: 
+        VITIS_LOOP_862_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46748:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46751:9: warning: Added loop label VITIS_LOOP_863_3:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46751:9: warning: Added loop label VITIS_LOOP_865_3:   [xilinx-label-all-loops]
         for (int c = 0; c < 8; c++) {
         ^~~
-        VITIS_LOOP_863_3: 
+        VITIS_LOOP_865_3: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46751:9: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46762:5: warning: Added loop label VITIS_LOOP_874_1:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46762:5: warning: Added loop label VITIS_LOOP_876_1:   [xilinx-label-all-loops]
     for(int i=0; i<n; i++) {
     ^~~
-    VITIS_LOOP_874_1: 
+    VITIS_LOOP_876_1: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46762:5: note: FIX-IT applied suggested code changes
-/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46767:9: warning: Added loop label VITIS_LOOP_879_2:   [xilinx-label-all-loops]
+/home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46767:9: warning: Added loop label VITIS_LOOP_881_2:   [xilinx-label-all-loops]
         for(int c=0; c<16; c++) po.ch[c] = p1.ch[c] + p2.ch[c];
         ^~~
-        VITIS_LOOP_879_2: 
+        VITIS_LOOP_881_2: 
 /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp:46767:9: note: FIX-IT applied suggested code changes

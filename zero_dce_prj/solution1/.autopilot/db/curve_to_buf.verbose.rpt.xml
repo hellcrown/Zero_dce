@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'curve_to_buf'" level="0">
-<item name = "Date">Fri Feb  6 08:57:09 2026
+<item name = "Date">Fri Feb  6 09:29:58 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -31,15 +31,15 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206">curve_to_buf_Pipeline_VITIS_LOOP_733_3, 10, 10, 0.200 us, 0.200 us, 4, 4, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206">curve_to_buf_Pipeline_VITIS_LOOP_735_3, 10, 10, 0.200 us, 0.200 us, 4, 4, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_725_1">9, 157034741760, 9 ~ 585, -, -, 1 ~ 268435456, no</column>
-<column name=" + VITIS_LOOP_730_2">0, 192, 12, -, -, 0 ~ 16, no</column>
-<column name=" + VITIS_LOOP_743_4">6, 390, 2 ~ 130, -, -, 3, no</column>
-<column name="  ++ VITIS_LOOP_745_5">0, 128, 8, -, -, 0 ~ 16, no</column>
+<column name="- VITIS_LOOP_727_1">9, 157034741760, 9 ~ 585, -, -, 1 ~ 268435456, no</column>
+<column name=" + VITIS_LOOP_732_2">0, 192, 12, -, -, 0 ~ 16, no</column>
+<column name=" + VITIS_LOOP_745_4">6, 390, 2 ~ 130, -, -, 3, no</column>
+<column name="  ++ VITIS_LOOP_747_5">0, 128, 8, -, -, 0 ~ 16, no</column>
 </table>
 </item>
 </section>
@@ -66,7 +66,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206">curve_to_buf_Pipeline_VITIS_LOOP_733_3, 1, 2, 211, 572, 0</column>
+<column name="grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206">curve_to_buf_Pipeline_VITIS_LOOP_735_3, 1, 2, 211, 572, 0</column>
 <column name="partset_128ns_128ns_16ns_32ns_128_1_1_U259">partset_128ns_128ns_16ns_32ns_128_1_1, 0, 0, 0, 143, 0</column>
 </table>
 </item>
@@ -85,24 +85,24 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln641_fu_362_p2">+, 0, 0, 32, 32, 32</column>
-<column name="add_ln643_fu_417_p2">+, 0, 0, 71, 64, 64</column>
-<column name="add_ln725_fu_302_p2">+, 0, 0, 39, 32, 5</column>
-<column name="add_ln730_fu_271_p2">+, 0, 0, 13, 5, 1</column>
-<column name="add_ln743_fu_288_p2">+, 0, 0, 10, 2, 1</column>
-<column name="add_ln745_fu_321_p2">+, 0, 0, 13, 5, 1</column>
-<column name="add_ln746_1_fu_385_p2">+, 0, 0, 7, 6, 6</column>
-<column name="add_ln746_fu_335_p2">+, 0, 0, 38, 31, 31</column>
-<column name="sub_ln727_fu_243_p2">-, 0, 0, 39, 32, 32</column>
-<column name="sub_ln746_1_fu_379_p2">-, 0, 0, 7, 6, 6</column>
-<column name="sub_ln746_fu_356_p2">-, 0, 0, 32, 32, 32</column>
-<column name="icmp_ln725_fu_234_p2">icmp, 0, 0, 40, 33, 33</column>
-<column name="icmp_ln727_fu_248_p2">icmp, 0, 0, 39, 32, 5</column>
-<column name="icmp_ln730_fu_266_p2">icmp, 0, 0, 39, 32, 32</column>
-<column name="icmp_ln743_fu_282_p2">icmp, 0, 0, 10, 2, 2</column>
-<column name="icmp_ln745_fu_316_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="add_ln643_fu_362_p2">+, 0, 0, 32, 32, 32</column>
+<column name="add_ln645_fu_417_p2">+, 0, 0, 71, 64, 64</column>
+<column name="add_ln727_fu_302_p2">+, 0, 0, 39, 32, 5</column>
+<column name="add_ln732_fu_271_p2">+, 0, 0, 13, 5, 1</column>
+<column name="add_ln745_fu_288_p2">+, 0, 0, 10, 2, 1</column>
+<column name="add_ln747_fu_321_p2">+, 0, 0, 13, 5, 1</column>
+<column name="add_ln748_1_fu_385_p2">+, 0, 0, 7, 6, 6</column>
+<column name="add_ln748_fu_335_p2">+, 0, 0, 38, 31, 31</column>
+<column name="sub_ln729_fu_243_p2">-, 0, 0, 39, 32, 32</column>
+<column name="sub_ln748_1_fu_379_p2">-, 0, 0, 7, 6, 6</column>
+<column name="sub_ln748_fu_356_p2">-, 0, 0, 32, 32, 32</column>
+<column name="icmp_ln727_fu_234_p2">icmp, 0, 0, 40, 33, 33</column>
+<column name="icmp_ln729_fu_248_p2">icmp, 0, 0, 39, 32, 5</column>
+<column name="icmp_ln732_fu_266_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln745_fu_282_p2">icmp, 0, 0, 10, 2, 2</column>
+<column name="icmp_ln747_fu_316_p2">icmp, 0, 0, 39, 32, 32</column>
 <column name="chunk_fu_254_p3">select, 0, 0, 32, 1, 5</column>
-<column name="shl_ln645_fu_468_p2">shl, 0, 0, 35, 2, 16</column>
+<column name="shl_ln647_fu_468_p2">shl, 0, 0, 35, 2, 16</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -122,25 +122,25 @@
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="add_ln730_reg_526">5, 0, 5, 0</column>
-<column name="add_ln743_reg_539">2, 0, 2, 0</column>
-<column name="add_ln745_reg_557">5, 0, 5, 0</column>
+<column name="add_ln732_reg_526">5, 0, 5, 0</column>
+<column name="add_ln745_reg_539">2, 0, 2, 0</column>
+<column name="add_ln747_reg_557">5, 0, 5, 0</column>
 <column name="ap_CS_fsm">13, 0, 13, 0</column>
 <column name="c_2_reg_184">2, 0, 2, 0</column>
 <column name="chunk_reg_517">32, 0, 32, 0</column>
 <column name="empty_reg_531">4, 0, 4, 0</column>
-<column name="grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg">1, 0, 1, 0</column>
 <column name="i_fu_126">32, 0, 32, 0</column>
 <column name="j_1_reg_195">5, 0, 5, 0</column>
 <column name="j_reg_173">5, 0, 5, 0</column>
-<column name="sext_ln725_reg_501">33, 0, 33, 0</column>
-<column name="shl_ln645_reg_584">16, 0, 16, 0</column>
-<column name="trunc_ln645_reg_572">3, 0, 3, 0</column>
-<column name="trunc_ln725_reg_512">31, 0, 31, 0</column>
+<column name="sext_ln727_reg_501">33, 0, 33, 0</column>
+<column name="shl_ln647_reg_584">16, 0, 16, 0</column>
+<column name="trunc_ln647_reg_572">3, 0, 3, 0</column>
+<column name="trunc_ln727_reg_512">31, 0, 31, 0</column>
 <column name="trunc_ln_reg_567">60, 0, 60, 0</column>
 <column name="w_reg_589">128, 0, 128, 0</column>
-<column name="zext_ln743_1_reg_549">2, 0, 32, 30</column>
-<column name="zext_ln743_reg_544">2, 0, 6, 4</column>
+<column name="zext_ln745_1_reg_549">2, 0, 32, 30</column>
+<column name="zext_ln745_reg_544">2, 0, 6, 4</column>
 </table>
 </item>
 </section>

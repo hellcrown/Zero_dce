@@ -18,5 +18,11 @@
     <clockList>
         <clock name="default" period="20" default="false"/>
     </clockList>
+    <Simulation argv="">
+        <SimFlow name="cosim" setup="false" dumpTrace="all" optimizeCompile="true" ldflags="" mflags="" compiledLibrary="" toolName="vivado_simulator">
+            <Rtl name="verilog" active="true"/>
+            <Rtl name="vhdl" active="false"/>
+        </SimFlow>
+    </Simulation>
 </AutoPilot:solution>
 

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'write_stream_to_mem'" level="0">
-<item name = "Date">Fri Feb  6 08:57:02 2026
+<item name = "Date">Fri Feb  6 09:29:51 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -31,7 +31,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65">write_stream_to_mem_Pipeline_VITIS_LOOP_854_1, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65">write_stream_to_mem_Pipeline_VITIS_LOOP_856_1, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">

@@ -178,10 +178,10 @@ entry:3 %in_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_ddr
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="256" op_4_bw="32">
 <![CDATA[
-entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
+entry:14 %call_ln902 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln900"/></StgValue>
+<StgValue><ssdm name="call_ln902"/></StgValue>
 </operation>
 </state>
 
@@ -196,10 +196,10 @@ entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_r
 
 <Node id="25" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="256" op_4_bw="32">
 <![CDATA[
-entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
+entry:14 %call_ln902 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_read, i256 %s_in, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln900"/></StgValue>
+<StgValue><ssdm name="call_ln902"/></StgValue>
 </operation>
 </state>
 
@@ -214,10 +214,10 @@ entry:14 %call_ln900 = call void @read_mem_to_stream, i128 %gmem1, i64 %in_ddr_r
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="8" op_4_bw="7" op_5_bw="8" op_6_bw="7" op_7_bw="31" op_8_bw="31" op_9_bw="16" op_10_bw="0" op_11_bw="0">
 <![CDATA[
-entry:15 %call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
+entry:15 %call_ln904 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
 
 ]]></Node>
-<StgValue><ssdm name="call_ln902"/></StgValue>
+<StgValue><ssdm name="call_ln904"/></StgValue>
 </operation>
 </state>
 
@@ -232,10 +232,10 @@ entry:15 %call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i
 
 <Node id="26" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="8" op_4_bw="7" op_5_bw="8" op_6_bw="7" op_7_bw="31" op_8_bw="31" op_9_bw="16" op_10_bw="0" op_11_bw="0">
 <![CDATA[
-entry:15 %call_ln902 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
+entry:15 %call_ln904 = call void @fused_conv_block.3, i256 %s_in, i256 %s_out, i8 %dw_w, i7 %dw_b, i8 %pw_w, i7 %pw_b, i31 %height_read, i31 %width_read, i16 %line_buf
 
 ]]></Node>
-<StgValue><ssdm name="call_ln902"/></StgValue>
+<StgValue><ssdm name="call_ln904"/></StgValue>
 </operation>
 </state>
 
@@ -265,10 +265,10 @@ entry:2 %out_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_ddr
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="128" op_3_bw="64" op_4_bw="32" op_5_bw="0" op_6_bw="0">
 <![CDATA[
-entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
+entry:16 %call_ln906 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln904"/></StgValue>
+<StgValue><ssdm name="call_ln906"/></StgValue>
 </operation>
 </state>
 
@@ -283,7 +283,7 @@ entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1,
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:6 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -358,10 +358,10 @@ entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %
 
 <Node id="27" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="128" op_3_bw="64" op_4_bw="32" op_5_bw="0" op_6_bw="0">
 <![CDATA[
-entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
+entry:16 %call_ln906 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1, i64 %out_ddr_read, i32 %npix
 
 ]]></Node>
-<StgValue><ssdm name="call_ln904"/></StgValue>
+<StgValue><ssdm name="call_ln906"/></StgValue>
 </operation>
 
 <operation id="28" st_id="7" stage="1" lat="1">
@@ -373,10 +373,10 @@ entry:16 %call_ln904 = call void @write_stream_to_mem, i256 %s_out, i128 %gmem1,
 
 <Node id="28" bw="0">
 <![CDATA[
-entry:17 %ret_ln905 = ret
+entry:17 %ret_ln907 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln905"/></StgValue>
+<StgValue><ssdm name="ret_ln907"/></StgValue>
 </operation>
 </state>
 </state_list>

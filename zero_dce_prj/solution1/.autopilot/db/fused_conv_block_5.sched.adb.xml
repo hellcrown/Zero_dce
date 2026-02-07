@@ -139,10 +139,10 @@ entry:15 %temp_stream2 = alloca i64 1
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="16" op_6_bw="31" op_7_bw="31" op_8_bw="7" op_9_bw="7">
 <![CDATA[
-entry:18 %call_ln674 = call void @depthwise_3x3_stream.6, i256 %s_in, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w
+entry:18 %call_ln676 = call void @depthwise_3x3_stream.6, i256 %s_in, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln674"/></StgValue>
+<StgValue><ssdm name="call_ln676"/></StgValue>
 </operation>
 
 <operation id="14" st_id="1" stage="1" lat="1">
@@ -172,10 +172,10 @@ entry:20 %mul_loc_channel = call i32 @fused_conv_block_Block_entry_proc.6, i31 %
 
 <Node id="28" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="16" op_6_bw="31" op_7_bw="31" op_8_bw="7" op_9_bw="7">
 <![CDATA[
-entry:18 %call_ln674 = call void @depthwise_3x3_stream.6, i256 %s_in, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w
+entry:18 %call_ln676 = call void @depthwise_3x3_stream.6, i256 %s_in, i256 %temp_stream, i31 %height_read, i31 %width_read, i16 %line_buf, i31 %height_c, i31 %width_c, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln674"/></StgValue>
+<StgValue><ssdm name="call_ln676"/></StgValue>
 </operation>
 </state>
 
@@ -190,10 +190,10 @@ entry:18 %call_ln674 = call void @depthwise_3x3_stream.6, i256 %s_in, i256 %temp
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="8" op_6_bw="8" op_7_bw="0" op_8_bw="0" op_9_bw="0">
 <![CDATA[
-entry:19 %call_ln677 = call void @pointwise_1x1_stream.7, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i8 %e_conv1_point_b, i8 %e_conv1_point_w
+entry:19 %call_ln679 = call void @pointwise_1x1_stream.7, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i8 %e_conv1_point_b, i8 %e_conv1_point_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln677"/></StgValue>
+<StgValue><ssdm name="call_ln679"/></StgValue>
 </operation>
 </state>
 
@@ -208,10 +208,10 @@ entry:19 %call_ln677 = call void @pointwise_1x1_stream.7, i256 %temp_stream, i25
 
 <Node id="29" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="256" op_3_bw="31" op_4_bw="31" op_5_bw="8" op_6_bw="8" op_7_bw="0" op_8_bw="0" op_9_bw="0">
 <![CDATA[
-entry:19 %call_ln677 = call void @pointwise_1x1_stream.7, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i8 %e_conv1_point_b, i8 %e_conv1_point_w
+entry:19 %call_ln679 = call void @pointwise_1x1_stream.7, i256 %temp_stream, i256 %temp_stream2, i31 %height_c, i31 %width_c, i8 %e_conv1_point_b, i8 %e_conv1_point_w
 
 ]]></Node>
-<StgValue><ssdm name="call_ln677"/></StgValue>
+<StgValue><ssdm name="call_ln679"/></StgValue>
 </operation>
 </state>
 
@@ -226,10 +226,10 @@ entry:19 %call_ln677 = call void @pointwise_1x1_stream.7, i256 %temp_stream, i25
 
 <Node id="31" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="256" op_3_bw="256" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:21 %call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out
+entry:21 %call_ln685 = call void @fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out
 
 ]]></Node>
-<StgValue><ssdm name="call_ln683"/></StgValue>
+<StgValue><ssdm name="call_ln685"/></StgValue>
 </operation>
 </state>
 
@@ -424,10 +424,10 @@ entry:17 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %
 
 <Node id="31" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="256" op_3_bw="256" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:21 %call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out
+entry:21 %call_ln685 = call void @fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3, i32 %mul_loc_channel, i256 %temp_stream2, i256 %s_out
 
 ]]></Node>
-<StgValue><ssdm name="call_ln683"/></StgValue>
+<StgValue><ssdm name="call_ln685"/></StgValue>
 </operation>
 
 <operation id="32" st_id="6" stage="1" lat="1">
@@ -439,10 +439,10 @@ entry:21 %call_ln683 = call void @fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3,
 
 <Node id="32" bw="0">
 <![CDATA[
-entry:22 %ret_ln714 = ret
+entry:22 %ret_ln716 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln714"/></StgValue>
+<StgValue><ssdm name="ret_ln716"/></StgValue>
 </operation>
 </state>
 </state_list>

@@ -1,9 +1,9 @@
 {
   "0": {
     "basicblocks": 5,
-    "calls": "10 18 13 13 13 14 14 4 29",
+    "calls": "10 14 21 21 21 27 27 26 19",
     "file": "zero_dce.cpp",
-    "fileloc": 980,
+    "fileloc": 982,
     "instructions": 80,
     "loads": {
       "L": 2
@@ -15,134 +15,28 @@
     "total_instructions": 14477
   },
   "1": {
-    "basicblocks": 25,
+    "basicblocks": 1,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 399,
-    "instructions": 261,
-    "loads": {
-      "G": 1,
-      "L": 18
-    },
+    "fileloc": 401,
+    "instructions": 2,
     "name": "depthwise_3x3_stream",
-    "stores": {
-      "G": 32,
-      "L": 1
-    },
-    "total_instructions": 469
+    "total_instructions": 2
   },
   "10": {
     "basicblocks": 1,
-    "calls": "12",
+    "calls": "8",
     "file": "zero_dce.cpp",
-    "fileloc": 205,
+    "fileloc": 207,
     "instructions": 2,
     "name": "downsample_to_ddr",
     "total_instructions": 190
   },
   "11": {
-    "basicblocks": 25,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 490,
-    "instructions": 226,
-    "loads": {
-      "G": 2,
-      "L": 19
-    },
-    "name": "pointwise_1x1_stream",
-    "stores": {
-      "L": 22
-    },
-    "total_instructions": 434
-  },
-  "12": {
-    "basicblocks": 17,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 163,
-    "instructions": 188,
-    "loads": {
-      "L": 1
-    },
-    "name": "downsample_12x",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 188
-  },
-  "13": {
-    "basicblocks": 1,
-    "calls": "28 23 2",
-    "file": "zero_dce.cpp",
-    "fileloc": 886,
-    "instructions": 11,
-    "name": "run_layer_ddr_to_ddr<16, 16>",
-    "total_instructions": 1508
-  },
-  "14": {
-    "basicblocks": 1,
-    "calls": "28 28 24 6 2",
-    "file": "zero_dce.cpp",
-    "fileloc": 909,
-    "instructions": 19,
-    "name": "run_concat_layer_ddr<16, 16>",
-    "total_instructions": 2386
-  },
-  "15": {
-    "basicblocks": 21,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 490,
-    "instructions": 218,
-    "loads": {
-      "L": 21
-    },
-    "name": "pointwise_1x1_stream",
-    "stores": {
-      "L": 22
-    },
-    "total_instructions": 426
-  },
-  "16": {
-    "basicblocks": 21,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 490,
-    "instructions": 218,
-    "loads": {
-      "G": 2,
-      "L": 19
-    },
-    "name": "pointwise_1x1_stream",
-    "stores": {
-      "L": 22
-    },
-    "total_instructions": 426
-  },
-  "17": {
-    "basicblocks": 4,
-    "calls": "26 16",
-    "file": "zero_dce.cpp",
-    "fileloc": 659,
-    "instructions": 90,
-    "name": "fused_conv_block",
-    "total_instructions": 1199
-  },
-  "18": {
-    "basicblocks": 1,
-    "calls": "28 17 2",
-    "file": "zero_dce.cpp",
-    "fileloc": 886,
-    "instructions": 11,
-    "name": "run_layer_ddr_to_ddr<3, 16>",
-    "total_instructions": 1514
-  },
-  "19": {
     "basicblocks": 10,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 548,
+    "fileloc": 550,
     "instructions": 97,
     "loads": {
       "L": 1
@@ -153,20 +47,11 @@
     },
     "total_instructions": 97
   },
-  "2": {
-    "basicblocks": 5,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 852,
-    "instructions": 41,
-    "name": "write_stream_to_mem",
-    "total_instructions": 137
-  },
-  "20": {
+  "12": {
     "basicblocks": 25,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 399,
+    "fileloc": 401,
     "instructions": 261,
     "loads": {
       "G": 1,
@@ -179,66 +64,47 @@
     },
     "total_instructions": 469
   },
-  "21": {
+  "13": {
     "basicblocks": 1,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 399,
-    "instructions": 2,
-    "name": "depthwise_3x3_stream",
-    "total_instructions": 2
+    "fileloc": 492,
+    "instructions": 1,
+    "name": "pointwise_1x1_stream",
+    "total_instructions": 1
   },
-  "22": {
-    "basicblocks": 23,
-    "calls": "",
+  "14": {
+    "basicblocks": 1,
+    "calls": "29 24 7",
     "file": "zero_dce.cpp",
-    "fileloc": 718,
-    "instructions": 338,
-    "loads": {
-      "G": 3,
-      "L": 3
-    },
-    "name": "curve_to_buf",
-    "stores": {
-      "L": 18
-    },
-    "total_instructions": 434
+    "fileloc": 888,
+    "instructions": 11,
+    "name": "run_layer_ddr_to_ddr<3, 16>",
+    "total_instructions": 1514
   },
-  "23": {
+  "15": {
     "basicblocks": 4,
-    "calls": "1 27",
+    "calls": "12 28",
     "file": "zero_dce.cpp",
-    "fileloc": 659,
-    "instructions": 90,
+    "fileloc": 661,
+    "instructions": 35,
     "name": "fused_conv_block",
-    "total_instructions": 1193
+    "total_instructions": 1146
   },
-  "24": {
+  "16": {
     "basicblocks": 5,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 873,
+    "fileloc": 875,
     "instructions": 399,
     "name": "concat_op",
     "total_instructions": 703
   },
-  "25": {
-    "basicblocks": 44,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 752,
-    "instructions": 302,
-    "name": "input_to_img_buf",
-    "stores": {
-      "L": 4
-    },
-    "total_instructions": 302
-  },
-  "26": {
+  "17": {
     "basicblocks": 28,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 399,
+    "fileloc": 401,
     "instructions": 267,
     "loads": {
       "G": 3,
@@ -251,35 +117,23 @@
     },
     "total_instructions": 475
   },
-  "27": {
-    "basicblocks": 21,
+  "18": {
+    "basicblocks": 44,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 490,
-    "instructions": 218,
-    "loads": {
-      "L": 21
-    },
-    "name": "pointwise_1x1_stream",
+    "fileloc": 754,
+    "instructions": 302,
+    "name": "input_to_img_buf",
     "stores": {
-      "L": 22
+      "L": 4
     },
-    "total_instructions": 426
+    "total_instructions": 302
   },
-  "28": {
-    "basicblocks": 5,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 831,
-    "instructions": 55,
-    "name": "read_mem_to_stream",
-    "total_instructions": 167
-  },
-  "29": {
+  "19": {
     "basicblocks": 15,
-    "calls": "8 25 19",
+    "calls": "3 18 11",
     "file": "zero_dce.cpp",
-    "fileloc": 969,
+    "fileloc": 971,
     "instructions": 239,
     "loads": {
       "L": 3
@@ -290,59 +144,131 @@
     },
     "total_instructions": 761
   },
-  "3": {
-    "basicblocks": 1,
-    "calls": "21 7",
-    "file": "zero_dce.cpp",
-    "fileloc": 659,
-    "instructions": 7,
-    "name": "fused_conv_block",
-    "total_instructions": 10
-  },
-  "4": {
-    "basicblocks": 1,
-    "calls": "28 28 24 9 22",
-    "file": "zero_dce.cpp",
-    "fileloc": 939,
-    "instructions": 19,
-    "name": "run_curve_layer_ddr<16, 3>",
-    "total_instructions": 2636
-  },
-  "5": {
-    "basicblocks": 3,
+  "2": {
+    "basicblocks": 21,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 797,
-    "instructions": 56,
-    "name": "operator()",
-    "stores": {
-      "L": 1
+    "fileloc": 492,
+    "instructions": 218,
+    "loads": {
+      "L": 21
     },
-    "total_instructions": 56
+    "name": "pointwise_1x1_stream",
+    "stores": {
+      "L": 22
+    },
+    "total_instructions": 426
   },
-  "6": {
+  "20": {
     "basicblocks": 4,
-    "calls": "20 15",
+    "calls": "12 2",
     "file": "zero_dce.cpp",
-    "fileloc": 659,
+    "fileloc": 661,
     "instructions": 90,
     "name": "fused_conv_block",
     "total_instructions": 1193
   },
-  "7": {
+  "21": {
     "basicblocks": 1,
+    "calls": "29 22 7",
+    "file": "zero_dce.cpp",
+    "fileloc": 888,
+    "instructions": 11,
+    "name": "run_layer_ddr_to_ddr<16, 16>",
+    "total_instructions": 1508
+  },
+  "22": {
+    "basicblocks": 4,
+    "calls": "23 6",
+    "file": "zero_dce.cpp",
+    "fileloc": 661,
+    "instructions": 90,
+    "name": "fused_conv_block",
+    "total_instructions": 1193
+  },
+  "23": {
+    "basicblocks": 25,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 490,
-    "instructions": 1,
-    "name": "pointwise_1x1_stream",
-    "total_instructions": 1
+    "fileloc": 401,
+    "instructions": 261,
+    "loads": {
+      "G": 1,
+      "L": 18
+    },
+    "name": "depthwise_3x3_stream",
+    "stores": {
+      "G": 32,
+      "L": 1
+    },
+    "total_instructions": 469
   },
-  "8": {
+  "24": {
+    "basicblocks": 4,
+    "calls": "17 9",
+    "file": "zero_dce.cpp",
+    "fileloc": 661,
+    "instructions": 90,
+    "name": "fused_conv_block",
+    "total_instructions": 1199
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "1 13",
+    "file": "zero_dce.cpp",
+    "fileloc": 661,
+    "instructions": 7,
+    "name": "fused_conv_block",
+    "total_instructions": 10
+  },
+  "26": {
+    "basicblocks": 1,
+    "calls": "29 29 16 15 4",
+    "file": "zero_dce.cpp",
+    "fileloc": 941,
+    "instructions": 19,
+    "name": "run_curve_layer_ddr<16, 3>",
+    "total_instructions": 2636
+  },
+  "27": {
+    "basicblocks": 1,
+    "calls": "29 29 16 20 7",
+    "file": "zero_dce.cpp",
+    "fileloc": 911,
+    "instructions": 19,
+    "name": "run_concat_layer_ddr<16, 16>",
+    "total_instructions": 2386
+  },
+  "28": {
+    "basicblocks": 25,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 492,
+    "instructions": 226,
+    "loads": {
+      "G": 2,
+      "L": 19
+    },
+    "name": "pointwise_1x1_stream",
+    "stores": {
+      "L": 22
+    },
+    "total_instructions": 434
+  },
+  "29": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 833,
+    "instructions": 55,
+    "name": "read_mem_to_stream",
+    "total_instructions": 167
+  },
+  "3": {
     "basicblocks": 21,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 212,
+    "fileloc": 214,
     "instructions": 123,
     "loads": {
       "L": 7
@@ -353,13 +279,87 @@
     },
     "total_instructions": 123
   },
-  "9": {
-    "basicblocks": 4,
-    "calls": "20 11",
+  "4": {
+    "basicblocks": 23,
+    "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 659,
-    "instructions": 35,
-    "name": "fused_conv_block",
-    "total_instructions": 1146
+    "fileloc": 720,
+    "instructions": 338,
+    "loads": {
+      "G": 3,
+      "L": 3
+    },
+    "name": "curve_to_buf",
+    "stores": {
+      "L": 18
+    },
+    "total_instructions": 434
+  },
+  "5": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 799,
+    "instructions": 56,
+    "name": "operator()",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 56
+  },
+  "6": {
+    "basicblocks": 21,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 492,
+    "instructions": 218,
+    "loads": {
+      "L": 21
+    },
+    "name": "pointwise_1x1_stream",
+    "stores": {
+      "L": 22
+    },
+    "total_instructions": 426
+  },
+  "7": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 854,
+    "instructions": 41,
+    "name": "write_stream_to_mem",
+    "total_instructions": 137
+  },
+  "8": {
+    "basicblocks": 17,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 165,
+    "instructions": 188,
+    "loads": {
+      "L": 1
+    },
+    "name": "downsample_12x",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 188
+  },
+  "9": {
+    "basicblocks": 21,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 492,
+    "instructions": 218,
+    "loads": {
+      "G": 2,
+      "L": 19
+    },
+    "name": "pointwise_1x1_stream",
+    "stores": {
+      "L": 22
+    },
+    "total_instructions": 426
   }
 }

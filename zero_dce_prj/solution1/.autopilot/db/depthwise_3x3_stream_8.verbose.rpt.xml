@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'depthwise_3x3_stream_8'" level="0">
-<item name = "Date">Fri Feb  6 08:57:08 2026
+<item name = "Date">Fri Feb  6 09:29:57 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -35,11 +35,11 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_412_1">?, ?, 19 ~ ?, -, -, ?, no</column>
-<column name=" + VITIS_LOOP_413_2">17, ?, 17 ~ 745, -, -, 1 ~ ?, no</column>
-<column name="  ++ VITIS_LOOP_434_4">720, 720, 45, -, -, 16, no</column>
-<column name="   +++ VITIS_LOOP_444_5">42, 42, 14, -, -, 3, no</column>
-<column name="    ++++ VITIS_LOOP_445_6">12, 12, 4, -, -, 3, no</column>
+<column name="- VITIS_LOOP_414_1">?, ?, 19 ~ ?, -, -, ?, no</column>
+<column name=" + VITIS_LOOP_415_2">17, ?, 17 ~ 745, -, -, 1 ~ ?, no</column>
+<column name="  ++ VITIS_LOOP_436_4">720, 720, 45, -, -, 16, no</column>
+<column name="   +++ VITIS_LOOP_446_5">42, 42, 14, -, -, 3, no</column>
+<column name="    ++++ VITIS_LOOP_447_6">12, 12, 4, -, -, 3, no</column>
 </table>
 </item>
 </section>
@@ -88,55 +88,55 @@
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
 <column name="acc_11_fu_1715_p2">+, 0, 0, 23, 16, 16</column>
 <column name="add_i_fu_903_p2">+, 0, 0, 39, 32, 1</column>
-<column name="add_ln413_fu_1010_p2">+, 0, 0, 38, 31, 1</column>
-<column name="add_ln421_2_fu_1020_p2">+, 0, 0, 13, 10, 10</column>
-<column name="add_ln421_fu_989_p2">+, 0, 0, 28, 21, 21</column>
-<column name="add_ln434_fu_1414_p2">+, 0, 0, 13, 5, 1</column>
-<column name="add_ln438_fu_1441_p2">+, 0, 0, 15, 8, 8</column>
-<column name="add_ln444_fu_1465_p2">+, 0, 0, 10, 2, 1</column>
-<column name="add_ln445_fu_1514_p2">+, 0, 0, 10, 2, 1</column>
-<column name="add_ln456_2_fu_1583_p2">+, 0, 0, 10, 10, 2</column>
-<column name="add_ln456_fu_1528_p2">+, 0, 0, 39, 32, 32</column>
-<column name="add_ln462_2_fu_1612_p2">+, 0, 0, 17, 14, 14</column>
-<column name="add_ln462_fu_1598_p2">+, 0, 0, 10, 10, 10</column>
-<column name="add_ln467_2_fu_1560_p2">+, 0, 0, 13, 4, 4</column>
-<column name="add_ln467_fu_1569_p2">+, 0, 0, 15, 8, 8</column>
-<column name="add_ln469_2_fu_1666_p2">+, 0, 0, 31, 24, 24</column>
-<column name="add_ln469_fu_1672_p2">+, 0, 0, 32, 25, 25</column>
+<column name="add_ln415_fu_1010_p2">+, 0, 0, 38, 31, 1</column>
+<column name="add_ln423_2_fu_1020_p2">+, 0, 0, 13, 10, 10</column>
+<column name="add_ln423_fu_989_p2">+, 0, 0, 28, 21, 21</column>
+<column name="add_ln436_fu_1414_p2">+, 0, 0, 13, 5, 1</column>
+<column name="add_ln440_fu_1441_p2">+, 0, 0, 15, 8, 8</column>
+<column name="add_ln446_fu_1465_p2">+, 0, 0, 10, 2, 1</column>
+<column name="add_ln447_fu_1514_p2">+, 0, 0, 10, 2, 1</column>
+<column name="add_ln458_2_fu_1583_p2">+, 0, 0, 10, 10, 2</column>
+<column name="add_ln458_fu_1528_p2">+, 0, 0, 39, 32, 32</column>
+<column name="add_ln464_2_fu_1612_p2">+, 0, 0, 17, 14, 14</column>
+<column name="add_ln464_fu_1598_p2">+, 0, 0, 10, 10, 10</column>
+<column name="add_ln469_2_fu_1560_p2">+, 0, 0, 13, 4, 4</column>
+<column name="add_ln469_fu_1569_p2">+, 0, 0, 15, 8, 8</column>
+<column name="add_ln471_2_fu_1666_p2">+, 0, 0, 31, 24, 24</column>
+<column name="add_ln471_fu_1672_p2">+, 0, 0, 32, 25, 25</column>
 <column name="y_4_fu_954_p2">+, 0, 0, 38, 31, 1</column>
 <column name="empty_138_fu_1483_p2">-, 0, 0, 13, 4, 4</column>
-<column name="and_ln460_fu_1554_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln469_2_fu_1778_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln469_fu_1761_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln462_fu_1554_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln471_2_fu_1778_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln471_fu_1761_p2">and, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state3">and, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state33">and, 0, 0, 2, 1, 1</column>
 <column name="ap_condition_573">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op151_read_state3">and, 0, 0, 2, 1, 1</column>
 <column name="cmp18_i_fu_999_p2">icmp, 0, 0, 38, 31, 1</column>
 <column name="cmp5_i_fu_960_p2">icmp, 0, 0, 38, 31, 31</column>
-<column name="icmp_ln412_fu_949_p2">icmp, 0, 0, 39, 32, 32</column>
-<column name="icmp_ln413_fu_1005_p2">icmp, 0, 0, 38, 31, 31</column>
-<column name="icmp_ln41_fu_1493_p2">icmp, 0, 0, 23, 16, 1</column>
-<column name="icmp_ln434_fu_1408_p2">icmp, 0, 0, 14, 5, 6</column>
-<column name="icmp_ln444_fu_1459_p2">icmp, 0, 0, 10, 2, 2</column>
-<column name="icmp_ln445_fu_1508_p2">icmp, 0, 0, 10, 2, 2</column>
-<column name="icmp_ln460_2_fu_1543_p2">icmp, 0, 0, 39, 32, 32</column>
-<column name="icmp_ln460_fu_1537_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln414_fu_949_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln415_fu_1005_p2">icmp, 0, 0, 38, 31, 31</column>
+<column name="icmp_ln436_fu_1408_p2">icmp, 0, 0, 14, 5, 6</column>
+<column name="icmp_ln43_fu_1493_p2">icmp, 0, 0, 23, 16, 1</column>
+<column name="icmp_ln446_fu_1459_p2">icmp, 0, 0, 10, 2, 2</column>
+<column name="icmp_ln447_fu_1508_p2">icmp, 0, 0, 10, 2, 2</column>
+<column name="icmp_ln462_2_fu_1543_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="icmp_ln462_fu_1537_p2">icmp, 0, 0, 39, 32, 1</column>
 <column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln469_2_fu_1791_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln469_4_fu_1733_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln469_5_fu_1767_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln469_fu_1755_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln471_2_fu_1791_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln471_4_fu_1733_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln471_5_fu_1767_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln471_fu_1755_p2">or, 0, 0, 2, 1, 1</column>
 <column name="acc_12_fu_1797_p3">select, 0, 0, 16, 1, 16</column>
-<column name="select_ln41_fu_1499_p3">select, 0, 0, 15, 1, 15</column>
-<column name="select_ln469_fu_1783_p3">select, 0, 0, 17, 1, 15</column>
+<column name="select_ln43_fu_1499_p3">select, 0, 0, 15, 1, 15</column>
+<column name="select_ln471_fu_1783_p3">select, 0, 0, 17, 1, 15</column>
 <column name="val_2_fu_1622_p3">select, 0, 0, 16, 1, 16</column>
-<column name="xor_ln460_fu_1548_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln469_5_fu_1739_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln469_6_fu_1744_p2">xor, 0, 0, 2, 1, 1</column>
-<column name="xor_ln469_7_fu_1749_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln469_8_fu_1772_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln469_fu_1728_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln462_fu_1548_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln471_5_fu_1739_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln471_6_fu_1744_p2">xor, 0, 0, 2, 1, 1</column>
+<column name="xor_ln471_7_fu_1749_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln471_8_fu_1772_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln471_fu_1728_p2">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -157,7 +157,7 @@
 <column name="line_buf_d0_local">81, 17, 16, 272</column>
 <column name="outp_address0_local">53, 10, 4, 40</column>
 <column name="outp_address1_local">48, 9, 4, 36</column>
-<column name="phi_ln412_reg_888">14, 3, 32, 96</column>
+<column name="phi_ln414_reg_888">14, 3, 32, 96</column>
 <column name="real_start">9, 2, 1, 2</column>
 <column name="s_sum_blk_n">9, 2, 1, 2</column>
 <column name="storemerge10_reg_699">9, 2, 16, 32</column>
@@ -187,12 +187,12 @@
 <column name="acc_7_reg_855">16, 0, 16, 0</column>
 <column name="acc_9_reg_876">16, 0, 16, 0</column>
 <column name="add_i_reg_1930">32, 0, 32, 0</column>
-<column name="add_ln413_reg_2059">31, 0, 31, 0</column>
-<column name="add_ln434_reg_2222">5, 0, 5, 0</column>
-<column name="add_ln438_reg_2242">8, 0, 8, 0</column>
-<column name="add_ln444_reg_2255">2, 0, 2, 0</column>
-<column name="add_ln445_reg_2268">2, 0, 2, 0</column>
-<column name="and_ln460_reg_2278">1, 0, 1, 0</column>
+<column name="add_ln415_reg_2059">31, 0, 31, 0</column>
+<column name="add_ln436_reg_2222">5, 0, 5, 0</column>
+<column name="add_ln440_reg_2242">8, 0, 8, 0</column>
+<column name="add_ln446_reg_2255">2, 0, 2, 0</column>
+<column name="add_ln447_reg_2268">2, 0, 2, 0</column>
+<column name="and_ln462_reg_2278">1, 0, 1, 0</column>
 <column name="ap_CS_fsm">33, 0, 33, 0</column>
 <column name="ap_done_reg">1, 0, 1, 0</column>
 <column name="c_reg_831">5, 0, 5, 0</column>
@@ -237,7 +237,7 @@
 <column name="outp_load_27_reg_2386">15, 0, 15, 0</column>
 <column name="outp_load_28_reg_2391">15, 0, 15, 0</column>
 <column name="outp_load_reg_2326">15, 0, 15, 0</column>
-<column name="phi_ln412_reg_888">32, 0, 32, 0</column>
+<column name="phi_ln414_reg_888">32, 0, 32, 0</column>
 <column name="start_once_reg">1, 0, 1, 0</column>
 <column name="storemerge10_reg_699">16, 0, 16, 0</column>
 <column name="storemerge11_reg_687">16, 0, 16, 0</column>
@@ -257,17 +257,17 @@
 <column name="tmp_58_reg_2298">1, 0, 1, 0</column>
 <column name="tmp_59_reg_2310">1, 0, 1, 0</column>
 <column name="tmp_60_reg_2315">1, 0, 1, 0</column>
-<column name="trunc_ln421_5_reg_2047">4, 0, 10, 6</column>
-<column name="trunc_ln456_reg_2273">10, 0, 10, 0</column>
+<column name="trunc_ln423_5_reg_2047">4, 0, 10, 6</column>
+<column name="trunc_ln458_reg_2273">10, 0, 10, 0</column>
 <column name="w_reg_2293">7, 0, 7, 0</column>
 <column name="width_read_reg_1920">31, 0, 31, 0</column>
 <column name="x_reg_629">31, 0, 31, 0</column>
 <column name="y_4_reg_2038">31, 0, 31, 0</column>
 <column name="y_fu_272">31, 0, 31, 0</column>
-<column name="zext_ln412_reg_2015">31, 0, 32, 1</column>
-<column name="zext_ln413_reg_2139">31, 0, 32, 1</column>
-<column name="zext_ln434_reg_2227">5, 0, 64, 59</column>
-<column name="zext_ln438_2_reg_2237">5, 0, 14, 9</column>
+<column name="zext_ln414_reg_2015">31, 0, 32, 1</column>
+<column name="zext_ln415_reg_2139">31, 0, 32, 1</column>
+<column name="zext_ln436_reg_2227">5, 0, 64, 59</column>
+<column name="zext_ln440_2_reg_2237">5, 0, 14, 9</column>
 </table>
 </item>
 </section>

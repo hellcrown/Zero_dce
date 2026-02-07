@@ -344,24 +344,24 @@ architecture behav of zero_dce_accel is
     signal lowres_ddr_read_reg_606 : STD_LOGIC_VECTOR (63 downto 0);
     signal out_img_read_reg_612 : STD_LOGIC_VECTOR (63 downto 0);
     signal in_img_read_reg_617 : STD_LOGIC_VECTOR (63 downto 0);
-    signal trunc_ln993_fu_435_p1 : STD_LOGIC_VECTOR (9 downto 0);
-    signal trunc_ln993_reg_623 : STD_LOGIC_VECTOR (9 downto 0);
-    signal trunc_ln993_1_fu_453_p1 : STD_LOGIC_VECTOR (10 downto 0);
-    signal trunc_ln993_1_reg_629 : STD_LOGIC_VECTOR (10 downto 0);
-    signal or_ln1040_fu_469_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal or_ln1040_reg_636 : STD_LOGIC_VECTOR (0 downto 0);
+    signal trunc_ln995_fu_435_p1 : STD_LOGIC_VECTOR (9 downto 0);
+    signal trunc_ln995_reg_623 : STD_LOGIC_VECTOR (9 downto 0);
+    signal trunc_ln995_1_fu_453_p1 : STD_LOGIC_VECTOR (10 downto 0);
+    signal trunc_ln995_1_reg_629 : STD_LOGIC_VECTOR (10 downto 0);
+    signal or_ln1042_fu_469_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal or_ln1042_reg_636 : STD_LOGIC_VECTOR (0 downto 0);
     signal trunc_ln1_reg_640 : STD_LOGIC_VECTOR (7 downto 0);
     signal low_width_reg_645 : STD_LOGIC_VECTOR (8 downto 0);
     signal ap_CS_fsm_state2 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state2 : signal is "none";
-    signal trunc_ln1046_fu_521_p1 : STD_LOGIC_VECTOR (30 downto 0);
-    signal trunc_ln1046_reg_650 : STD_LOGIC_VECTOR (30 downto 0);
+    signal trunc_ln1048_fu_521_p1 : STD_LOGIC_VECTOR (30 downto 0);
+    signal trunc_ln1048_reg_650 : STD_LOGIC_VECTOR (30 downto 0);
     signal ap_CS_fsm_state3 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state3 : signal is "none";
-    signal trunc_ln1046_1_fu_529_p1 : STD_LOGIC_VECTOR (30 downto 0);
-    signal trunc_ln1046_1_reg_659 : STD_LOGIC_VECTOR (30 downto 0);
-    signal and_ln1048_fu_545_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal and_ln1048_reg_668 : STD_LOGIC_VECTOR (0 downto 0);
+    signal trunc_ln1048_1_fu_529_p1 : STD_LOGIC_VECTOR (30 downto 0);
+    signal trunc_ln1048_1_reg_659 : STD_LOGIC_VECTOR (30 downto 0);
+    signal and_ln1050_fu_545_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal and_ln1050_reg_668 : STD_LOGIC_VECTOR (0 downto 0);
     signal grp_downsample_to_ddr_fu_290_ap_start : STD_LOGIC;
     signal grp_downsample_to_ddr_fu_290_ap_done : STD_LOGIC;
     signal grp_downsample_to_ddr_fu_290_ap_idle : STD_LOGIC;
@@ -803,19 +803,19 @@ architecture behav of zero_dce_accel is
     attribute fsm_encoding of ap_CS_fsm_state18 : signal is "none";
     signal ap_CS_fsm_state19 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state19 : signal is "none";
-    signal icmp_ln1038_fu_421_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal select_ln1038_fu_427_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal icmp_ln1039_fu_439_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal select_ln1039_fu_445_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal icmp_ln1040_fu_457_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal icmp_ln1040_1_fu_463_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal add_ln1042_fu_475_p2 : STD_LOGIC_VECTOR (9 downto 0);
-    signal mul_ln1042_fu_485_p0 : STD_LOGIC_VECTOR (9 downto 0);
-    signal mul_ln1042_fu_485_p1 : STD_LOGIC_VECTOR (11 downto 0);
-    signal mul_ln1042_fu_485_p2 : STD_LOGIC_VECTOR (20 downto 0);
-    signal add_ln1043_fu_501_p2 : STD_LOGIC_VECTOR (10 downto 0);
-    signal icmp_ln1048_fu_533_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal icmp_ln1048_1_fu_539_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal icmp_ln1040_fu_421_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal select_ln1040_fu_427_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal icmp_ln1041_fu_439_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal select_ln1041_fu_445_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal icmp_ln1042_fu_457_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal icmp_ln1042_1_fu_463_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal add_ln1044_fu_475_p2 : STD_LOGIC_VECTOR (9 downto 0);
+    signal mul_ln1044_fu_485_p0 : STD_LOGIC_VECTOR (9 downto 0);
+    signal mul_ln1044_fu_485_p1 : STD_LOGIC_VECTOR (11 downto 0);
+    signal mul_ln1044_fu_485_p2 : STD_LOGIC_VECTOR (20 downto 0);
+    signal add_ln1045_fu_501_p2 : STD_LOGIC_VECTOR (10 downto 0);
+    signal icmp_ln1050_fu_533_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal icmp_ln1050_1_fu_539_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_predicate_op113_call_state19 : BOOLEAN;
     signal ap_block_state19_on_subcall_done : BOOLEAN;
     signal ap_NS_fsm : STD_LOGIC_VECTOR (18 downto 0);
@@ -838,7 +838,7 @@ architecture behav of zero_dce_accel is
     signal ap_ST_fsm_state17_blk : STD_LOGIC;
     signal ap_ST_fsm_state18_blk : STD_LOGIC;
     signal ap_ST_fsm_state19_blk : STD_LOGIC;
-    signal mul_ln1042_fu_485_p00 : STD_LOGIC_VECTOR (20 downto 0);
+    signal mul_ln1044_fu_485_p00 : STD_LOGIC_VECTOR (20 downto 0);
     signal ap_ce_reg : STD_LOGIC;
 
     component zero_dce_accel_downsample_to_ddr IS
@@ -2386,8 +2386,8 @@ begin
         m_axi_gmem1_0_BID => ap_const_lv1_0,
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
         lowres_ddr => lowres_ddr_read_reg_606,
-        height => trunc_ln993_reg_623,
-        width => trunc_ln993_1_reg_629,
+        height => trunc_ln995_reg_623,
+        width => trunc_ln995_1_reg_629,
         out_height_read => trunc_ln1_reg_640,
         out_width_read => low_width_reg_645,
         ap_return_0 => grp_downsample_to_ddr_fu_290_ap_return_0,
@@ -2449,8 +2449,8 @@ begin
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
         in_ddr => lowres_ddr_read_reg_606,
         out_ddr => x1_store_ddr_read_reg_599,
-        height => trunc_ln1046_reg_650,
-        width => trunc_ln1046_1_reg_659,
+        height => trunc_ln1048_reg_650,
+        width => trunc_ln1048_1_reg_659,
         line_buf_address0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_address0,
         line_buf_ce0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_ce0,
         line_buf_we0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_we0,
@@ -2525,8 +2525,8 @@ begin
         pw_b_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_address0,
         pw_b_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0,
         pw_b_q0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0,
-        height => trunc_ln1046_reg_650,
-        width => trunc_ln1046_1_reg_659,
+        height => trunc_ln1048_reg_650,
+        width => trunc_ln1048_1_reg_659,
         line_buf_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_address0,
         line_buf_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_ce0,
         line_buf_we0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_we0,
@@ -2602,8 +2602,8 @@ begin
         pw_b_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_address0,
         pw_b_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0,
         pw_b_q0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0,
-        height => trunc_ln1046_reg_650,
-        width => trunc_ln1046_1_reg_659,
+        height => trunc_ln1048_reg_650,
+        width => trunc_ln1048_1_reg_659,
         line_buf_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_address0,
         line_buf_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_ce0,
         line_buf_we0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_we0,
@@ -2667,8 +2667,8 @@ begin
         main_ddr => x6_store_ddr_read_reg_567,
         skip_ddr => x1_store_ddr_read_reg_599,
         out_ddr => curve_buf_low_ddr_read_reg_561,
-        height => trunc_ln1046_reg_650,
-        width => trunc_ln1046_1_reg_659,
+        height => trunc_ln1048_reg_650,
+        width => trunc_ln1048_1_reg_659,
         line_buf_address0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_address0,
         line_buf_ce0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_ce0,
         line_buf_we0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_we0,
@@ -2826,10 +2826,10 @@ begin
         m_axi_gmem0_0_BUSER => ap_const_lv1_0,
         in_img => in_img_read_reg_617,
         out_img => out_img_read_reg_612,
-        low_h => trunc_ln1046_reg_650,
-        low_w => trunc_ln1046_1_reg_659,
-        high_h => trunc_ln993_reg_623,
-        high_w => trunc_ln993_1_reg_629);
+        low_h => trunc_ln1048_reg_650,
+        low_w => trunc_ln1048_1_reg_659,
+        high_h => trunc_ln995_reg_623,
+        high_w => trunc_ln995_1_reg_629);
 
     control_s_axi_U : component zero_dce_accel_control_s_axi
     generic map (
@@ -3149,9 +3149,9 @@ begin
         din1_WIDTH => 12,
         dout_WIDTH => 21)
     port map (
-        din0 => mul_ln1042_fu_485_p0,
-        din1 => mul_ln1042_fu_485_p1,
-        dout => mul_ln1042_fu_485_p2);
+        din0 => mul_ln1044_fu_485_p0,
+        din1 => mul_ln1044_fu_485_p1,
+        dout => mul_ln1044_fu_485_p2);
 
 
 
@@ -3268,9 +3268,9 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state3)) then
-                and_ln1048_reg_668 <= and_ln1048_fu_545_p2;
-                trunc_ln1046_1_reg_659 <= trunc_ln1046_1_fu_529_p1;
-                trunc_ln1046_reg_650 <= trunc_ln1046_fu_521_p1;
+                and_ln1050_reg_668 <= and_ln1050_fu_545_p2;
+                trunc_ln1048_1_reg_659 <= trunc_ln1048_1_fu_529_p1;
+                trunc_ln1048_reg_650 <= trunc_ln1048_fu_521_p1;
             end if;
         end if;
     end process;
@@ -3283,11 +3283,11 @@ begin
                 img_buf_ddr_read_reg_551 <= img_buf_ddr;
                 in_img_read_reg_617 <= in_img;
                 lowres_ddr_read_reg_606 <= lowres_ddr;
-                or_ln1040_reg_636 <= or_ln1040_fu_469_p2;
+                or_ln1042_reg_636 <= or_ln1042_fu_469_p2;
                 out_img_read_reg_612 <= out_img;
-                trunc_ln1_reg_640 <= mul_ln1042_fu_485_p2(19 downto 12);
-                trunc_ln993_1_reg_629 <= trunc_ln993_1_fu_453_p1;
-                trunc_ln993_reg_623 <= trunc_ln993_fu_435_p1;
+                trunc_ln1_reg_640 <= mul_ln1044_fu_485_p2(19 downto 12);
+                trunc_ln995_1_reg_629 <= trunc_ln995_1_fu_453_p1;
+                trunc_ln995_reg_623 <= trunc_ln995_fu_435_p1;
                 x1_store_ddr_read_reg_599 <= x1_store_ddr;
                 x2_store_ddr_read_reg_592 <= x2_store_ddr;
                 x3_store_ddr_read_reg_585 <= x3_store_ddr;
@@ -3301,18 +3301,18 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state2)) then
-                low_width_reg_645 <= add_ln1043_fu_501_p2(10 downto 2);
+                low_width_reg_645 <= add_ln1045_fu_501_p2(10 downto 2);
             end if;
         end if;
     end process;
 
-    ap_NS_fsm_assign_proc : process (ap_start, ap_CS_fsm, ap_CS_fsm_state1, or_ln1040_fu_469_p2, ap_CS_fsm_state3, and_ln1048_fu_545_p2, grp_downsample_to_ddr_fu_290_ap_done, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done, grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done, grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17, ap_CS_fsm_state19, ap_block_state19_on_subcall_done)
+    ap_NS_fsm_assign_proc : process (ap_start, ap_CS_fsm, ap_CS_fsm_state1, or_ln1042_fu_469_p2, ap_CS_fsm_state3, and_ln1050_fu_545_p2, grp_downsample_to_ddr_fu_290_ap_done, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done, grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done, grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17, ap_CS_fsm_state19, ap_block_state19_on_subcall_done)
     begin
         case ap_CS_fsm is
             when ap_ST_fsm_state1 => 
-                if (((or_ln1040_fu_469_p2 = ap_const_lv1_1) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
+                if (((or_ln1042_fu_469_p2 = ap_const_lv1_1) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
                     ap_NS_fsm <= ap_ST_fsm_state19;
-                elsif (((or_ln1040_fu_469_p2 = ap_const_lv1_0) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
+                elsif (((or_ln1042_fu_469_p2 = ap_const_lv1_0) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
                     ap_NS_fsm <= ap_ST_fsm_state2;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state1;
@@ -3320,9 +3320,9 @@ begin
             when ap_ST_fsm_state2 => 
                 ap_NS_fsm <= ap_ST_fsm_state3;
             when ap_ST_fsm_state3 => 
-                if (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_0 = and_ln1048_fu_545_p2))) then
+                if (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_0 = and_ln1050_fu_545_p2))) then
                     ap_NS_fsm <= ap_ST_fsm_state19;
-                elsif (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_1 = and_ln1048_fu_545_p2))) then
+                elsif (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_1 = and_ln1050_fu_545_p2))) then
                     ap_NS_fsm <= ap_ST_fsm_state4;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state3;
@@ -3395,9 +3395,9 @@ begin
                 ap_NS_fsm <= "XXXXXXXXXXXXXXXXXXX";
         end case;
     end process;
-    add_ln1042_fu_475_p2 <= std_logic_vector(unsigned(trunc_ln993_fu_435_p1) + unsigned(ap_const_lv10_2));
-    add_ln1043_fu_501_p2 <= std_logic_vector(unsigned(trunc_ln993_1_reg_629) + unsigned(ap_const_lv11_3));
-    and_ln1048_fu_545_p2 <= (icmp_ln1048_fu_533_p2 and icmp_ln1048_1_fu_539_p2);
+    add_ln1044_fu_475_p2 <= std_logic_vector(unsigned(trunc_ln995_fu_435_p1) + unsigned(ap_const_lv10_2));
+    add_ln1045_fu_501_p2 <= std_logic_vector(unsigned(trunc_ln995_1_reg_629) + unsigned(ap_const_lv11_3));
+    and_ln1050_fu_545_p2 <= (icmp_ln1050_fu_533_p2 and icmp_ln1050_1_fu_539_p2);
     ap_CS_fsm_state1 <= ap_CS_fsm(0);
     ap_CS_fsm_state10 <= ap_CS_fsm(9);
     ap_CS_fsm_state11 <= ap_CS_fsm(10);
@@ -3553,9 +3553,9 @@ begin
     end process;
 
 
-    ap_predicate_op113_call_state19_assign_proc : process(or_ln1040_reg_636, and_ln1048_reg_668)
+    ap_predicate_op113_call_state19_assign_proc : process(or_ln1042_reg_636, and_ln1050_reg_668)
     begin
-                ap_predicate_op113_call_state19 <= ((or_ln1040_reg_636 = ap_const_lv1_0) and (ap_const_lv1_1 = and_ln1048_reg_668));
+                ap_predicate_op113_call_state19 <= ((or_ln1042_reg_636 = ap_const_lv1_0) and (ap_const_lv1_1 = and_ln1050_reg_668));
     end process;
 
 
@@ -4274,12 +4274,12 @@ begin
 
     grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg;
     grp_upsample_and_enhance_fu_402_ap_start <= grp_upsample_and_enhance_fu_402_ap_start_reg;
-    icmp_ln1038_fu_421_p2 <= "1" when (signed(height) > signed(ap_const_lv32_2D0)) else "0";
-    icmp_ln1039_fu_439_p2 <= "1" when (signed(width) > signed(ap_const_lv32_500)) else "0";
-    icmp_ln1040_1_fu_463_p2 <= "1" when (signed(select_ln1039_fu_445_p3) < signed(ap_const_lv32_1)) else "0";
-    icmp_ln1040_fu_457_p2 <= "1" when (signed(select_ln1038_fu_427_p3) < signed(ap_const_lv32_1)) else "0";
-    icmp_ln1048_1_fu_539_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_1) > signed(ap_const_lv32_0)) else "0";
-    icmp_ln1048_fu_533_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_0) > signed(ap_const_lv32_0)) else "0";
+    icmp_ln1040_fu_421_p2 <= "1" when (signed(height) > signed(ap_const_lv32_2D0)) else "0";
+    icmp_ln1041_fu_439_p2 <= "1" when (signed(width) > signed(ap_const_lv32_500)) else "0";
+    icmp_ln1042_1_fu_463_p2 <= "1" when (signed(select_ln1041_fu_445_p3) < signed(ap_const_lv32_1)) else "0";
+    icmp_ln1042_fu_457_p2 <= "1" when (signed(select_ln1040_fu_427_p3) < signed(ap_const_lv32_1)) else "0";
+    icmp_ln1050_1_fu_539_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_1) > signed(ap_const_lv32_0)) else "0";
+    icmp_ln1050_fu_533_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_0) > signed(ap_const_lv32_0)) else "0";
 
     line_buf_address0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_address0, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_address0, grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_address0, grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_address0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
     begin
@@ -4344,18 +4344,18 @@ begin
         end if; 
     end process;
 
-    mul_ln1042_fu_485_p0 <= mul_ln1042_fu_485_p00(10 - 1 downto 0);
-    mul_ln1042_fu_485_p00 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(add_ln1042_fu_475_p2),21));
-    mul_ln1042_fu_485_p1 <= ap_const_lv21_556(12 - 1 downto 0);
-    or_ln1040_fu_469_p2 <= (icmp_ln1040_fu_457_p2 or icmp_ln1040_1_fu_463_p2);
-    select_ln1038_fu_427_p3 <= 
-        ap_const_lv32_2D0 when (icmp_ln1038_fu_421_p2(0) = '1') else 
+    mul_ln1044_fu_485_p0 <= mul_ln1044_fu_485_p00(10 - 1 downto 0);
+    mul_ln1044_fu_485_p00 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(add_ln1044_fu_475_p2),21));
+    mul_ln1044_fu_485_p1 <= ap_const_lv21_556(12 - 1 downto 0);
+    or_ln1042_fu_469_p2 <= (icmp_ln1042_fu_457_p2 or icmp_ln1042_1_fu_463_p2);
+    select_ln1040_fu_427_p3 <= 
+        ap_const_lv32_2D0 when (icmp_ln1040_fu_421_p2(0) = '1') else 
         height;
-    select_ln1039_fu_445_p3 <= 
-        ap_const_lv32_500 when (icmp_ln1039_fu_439_p2(0) = '1') else 
+    select_ln1041_fu_445_p3 <= 
+        ap_const_lv32_500 when (icmp_ln1041_fu_439_p2(0) = '1') else 
         width;
-    trunc_ln1046_1_fu_529_p1 <= grp_downsample_to_ddr_fu_290_ap_return_1(31 - 1 downto 0);
-    trunc_ln1046_fu_521_p1 <= grp_downsample_to_ddr_fu_290_ap_return_0(31 - 1 downto 0);
-    trunc_ln993_1_fu_453_p1 <= select_ln1039_fu_445_p3(11 - 1 downto 0);
-    trunc_ln993_fu_435_p1 <= select_ln1038_fu_427_p3(10 - 1 downto 0);
+    trunc_ln1048_1_fu_529_p1 <= grp_downsample_to_ddr_fu_290_ap_return_1(31 - 1 downto 0);
+    trunc_ln1048_fu_521_p1 <= grp_downsample_to_ddr_fu_290_ap_return_0(31 - 1 downto 0);
+    trunc_ln995_1_fu_453_p1 <= select_ln1041_fu_445_p3(11 - 1 downto 0);
+    trunc_ln995_fu_435_p1 <= select_ln1040_fu_427_p3(10 - 1 downto 0);
 end behav;

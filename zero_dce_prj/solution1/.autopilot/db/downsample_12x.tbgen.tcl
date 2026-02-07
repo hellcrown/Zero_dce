@@ -290,12 +290,12 @@ set RtlHierarchyInfo {[
 			{"Name" : "height", "Type" : "None", "Direction" : "I"},
 			{"Name" : "width", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_174_2", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_176_2", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "22", "FirstState" : "ap_ST_fsm_state4", "LastState" : ["ap_ST_fsm_state17"], "QuitState" : ["ap_ST_fsm_state4"], "PreState" : ["ap_ST_fsm_state3"], "PostState" : ["ap_ST_fsm_state18"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_170_1", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_172_1", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "22", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state22"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
-	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284", "Parent" : "0", "Child" : ["2", "3"],
-		"CDFG" : "downsample_12x_Pipeline_VITIS_LOOP_188_3",
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284", "Parent" : "0", "Child" : ["2", "3"],
+		"CDFG" : "downsample_12x_Pipeline_VITIS_LOOP_190_3",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -311,13 +311,13 @@ set RtlHierarchyInfo {[
 		"Port" : [
 			{"Name" : "r_3", "Type" : "None", "Direction" : "I"},
 			{"Name" : "g_3", "Type" : "None", "Direction" : "I"},
-			{"Name" : "zext_ln184_2", "Type" : "None", "Direction" : "I"},
+			{"Name" : "zext_ln186_2", "Type" : "None", "Direction" : "I"},
 			{"Name" : "w0_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_188_3", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_190_3", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage0", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage0_subdone", "QuitState" : "ap_ST_fsm_pp0_stage0", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage0_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "2", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284.partset_128ns_128ns_16ns_32ns_128_1_1_U1", "Parent" : "1"},
-	{"ID" : "3", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284.flow_control_loop_pipe_sequential_init_U", "Parent" : "1"},
+	{"ID" : "2", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284.partset_128ns_128ns_16ns_32ns_128_1_1_U1", "Parent" : "1"},
+	{"ID" : "3", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284.flow_control_loop_pipe_sequential_init_U", "Parent" : "1"},
 	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_10ns_12ns_21_1_1_U7", "Parent" : "0"},
 	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_11ns_10ns_20_1_1_U8", "Parent" : "0"}]}
 
@@ -332,10 +332,10 @@ set ArgLastReadFirstWriteLatency {
 		out_width_read {Type I LastRead 0 FirstWrite -1}
 		height {Type I LastRead 0 FirstWrite -1}
 		width {Type I LastRead 0 FirstWrite -1}}
-	downsample_12x_Pipeline_VITIS_LOOP_188_3 {
+	downsample_12x_Pipeline_VITIS_LOOP_190_3 {
 		r_3 {Type I LastRead 0 FirstWrite -1}
 		g_3 {Type I LastRead 0 FirstWrite -1}
-		zext_ln184_2 {Type I LastRead 0 FirstWrite -1}
+		zext_ln186_2 {Type I LastRead 0 FirstWrite -1}
 		w0_out {Type O LastRead -1 FirstWrite 1}}}
 
 set hasDtUnsupportedChannel 0

@@ -569,7 +569,7 @@
 						<name>call_ret</name>
 						<fileName>code/zero_dce.cpp</fileName>
 						<fileDirectory>/home/mingya/zero_dce</fileDirectory>
-						<lineNumber>208</lineNumber>
+						<lineNumber>210</lineNumber>
 						<contextFuncName>downsample_to_ddr</contextFuncName>
 						<contextNormFuncName>downsample_to_ddr</contextNormFuncName>
 						<inlineStackInfo>
@@ -585,7 +585,7 @@
 											<first>code/zero_dce.cpp</first>
 											<second>downsample_to_ddr</second>
 										</first>
-										<second>208</second>
+										<second>210</second>
 									</item>
 								</second>
 							</item>
@@ -630,10 +630,10 @@
 					<Obj>
 						<type>0</type>
 						<id>18</id>
-						<name>_ln209</name>
+						<name>_ln211</name>
 						<fileName>code/zero_dce.cpp</fileName>
 						<fileDirectory>/home/mingya/zero_dce</fileDirectory>
-						<lineNumber>209</lineNumber>
+						<lineNumber>211</lineNumber>
 						<contextFuncName>downsample_to_ddr</contextFuncName>
 						<contextNormFuncName>downsample_to_ddr</contextNormFuncName>
 						<inlineStackInfo>
@@ -649,7 +649,7 @@
 											<first>code/zero_dce.cpp</first>
 											<second>downsample_to_ddr</second>
 										</first>
-										<second>209</second>
+										<second>211</second>
 									</item>
 								</second>
 							</item>

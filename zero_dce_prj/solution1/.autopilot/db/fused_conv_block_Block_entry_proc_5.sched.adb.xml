@@ -49,10 +49,10 @@ newFuncRoot:1 %height_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %height
 
 <Node id="5" bw="32" op_0_bw="31">
 <![CDATA[
-newFuncRoot:2 %zext_ln681 = zext i31 %width_read
+newFuncRoot:2 %zext_ln683 = zext i31 %width_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln681"/></StgValue>
+<StgValue><ssdm name="zext_ln683"/></StgValue>
 </operation>
 
 <operation id="5" st_id="1" stage="1" lat="1">
@@ -64,10 +64,10 @@ newFuncRoot:2 %zext_ln681 = zext i31 %width_read
 
 <Node id="6" bw="32" op_0_bw="31">
 <![CDATA[
-newFuncRoot:3 %zext_ln681_2 = zext i31 %height_read
+newFuncRoot:3 %zext_ln683_2 = zext i31 %height_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln681_2"/></StgValue>
+<StgValue><ssdm name="zext_ln683_2"/></StgValue>
 </operation>
 
 <operation id="6" st_id="1" stage="1" lat="1">
@@ -79,10 +79,10 @@ newFuncRoot:3 %zext_ln681_2 = zext i31 %height_read
 
 <Node id="7" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-newFuncRoot:4 %mul_ln681 = mul i32 %zext_ln681, i32 %zext_ln681_2
+newFuncRoot:4 %mul_ln683 = mul i32 %zext_ln683, i32 %zext_ln683_2
 
 ]]></Node>
-<StgValue><ssdm name="mul_ln681"/></StgValue>
+<StgValue><ssdm name="mul_ln683"/></StgValue>
 </operation>
 
 <operation id="7" st_id="1" stage="1" lat="1">
@@ -94,10 +94,10 @@ newFuncRoot:4 %mul_ln681 = mul i32 %zext_ln681, i32 %zext_ln681_2
 
 <Node id="8" bw="0" op_0_bw="32">
 <![CDATA[
-newFuncRoot:5 %ret_ln681 = ret i32 %mul_ln681
+newFuncRoot:5 %ret_ln683 = ret i32 %mul_ln683
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln681"/></StgValue>
+<StgValue><ssdm name="ret_ln683"/></StgValue>
 </operation>
 </state>
 </state_list>

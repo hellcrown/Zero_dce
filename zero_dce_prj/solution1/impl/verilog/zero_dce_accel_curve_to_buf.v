@@ -153,88 +153,88 @@ reg    gmem1_blk_n_W;
 wire    ap_CS_fsm_state8;
 reg    gmem1_blk_n_B;
 wire    ap_CS_fsm_state13;
-wire  signed [32:0] sext_ln725_fu_218_p1;
-reg  signed [32:0] sext_ln725_reg_501;
-wire   [30:0] trunc_ln725_fu_239_p1;
-reg   [30:0] trunc_ln725_reg_512;
+wire  signed [32:0] sext_ln727_fu_218_p1;
+reg  signed [32:0] sext_ln727_reg_501;
+wire   [30:0] trunc_ln727_fu_239_p1;
+reg   [30:0] trunc_ln727_reg_512;
 wire    ap_CS_fsm_state2;
 wire   [31:0] chunk_fu_254_p3;
 reg   [31:0] chunk_reg_517;
-wire   [4:0] add_ln730_fu_271_p2;
-reg   [4:0] add_ln730_reg_526;
+wire   [4:0] add_ln732_fu_271_p2;
+reg   [4:0] add_ln732_reg_526;
 wire    ap_CS_fsm_state3;
 wire   [3:0] empty_fu_277_p1;
 reg   [3:0] empty_reg_531;
-wire   [1:0] add_ln743_fu_288_p2;
-reg   [1:0] add_ln743_reg_539;
+wire   [1:0] add_ln745_fu_288_p2;
+reg   [1:0] add_ln745_reg_539;
 wire    ap_CS_fsm_state5;
-wire   [5:0] zext_ln743_fu_294_p1;
-reg   [5:0] zext_ln743_reg_544;
-wire   [31:0] zext_ln743_1_fu_298_p1;
-reg   [31:0] zext_ln743_1_reg_549;
-wire   [4:0] add_ln745_fu_321_p2;
-reg   [4:0] add_ln745_reg_557;
+wire   [5:0] zext_ln745_fu_294_p1;
+reg   [5:0] zext_ln745_reg_544;
+wire   [31:0] zext_ln745_1_fu_298_p1;
+reg   [31:0] zext_ln745_1_reg_549;
+wire   [4:0] add_ln747_fu_321_p2;
+reg   [4:0] add_ln747_reg_557;
 wire    ap_CS_fsm_state6;
 reg   [59:0] trunc_ln_reg_567;
-wire   [2:0] trunc_ln645_fu_432_p1;
-reg   [2:0] trunc_ln645_reg_572;
-wire   [15:0] shl_ln645_fu_468_p2;
-reg   [15:0] shl_ln645_reg_584;
+wire   [2:0] trunc_ln647_fu_432_p1;
+reg   [2:0] trunc_ln647_reg_572;
+wire   [15:0] shl_ln647_fu_468_p2;
+reg   [15:0] shl_ln647_reg_584;
 wire   [127:0] w_fu_474_p4;
 reg   [127:0] w_reg_589;
 reg   [5:0] local_buf_address0;
 reg    local_buf_ce0;
 reg    local_buf_we0;
 wire   [15:0] local_buf_q0;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_done;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_idle;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_ready;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_s_curve_pw_read;
-wire   [5:0] grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_address0;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_ce0;
-wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_we0;
-wire   [15:0] grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_d0;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_done;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_idle;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_ready;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_s_curve_pw_read;
+wire   [5:0] grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_address0;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_ce0;
+wire    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_we0;
+wire   [15:0] grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_d0;
 reg   [4:0] j_reg_173;
-wire   [0:0] icmp_ln725_fu_234_p2;
+wire   [0:0] icmp_ln727_fu_234_p2;
 wire    ap_CS_fsm_state4;
 reg   [1:0] c_2_reg_184;
-wire   [0:0] icmp_ln745_fu_316_p2;
-wire   [0:0] icmp_ln730_fu_266_p2;
+wire   [0:0] icmp_ln747_fu_316_p2;
+wire   [0:0] icmp_ln732_fu_266_p2;
 reg   [4:0] j_1_reg_195;
-wire   [0:0] icmp_ln743_fu_282_p2;
-reg    grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg;
-wire   [63:0] zext_ln746_2_fu_390_p1;
-wire  signed [63:0] sext_ln643_fu_436_p1;
+wire   [0:0] icmp_ln745_fu_282_p2;
+reg    grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg;
+wire   [63:0] zext_ln748_2_fu_390_p1;
+wire  signed [63:0] sext_ln645_fu_436_p1;
 reg   [31:0] i_fu_126;
-wire   [31:0] add_ln725_fu_302_p2;
+wire   [31:0] add_ln727_fu_302_p2;
 reg    local_buf_ce0_local;
-wire  signed [31:0] sext_ln725_fu_218_p0;
-wire   [32:0] zext_ln725_fu_230_p1;
-wire  signed [31:0] sub_ln727_fu_243_p0;
-wire   [31:0] sub_ln727_fu_243_p2;
-wire   [0:0] icmp_ln727_fu_248_p2;
-wire   [31:0] zext_ln730_fu_262_p1;
-wire   [31:0] zext_ln745_fu_312_p1;
-wire   [30:0] zext_ln745_1_fu_331_p1;
-wire   [30:0] add_ln746_fu_335_p2;
-wire   [29:0] trunc_ln746_fu_344_p1;
+wire  signed [31:0] sext_ln727_fu_218_p0;
+wire   [32:0] zext_ln727_fu_230_p1;
+wire  signed [31:0] sub_ln729_fu_243_p0;
+wire   [31:0] sub_ln729_fu_243_p2;
+wire   [0:0] icmp_ln729_fu_248_p2;
+wire   [31:0] zext_ln732_fu_262_p1;
+wire   [31:0] zext_ln747_fu_312_p1;
+wire   [30:0] zext_ln747_1_fu_331_p1;
+wire   [30:0] add_ln748_fu_335_p2;
+wire   [29:0] trunc_ln748_fu_344_p1;
 wire   [31:0] p_shl19_fu_348_p3;
-wire   [31:0] zext_ln746_1_fu_340_p1;
-wire   [31:0] sub_ln746_fu_356_p2;
-wire   [3:0] trunc_ln746_1_fu_367_p1;
+wire   [31:0] zext_ln748_1_fu_340_p1;
+wire   [31:0] sub_ln748_fu_356_p2;
+wire   [3:0] trunc_ln748_1_fu_367_p1;
 wire   [5:0] p_shl_fu_371_p3;
-wire   [5:0] zext_ln746_fu_327_p1;
-wire   [5:0] sub_ln746_1_fu_379_p2;
-wire   [5:0] add_ln746_1_fu_385_p2;
-wire   [31:0] add_ln641_fu_362_p2;
+wire   [5:0] zext_ln748_fu_327_p1;
+wire   [5:0] sub_ln748_1_fu_379_p2;
+wire   [5:0] add_ln748_1_fu_385_p2;
+wire   [31:0] add_ln643_fu_362_p2;
 wire   [28:0] tmp_s_fu_395_p4;
 wire   [32:0] shl_ln_fu_405_p3;
-wire   [63:0] zext_ln643_fu_413_p1;
-wire   [63:0] add_ln643_fu_417_p2;
+wire   [63:0] zext_ln645_fu_413_p1;
+wire   [63:0] add_ln645_fu_417_p2;
 wire   [6:0] shl_ln11_fu_446_p3;
 wire   [3:0] tmp_fu_457_p3;
-wire   [15:0] zext_ln645_5_fu_464_p1;
+wire   [15:0] zext_ln647_5_fu_464_p1;
 wire   [31:0] w_fu_474_p3;
 reg   [12:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
@@ -256,7 +256,7 @@ wire    ap_ce_reg;
 // power-on initialization
 initial begin
 #0 ap_CS_fsm = 13'd1;
-#0 grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg = 1'b0;
+#0 grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg = 1'b0;
 #0 i_fu_126 = 32'd0;
 end
 
@@ -270,25 +270,25 @@ local_buf_U(
     .address0(local_buf_address0),
     .ce0(local_buf_ce0),
     .we0(local_buf_we0),
-    .d0(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_d0),
+    .d0(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_d0),
     .q0(local_buf_q0)
 );
 
-zero_dce_accel_curve_to_buf_Pipeline_VITIS_LOOP_733_3 grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206(
+zero_dce_accel_curve_to_buf_Pipeline_VITIS_LOOP_735_3 grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start),
-    .ap_done(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_done),
-    .ap_idle(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_idle),
-    .ap_ready(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_ready),
+    .ap_start(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start),
+    .ap_done(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_done),
+    .ap_idle(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_idle),
+    .ap_ready(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_ready),
     .s_curve_pw_dout(s_curve_pw_dout),
     .s_curve_pw_empty_n(s_curve_pw_empty_n),
-    .s_curve_pw_read(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_s_curve_pw_read),
-    .zext_ln733(empty_reg_531),
-    .local_buf_address0(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_address0),
-    .local_buf_ce0(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_ce0),
-    .local_buf_we0(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_we0),
-    .local_buf_d0(grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_d0)
+    .s_curve_pw_read(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_s_curve_pw_read),
+    .zext_ln735(empty_reg_531),
+    .local_buf_address0(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_address0),
+    .local_buf_ce0(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_ce0),
+    .local_buf_we0(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_we0),
+    .local_buf_d0(grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_d0)
 );
 
 zero_dce_accel_partset_128ns_128ns_16ns_32ns_128_1_1 #(
@@ -312,87 +312,87 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg <= 1'b0;
+        grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg <= 1'b0;
     end else begin
-        if (((icmp_ln730_fu_266_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
-            grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg <= 1'b1;
-        end else if ((grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_ready == 1'b1)) begin
-            grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg <= 1'b0;
+        if (((icmp_ln732_fu_266_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state3))) begin
+            grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg <= 1'b1;
+        end else if ((grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_ready == 1'b1)) begin
+            grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln730_fu_266_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state3))) begin
+    if (((icmp_ln732_fu_266_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state3))) begin
         c_2_reg_184 <= 2'd0;
-    end else if (((icmp_ln745_fu_316_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state6))) begin
-        c_2_reg_184 <= add_ln743_reg_539;
+    end else if (((icmp_ln747_fu_316_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state6))) begin
+        c_2_reg_184 <= add_ln745_reg_539;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b1 == ap_CS_fsm_state1) & (ap_start == 1'b1))) begin
         i_fu_126 <= 32'd0;
-    end else if (((icmp_ln743_fu_282_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state5))) begin
-        i_fu_126 <= add_ln725_fu_302_p2;
+    end else if (((icmp_ln745_fu_282_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state5))) begin
+        i_fu_126 <= add_ln727_fu_302_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((m_axi_gmem1_0_BVALID == 1'b1) & (1'b1 == ap_CS_fsm_state13))) begin
-        j_1_reg_195 <= add_ln745_reg_557;
-    end else if (((icmp_ln743_fu_282_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state5))) begin
+        j_1_reg_195 <= add_ln747_reg_557;
+    end else if (((icmp_ln745_fu_282_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state5))) begin
         j_1_reg_195 <= 5'd0;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((1'b1 == ap_CS_fsm_state4) & (grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_done == 1'b1))) begin
-        j_reg_173 <= add_ln730_reg_526;
-    end else if (((1'b1 == ap_CS_fsm_state2) & (icmp_ln725_fu_234_p2 == 1'd1))) begin
+    if (((1'b1 == ap_CS_fsm_state4) & (grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_done == 1'b1))) begin
+        j_reg_173 <= add_ln732_reg_526;
+    end else if (((1'b1 == ap_CS_fsm_state2) & (icmp_ln727_fu_234_p2 == 1'd1))) begin
         j_reg_173 <= 5'd0;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state3)) begin
-        add_ln730_reg_526 <= add_ln730_fu_271_p2;
+        add_ln732_reg_526 <= add_ln732_fu_271_p2;
         empty_reg_531 <= empty_fu_277_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state5)) begin
-        add_ln743_reg_539 <= add_ln743_fu_288_p2;
-        zext_ln743_1_reg_549[1 : 0] <= zext_ln743_1_fu_298_p1[1 : 0];
-        zext_ln743_reg_544[1 : 0] <= zext_ln743_fu_294_p1[1 : 0];
+        add_ln745_reg_539 <= add_ln745_fu_288_p2;
+        zext_ln745_1_reg_549[1 : 0] <= zext_ln745_1_fu_298_p1[1 : 0];
+        zext_ln745_reg_544[1 : 0] <= zext_ln745_fu_294_p1[1 : 0];
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state6)) begin
-        add_ln745_reg_557 <= add_ln745_fu_321_p2;
-        trunc_ln645_reg_572 <= trunc_ln645_fu_432_p1;
-        trunc_ln_reg_567 <= {{add_ln643_fu_417_p2[63:4]}};
+        add_ln747_reg_557 <= add_ln747_fu_321_p2;
+        trunc_ln647_reg_572 <= trunc_ln647_fu_432_p1;
+        trunc_ln_reg_567 <= {{add_ln645_fu_417_p2[63:4]}};
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
         chunk_reg_517 <= chunk_fu_254_p3;
-        trunc_ln725_reg_512 <= trunc_ln725_fu_239_p1;
+        trunc_ln727_reg_512 <= trunc_ln727_fu_239_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state1)) begin
-        sext_ln725_reg_501 <= sext_ln725_fu_218_p1;
+        sext_ln727_reg_501 <= sext_ln727_fu_218_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state7)) begin
-        shl_ln645_reg_584 <= shl_ln645_fu_468_p2;
+        shl_ln647_reg_584 <= shl_ln647_fu_468_p2;
         w_reg_589 <= w_fu_474_p4;
     end
 end
@@ -424,7 +424,7 @@ assign ap_ST_fsm_state2_blk = 1'b0;
 assign ap_ST_fsm_state3_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_done == 1'b0)) begin
+    if ((grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_done == 1'b0)) begin
         ap_ST_fsm_state4_blk = 1'b1;
     end else begin
         ap_ST_fsm_state4_blk = 1'b0;
@@ -454,7 +454,7 @@ end
 assign ap_ST_fsm_state9_blk = 1'b0;
 
 always @ (*) begin
-    if ((((1'b1 == ap_CS_fsm_state1) & (ap_start == 1'b0)) | ((1'b1 == ap_CS_fsm_state2) & (icmp_ln725_fu_234_p2 == 1'd0)))) begin
+    if ((((1'b1 == ap_CS_fsm_state1) & (ap_start == 1'b0)) | ((1'b1 == ap_CS_fsm_state2) & (icmp_ln727_fu_234_p2 == 1'd0)))) begin
         ap_done = 1'b1;
     end else begin
         ap_done = 1'b0;
@@ -470,7 +470,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state2) & (icmp_ln725_fu_234_p2 == 1'd0))) begin
+    if (((1'b1 == ap_CS_fsm_state2) & (icmp_ln727_fu_234_p2 == 1'd0))) begin
         ap_ready = 1'b1;
     end else begin
         ap_ready = 1'b0;
@@ -503,15 +503,15 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state4)) begin
-        local_buf_address0 = grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_address0;
+        local_buf_address0 = grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_address0;
     end else begin
-        local_buf_address0 = zext_ln746_2_fu_390_p1;
+        local_buf_address0 = zext_ln748_2_fu_390_p1;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state4)) begin
-        local_buf_ce0 = grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_ce0;
+        local_buf_ce0 = grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_ce0;
     end else begin
         local_buf_ce0 = local_buf_ce0_local;
     end
@@ -527,7 +527,7 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state4)) begin
-        local_buf_we0 = grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_local_buf_we0;
+        local_buf_we0 = grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_local_buf_we0;
     end else begin
         local_buf_we0 = 1'b0;
     end
@@ -567,35 +567,35 @@ always @ (*) begin
             end
         end
         ap_ST_fsm_state2 : begin
-            if (((1'b1 == ap_CS_fsm_state2) & (icmp_ln725_fu_234_p2 == 1'd0))) begin
+            if (((1'b1 == ap_CS_fsm_state2) & (icmp_ln727_fu_234_p2 == 1'd0))) begin
                 ap_NS_fsm = ap_ST_fsm_state1;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state3;
             end
         end
         ap_ST_fsm_state3 : begin
-            if (((icmp_ln730_fu_266_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state3))) begin
+            if (((icmp_ln732_fu_266_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state3))) begin
                 ap_NS_fsm = ap_ST_fsm_state5;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state4;
             end
         end
         ap_ST_fsm_state4 : begin
-            if (((1'b1 == ap_CS_fsm_state4) & (grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_done == 1'b1))) begin
+            if (((1'b1 == ap_CS_fsm_state4) & (grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_done == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state3;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state4;
             end
         end
         ap_ST_fsm_state5 : begin
-            if (((icmp_ln743_fu_282_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state5))) begin
+            if (((icmp_ln745_fu_282_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state5))) begin
                 ap_NS_fsm = ap_ST_fsm_state2;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state6;
             end
         end
         ap_ST_fsm_state6 : begin
-            if (((icmp_ln745_fu_316_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state6))) begin
+            if (((icmp_ln747_fu_316_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state6))) begin
                 ap_NS_fsm = ap_ST_fsm_state5;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state7;
@@ -640,21 +640,21 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln641_fu_362_p2 = (sub_ln746_fu_356_p2 + zext_ln743_1_reg_549);
+assign add_ln643_fu_362_p2 = (sub_ln748_fu_356_p2 + zext_ln745_1_reg_549);
 
-assign add_ln643_fu_417_p2 = (zext_ln643_fu_413_p1 + curve_buf);
+assign add_ln645_fu_417_p2 = (zext_ln645_fu_413_p1 + curve_buf);
 
-assign add_ln725_fu_302_p2 = (i_fu_126 + 32'd16);
+assign add_ln727_fu_302_p2 = (i_fu_126 + 32'd16);
 
-assign add_ln730_fu_271_p2 = (j_reg_173 + 5'd1);
+assign add_ln732_fu_271_p2 = (j_reg_173 + 5'd1);
 
-assign add_ln743_fu_288_p2 = (c_2_reg_184 + 2'd1);
+assign add_ln745_fu_288_p2 = (c_2_reg_184 + 2'd1);
 
-assign add_ln745_fu_321_p2 = (j_1_reg_195 + 5'd1);
+assign add_ln747_fu_321_p2 = (j_1_reg_195 + 5'd1);
 
-assign add_ln746_1_fu_385_p2 = (sub_ln746_1_fu_379_p2 + zext_ln743_reg_544);
+assign add_ln748_1_fu_385_p2 = (sub_ln748_1_fu_379_p2 + zext_ln745_reg_544);
 
-assign add_ln746_fu_335_p2 = (trunc_ln725_reg_512 + zext_ln745_1_fu_331_p1);
+assign add_ln748_fu_335_p2 = (trunc_ln727_reg_512 + zext_ln747_1_fu_331_p1);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -674,21 +674,21 @@ assign ap_CS_fsm_state7 = ap_CS_fsm[32'd6];
 
 assign ap_CS_fsm_state8 = ap_CS_fsm[32'd7];
 
-assign chunk_fu_254_p3 = ((icmp_ln727_fu_248_p2[0:0] == 1'b1) ? 32'd16 : sub_ln727_fu_243_p2);
+assign chunk_fu_254_p3 = ((icmp_ln729_fu_248_p2[0:0] == 1'b1) ? 32'd16 : sub_ln729_fu_243_p2);
 
 assign empty_fu_277_p1 = j_reg_173[3:0];
 
-assign grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start = grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_ap_start_reg;
+assign grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start = grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_ap_start_reg;
 
-assign icmp_ln725_fu_234_p2 = (($signed(zext_ln725_fu_230_p1) < $signed(sext_ln725_reg_501)) ? 1'b1 : 1'b0);
+assign icmp_ln727_fu_234_p2 = (($signed(zext_ln727_fu_230_p1) < $signed(sext_ln727_reg_501)) ? 1'b1 : 1'b0);
 
-assign icmp_ln727_fu_248_p2 = (($signed(sub_ln727_fu_243_p2) > $signed(32'd16)) ? 1'b1 : 1'b0);
+assign icmp_ln729_fu_248_p2 = (($signed(sub_ln729_fu_243_p2) > $signed(32'd16)) ? 1'b1 : 1'b0);
 
-assign icmp_ln730_fu_266_p2 = (($signed(zext_ln730_fu_262_p1) < $signed(chunk_reg_517)) ? 1'b1 : 1'b0);
+assign icmp_ln732_fu_266_p2 = (($signed(zext_ln732_fu_262_p1) < $signed(chunk_reg_517)) ? 1'b1 : 1'b0);
 
-assign icmp_ln743_fu_282_p2 = ((c_2_reg_184 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln745_fu_282_p2 = ((c_2_reg_184 == 2'd3) ? 1'b1 : 1'b0);
 
-assign icmp_ln745_fu_316_p2 = (($signed(zext_ln745_fu_312_p1) < $signed(chunk_reg_517)) ? 1'b1 : 1'b0);
+assign icmp_ln747_fu_316_p2 = (($signed(zext_ln747_fu_312_p1) < $signed(chunk_reg_517)) ? 1'b1 : 1'b0);
 
 assign m_axi_gmem1_0_ARADDR = 64'd0;
 
@@ -714,7 +714,7 @@ assign m_axi_gmem1_0_ARUSER = 1'd0;
 
 assign m_axi_gmem1_0_ARVALID = 1'b0;
 
-assign m_axi_gmem1_0_AWADDR = sext_ln643_fu_436_p1;
+assign m_axi_gmem1_0_AWADDR = sext_ln645_fu_436_p1;
 
 assign m_axi_gmem1_0_AWBURST = 2'd0;
 
@@ -744,75 +744,75 @@ assign m_axi_gmem1_0_WID = 1'd0;
 
 assign m_axi_gmem1_0_WLAST = 1'b0;
 
-assign m_axi_gmem1_0_WSTRB = shl_ln645_reg_584;
+assign m_axi_gmem1_0_WSTRB = shl_ln647_reg_584;
 
 assign m_axi_gmem1_0_WUSER = 1'd0;
 
-assign p_shl19_fu_348_p3 = {{trunc_ln746_fu_344_p1}, {2'd0}};
+assign p_shl19_fu_348_p3 = {{trunc_ln748_fu_344_p1}, {2'd0}};
 
-assign p_shl_fu_371_p3 = {{trunc_ln746_1_fu_367_p1}, {2'd0}};
+assign p_shl_fu_371_p3 = {{trunc_ln748_1_fu_367_p1}, {2'd0}};
 
-assign s_curve_pw_read = grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_s_curve_pw_read;
+assign s_curve_pw_read = grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_s_curve_pw_read;
 
-assign sext_ln643_fu_436_p1 = $signed(trunc_ln_reg_567);
+assign sext_ln645_fu_436_p1 = $signed(trunc_ln_reg_567);
 
-assign sext_ln725_fu_218_p0 = npix;
+assign sext_ln727_fu_218_p0 = npix;
 
-assign sext_ln725_fu_218_p1 = sext_ln725_fu_218_p0;
+assign sext_ln727_fu_218_p1 = sext_ln727_fu_218_p0;
 
-assign shl_ln11_fu_446_p3 = {{trunc_ln645_reg_572}, {4'd0}};
+assign shl_ln11_fu_446_p3 = {{trunc_ln647_reg_572}, {4'd0}};
 
-assign shl_ln645_fu_468_p2 = 16'd3 << zext_ln645_5_fu_464_p1;
+assign shl_ln647_fu_468_p2 = 16'd3 << zext_ln647_5_fu_464_p1;
 
 assign shl_ln_fu_405_p3 = {{tmp_s_fu_395_p4}, {4'd0}};
 
-assign sub_ln727_fu_243_p0 = npix;
+assign sub_ln729_fu_243_p0 = npix;
 
-assign sub_ln727_fu_243_p2 = ($signed(sub_ln727_fu_243_p0) - $signed(i_fu_126));
+assign sub_ln729_fu_243_p2 = ($signed(sub_ln729_fu_243_p0) - $signed(i_fu_126));
 
-assign sub_ln746_1_fu_379_p2 = (p_shl_fu_371_p3 - zext_ln746_fu_327_p1);
+assign sub_ln748_1_fu_379_p2 = (p_shl_fu_371_p3 - zext_ln748_fu_327_p1);
 
-assign sub_ln746_fu_356_p2 = (p_shl19_fu_348_p3 - zext_ln746_1_fu_340_p1);
+assign sub_ln748_fu_356_p2 = (p_shl19_fu_348_p3 - zext_ln748_1_fu_340_p1);
 
-assign tmp_fu_457_p3 = {{trunc_ln645_reg_572}, {1'd0}};
+assign tmp_fu_457_p3 = {{trunc_ln647_reg_572}, {1'd0}};
 
-assign tmp_s_fu_395_p4 = {{add_ln641_fu_362_p2[31:3]}};
+assign tmp_s_fu_395_p4 = {{add_ln643_fu_362_p2[31:3]}};
 
-assign trunc_ln645_fu_432_p1 = add_ln641_fu_362_p2[2:0];
+assign trunc_ln647_fu_432_p1 = add_ln643_fu_362_p2[2:0];
 
-assign trunc_ln725_fu_239_p1 = i_fu_126[30:0];
+assign trunc_ln727_fu_239_p1 = i_fu_126[30:0];
 
-assign trunc_ln746_1_fu_367_p1 = j_1_reg_195[3:0];
+assign trunc_ln748_1_fu_367_p1 = j_1_reg_195[3:0];
 
-assign trunc_ln746_fu_344_p1 = add_ln746_fu_335_p2[29:0];
+assign trunc_ln748_fu_344_p1 = add_ln748_fu_335_p2[29:0];
 
 assign w_fu_474_p3 = shl_ln11_fu_446_p3;
 
-assign zext_ln643_fu_413_p1 = shl_ln_fu_405_p3;
+assign zext_ln645_fu_413_p1 = shl_ln_fu_405_p3;
 
-assign zext_ln645_5_fu_464_p1 = tmp_fu_457_p3;
+assign zext_ln647_5_fu_464_p1 = tmp_fu_457_p3;
 
-assign zext_ln725_fu_230_p1 = i_fu_126;
+assign zext_ln727_fu_230_p1 = i_fu_126;
 
-assign zext_ln730_fu_262_p1 = j_reg_173;
+assign zext_ln732_fu_262_p1 = j_reg_173;
 
-assign zext_ln743_1_fu_298_p1 = c_2_reg_184;
+assign zext_ln745_1_fu_298_p1 = c_2_reg_184;
 
-assign zext_ln743_fu_294_p1 = c_2_reg_184;
+assign zext_ln745_fu_294_p1 = c_2_reg_184;
 
-assign zext_ln745_1_fu_331_p1 = j_1_reg_195;
+assign zext_ln747_1_fu_331_p1 = j_1_reg_195;
 
-assign zext_ln745_fu_312_p1 = j_1_reg_195;
+assign zext_ln747_fu_312_p1 = j_1_reg_195;
 
-assign zext_ln746_1_fu_340_p1 = add_ln746_fu_335_p2;
+assign zext_ln748_1_fu_340_p1 = add_ln748_fu_335_p2;
 
-assign zext_ln746_2_fu_390_p1 = add_ln746_1_fu_385_p2;
+assign zext_ln748_2_fu_390_p1 = add_ln748_1_fu_385_p2;
 
-assign zext_ln746_fu_327_p1 = j_1_reg_195;
+assign zext_ln748_fu_327_p1 = j_1_reg_195;
 
 always @ (posedge ap_clk) begin
-    zext_ln743_reg_544[5:2] <= 4'b0000;
-    zext_ln743_1_reg_549[31:2] <= 30'b000000000000000000000000000000;
+    zext_ln745_reg_544[5:2] <= 4'b0000;
+    zext_ln745_1_reg_549[31:2] <= 30'b000000000000000000000000000000;
 end
 
 endmodule //zero_dce_accel_curve_to_buf

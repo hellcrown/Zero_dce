@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'zero_dce_accel'
 ================================================================
-* Date:           Fri Feb  6 08:57:11 2026
+* Date:           Fri Feb  6 09:30:00 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -132,20 +132,20 @@
     +----------------------------------+----------+----+---+----+------------+------------+
     |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +----------------------------------+----------+----+---+----+------------+------------+
-    |add_ln1042_fu_475_p2              |         +|   0|  0|  13|          10|           2|
-    |add_ln1043_fu_501_p2              |         +|   0|  0|  12|          11|           2|
-    |and_ln1048_fu_545_p2              |       and|   0|  0|   2|           1|           1|
+    |add_ln1044_fu_475_p2              |         +|   0|  0|  13|          10|           2|
+    |add_ln1045_fu_501_p2              |         +|   0|  0|  12|          11|           2|
+    |and_ln1050_fu_545_p2              |       and|   0|  0|   2|           1|           1|
     |ap_block_state19_on_subcall_done  |       and|   0|  0|   2|           1|           1|
     |ap_predicate_op113_call_state19   |       and|   0|  0|   2|           1|           1|
-    |icmp_ln1038_fu_421_p2             |      icmp|   0|  0|  39|          32|          10|
-    |icmp_ln1039_fu_439_p2             |      icmp|   0|  0|  39|          32|          11|
-    |icmp_ln1040_1_fu_463_p2           |      icmp|   0|  0|  39|          32|           1|
-    |icmp_ln1040_fu_457_p2             |      icmp|   0|  0|  39|          32|           1|
-    |icmp_ln1048_1_fu_539_p2           |      icmp|   0|  0|  39|          32|           1|
-    |icmp_ln1048_fu_533_p2             |      icmp|   0|  0|  39|          32|           1|
-    |or_ln1040_fu_469_p2               |        or|   0|  0|   2|           1|           1|
-    |select_ln1038_fu_427_p3           |    select|   0|  0|  32|           1|          10|
-    |select_ln1039_fu_445_p3           |    select|   0|  0|  32|           1|          11|
+    |icmp_ln1040_fu_421_p2             |      icmp|   0|  0|  39|          32|          10|
+    |icmp_ln1041_fu_439_p2             |      icmp|   0|  0|  39|          32|          11|
+    |icmp_ln1042_1_fu_463_p2           |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln1042_fu_457_p2             |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln1050_1_fu_539_p2           |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln1050_fu_533_p2             |      icmp|   0|  0|  39|          32|           1|
+    |or_ln1042_fu_469_p2               |        or|   0|  0|   2|           1|           1|
+    |select_ln1040_fu_427_p3           |    select|   0|  0|  32|           1|          10|
+    |select_ln1041_fu_445_p3           |    select|   0|  0|  32|           1|          11|
     +----------------------------------+----------+----+---+----+------------+------------+
     |Total                             |          |   0|  0| 331|         219|          54|
     +----------------------------------+----------+----+---+----+------------+------------+
@@ -223,7 +223,7 @@
     +------------------------------------------------------+----+----+-----+-----------+
     |                         Name                         | FF | LUT| Bits| Const Bits|
     +------------------------------------------------------+----+----+-----+-----------+
-    |and_ln1048_reg_668                                    |   1|   0|    1|          0|
+    |and_ln1050_reg_668                                    |   1|   0|    1|          0|
     |ap_CS_fsm                                             |  19|   0|   19|          0|
     |curve_buf_high_ddr_read_reg_556                       |  64|   0|   64|          0|
     |curve_buf_low_ddr_read_reg_561                        |  64|   0|   64|          0|
@@ -237,13 +237,13 @@
     |in_img_read_reg_617                                   |  64|   0|   64|          0|
     |low_width_reg_645                                     |   9|   0|    9|          0|
     |lowres_ddr_read_reg_606                               |  64|   0|   64|          0|
-    |or_ln1040_reg_636                                     |   1|   0|    1|          0|
+    |or_ln1042_reg_636                                     |   1|   0|    1|          0|
     |out_img_read_reg_612                                  |  64|   0|   64|          0|
-    |trunc_ln1046_1_reg_659                                |  31|   0|   31|          0|
-    |trunc_ln1046_reg_650                                  |  31|   0|   31|          0|
+    |trunc_ln1048_1_reg_659                                |  31|   0|   31|          0|
+    |trunc_ln1048_reg_650                                  |  31|   0|   31|          0|
     |trunc_ln1_reg_640                                     |   8|   0|    8|          0|
-    |trunc_ln993_1_reg_629                                 |  11|   0|   11|          0|
-    |trunc_ln993_reg_623                                   |  10|   0|   10|          0|
+    |trunc_ln995_1_reg_629                                 |  11|   0|   11|          0|
+    |trunc_ln995_reg_623                                   |  10|   0|   10|          0|
     |x1_store_ddr_read_reg_599                             |  64|   0|   64|          0|
     |x2_store_ddr_read_reg_592                             |  64|   0|   64|          0|
     |x3_store_ddr_read_reg_585                             |  64|   0|   64|          0|
@@ -477,13 +477,13 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 11.6>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%spectopmodule_ln980 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_0" [code/zero_dce.cpp:980]   --->   Operation 20 'spectopmodule' 'spectopmodule_ln980' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln980 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0" [code/zero_dce.cpp:980]   --->   Operation 21 'specinterface' 'specinterface_ln980' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%spectopmodule_ln982 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_0" [code/zero_dce.cpp:982]   --->   Operation 20 'spectopmodule' 'spectopmodule_ln982' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%specinterface_ln982 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0" [code/zero_dce.cpp:982]   --->   Operation 21 'specinterface' 'specinterface_ln982' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 22 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %gmem0"   --->   Operation 23 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 24 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i128 %gmem1"   --->   Operation 25 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 26 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i128 %gmem2"   --->   Operation 27 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %in_img, void @empty_29, i32 4294967295, i32 4294967295, void @empty_37, i32 0, i32 0, void @empty_18, void @empty_34, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 28 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %in_img, void @empty_21, i32 4294967295, i32 4294967295, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_20, i32 4294967295, i32 0, i32 0"   --->   Operation 29 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
@@ -515,101 +515,101 @@ ST_1 : Operation 54 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface 
 ST_1 : Operation 55 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %width"   --->   Operation 55 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %width, void @empty_29, i32 4294967295, i32 4294967295, void @empty_37, i32 0, i32 0, void @empty_18, void @empty_27, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 56 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 57 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %width, void @empty_21, i32 4294967295, i32 4294967295, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 57 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 58 [1/1] (1.00ns)   --->   "%width_read = read i32 @_ssdm_op_Read.s_axilite.i32, i32 %width" [code/zero_dce.cpp:980]   --->   Operation 58 'read' 'width_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 59 [1/1] (1.00ns)   --->   "%height_read = read i32 @_ssdm_op_Read.s_axilite.i32, i32 %height" [code/zero_dce.cpp:980]   --->   Operation 59 'read' 'height_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 60 [1/1] (1.00ns)   --->   "%img_buf_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %img_buf_ddr" [code/zero_dce.cpp:980]   --->   Operation 60 'read' 'img_buf_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 61 [1/1] (1.00ns)   --->   "%curve_buf_high_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %curve_buf_high_ddr" [code/zero_dce.cpp:980]   --->   Operation 61 'read' 'curve_buf_high_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 62 [1/1] (1.00ns)   --->   "%curve_buf_low_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %curve_buf_low_ddr" [code/zero_dce.cpp:980]   --->   Operation 62 'read' 'curve_buf_low_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 63 [1/1] (1.00ns)   --->   "%x6_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x6_store_ddr" [code/zero_dce.cpp:980]   --->   Operation 63 'read' 'x6_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 64 [1/1] (1.00ns)   --->   "%x5_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x5_store_ddr" [code/zero_dce.cpp:980]   --->   Operation 64 'read' 'x5_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 65 [1/1] (1.00ns)   --->   "%x4_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x4_store_ddr" [code/zero_dce.cpp:980]   --->   Operation 65 'read' 'x4_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 66 [1/1] (1.00ns)   --->   "%x3_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x3_store_ddr" [code/zero_dce.cpp:980]   --->   Operation 66 'read' 'x3_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 67 [1/1] (1.00ns)   --->   "%x2_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x2_store_ddr" [code/zero_dce.cpp:980]   --->   Operation 67 'read' 'x2_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 68 [1/1] (1.00ns)   --->   "%x1_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x1_store_ddr" [code/zero_dce.cpp:980]   --->   Operation 68 'read' 'x1_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 69 [1/1] (1.00ns)   --->   "%lowres_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %lowres_ddr" [code/zero_dce.cpp:980]   --->   Operation 69 'read' 'lowres_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 70 [1/1] (1.00ns)   --->   "%out_img_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %out_img" [code/zero_dce.cpp:980]   --->   Operation 70 'read' 'out_img_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 71 [1/1] (1.00ns)   --->   "%in_img_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %in_img" [code/zero_dce.cpp:980]   --->   Operation 71 'read' 'in_img_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
-ST_1 : Operation 72 [1/1] (2.55ns)   --->   "%icmp_ln1038 = icmp_sgt  i32 %height_read, i32 720" [code/zero_dce.cpp:1038]   --->   Operation 72 'icmp' 'icmp_ln1038' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 73 [1/1] (0.69ns)   --->   "%select_ln1038 = select i1 %icmp_ln1038, i32 720, i32 %height_read" [code/zero_dce.cpp:1038]   --->   Operation 73 'select' 'select_ln1038' <Predicate = true> <Delay = 0.69> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_1 : Operation 74 [1/1] (0.00ns)   --->   "%trunc_ln993 = trunc i32 %select_ln1038" [code/zero_dce.cpp:993]   --->   Operation 74 'trunc' 'trunc_ln993' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 75 [1/1] (2.55ns)   --->   "%icmp_ln1039 = icmp_sgt  i32 %width_read, i32 1280" [code/zero_dce.cpp:1039]   --->   Operation 75 'icmp' 'icmp_ln1039' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 76 [1/1] (0.69ns)   --->   "%select_ln1039 = select i1 %icmp_ln1039, i32 1280, i32 %width_read" [code/zero_dce.cpp:1039]   --->   Operation 76 'select' 'select_ln1039' <Predicate = true> <Delay = 0.69> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
-ST_1 : Operation 77 [1/1] (0.00ns)   --->   "%trunc_ln993_1 = trunc i32 %select_ln1039" [code/zero_dce.cpp:993]   --->   Operation 77 'trunc' 'trunc_ln993_1' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 78 [1/1] (2.55ns)   --->   "%icmp_ln1040 = icmp_slt  i32 %select_ln1038, i32 1" [code/zero_dce.cpp:1040]   --->   Operation 78 'icmp' 'icmp_ln1040' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 79 [1/1] (2.55ns)   --->   "%icmp_ln1040_1 = icmp_slt  i32 %select_ln1039, i32 1" [code/zero_dce.cpp:1040]   --->   Operation 79 'icmp' 'icmp_ln1040_1' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 80 [1/1] (0.97ns)   --->   "%or_ln1040 = or i1 %icmp_ln1040, i1 %icmp_ln1040_1" [code/zero_dce.cpp:1040]   --->   Operation 80 'or' 'or_ln1040' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 81 [1/1] (0.00ns)   --->   "%br_ln1040 = br i1 %or_ln1040, void %if.end7, void %return" [code/zero_dce.cpp:1040]   --->   Operation 81 'br' 'br_ln1040' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 82 [1/1] (1.73ns)   --->   "%add_ln1042 = add i10 %trunc_ln993, i10 2" [code/zero_dce.cpp:1042]   --->   Operation 82 'add' 'add_ln1042' <Predicate = (!or_ln1040)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 83 [1/1] (0.00ns)   --->   "%zext_ln1042 = zext i10 %add_ln1042" [code/zero_dce.cpp:1042]   --->   Operation 83 'zext' 'zext_ln1042' <Predicate = (!or_ln1040)> <Delay = 0.00>
-ST_1 : Operation 84 [1/1] (5.62ns)   --->   "%mul_ln1042 = mul i21 %zext_ln1042, i21 1366" [code/zero_dce.cpp:1042]   --->   Operation 84 'mul' 'mul_ln1042' <Predicate = (!or_ln1040)> <Delay = 5.62> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.62> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 85 [1/1] (0.00ns)   --->   "%trunc_ln1 = partselect i8 @_ssdm_op_PartSelect.i8.i21.i32.i32, i21 %mul_ln1042, i32 12, i32 19" [code/zero_dce.cpp:1042]   --->   Operation 85 'partselect' 'trunc_ln1' <Predicate = (!or_ln1040)> <Delay = 0.00>
+ST_1 : Operation 58 [1/1] (1.00ns)   --->   "%width_read = read i32 @_ssdm_op_Read.s_axilite.i32, i32 %width" [code/zero_dce.cpp:982]   --->   Operation 58 'read' 'width_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 59 [1/1] (1.00ns)   --->   "%height_read = read i32 @_ssdm_op_Read.s_axilite.i32, i32 %height" [code/zero_dce.cpp:982]   --->   Operation 59 'read' 'height_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 60 [1/1] (1.00ns)   --->   "%img_buf_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %img_buf_ddr" [code/zero_dce.cpp:982]   --->   Operation 60 'read' 'img_buf_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 61 [1/1] (1.00ns)   --->   "%curve_buf_high_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %curve_buf_high_ddr" [code/zero_dce.cpp:982]   --->   Operation 61 'read' 'curve_buf_high_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 62 [1/1] (1.00ns)   --->   "%curve_buf_low_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %curve_buf_low_ddr" [code/zero_dce.cpp:982]   --->   Operation 62 'read' 'curve_buf_low_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 63 [1/1] (1.00ns)   --->   "%x6_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x6_store_ddr" [code/zero_dce.cpp:982]   --->   Operation 63 'read' 'x6_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 64 [1/1] (1.00ns)   --->   "%x5_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x5_store_ddr" [code/zero_dce.cpp:982]   --->   Operation 64 'read' 'x5_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 65 [1/1] (1.00ns)   --->   "%x4_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x4_store_ddr" [code/zero_dce.cpp:982]   --->   Operation 65 'read' 'x4_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 66 [1/1] (1.00ns)   --->   "%x3_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x3_store_ddr" [code/zero_dce.cpp:982]   --->   Operation 66 'read' 'x3_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 67 [1/1] (1.00ns)   --->   "%x2_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x2_store_ddr" [code/zero_dce.cpp:982]   --->   Operation 67 'read' 'x2_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 68 [1/1] (1.00ns)   --->   "%x1_store_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %x1_store_ddr" [code/zero_dce.cpp:982]   --->   Operation 68 'read' 'x1_store_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 69 [1/1] (1.00ns)   --->   "%lowres_ddr_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %lowres_ddr" [code/zero_dce.cpp:982]   --->   Operation 69 'read' 'lowres_ddr_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 70 [1/1] (1.00ns)   --->   "%out_img_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %out_img" [code/zero_dce.cpp:982]   --->   Operation 70 'read' 'out_img_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 71 [1/1] (1.00ns)   --->   "%in_img_read = read i64 @_ssdm_op_Read.s_axilite.i64, i64 %in_img" [code/zero_dce.cpp:982]   --->   Operation 71 'read' 'in_img_read' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 72 [1/1] (2.55ns)   --->   "%icmp_ln1040 = icmp_sgt  i32 %height_read, i32 720" [code/zero_dce.cpp:1040]   --->   Operation 72 'icmp' 'icmp_ln1040' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 73 [1/1] (0.69ns)   --->   "%select_ln1040 = select i1 %icmp_ln1040, i32 720, i32 %height_read" [code/zero_dce.cpp:1040]   --->   Operation 73 'select' 'select_ln1040' <Predicate = true> <Delay = 0.69> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 74 [1/1] (0.00ns)   --->   "%trunc_ln995 = trunc i32 %select_ln1040" [code/zero_dce.cpp:995]   --->   Operation 74 'trunc' 'trunc_ln995' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 75 [1/1] (2.55ns)   --->   "%icmp_ln1041 = icmp_sgt  i32 %width_read, i32 1280" [code/zero_dce.cpp:1041]   --->   Operation 75 'icmp' 'icmp_ln1041' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 76 [1/1] (0.69ns)   --->   "%select_ln1041 = select i1 %icmp_ln1041, i32 1280, i32 %width_read" [code/zero_dce.cpp:1041]   --->   Operation 76 'select' 'select_ln1041' <Predicate = true> <Delay = 0.69> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.69> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 77 [1/1] (0.00ns)   --->   "%trunc_ln995_1 = trunc i32 %select_ln1041" [code/zero_dce.cpp:995]   --->   Operation 77 'trunc' 'trunc_ln995_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 78 [1/1] (2.55ns)   --->   "%icmp_ln1042 = icmp_slt  i32 %select_ln1040, i32 1" [code/zero_dce.cpp:1042]   --->   Operation 78 'icmp' 'icmp_ln1042' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 79 [1/1] (2.55ns)   --->   "%icmp_ln1042_1 = icmp_slt  i32 %select_ln1041, i32 1" [code/zero_dce.cpp:1042]   --->   Operation 79 'icmp' 'icmp_ln1042_1' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 80 [1/1] (0.97ns)   --->   "%or_ln1042 = or i1 %icmp_ln1042, i1 %icmp_ln1042_1" [code/zero_dce.cpp:1042]   --->   Operation 80 'or' 'or_ln1042' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 81 [1/1] (0.00ns)   --->   "%br_ln1042 = br i1 %or_ln1042, void %if.end7, void %return" [code/zero_dce.cpp:1042]   --->   Operation 81 'br' 'br_ln1042' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 82 [1/1] (1.73ns)   --->   "%add_ln1044 = add i10 %trunc_ln995, i10 2" [code/zero_dce.cpp:1044]   --->   Operation 82 'add' 'add_ln1044' <Predicate = (!or_ln1042)> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 83 [1/1] (0.00ns)   --->   "%zext_ln1044 = zext i10 %add_ln1044" [code/zero_dce.cpp:1044]   --->   Operation 83 'zext' 'zext_ln1044' <Predicate = (!or_ln1042)> <Delay = 0.00>
+ST_1 : Operation 84 [1/1] (5.62ns)   --->   "%mul_ln1044 = mul i21 %zext_ln1044, i21 1366" [code/zero_dce.cpp:1044]   --->   Operation 84 'mul' 'mul_ln1044' <Predicate = (!or_ln1042)> <Delay = 5.62> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.62> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 85 [1/1] (0.00ns)   --->   "%trunc_ln1 = partselect i8 @_ssdm_op_PartSelect.i8.i21.i32.i32, i21 %mul_ln1044, i32 12, i32 19" [code/zero_dce.cpp:1044]   --->   Operation 85 'partselect' 'trunc_ln1' <Predicate = (!or_ln1042)> <Delay = 0.00>
 
 State 2 <SV = 1> <Delay = 8.99>
-ST_2 : Operation 86 [1/1] (1.63ns)   --->   "%add_ln1043 = add i11 %trunc_ln993_1, i11 3" [code/zero_dce.cpp:1043]   --->   Operation 86 'add' 'add_ln1043' <Predicate = true> <Delay = 1.63> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.63> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 87 [1/1] (0.00ns)   --->   "%low_width = partselect i9 @_ssdm_op_PartSelect.i9.i11.i32.i32, i11 %add_ln1043, i32 2, i32 10" [code/zero_dce.cpp:1043]   --->   Operation 87 'partselect' 'low_width' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 88 [2/2] (7.35ns)   --->   "%call_ret = call i64 @downsample_to_ddr, i32 %gmem0, i64 %in_img_read, i128 %gmem1, i64 %lowres_ddr_read, i10 %trunc_ln993, i11 %trunc_ln993_1, i8 %trunc_ln1, i9 %low_width" [code/zero_dce.cpp:1046]   --->   Operation 88 'call' 'call_ret' <Predicate = true> <Delay = 7.35> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 86 [1/1] (1.63ns)   --->   "%add_ln1045 = add i11 %trunc_ln995_1, i11 3" [code/zero_dce.cpp:1045]   --->   Operation 86 'add' 'add_ln1045' <Predicate = true> <Delay = 1.63> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.63> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 87 [1/1] (0.00ns)   --->   "%low_width = partselect i9 @_ssdm_op_PartSelect.i9.i11.i32.i32, i11 %add_ln1045, i32 2, i32 10" [code/zero_dce.cpp:1045]   --->   Operation 87 'partselect' 'low_width' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 88 [2/2] (7.35ns)   --->   "%call_ret = call i64 @downsample_to_ddr, i32 %gmem0, i64 %in_img_read, i128 %gmem1, i64 %lowres_ddr_read, i10 %trunc_ln995, i11 %trunc_ln995_1, i8 %trunc_ln1, i9 %low_width" [code/zero_dce.cpp:1048]   --->   Operation 88 'call' 'call_ret' <Predicate = true> <Delay = 7.35> <CoreType = "Generic">   --->   Generic Core
 
 State 3 <SV = 2> <Delay = 5.26>
-ST_3 : Operation 89 [1/2] (1.73ns)   --->   "%call_ret = call i64 @downsample_to_ddr, i32 %gmem0, i64 %in_img_read, i128 %gmem1, i64 %lowres_ddr_read, i10 %trunc_ln993, i11 %trunc_ln993_1, i8 %trunc_ln1, i9 %low_width" [code/zero_dce.cpp:1046]   --->   Operation 89 'call' 'call_ret' <Predicate = true> <Delay = 1.73> <CoreType = "Generic">   --->   Generic Core
-ST_3 : Operation 90 [1/1] (0.00ns)   --->   "%low_height = extractvalue i64 %call_ret" [code/zero_dce.cpp:1046]   --->   Operation 90 'extractvalue' 'low_height' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 91 [1/1] (0.00ns)   --->   "%trunc_ln1046 = trunc i32 %low_height" [code/zero_dce.cpp:1046]   --->   Operation 91 'trunc' 'trunc_ln1046' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 92 [1/1] (0.00ns)   --->   "%low_width_1 = extractvalue i64 %call_ret" [code/zero_dce.cpp:1046]   --->   Operation 92 'extractvalue' 'low_width_1' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 93 [1/1] (0.00ns)   --->   "%trunc_ln1046_1 = trunc i32 %low_width_1" [code/zero_dce.cpp:1046]   --->   Operation 93 'trunc' 'trunc_ln1046_1' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 94 [1/1] (2.55ns)   --->   "%icmp_ln1048 = icmp_sgt  i32 %low_height, i32 0" [code/zero_dce.cpp:1048]   --->   Operation 94 'icmp' 'icmp_ln1048' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_3 : Operation 95 [1/1] (2.55ns)   --->   "%icmp_ln1048_1 = icmp_sgt  i32 %low_width_1, i32 0" [code/zero_dce.cpp:1048]   --->   Operation 95 'icmp' 'icmp_ln1048_1' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_3 : Operation 96 [1/1] (0.97ns)   --->   "%and_ln1048 = and i1 %icmp_ln1048, i1 %icmp_ln1048_1" [code/zero_dce.cpp:1048]   --->   Operation 96 'and' 'and_ln1048' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
-ST_3 : Operation 97 [1/1] (0.00ns)   --->   "%br_ln1048 = br i1 %and_ln1048, void %if.end13, void %if.then12" [code/zero_dce.cpp:1048]   --->   Operation 97 'br' 'br_ln1048' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 89 [1/2] (1.73ns)   --->   "%call_ret = call i64 @downsample_to_ddr, i32 %gmem0, i64 %in_img_read, i128 %gmem1, i64 %lowres_ddr_read, i10 %trunc_ln995, i11 %trunc_ln995_1, i8 %trunc_ln1, i9 %low_width" [code/zero_dce.cpp:1048]   --->   Operation 89 'call' 'call_ret' <Predicate = true> <Delay = 1.73> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 90 [1/1] (0.00ns)   --->   "%low_height = extractvalue i64 %call_ret" [code/zero_dce.cpp:1048]   --->   Operation 90 'extractvalue' 'low_height' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 91 [1/1] (0.00ns)   --->   "%trunc_ln1048 = trunc i32 %low_height" [code/zero_dce.cpp:1048]   --->   Operation 91 'trunc' 'trunc_ln1048' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 92 [1/1] (0.00ns)   --->   "%low_width_1 = extractvalue i64 %call_ret" [code/zero_dce.cpp:1048]   --->   Operation 92 'extractvalue' 'low_width_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 93 [1/1] (0.00ns)   --->   "%trunc_ln1048_1 = trunc i32 %low_width_1" [code/zero_dce.cpp:1048]   --->   Operation 93 'trunc' 'trunc_ln1048_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 94 [1/1] (2.55ns)   --->   "%icmp_ln1050 = icmp_sgt  i32 %low_height, i32 0" [code/zero_dce.cpp:1050]   --->   Operation 94 'icmp' 'icmp_ln1050' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 95 [1/1] (2.55ns)   --->   "%icmp_ln1050_1 = icmp_sgt  i32 %low_width_1, i32 0" [code/zero_dce.cpp:1050]   --->   Operation 95 'icmp' 'icmp_ln1050_1' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 96 [1/1] (0.97ns)   --->   "%and_ln1050 = and i1 %icmp_ln1050, i1 %icmp_ln1050_1" [code/zero_dce.cpp:1050]   --->   Operation 96 'and' 'and_ln1050' <Predicate = true> <Delay = 0.97> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.97> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 97 [1/1] (0.00ns)   --->   "%br_ln1050 = br i1 %and_ln1050, void %if.end13, void %if.then12" [code/zero_dce.cpp:1050]   --->   Operation 97 'br' 'br_ln1050' <Predicate = true> <Delay = 0.00>
 
 State 4 <SV = 3> <Delay = 14.6>
-ST_4 : Operation 98 [2/2] (14.6ns)   --->   "%call_ln1050 = call void @run_layer_ddr_to_ddr<3, 16>, i128 %gmem1, i64 %lowres_ddr_read, i64 %x1_store_ddr_read, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w, i16 %line_buf, i8 %e_conv1_point_b, i8 %e_conv1_point_w" [code/zero_dce.cpp:1050]   --->   Operation 98 'call' 'call_ln1050' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_4 : Operation 98 [2/2] (14.6ns)   --->   "%call_ln1052 = call void @run_layer_ddr_to_ddr<3, 16>, i128 %gmem1, i64 %lowres_ddr_read, i64 %x1_store_ddr_read, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w, i16 %line_buf, i8 %e_conv1_point_b, i8 %e_conv1_point_w" [code/zero_dce.cpp:1052]   --->   Operation 98 'call' 'call_ln1052' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 5 <SV = 4> <Delay = 0.00>
-ST_5 : Operation 99 [1/2] (0.00ns)   --->   "%call_ln1050 = call void @run_layer_ddr_to_ddr<3, 16>, i128 %gmem1, i64 %lowres_ddr_read, i64 %x1_store_ddr_read, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w, i16 %line_buf, i8 %e_conv1_point_b, i8 %e_conv1_point_w" [code/zero_dce.cpp:1050]   --->   Operation 99 'call' 'call_ln1050' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 99 [1/2] (0.00ns)   --->   "%call_ln1052 = call void @run_layer_ddr_to_ddr<3, 16>, i128 %gmem1, i64 %lowres_ddr_read, i64 %x1_store_ddr_read, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i7 %e_conv1_depth_b, i7 %e_conv1_depth_w, i16 %line_buf, i8 %e_conv1_point_b, i8 %e_conv1_point_w" [code/zero_dce.cpp:1052]   --->   Operation 99 'call' 'call_ln1052' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 6 <SV = 5> <Delay = 14.6>
-ST_6 : Operation 100 [2/2] (14.6ns)   --->   "%call_ln1054 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x1_store_ddr_read, i64 %x2_store_ddr_read, i8 %e_conv2_depth_w, i7 %e_conv2_depth_b, i8 %e_conv2_point_w, i7 %e_conv2_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1054]   --->   Operation 100 'call' 'call_ln1054' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_6 : Operation 100 [2/2] (14.6ns)   --->   "%call_ln1056 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x1_store_ddr_read, i64 %x2_store_ddr_read, i8 %e_conv2_depth_w, i7 %e_conv2_depth_b, i8 %e_conv2_point_w, i7 %e_conv2_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1056]   --->   Operation 100 'call' 'call_ln1056' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 7 <SV = 6> <Delay = 0.00>
-ST_7 : Operation 101 [1/2] (0.00ns)   --->   "%call_ln1054 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x1_store_ddr_read, i64 %x2_store_ddr_read, i8 %e_conv2_depth_w, i7 %e_conv2_depth_b, i8 %e_conv2_point_w, i7 %e_conv2_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1054]   --->   Operation 101 'call' 'call_ln1054' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_7 : Operation 101 [1/2] (0.00ns)   --->   "%call_ln1056 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x1_store_ddr_read, i64 %x2_store_ddr_read, i8 %e_conv2_depth_w, i7 %e_conv2_depth_b, i8 %e_conv2_point_w, i7 %e_conv2_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1056]   --->   Operation 101 'call' 'call_ln1056' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 8 <SV = 7> <Delay = 14.6>
-ST_8 : Operation 102 [2/2] (14.6ns)   --->   "%call_ln1058 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x2_store_ddr_read, i64 %x3_store_ddr_read, i8 %e_conv3_depth_w, i7 %e_conv3_depth_b, i8 %e_conv3_point_w, i7 %e_conv3_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1058]   --->   Operation 102 'call' 'call_ln1058' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_8 : Operation 102 [2/2] (14.6ns)   --->   "%call_ln1060 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x2_store_ddr_read, i64 %x3_store_ddr_read, i8 %e_conv3_depth_w, i7 %e_conv3_depth_b, i8 %e_conv3_point_w, i7 %e_conv3_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1060]   --->   Operation 102 'call' 'call_ln1060' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 9 <SV = 8> <Delay = 0.00>
-ST_9 : Operation 103 [1/2] (0.00ns)   --->   "%call_ln1058 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x2_store_ddr_read, i64 %x3_store_ddr_read, i8 %e_conv3_depth_w, i7 %e_conv3_depth_b, i8 %e_conv3_point_w, i7 %e_conv3_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1058]   --->   Operation 103 'call' 'call_ln1058' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_9 : Operation 103 [1/2] (0.00ns)   --->   "%call_ln1060 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x2_store_ddr_read, i64 %x3_store_ddr_read, i8 %e_conv3_depth_w, i7 %e_conv3_depth_b, i8 %e_conv3_point_w, i7 %e_conv3_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1060]   --->   Operation 103 'call' 'call_ln1060' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 10 <SV = 9> <Delay = 14.6>
-ST_10 : Operation 104 [2/2] (14.6ns)   --->   "%call_ln1062 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x3_store_ddr_read, i64 %x4_store_ddr_read, i8 %e_conv4_depth_w, i7 %e_conv4_depth_b, i8 %e_conv4_point_w, i7 %e_conv4_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1062]   --->   Operation 104 'call' 'call_ln1062' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_10 : Operation 104 [2/2] (14.6ns)   --->   "%call_ln1064 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x3_store_ddr_read, i64 %x4_store_ddr_read, i8 %e_conv4_depth_w, i7 %e_conv4_depth_b, i8 %e_conv4_point_w, i7 %e_conv4_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1064]   --->   Operation 104 'call' 'call_ln1064' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 11 <SV = 10> <Delay = 0.00>
-ST_11 : Operation 105 [1/2] (0.00ns)   --->   "%call_ln1062 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x3_store_ddr_read, i64 %x4_store_ddr_read, i8 %e_conv4_depth_w, i7 %e_conv4_depth_b, i8 %e_conv4_point_w, i7 %e_conv4_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1062]   --->   Operation 105 'call' 'call_ln1062' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_11 : Operation 105 [1/2] (0.00ns)   --->   "%call_ln1064 = call void @run_layer_ddr_to_ddr<16, 16>, i128 %gmem1, i64 %x3_store_ddr_read, i64 %x4_store_ddr_read, i8 %e_conv4_depth_w, i7 %e_conv4_depth_b, i8 %e_conv4_point_w, i7 %e_conv4_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1064]   --->   Operation 105 'call' 'call_ln1064' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 12 <SV = 11> <Delay = 14.6>
-ST_12 : Operation 106 [2/2] (14.6ns)   --->   "%call_ln1067 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x4_store_ddr_read, i64 %x3_store_ddr_read, i64 %x5_store_ddr_read, i8 %e_conv5_depth_w, i7 %e_conv5_depth_b, i8 %e_conv5_point_w, i6 %e_conv5_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1067]   --->   Operation 106 'call' 'call_ln1067' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_12 : Operation 106 [2/2] (14.6ns)   --->   "%call_ln1069 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x4_store_ddr_read, i64 %x3_store_ddr_read, i64 %x5_store_ddr_read, i8 %e_conv5_depth_w, i7 %e_conv5_depth_b, i8 %e_conv5_point_w, i6 %e_conv5_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1069]   --->   Operation 106 'call' 'call_ln1069' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 13 <SV = 12> <Delay = 0.00>
-ST_13 : Operation 107 [1/2] (0.00ns)   --->   "%call_ln1067 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x4_store_ddr_read, i64 %x3_store_ddr_read, i64 %x5_store_ddr_read, i8 %e_conv5_depth_w, i7 %e_conv5_depth_b, i8 %e_conv5_point_w, i6 %e_conv5_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1067]   --->   Operation 107 'call' 'call_ln1067' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_13 : Operation 107 [1/2] (0.00ns)   --->   "%call_ln1069 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x4_store_ddr_read, i64 %x3_store_ddr_read, i64 %x5_store_ddr_read, i8 %e_conv5_depth_w, i7 %e_conv5_depth_b, i8 %e_conv5_point_w, i6 %e_conv5_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1069]   --->   Operation 107 'call' 'call_ln1069' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 14 <SV = 13> <Delay = 14.6>
-ST_14 : Operation 108 [2/2] (14.6ns)   --->   "%call_ln1071 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x5_store_ddr_read, i64 %x2_store_ddr_read, i64 %x6_store_ddr_read, i8 %e_conv6_depth_w, i7 %e_conv6_depth_b, i8 %e_conv6_point_w, i6 %e_conv6_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1071]   --->   Operation 108 'call' 'call_ln1071' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_14 : Operation 108 [2/2] (14.6ns)   --->   "%call_ln1073 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x5_store_ddr_read, i64 %x2_store_ddr_read, i64 %x6_store_ddr_read, i8 %e_conv6_depth_w, i7 %e_conv6_depth_b, i8 %e_conv6_point_w, i6 %e_conv6_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1073]   --->   Operation 108 'call' 'call_ln1073' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 15 <SV = 14> <Delay = 0.00>
-ST_15 : Operation 109 [1/2] (0.00ns)   --->   "%call_ln1071 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x5_store_ddr_read, i64 %x2_store_ddr_read, i64 %x6_store_ddr_read, i8 %e_conv6_depth_w, i7 %e_conv6_depth_b, i8 %e_conv6_point_w, i6 %e_conv6_point_b, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i16 %line_buf" [code/zero_dce.cpp:1071]   --->   Operation 109 'call' 'call_ln1071' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_15 : Operation 109 [1/2] (0.00ns)   --->   "%call_ln1073 = call void @run_concat_layer_ddr<16, 16>, i128 %gmem1, i64 %x5_store_ddr_read, i64 %x2_store_ddr_read, i64 %x6_store_ddr_read, i8 %e_conv6_depth_w, i7 %e_conv6_depth_b, i8 %e_conv6_point_w, i6 %e_conv6_point_b, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i16 %line_buf" [code/zero_dce.cpp:1073]   --->   Operation 109 'call' 'call_ln1073' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 16 <SV = 15> <Delay = 14.6>
-ST_16 : Operation 110 [2/2] (14.6ns)   --->   "%call_ln1075 = call void @run_curve_layer_ddr<16, 3>, i128 %gmem1, i64 %x6_store_ddr_read, i64 %x1_store_ddr_read, i64 %curve_buf_low_ddr_read, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:1075]   --->   Operation 110 'call' 'call_ln1075' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_16 : Operation 110 [2/2] (14.6ns)   --->   "%call_ln1077 = call void @run_curve_layer_ddr<16, 3>, i128 %gmem1, i64 %x6_store_ddr_read, i64 %x1_store_ddr_read, i64 %curve_buf_low_ddr_read, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:1077]   --->   Operation 110 'call' 'call_ln1077' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 17 <SV = 16> <Delay = 0.00>
-ST_17 : Operation 111 [1/2] (0.00ns)   --->   "%call_ln1075 = call void @run_curve_layer_ddr<16, 3>, i128 %gmem1, i64 %x6_store_ddr_read, i64 %x1_store_ddr_read, i64 %curve_buf_low_ddr_read, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:1075]   --->   Operation 111 'call' 'call_ln1075' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_17 : Operation 111 [1/2] (0.00ns)   --->   "%call_ln1077 = call void @run_curve_layer_ddr<16, 3>, i128 %gmem1, i64 %x6_store_ddr_read, i64 %x1_store_ddr_read, i64 %curve_buf_low_ddr_read, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:1077]   --->   Operation 111 'call' 'call_ln1077' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 18 <SV = 17> <Delay = 14.6>
-ST_18 : Operation 112 [2/2] (14.6ns)   --->   "%call_ln1080 = call void @upsample_and_enhance, i128 %gmem1, i64 %curve_buf_low_ddr_read, i128 %gmem2, i64 %curve_buf_high_ddr_read, i64 %img_buf_ddr_read, i32 %gmem0, i64 %in_img_read, i64 %out_img_read, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i10 %trunc_ln993, i11 %trunc_ln993_1" [code/zero_dce.cpp:1080]   --->   Operation 112 'call' 'call_ln1080' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_18 : Operation 112 [2/2] (14.6ns)   --->   "%call_ln1082 = call void @upsample_and_enhance, i128 %gmem1, i64 %curve_buf_low_ddr_read, i128 %gmem2, i64 %curve_buf_high_ddr_read, i64 %img_buf_ddr_read, i32 %gmem0, i64 %in_img_read, i64 %out_img_read, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i10 %trunc_ln995, i11 %trunc_ln995_1" [code/zero_dce.cpp:1082]   --->   Operation 112 'call' 'call_ln1082' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 19 <SV = 18> <Delay = 0.00>
-ST_19 : Operation 113 [1/2] (0.00ns)   --->   "%call_ln1080 = call void @upsample_and_enhance, i128 %gmem1, i64 %curve_buf_low_ddr_read, i128 %gmem2, i64 %curve_buf_high_ddr_read, i64 %img_buf_ddr_read, i32 %gmem0, i64 %in_img_read, i64 %out_img_read, i31 %trunc_ln1046, i31 %trunc_ln1046_1, i10 %trunc_ln993, i11 %trunc_ln993_1" [code/zero_dce.cpp:1080]   --->   Operation 113 'call' 'call_ln1080' <Predicate = (!or_ln1040 & and_ln1048)> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
-ST_19 : Operation 114 [1/1] (0.00ns)   --->   "%br_ln1081 = br void %if.end13" [code/zero_dce.cpp:1081]   --->   Operation 114 'br' 'br_ln1081' <Predicate = (!or_ln1040 & and_ln1048)> <Delay = 0.00>
-ST_19 : Operation 115 [1/1] (0.00ns)   --->   "%br_ln1085 = br void %return" [code/zero_dce.cpp:1085]   --->   Operation 115 'br' 'br_ln1085' <Predicate = (!or_ln1040)> <Delay = 0.00>
-ST_19 : Operation 116 [1/1] (0.00ns)   --->   "%ret_ln1085 = ret" [code/zero_dce.cpp:1085]   --->   Operation 116 'ret' 'ret_ln1085' <Predicate = true> <Delay = 0.00>
+ST_19 : Operation 113 [1/2] (0.00ns)   --->   "%call_ln1082 = call void @upsample_and_enhance, i128 %gmem1, i64 %curve_buf_low_ddr_read, i128 %gmem2, i64 %curve_buf_high_ddr_read, i64 %img_buf_ddr_read, i32 %gmem0, i64 %in_img_read, i64 %out_img_read, i31 %trunc_ln1048, i31 %trunc_ln1048_1, i10 %trunc_ln995, i11 %trunc_ln995_1" [code/zero_dce.cpp:1082]   --->   Operation 113 'call' 'call_ln1082' <Predicate = (!or_ln1042 & and_ln1050)> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_19 : Operation 114 [1/1] (0.00ns)   --->   "%br_ln1083 = br void %if.end13" [code/zero_dce.cpp:1083]   --->   Operation 114 'br' 'br_ln1083' <Predicate = (!or_ln1042 & and_ln1050)> <Delay = 0.00>
+ST_19 : Operation 115 [1/1] (0.00ns)   --->   "%br_ln1087 = br void %return" [code/zero_dce.cpp:1087]   --->   Operation 115 'br' 'br_ln1087' <Predicate = (!or_ln1042)> <Delay = 0.00>
+ST_19 : Operation 116 [1/1] (0.00ns)   --->   "%ret_ln1087 = ret" [code/zero_dce.cpp:1087]   --->   Operation 116 'ret' 'ret_ln1087' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -677,8 +677,8 @@ Port [ rgb_gain]:  wired=0; compound=1; hidden=1; nouse=1; global=1; static=1; e
 
 <LifeTime>
 <method=bitvector/>
-spectopmodule_ln980     (spectopmodule) [ 00000000000000000000]
-specinterface_ln980     (specinterface) [ 00000000000000000000]
+spectopmodule_ln982     (spectopmodule) [ 00000000000000000000]
+specinterface_ln982     (specinterface) [ 00000000000000000000]
 specinterface_ln0       (specinterface) [ 00000000000000000000]
 specbitsmap_ln0         (specbitsmap  ) [ 00000000000000000000]
 specinterface_ln0       (specinterface) [ 00000000000000000000]
@@ -729,42 +729,42 @@ x1_store_ddr_read       (read         ) [ 00111111111111111100]
 lowres_ddr_read         (read         ) [ 00111100000000000000]
 out_img_read            (read         ) [ 00111111111111111111]
 in_img_read             (read         ) [ 00111111111111111111]
-icmp_ln1038             (icmp         ) [ 00000000000000000000]
-select_ln1038           (select       ) [ 00000000000000000000]
-trunc_ln993             (trunc        ) [ 00111111111111111111]
-icmp_ln1039             (icmp         ) [ 00000000000000000000]
-select_ln1039           (select       ) [ 00000000000000000000]
-trunc_ln993_1           (trunc        ) [ 00111111111111111111]
 icmp_ln1040             (icmp         ) [ 00000000000000000000]
-icmp_ln1040_1           (icmp         ) [ 00000000000000000000]
-or_ln1040               (or           ) [ 01111111111111111111]
-br_ln1040               (br           ) [ 00000000000000000000]
-add_ln1042              (add          ) [ 00000000000000000000]
-zext_ln1042             (zext         ) [ 00000000000000000000]
-mul_ln1042              (mul          ) [ 00000000000000000000]
+select_ln1040           (select       ) [ 00000000000000000000]
+trunc_ln995             (trunc        ) [ 00111111111111111111]
+icmp_ln1041             (icmp         ) [ 00000000000000000000]
+select_ln1041           (select       ) [ 00000000000000000000]
+trunc_ln995_1           (trunc        ) [ 00111111111111111111]
+icmp_ln1042             (icmp         ) [ 00000000000000000000]
+icmp_ln1042_1           (icmp         ) [ 00000000000000000000]
+or_ln1042               (or           ) [ 01111111111111111111]
+br_ln1042               (br           ) [ 00000000000000000000]
+add_ln1044              (add          ) [ 00000000000000000000]
+zext_ln1044             (zext         ) [ 00000000000000000000]
+mul_ln1044              (mul          ) [ 00000000000000000000]
 trunc_ln1               (partselect   ) [ 00110000000000000000]
-add_ln1043              (add          ) [ 00000000000000000000]
+add_ln1045              (add          ) [ 00000000000000000000]
 low_width               (partselect   ) [ 00010000000000000000]
 call_ret                (call         ) [ 00000000000000000000]
 low_height              (extractvalue ) [ 00000000000000000000]
-trunc_ln1046            (trunc        ) [ 00001111111111111111]
+trunc_ln1048            (trunc        ) [ 00001111111111111111]
 low_width_1             (extractvalue ) [ 00000000000000000000]
-trunc_ln1046_1          (trunc        ) [ 00001111111111111111]
-icmp_ln1048             (icmp         ) [ 00000000000000000000]
-icmp_ln1048_1           (icmp         ) [ 00000000000000000000]
-and_ln1048              (and          ) [ 00011111111111111111]
-br_ln1048               (br           ) [ 00000000000000000000]
-call_ln1050             (call         ) [ 00000000000000000000]
-call_ln1054             (call         ) [ 00000000000000000000]
-call_ln1058             (call         ) [ 00000000000000000000]
-call_ln1062             (call         ) [ 00000000000000000000]
-call_ln1067             (call         ) [ 00000000000000000000]
-call_ln1071             (call         ) [ 00000000000000000000]
-call_ln1075             (call         ) [ 00000000000000000000]
-call_ln1080             (call         ) [ 00000000000000000000]
-br_ln1081               (br           ) [ 00000000000000000000]
-br_ln1085               (br           ) [ 00000000000000000000]
-ret_ln1085              (ret          ) [ 00000000000000000000]
+trunc_ln1048_1          (trunc        ) [ 00001111111111111111]
+icmp_ln1050             (icmp         ) [ 00000000000000000000]
+icmp_ln1050_1           (icmp         ) [ 00000000000000000000]
+and_ln1050              (and          ) [ 00011111111111111111]
+br_ln1050               (br           ) [ 00000000000000000000]
+call_ln1052             (call         ) [ 00000000000000000000]
+call_ln1056             (call         ) [ 00000000000000000000]
+call_ln1060             (call         ) [ 00000000000000000000]
+call_ln1064             (call         ) [ 00000000000000000000]
+call_ln1069             (call         ) [ 00000000000000000000]
+call_ln1073             (call         ) [ 00000000000000000000]
+call_ln1077             (call         ) [ 00000000000000000000]
+call_ln1082             (call         ) [ 00000000000000000000]
+br_ln1083               (br           ) [ 00000000000000000000]
+br_ln1087               (br           ) [ 00000000000000000000]
+ret_ln1087              (ret          ) [ 00000000000000000000]
 </LifeTime>
 
 <model>
@@ -1935,7 +1935,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln1050/4 "/>
+<opset="call_ln1052/4 "/>
 </bind>
 </comp>
 
@@ -1956,7 +1956,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln1054/6 call_ln1058/8 call_ln1062/10 "/>
+<opset="call_ln1056/6 call_ln1060/8 call_ln1064/10 "/>
 </bind>
 </comp>
 
@@ -1978,7 +1978,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln1067/12 call_ln1071/14 "/>
+<opset="call_ln1069/12 call_ln1073/14 "/>
 </bind>
 </comp>
 
@@ -2002,7 +2002,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln1075/16 "/>
+<opset="call_ln1077/16 "/>
 </bind>
 </comp>
 
@@ -2025,11 +2025,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln1080/18 "/>
+<opset="call_ln1082/18 "/>
 </bind>
 </comp>
 
-<comp id="421" class="1004" name="icmp_ln1038_fu_421">
+<comp id="421" class="1004" name="icmp_ln1040_fu_421">
 <pin_list>
 <pin id="422" dir="0" index="0" bw="32" slack="0"/>
 <pin id="423" dir="0" index="1" bw="32" slack="0"/>
@@ -2037,11 +2037,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
-<opset="icmp_ln1038/1 "/>
+<opset="icmp_ln1040/1 "/>
 </bind>
 </comp>
 
-<comp id="427" class="1004" name="select_ln1038_fu_427">
+<comp id="427" class="1004" name="select_ln1040_fu_427">
 <pin_list>
 <pin id="428" dir="0" index="0" bw="1" slack="0"/>
 <pin id="429" dir="0" index="1" bw="32" slack="0"/>
@@ -2050,22 +2050,22 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="select(49) " fcode="select"/>
-<opset="select_ln1038/1 "/>
+<opset="select_ln1040/1 "/>
 </bind>
 </comp>
 
-<comp id="435" class="1004" name="trunc_ln993_fu_435">
+<comp id="435" class="1004" name="trunc_ln995_fu_435">
 <pin_list>
 <pin id="436" dir="0" index="0" bw="32" slack="0"/>
 <pin id="437" dir="1" index="1" bw="10" slack="0"/>
 </pin_list>
 <bind>
 <opcode="trunc(33) " fcode="trunc"/>
-<opset="trunc_ln993/1 "/>
+<opset="trunc_ln995/1 "/>
 </bind>
 </comp>
 
-<comp id="439" class="1004" name="icmp_ln1039_fu_439">
+<comp id="439" class="1004" name="icmp_ln1041_fu_439">
 <pin_list>
 <pin id="440" dir="0" index="0" bw="32" slack="0"/>
 <pin id="441" dir="0" index="1" bw="32" slack="0"/>
@@ -2073,11 +2073,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
-<opset="icmp_ln1039/1 "/>
+<opset="icmp_ln1041/1 "/>
 </bind>
 </comp>
 
-<comp id="445" class="1004" name="select_ln1039_fu_445">
+<comp id="445" class="1004" name="select_ln1041_fu_445">
 <pin_list>
 <pin id="446" dir="0" index="0" bw="1" slack="0"/>
 <pin id="447" dir="0" index="1" bw="32" slack="0"/>
@@ -2086,22 +2086,22 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="select(49) " fcode="select"/>
-<opset="select_ln1039/1 "/>
+<opset="select_ln1041/1 "/>
 </bind>
 </comp>
 
-<comp id="453" class="1004" name="trunc_ln993_1_fu_453">
+<comp id="453" class="1004" name="trunc_ln995_1_fu_453">
 <pin_list>
 <pin id="454" dir="0" index="0" bw="32" slack="0"/>
 <pin id="455" dir="1" index="1" bw="11" slack="1"/>
 </pin_list>
 <bind>
 <opcode="trunc(33) " fcode="trunc"/>
-<opset="trunc_ln993_1/1 "/>
+<opset="trunc_ln995_1/1 "/>
 </bind>
 </comp>
 
-<comp id="457" class="1004" name="icmp_ln1040_fu_457">
+<comp id="457" class="1004" name="icmp_ln1042_fu_457">
 <pin_list>
 <pin id="458" dir="0" index="0" bw="32" slack="0"/>
 <pin id="459" dir="0" index="1" bw="32" slack="0"/>
@@ -2109,11 +2109,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
-<opset="icmp_ln1040/1 "/>
+<opset="icmp_ln1042/1 "/>
 </bind>
 </comp>
 
-<comp id="463" class="1004" name="icmp_ln1040_1_fu_463">
+<comp id="463" class="1004" name="icmp_ln1042_1_fu_463">
 <pin_list>
 <pin id="464" dir="0" index="0" bw="32" slack="0"/>
 <pin id="465" dir="0" index="1" bw="32" slack="0"/>
@@ -2121,11 +2121,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
-<opset="icmp_ln1040_1/1 "/>
+<opset="icmp_ln1042_1/1 "/>
 </bind>
 </comp>
 
-<comp id="469" class="1004" name="or_ln1040_fu_469">
+<comp id="469" class="1004" name="or_ln1042_fu_469">
 <pin_list>
 <pin id="470" dir="0" index="0" bw="1" slack="0"/>
 <pin id="471" dir="0" index="1" bw="1" slack="0"/>
@@ -2133,11 +2133,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="or(24) " fcode="or"/>
-<opset="or_ln1040/1 "/>
+<opset="or_ln1042/1 "/>
 </bind>
 </comp>
 
-<comp id="475" class="1004" name="add_ln1042_fu_475">
+<comp id="475" class="1004" name="add_ln1044_fu_475">
 <pin_list>
 <pin id="476" dir="0" index="0" bw="10" slack="0"/>
 <pin id="477" dir="0" index="1" bw="3" slack="0"/>
@@ -2145,22 +2145,22 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
-<opset="add_ln1042/1 "/>
+<opset="add_ln1044/1 "/>
 </bind>
 </comp>
 
-<comp id="481" class="1004" name="zext_ln1042_fu_481">
+<comp id="481" class="1004" name="zext_ln1044_fu_481">
 <pin_list>
 <pin id="482" dir="0" index="0" bw="10" slack="0"/>
 <pin id="483" dir="1" index="1" bw="21" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln1042/1 "/>
+<opset="zext_ln1044/1 "/>
 </bind>
 </comp>
 
-<comp id="485" class="1004" name="mul_ln1042_fu_485">
+<comp id="485" class="1004" name="mul_ln1044_fu_485">
 <pin_list>
 <pin id="486" dir="0" index="0" bw="10" slack="0"/>
 <pin id="487" dir="0" index="1" bw="12" slack="0"/>
@@ -2168,7 +2168,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="mul(12) " fcode="mul"/>
-<opset="mul_ln1042/1 "/>
+<opset="mul_ln1044/1 "/>
 </bind>
 </comp>
 
@@ -2186,7 +2186,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </bind>
 </comp>
 
-<comp id="501" class="1004" name="add_ln1043_fu_501">
+<comp id="501" class="1004" name="add_ln1045_fu_501">
 <pin_list>
 <pin id="502" dir="0" index="0" bw="11" slack="1"/>
 <pin id="503" dir="0" index="1" bw="3" slack="0"/>
@@ -2194,7 +2194,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
-<opset="add_ln1043/2 "/>
+<opset="add_ln1045/2 "/>
 </bind>
 </comp>
 
@@ -2223,14 +2223,14 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </bind>
 </comp>
 
-<comp id="521" class="1004" name="trunc_ln1046_fu_521">
+<comp id="521" class="1004" name="trunc_ln1048_fu_521">
 <pin_list>
 <pin id="522" dir="0" index="0" bw="32" slack="0"/>
 <pin id="523" dir="1" index="1" bw="31" slack="1"/>
 </pin_list>
 <bind>
 <opcode="trunc(33) " fcode="trunc"/>
-<opset="trunc_ln1046/3 "/>
+<opset="trunc_ln1048/3 "/>
 </bind>
 </comp>
 
@@ -2245,18 +2245,18 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </bind>
 </comp>
 
-<comp id="529" class="1004" name="trunc_ln1046_1_fu_529">
+<comp id="529" class="1004" name="trunc_ln1048_1_fu_529">
 <pin_list>
 <pin id="530" dir="0" index="0" bw="32" slack="0"/>
 <pin id="531" dir="1" index="1" bw="31" slack="1"/>
 </pin_list>
 <bind>
 <opcode="trunc(33) " fcode="trunc"/>
-<opset="trunc_ln1046_1/3 "/>
+<opset="trunc_ln1048_1/3 "/>
 </bind>
 </comp>
 
-<comp id="533" class="1004" name="icmp_ln1048_fu_533">
+<comp id="533" class="1004" name="icmp_ln1050_fu_533">
 <pin_list>
 <pin id="534" dir="0" index="0" bw="32" slack="0"/>
 <pin id="535" dir="0" index="1" bw="32" slack="0"/>
@@ -2264,11 +2264,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
-<opset="icmp_ln1048/3 "/>
+<opset="icmp_ln1050/3 "/>
 </bind>
 </comp>
 
-<comp id="539" class="1004" name="icmp_ln1048_1_fu_539">
+<comp id="539" class="1004" name="icmp_ln1050_1_fu_539">
 <pin_list>
 <pin id="540" dir="0" index="0" bw="32" slack="0"/>
 <pin id="541" dir="0" index="1" bw="32" slack="0"/>
@@ -2276,11 +2276,11 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="icmp(45) " fcode="icmp"/>
-<opset="icmp_ln1048_1/3 "/>
+<opset="icmp_ln1050_1/3 "/>
 </bind>
 </comp>
 
-<comp id="545" class="1004" name="and_ln1048_fu_545">
+<comp id="545" class="1004" name="and_ln1050_fu_545">
 <pin_list>
 <pin id="546" dir="0" index="0" bw="1" slack="0"/>
 <pin id="547" dir="0" index="1" bw="1" slack="0"/>
@@ -2288,7 +2288,7 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </pin_list>
 <bind>
 <opcode="and(23) " fcode="and"/>
-<opset="and_ln1048/3 "/>
+<opset="and_ln1050/3 "/>
 </bind>
 </comp>
 
@@ -2412,33 +2412,33 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </bind>
 </comp>
 
-<comp id="623" class="1005" name="trunc_ln993_reg_623">
+<comp id="623" class="1005" name="trunc_ln995_reg_623">
 <pin_list>
 <pin id="624" dir="0" index="0" bw="10" slack="1"/>
 <pin id="625" dir="1" index="1" bw="10" slack="1"/>
 </pin_list>
 <bind>
-<opset="trunc_ln993 "/>
+<opset="trunc_ln995 "/>
 </bind>
 </comp>
 
-<comp id="629" class="1005" name="trunc_ln993_1_reg_629">
+<comp id="629" class="1005" name="trunc_ln995_1_reg_629">
 <pin_list>
 <pin id="630" dir="0" index="0" bw="11" slack="1"/>
 <pin id="631" dir="1" index="1" bw="11" slack="1"/>
 </pin_list>
 <bind>
-<opset="trunc_ln993_1 "/>
+<opset="trunc_ln995_1 "/>
 </bind>
 </comp>
 
-<comp id="636" class="1005" name="or_ln1040_reg_636">
+<comp id="636" class="1005" name="or_ln1042_reg_636">
 <pin_list>
 <pin id="637" dir="0" index="0" bw="1" slack="18"/>
 <pin id="638" dir="1" index="1" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<opset="or_ln1040 "/>
+<opset="or_ln1042 "/>
 </bind>
 </comp>
 
@@ -2462,33 +2462,33 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 </bind>
 </comp>
 
-<comp id="650" class="1005" name="trunc_ln1046_reg_650">
+<comp id="650" class="1005" name="trunc_ln1048_reg_650">
 <pin_list>
 <pin id="651" dir="0" index="0" bw="31" slack="1"/>
 <pin id="652" dir="1" index="1" bw="31" slack="1"/>
 </pin_list>
 <bind>
-<opset="trunc_ln1046 "/>
+<opset="trunc_ln1048 "/>
 </bind>
 </comp>
 
-<comp id="659" class="1005" name="trunc_ln1046_1_reg_659">
+<comp id="659" class="1005" name="trunc_ln1048_1_reg_659">
 <pin_list>
 <pin id="660" dir="0" index="0" bw="31" slack="1"/>
 <pin id="661" dir="1" index="1" bw="31" slack="1"/>
 </pin_list>
 <bind>
-<opset="trunc_ln1046_1 "/>
+<opset="trunc_ln1048_1 "/>
 </bind>
 </comp>
 
-<comp id="668" class="1005" name="and_ln1048_reg_668">
+<comp id="668" class="1005" name="and_ln1050_reg_668">
 <pin_list>
 <pin id="669" dir="0" index="0" bw="1" slack="16"/>
 <pin id="670" dir="1" index="1" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<opset="and_ln1048 "/>
+<opset="and_ln1050 "/>
 </bind>
 </comp>
 
@@ -2919,30 +2919,30 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 	Port: zero_dce_accel : rgb_gain | {16 17 }
   - Chain level:
 	State 1
-		select_ln1038 : 1
-		trunc_ln993 : 2
-		select_ln1039 : 1
-		trunc_ln993_1 : 2
-		icmp_ln1040 : 2
-		icmp_ln1040_1 : 2
-		or_ln1040 : 3
-		br_ln1040 : 3
-		add_ln1042 : 3
-		zext_ln1042 : 4
-		mul_ln1042 : 5
+		select_ln1040 : 1
+		trunc_ln995 : 2
+		select_ln1041 : 1
+		trunc_ln995_1 : 2
+		icmp_ln1042 : 2
+		icmp_ln1042_1 : 2
+		or_ln1042 : 3
+		br_ln1042 : 3
+		add_ln1044 : 3
+		zext_ln1044 : 4
+		mul_ln1044 : 5
 		trunc_ln1 : 6
 	State 2
 		low_width : 1
 		call_ret : 2
 	State 3
 		low_height : 1
-		trunc_ln1046 : 2
+		trunc_ln1048 : 2
 		low_width_1 : 1
-		trunc_ln1046_1 : 2
-		icmp_ln1048 : 2
-		icmp_ln1048_1 : 2
-		and_ln1048 : 3
-		br_ln1048 : 3
+		trunc_ln1048_1 : 2
+		icmp_ln1050 : 2
+		icmp_ln1050_1 : 2
+		and_ln1050 : 3
+		br_ln1050 : 3
 	State 4
 	State 5
 	State 6
@@ -2976,24 +2976,24 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 |          |  grp_run_curve_layer_ddr_16_3_s_fu_377  |    0    |    13   | 62.1636 |   6355  |   4727  |    0    |
 |          |     grp_upsample_and_enhance_fu_402     |    3    |    13   | 76.5819 |  11992  |   6734  |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|          |            icmp_ln1038_fu_421           |    0    |    0    |    0    |    0    |    39   |    0    |
-|          |            icmp_ln1039_fu_439           |    0    |    0    |    0    |    0    |    39   |    0    |
-|   icmp   |            icmp_ln1040_fu_457           |    0    |    0    |    0    |    0    |    39   |    0    |
-|          |           icmp_ln1040_1_fu_463          |    0    |    0    |    0    |    0    |    39   |    0    |
-|          |            icmp_ln1048_fu_533           |    0    |    0    |    0    |    0    |    39   |    0    |
-|          |           icmp_ln1048_1_fu_539          |    0    |    0    |    0    |    0    |    39   |    0    |
+|          |            icmp_ln1040_fu_421           |    0    |    0    |    0    |    0    |    39   |    0    |
+|          |            icmp_ln1041_fu_439           |    0    |    0    |    0    |    0    |    39   |    0    |
+|   icmp   |            icmp_ln1042_fu_457           |    0    |    0    |    0    |    0    |    39   |    0    |
+|          |           icmp_ln1042_1_fu_463          |    0    |    0    |    0    |    0    |    39   |    0    |
+|          |            icmp_ln1050_fu_533           |    0    |    0    |    0    |    0    |    39   |    0    |
+|          |           icmp_ln1050_1_fu_539          |    0    |    0    |    0    |    0    |    39   |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|  select  |           select_ln1038_fu_427          |    0    |    0    |    0    |    0    |    32   |    0    |
-|          |           select_ln1039_fu_445          |    0    |    0    |    0    |    0    |    32   |    0    |
+|  select  |           select_ln1040_fu_427          |    0    |    0    |    0    |    0    |    32   |    0    |
+|          |           select_ln1041_fu_445          |    0    |    0    |    0    |    0    |    32   |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|    add   |            add_ln1042_fu_475            |    0    |    0    |    0    |    0    |    13   |    0    |
-|          |            add_ln1043_fu_501            |    0    |    0    |    0    |    0    |    12   |    0    |
+|    add   |            add_ln1044_fu_475            |    0    |    0    |    0    |    0    |    13   |    0    |
+|          |            add_ln1045_fu_501            |    0    |    0    |    0    |    0    |    12   |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|    mul   |            mul_ln1042_fu_485            |    0    |    1    |    0    |    0    |    6    |    0    |
+|    mul   |            mul_ln1044_fu_485            |    0    |    1    |    0    |    0    |    6    |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|    or    |             or_ln1040_fu_469            |    0    |    0    |    0    |    0    |    2    |    0    |
+|    or    |             or_ln1042_fu_469            |    0    |    0    |    0    |    0    |    2    |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|    and   |            and_ln1048_fu_545            |    0    |    0    |    0    |    0    |    2    |    0    |
+|    and   |            and_ln1050_fu_545            |    0    |    0    |    0    |    0    |    2    |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
 |          |          width_read_read_fu_206         |    0    |    0    |    0    |    0    |    0    |    0    |
 |          |         height_read_read_fu_212         |    0    |    0    |    0    |    0    |    0    |    0    |
@@ -3010,12 +3010,12 @@ ret_ln1085              (ret          ) [ 00000000000000000000]
 |          |         out_img_read_read_fu_278        |    0    |    0    |    0    |    0    |    0    |    0    |
 |          |         in_img_read_read_fu_284         |    0    |    0    |    0    |    0    |    0    |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|          |            trunc_ln993_fu_435           |    0    |    0    |    0    |    0    |    0    |    0    |
-|   trunc  |           trunc_ln993_1_fu_453          |    0    |    0    |    0    |    0    |    0    |    0    |
-|          |           trunc_ln1046_fu_521           |    0    |    0    |    0    |    0    |    0    |    0    |
-|          |          trunc_ln1046_1_fu_529          |    0    |    0    |    0    |    0    |    0    |    0    |
+|          |            trunc_ln995_fu_435           |    0    |    0    |    0    |    0    |    0    |    0    |
+|   trunc  |           trunc_ln995_1_fu_453          |    0    |    0    |    0    |    0    |    0    |    0    |
+|          |           trunc_ln1048_fu_521           |    0    |    0    |    0    |    0    |    0    |    0    |
+|          |          trunc_ln1048_1_fu_529          |    0    |    0    |    0    |    0    |    0    |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
-|   zext   |            zext_ln1042_fu_481           |    0    |    0    |    0    |    0    |    0    |    0    |
+|   zext   |            zext_ln1044_fu_481           |    0    |    0    |    0    |    0    |    0    |    0    |
 |----------|-----------------------------------------|---------|---------|---------|---------|---------|---------|
 |partselect|             trunc_ln1_fu_491            |    0    |    0    |    0    |    0    |    0    |    0    |
 |          |             low_width_fu_506            |    0    |    0    |    0    |    0    |    0    |    0    |
@@ -3069,20 +3069,20 @@ Memories:
 +-------------------------------+--------+
 |                               |   FF   |
 +-------------------------------+--------+
-|       and_ln1048_reg_668      |    1   |
+|       and_ln1050_reg_668      |    1   |
 |curve_buf_high_ddr_read_reg_556|   64   |
 | curve_buf_low_ddr_read_reg_561|   64   |
 |    img_buf_ddr_read_reg_551   |   64   |
 |      in_img_read_reg_617      |   64   |
 |       low_width_reg_645       |    9   |
 |    lowres_ddr_read_reg_606    |   64   |
-|       or_ln1040_reg_636       |    1   |
+|       or_ln1042_reg_636       |    1   |
 |      out_img_read_reg_612     |   64   |
-|     trunc_ln1046_1_reg_659    |   31   |
-|      trunc_ln1046_reg_650     |   31   |
+|     trunc_ln1048_1_reg_659    |   31   |
+|      trunc_ln1048_reg_650     |   31   |
 |       trunc_ln1_reg_640       |    8   |
-|     trunc_ln993_1_reg_629     |   11   |
-|      trunc_ln993_reg_623      |   10   |
+|     trunc_ln995_1_reg_629     |   11   |
+|      trunc_ln995_reg_623      |   10   |
 |   x1_store_ddr_read_reg_599   |   64   |
 |   x2_store_ddr_read_reg_592   |   64   |
 |   x3_store_ddr_read_reg_585   |   64   |

@@ -13,7 +13,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_downsample_to_ddr_fu_290/grp_downsample_12x_fu_86/grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284/grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284_activity": {
+				"grp_downsample_to_ddr_fu_290/grp_downsample_12x_fu_86/grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284/grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -75,7 +75,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_fused_conv_block_1_fu_135/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0_activity": {
+				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_fused_conv_block_1_fu_135/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -97,7 +97,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_fused_conv_block_1_fu_135/pointwise_1x1_stream_2_U0/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584_activity": {
+				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_fused_conv_block_1_fu_135/pointwise_1x1_stream_2_U0/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -107,7 +107,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_fused_conv_block_1_fu_135/pointwise_1x1_stream_2_U0/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5_fu_591/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5_fu_591_activity": {
+				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_fused_conv_block_1_fu_135/pointwise_1x1_stream_2_U0/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5_fu_591/grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5_fu_591_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -128,7 +128,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_read_mem_to_stream_fu_116/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62_activity": {
+				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_read_mem_to_stream_fu_116/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -158,7 +158,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_write_stream_to_mem_fu_153/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_activity": {
+				"grp_run_concat_layer_ddr_16_16_s_fu_352/grp_write_stream_to_mem_fu_153/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -188,7 +188,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_curve_to_buf_fu_157/grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206/grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206_activity": {
+				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_curve_to_buf_fu_157/grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206/grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -230,7 +230,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_fused_conv_block_fu_139/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0_activity": {
+				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_fused_conv_block_fu_139/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -252,7 +252,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_fused_conv_block_fu_139/pointwise_1x1_stream_U0/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2_fu_598/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2_fu_598_activity": {
+				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_fused_conv_block_fu_139/pointwise_1x1_stream_U0/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2_fu_598/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2_fu_598_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -262,7 +262,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_fused_conv_block_fu_139/pointwise_1x1_stream_U0/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5_fu_605/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5_fu_605_activity": {
+				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_fused_conv_block_fu_139/pointwise_1x1_stream_U0/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5_fu_605/grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5_fu_605_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -283,7 +283,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_read_mem_to_stream_fu_120/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62_activity": {
+				"grp_run_curve_layer_ddr_16_3_s_fu_377/grp_read_mem_to_stream_fu_120/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -335,7 +335,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_fused_conv_block_3_fu_104/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2_U0/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2_U0_activity": {
+				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_fused_conv_block_3_fu_104/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_2_U0/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_2_U0_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -357,7 +357,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_fused_conv_block_3_fu_104/pointwise_1x1_stream_4_U0/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2_fu_584/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2_fu_584_activity": {
+				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_fused_conv_block_3_fu_104/pointwise_1x1_stream_4_U0/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2_fu_584/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2_fu_584_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -367,7 +367,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_fused_conv_block_3_fu_104/pointwise_1x1_stream_4_U0/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5_fu_591/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5_fu_591_activity": {
+				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_fused_conv_block_3_fu_104/pointwise_1x1_stream_4_U0/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5_fu_591/grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5_fu_591_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -388,7 +388,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_read_mem_to_stream_fu_94/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62_activity": {
+				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_read_mem_to_stream_fu_94/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -418,7 +418,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_write_stream_to_mem_fu_122/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_activity": {
+				"grp_run_layer_ddr_to_ddr_16_16_s_fu_324/grp_write_stream_to_mem_fu_122/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -460,7 +460,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_fused_conv_block_5_fu_104/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0/fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_activity": {
+				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_fused_conv_block_5_fu_104/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0/fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -482,7 +482,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_fused_conv_block_5_fu_104/pointwise_1x1_stream_7_U0/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2_fu_594/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2_fu_594_activity": {
+				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_fused_conv_block_5_fu_104/pointwise_1x1_stream_7_U0/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_515_2_fu_594/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_515_2_fu_594_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -492,7 +492,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_fused_conv_block_5_fu_104/pointwise_1x1_stream_7_U0/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5_fu_601/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5_fu_601_activity": {
+				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_fused_conv_block_5_fu_104/pointwise_1x1_stream_7_U0/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_540_5_fu_601/grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_540_5_fu_601_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -513,7 +513,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_read_mem_to_stream_fu_94/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62_activity": {
+				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_read_mem_to_stream_fu_94/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62/grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -543,7 +543,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_write_stream_to_mem_fu_122/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_activity": {
+				"grp_run_layer_ddr_to_ddr_3_16_s_fu_304/grp_write_stream_to_mem_fu_122/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65/grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -573,7 +573,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_upsample_and_enhance_fu_402/grp_input_to_img_buf_fu_155/grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180/grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180_activity": {
+				"grp_upsample_and_enhance_fu_402/grp_input_to_img_buf_fu_155/grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180/grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -583,7 +583,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_upsample_and_enhance_fu_402/grp_input_to_img_buf_fu_155/grp_input_to_img_buf_Pipeline_VITIS_LOOP_786_3_fu_203/grp_input_to_img_buf_Pipeline_VITIS_LOOP_786_3_fu_203_activity": {
+				"grp_upsample_and_enhance_fu_402/grp_input_to_img_buf_fu_155/grp_input_to_img_buf_Pipeline_VITIS_LOOP_788_3_fu_203/grp_input_to_img_buf_Pipeline_VITIS_LOOP_788_3_fu_203_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -603,7 +603,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_upsample_and_enhance_fu_402/grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178/grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_activity": {
+				"grp_upsample_and_enhance_fu_402/grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178/grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},
@@ -623,7 +623,7 @@
 						"AP_START": { "actual": "ap_start"}
 					}
 				},
-				"grp_upsample_and_enhance_fu_402/grp_upsample_curves_fu_135/grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254/grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254_activity": {
+				"grp_upsample_and_enhance_fu_402/grp_upsample_curves_fu_135/grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254/grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_activity": {
 					"interface": "xilinx.com:interface:internal_hls_dataflow:1.0",
 					"ports": {
 						"AP_CLK": { "actual": "ap_clk"},

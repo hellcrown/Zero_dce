@@ -15,8 +15,10 @@
 #include "weights_fixed_pruned.h"  // assumes pruned fixed_t weights (small values zeroed)
 
 // 增加参数化深度宏 (基于MAX_*计算安全值)
-#define SAFE_DEPTH_LOW  ((MAX_LOW_H * MAX_LOW_W * MAX_CHANNELS + 7) / 8 * 2)  // *2 margin
-#define SAFE_DEPTH_HIGH ((MAX_HEIGHT * MAX_WIDTH * IMG_CHANNELS + 7) / 8 * 2)
+// Align interface depths with testbench allocations
+#define SAFE_DEPTH_LOW       DEPTH_LOWRES
+#define SAFE_DEPTH_CURVE_LOW DEPTH_CURVE_LOW
+#define SAFE_DEPTH_HIGH      DEPTH_HIGHRES
 
 // NOTE: Array partition pragmas for weight arrays are applied inside
 // `zero_dce_accel` function scope (below) to satisfy HLS requirement that
@@ -1023,7 +1025,7 @@ void zero_dce_accel(ap_uint<32>* in_img,   // input image
     #pragma HLS INTERFACE m_axi port=x6_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
     #pragma HLS INTERFACE s_axilite port=x6_store_ddr bundle=control
 
-    #pragma HLS INTERFACE m_axi port=curve_buf_low_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
+    #pragma HLS INTERFACE m_axi port=curve_buf_low_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_CURVE_LOW
     #pragma HLS INTERFACE s_axilite port=curve_buf_low_ddr bundle=control
 
     #pragma HLS INTERFACE m_axi port=curve_buf_high_ddr offset=slave bundle=gmem2 depth=SAFE_DEPTH_HIGH

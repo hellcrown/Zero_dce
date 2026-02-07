@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'fused_conv_block_5'" level="0">
-<item name = "Date">Fri Feb  6 08:57:06 2026
+<item name = "Date">Fri Feb  6 09:29:55 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -34,7 +34,7 @@
 <column name="depthwise_3x3_stream_6_U0">depthwise_3x3_stream_6, ?, ?, ?, ?, ?, ?, no</column>
 <column name="fused_conv_block_Block_entry_proc_6_U0">fused_conv_block_Block_entry_proc_6, 0, 0, 0 ns, 0 ns, 0, 0, no</column>
 <column name="pointwise_1x1_stream_7_U0">pointwise_1x1_stream_7, ?, ?, ?, ?, ?, ?, no</column>
-<column name="fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0">fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0">fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -67,7 +67,7 @@
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="depthwise_3x3_stream_6_U0">depthwise_3x3_stream_6, 0, 1, 1294, 1550, 0</column>
 <column name="fused_conv_block_Block_entry_proc_6_U0">fused_conv_block_Block_entry_proc_6, 0, 3, 34, 43, 0</column>
-<column name="fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0">fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3, 0, 0, 34, 747, 0</column>
+<column name="fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0">fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3, 0, 0, 34, 747, 0</column>
 <column name="pointwise_1x1_stream_7_U0">pointwise_1x1_stream_7, 0, 4, 747, 1071, 0</column>
 </table>
 </item>

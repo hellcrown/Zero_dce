@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'upsample_and_enhance'
 ================================================================
-* Date:           Fri Feb  6 08:57:05 2026
+* Date:           Fri Feb  6 09:29:54 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -41,7 +41,7 @@
         |grp_upsample_curves_fu_135                                                  |upsample_curves                                                  |       80|         ?|  1.600 us|          ?|   80|         ?|                                              no|
         |grp_input_to_img_buf_fu_155                                                 |input_to_img_buf                                                 |        ?|         ?|         ?|          ?|    ?|         ?|                                              no|
         |grp_enhance_image_fu_168                                                    |enhance_image                                                    |       20|  56332801|  0.400 us|  1.127 sec|   20|  56332801|                                              no|
-        |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178  |upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2  |       18|   2764815|  0.360 us|  55.296 ms|    6|   2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178  |upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2  |       18|   2764815|  0.360 us|  55.296 ms|    6|   2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
         +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----------+----------+-----------+-----+----------+------------------------------------------------+
 
         * Loop: 
@@ -96,70 +96,70 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 9.17>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%high_w_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %high_w" [code/zero_dce.cpp:971]   --->   Operation 15 'read' 'high_w_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%high_h_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %high_h" [code/zero_dce.cpp:971]   --->   Operation 16 'read' 'high_h_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%low_w_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_w" [code/zero_dce.cpp:971]   --->   Operation 17 'read' 'low_w_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%low_h_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_h" [code/zero_dce.cpp:971]   --->   Operation 18 'read' 'low_h_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%curve_high_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_high" [code/zero_dce.cpp:971]   --->   Operation 19 'read' 'curve_high_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low" [code/zero_dce.cpp:971]   --->   Operation 20 'read' 'curve_low_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [2/2] (9.17ns)   --->   "%call_ln973 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:973]   --->   Operation 21 'call' 'call_ln973' <Predicate = true> <Delay = 9.17> <CoreType = "Generic">   --->   Generic Core
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%high_w_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %high_w" [code/zero_dce.cpp:973]   --->   Operation 15 'read' 'high_w_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%high_h_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %high_h" [code/zero_dce.cpp:973]   --->   Operation 16 'read' 'high_h_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%low_w_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_w" [code/zero_dce.cpp:973]   --->   Operation 17 'read' 'low_w_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%low_h_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_h" [code/zero_dce.cpp:973]   --->   Operation 18 'read' 'low_h_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%curve_high_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_high" [code/zero_dce.cpp:973]   --->   Operation 19 'read' 'curve_high_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low" [code/zero_dce.cpp:973]   --->   Operation 20 'read' 'curve_low_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [2/2] (9.17ns)   --->   "%call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:975]   --->   Operation 21 'call' 'call_ln975' <Predicate = true> <Delay = 9.17> <CoreType = "Generic">   --->   Generic Core
 
 State 2 <SV = 1> <Delay = 5.63>
-ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%zext_ln971 = zext i10 %high_h_read" [code/zero_dce.cpp:971]   --->   Operation 22 'zext' 'zext_ln971' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%zext_ln971_1 = zext i11 %high_w_read" [code/zero_dce.cpp:971]   --->   Operation 23 'zext' 'zext_ln971_1' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 24 [1/1] (5.63ns)   --->   "%mul_ln971 = mul i20 %zext_ln971_1, i20 %zext_ln971" [code/zero_dce.cpp:971]   --->   Operation 24 'mul' 'mul_ln971' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 25 [1/2] (1.73ns)   --->   "%call_ln973 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:973]   --->   Operation 25 'call' 'call_ln973' <Predicate = true> <Delay = 1.73> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%zext_ln973 = zext i10 %high_h_read" [code/zero_dce.cpp:973]   --->   Operation 22 'zext' 'zext_ln973' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%zext_ln973_1 = zext i11 %high_w_read" [code/zero_dce.cpp:973]   --->   Operation 23 'zext' 'zext_ln973_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 24 [1/1] (5.63ns)   --->   "%mul_ln973 = mul i20 %zext_ln973_1, i20 %zext_ln973" [code/zero_dce.cpp:973]   --->   Operation 24 'mul' 'mul_ln973' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 25 [1/2] (1.73ns)   --->   "%call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:975]   --->   Operation 25 'call' 'call_ln975' <Predicate = true> <Delay = 1.73> <CoreType = "Generic">   --->   Generic Core
 
 State 3 <SV = 2> <Delay = 14.6>
-ST_3 : Operation 26 [1/1] (0.00ns)   --->   "%in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img" [code/zero_dce.cpp:971]   --->   Operation 26 'read' 'in_img_read' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf" [code/zero_dce.cpp:971]   --->   Operation 27 'read' 'img_buf_read' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 28 [2/2] (14.6ns)   --->   "%call_ln974 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln971" [code/zero_dce.cpp:974]   --->   Operation 28 'call' 'call_ln974' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 26 [1/1] (0.00ns)   --->   "%in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img" [code/zero_dce.cpp:973]   --->   Operation 26 'read' 'in_img_read' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf" [code/zero_dce.cpp:973]   --->   Operation 27 'read' 'img_buf_read' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 28 [2/2] (14.6ns)   --->   "%call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973" [code/zero_dce.cpp:976]   --->   Operation 28 'call' 'call_ln976' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 4 <SV = 3> <Delay = 0.00>
-ST_4 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln974 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln971" [code/zero_dce.cpp:974]   --->   Operation 29 'call' 'call_ln974' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_4 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973" [code/zero_dce.cpp:976]   --->   Operation 29 'call' 'call_ln976' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 5 <SV = 4> <Delay = 9.42>
-ST_5 : Operation 30 [2/2] (9.42ns)   --->   "%call_ln975 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:975]   --->   Operation 30 'call' 'call_ln975' <Predicate = true> <Delay = 9.42> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 30 [2/2] (9.42ns)   --->   "%call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:977]   --->   Operation 30 'call' 'call_ln977' <Predicate = true> <Delay = 9.42> <CoreType = "Generic">   --->   Generic Core
 
 State 6 <SV = 5> <Delay = 5.63>
-ST_6 : Operation 31 [1/2] (2.16ns)   --->   "%call_ln975 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:975]   --->   Operation 31 'call' 'call_ln975' <Predicate = true> <Delay = 2.16> <CoreType = "Generic">   --->   Generic Core
-ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%high_w_cast1 = zext i11 %high_w_read" [code/zero_dce.cpp:971]   --->   Operation 32 'zext' 'high_w_cast1' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%zext_ln805 = zext i10 %high_h_read" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 33 'zext' 'zext_ln805' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 34 [1/1] (5.63ns)   --->   "%mul_ln805 = mul i21 %high_w_cast1, i21 %zext_ln805" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 34 'mul' 'mul_ln805' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln805 = trunc i21 %mul_ln805" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 35 'trunc' 'trunc_ln805' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 31 [1/2] (2.16ns)   --->   "%call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:977]   --->   Operation 31 'call' 'call_ln977' <Predicate = true> <Delay = 2.16> <CoreType = "Generic">   --->   Generic Core
+ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%high_w_cast1 = zext i11 %high_w_read" [code/zero_dce.cpp:973]   --->   Operation 32 'zext' 'high_w_cast1' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%zext_ln807 = zext i10 %high_h_read" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 33 'zext' 'zext_ln807' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 34 [1/1] (5.63ns)   --->   "%mul_ln807 = mul i21 %high_w_cast1, i21 %zext_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 34 'mul' 'mul_ln807' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln807 = trunc i21 %mul_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 35 'trunc' 'trunc_ln807' <Predicate = true> <Delay = 0.00>
 
 State 7 <SV = 6> <Delay = 14.6>
-ST_7 : Operation 36 [1/1] (0.00ns)   --->   "%out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img" [code/zero_dce.cpp:971]   --->   Operation 36 'read' 'out_img_read' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 37 [1/1] (0.00ns)   --->   "%zext_ln805_1 = zext i21 %mul_ln805" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 37 'zext' 'zext_ln805_1' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 38 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %out_img_read, i32 2, i32 63" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 38 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 39 [1/1] (0.00ns)   --->   "%sext_ln805 = sext i62 %trunc_ln" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 39 'sext' 'sext_ln805' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 40 [1/1] (0.00ns)   --->   "%gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln805" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 40 'getelementptr' 'gmem0_addr' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 41 [1/1] (14.6ns)   --->   "%empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln805_1" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 41 'writereq' 'empty_95' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_7 : Operation 36 [1/1] (0.00ns)   --->   "%out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img" [code/zero_dce.cpp:973]   --->   Operation 36 'read' 'out_img_read' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 37 [1/1] (0.00ns)   --->   "%zext_ln807_1 = zext i21 %mul_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 37 'zext' 'zext_ln807_1' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 38 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %out_img_read, i32 2, i32 63" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 38 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 39 [1/1] (0.00ns)   --->   "%sext_ln807 = sext i62 %trunc_ln" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 39 'sext' 'sext_ln807' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 40 [1/1] (0.00ns)   --->   "%gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 40 'getelementptr' 'gmem0_addr' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 41 [1/1] (14.6ns)   --->   "%empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln807_1" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 41 'writereq' 'empty_95' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 8 <SV = 7> <Delay = 0.00>
-ST_8 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln805 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2, i20 %trunc_ln805, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 42 'call' 'call_ln805' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_8 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 42 'call' 'call_ln807' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 9 <SV = 8> <Delay = 0.00>
-ST_9 : Operation 43 [1/2] (0.00ns)   --->   "%call_ln805 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2, i20 %trunc_ln805, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:805->code/zero_dce.cpp:976]   --->   Operation 43 'call' 'call_ln805' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_9 : Operation 43 [1/2] (0.00ns)   --->   "%call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 43 'call' 'call_ln807' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 10 <SV = 9> <Delay = 14.6>
-ST_10 : Operation 44 [5/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:977]   --->   Operation 44 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_10 : Operation 44 [5/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 44 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 11 <SV = 10> <Delay = 14.6>
-ST_11 : Operation 45 [4/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:977]   --->   Operation 45 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_11 : Operation 45 [4/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 45 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 12 <SV = 11> <Delay = 14.6>
-ST_12 : Operation 46 [3/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:977]   --->   Operation 46 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_12 : Operation 46 [3/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 46 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 13 <SV = 12> <Delay = 14.6>
-ST_13 : Operation 47 [2/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:977]   --->   Operation 47 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_13 : Operation 47 [2/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 47 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 14 <SV = 13> <Delay = 14.6>
-ST_14 : Operation 48 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 48 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 49 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 49 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 50 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 691200, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 50 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 51 [1/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:977]   --->   Operation 51 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
-ST_14 : Operation 52 [1/1] (0.00ns)   --->   "%ret_ln977 = ret" [code/zero_dce.cpp:977]   --->   Operation 52 'ret' 'ret_ln977' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 48 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 48 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 49 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 49 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 50 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 50 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 51 [1/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 51 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_14 : Operation 52 [1/1] (0.00ns)   --->   "%ret_ln979 = ret" [code/zero_dce.cpp:979]   --->   Operation 52 'ret' 'ret_ln979' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -197,30 +197,30 @@ low_w_read        (read         ) [ 001000000000000]
 low_h_read        (read         ) [ 001000000000000]
 curve_high_read   (read         ) [ 001111100000000]
 curve_low_read    (read         ) [ 001000000000000]
-zext_ln971        (zext         ) [ 000000000000000]
-zext_ln971_1      (zext         ) [ 000000000000000]
-mul_ln971         (mul          ) [ 000110000000000]
-call_ln973        (call         ) [ 000000000000000]
+zext_ln973        (zext         ) [ 000000000000000]
+zext_ln973_1      (zext         ) [ 000000000000000]
+mul_ln973         (mul          ) [ 000110000000000]
+call_ln975        (call         ) [ 000000000000000]
 in_img_read       (read         ) [ 000010000000000]
 img_buf_read      (read         ) [ 000011111100000]
-call_ln974        (call         ) [ 000000000000000]
-call_ln975        (call         ) [ 000000000000000]
+call_ln976        (call         ) [ 000000000000000]
+call_ln977        (call         ) [ 000000000000000]
 high_w_cast1      (zext         ) [ 000000000000000]
-zext_ln805        (zext         ) [ 000000000000000]
-mul_ln805         (mul          ) [ 000000010000000]
-trunc_ln805       (trunc        ) [ 000000011100000]
+zext_ln807        (zext         ) [ 000000000000000]
+mul_ln807         (mul          ) [ 000000010000000]
+trunc_ln807       (trunc        ) [ 000000011100000]
 out_img_read      (read         ) [ 000000000000000]
-zext_ln805_1      (zext         ) [ 000000000000000]
+zext_ln807_1      (zext         ) [ 000000000000000]
 trunc_ln          (partselect   ) [ 000000001100000]
-sext_ln805        (sext         ) [ 000000000000000]
+sext_ln807        (sext         ) [ 000000000000000]
 gmem0_addr        (getelementptr) [ 000000001111111]
 empty_95          (writereq     ) [ 000000000000000]
-call_ln805        (call         ) [ 000000000000000]
+call_ln807        (call         ) [ 000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000]
 empty_96          (writeresp    ) [ 000000000000000]
-ret_ln977         (ret          ) [ 000000000000000]
+ret_ln979         (ret          ) [ 000000000000000]
 </LifeTime>
 
 <model>
@@ -441,7 +441,7 @@ ret_ln977         (ret          ) [ 000000000000000]
 <pin id="47" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2"/></StgValue>
+<StgValue><ssdm name="upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2"/></StgValue>
 </bind>
 </comp>
 
@@ -698,7 +698,7 @@ ret_ln977         (ret          ) [ 000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln973/1 "/>
+<opset="call_ln975/1 "/>
 </bind>
 </comp>
 
@@ -714,7 +714,7 @@ ret_ln977         (ret          ) [ 000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln974/3 "/>
+<opset="call_ln976/3 "/>
 </bind>
 </comp>
 
@@ -730,11 +730,11 @@ ret_ln977         (ret          ) [ 000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln975/5 "/>
+<opset="call_ln977/5 "/>
 </bind>
 </comp>
 
-<comp id="178" class="1004" name="grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178">
+<comp id="178" class="1004" name="grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178">
 <pin_list>
 <pin id="179" dir="0" index="0" bw="0" slack="0"/>
 <pin id="180" dir="0" index="1" bw="20" slack="2"/>
@@ -748,33 +748,33 @@ ret_ln977         (ret          ) [ 000000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln805/8 "/>
+<opset="call_ln807/8 "/>
 </bind>
 </comp>
 
-<comp id="191" class="1004" name="zext_ln971_fu_191">
+<comp id="191" class="1004" name="zext_ln973_fu_191">
 <pin_list>
 <pin id="192" dir="0" index="0" bw="10" slack="1"/>
 <pin id="193" dir="1" index="1" bw="20" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln971/2 "/>
+<opset="zext_ln973/2 "/>
 </bind>
 </comp>
 
-<comp id="194" class="1004" name="zext_ln971_1_fu_194">
+<comp id="194" class="1004" name="zext_ln973_1_fu_194">
 <pin_list>
 <pin id="195" dir="0" index="0" bw="11" slack="1"/>
 <pin id="196" dir="1" index="1" bw="20" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln971_1/2 "/>
+<opset="zext_ln973_1/2 "/>
 </bind>
 </comp>
 
-<comp id="197" class="1004" name="mul_ln971_fu_197">
+<comp id="197" class="1004" name="mul_ln973_fu_197">
 <pin_list>
 <pin id="198" dir="0" index="0" bw="11" slack="0"/>
 <pin id="199" dir="0" index="1" bw="10" slack="0"/>
@@ -782,7 +782,7 @@ ret_ln977         (ret          ) [ 000000000000000]
 </pin_list>
 <bind>
 <opcode="mul(12) " fcode="mul"/>
-<opset="mul_ln971/2 "/>
+<opset="mul_ln973/2 "/>
 </bind>
 </comp>
 
@@ -797,18 +797,18 @@ ret_ln977         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="206" class="1004" name="zext_ln805_fu_206">
+<comp id="206" class="1004" name="zext_ln807_fu_206">
 <pin_list>
 <pin id="207" dir="0" index="0" bw="10" slack="5"/>
 <pin id="208" dir="1" index="1" bw="21" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln805/6 "/>
+<opset="zext_ln807/6 "/>
 </bind>
 </comp>
 
-<comp id="209" class="1004" name="mul_ln805_fu_209">
+<comp id="209" class="1004" name="mul_ln807_fu_209">
 <pin_list>
 <pin id="210" dir="0" index="0" bw="11" slack="0"/>
 <pin id="211" dir="0" index="1" bw="10" slack="0"/>
@@ -816,29 +816,29 @@ ret_ln977         (ret          ) [ 000000000000000]
 </pin_list>
 <bind>
 <opcode="mul(12) " fcode="mul"/>
-<opset="mul_ln805/6 "/>
+<opset="mul_ln807/6 "/>
 </bind>
 </comp>
 
-<comp id="215" class="1004" name="trunc_ln805_fu_215">
+<comp id="215" class="1004" name="trunc_ln807_fu_215">
 <pin_list>
 <pin id="216" dir="0" index="0" bw="21" slack="0"/>
 <pin id="217" dir="1" index="1" bw="20" slack="2"/>
 </pin_list>
 <bind>
 <opcode="trunc(33) " fcode="trunc"/>
-<opset="trunc_ln805/6 "/>
+<opset="trunc_ln807/6 "/>
 </bind>
 </comp>
 
-<comp id="219" class="1004" name="zext_ln805_1_fu_219">
+<comp id="219" class="1004" name="zext_ln807_1_fu_219">
 <pin_list>
 <pin id="220" dir="0" index="0" bw="21" slack="1"/>
 <pin id="221" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln805_1/7 "/>
+<opset="zext_ln807_1/7 "/>
 </bind>
 </comp>
 
@@ -856,14 +856,14 @@ ret_ln977         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="233" class="1004" name="sext_ln805_fu_233">
+<comp id="233" class="1004" name="sext_ln807_fu_233">
 <pin_list>
 <pin id="234" dir="0" index="0" bw="62" slack="0"/>
 <pin id="235" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="sext(35) " fcode="sext"/>
-<opset="sext_ln805/7 "/>
+<opset="sext_ln807/7 "/>
 </bind>
 </comp>
 
@@ -939,13 +939,13 @@ ret_ln977         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="283" class="1005" name="mul_ln971_reg_283">
+<comp id="283" class="1005" name="mul_ln973_reg_283">
 <pin_list>
 <pin id="284" dir="0" index="0" bw="20" slack="1"/>
 <pin id="285" dir="1" index="1" bw="20" slack="1"/>
 </pin_list>
 <bind>
-<opset="mul_ln971 "/>
+<opset="mul_ln973 "/>
 </bind>
 </comp>
 
@@ -969,23 +969,23 @@ ret_ln977         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="300" class="1005" name="mul_ln805_reg_300">
+<comp id="300" class="1005" name="mul_ln807_reg_300">
 <pin_list>
 <pin id="301" dir="0" index="0" bw="21" slack="1"/>
 <pin id="302" dir="1" index="1" bw="21" slack="1"/>
 </pin_list>
 <bind>
-<opset="mul_ln805 "/>
+<opset="mul_ln807 "/>
 </bind>
 </comp>
 
-<comp id="305" class="1005" name="trunc_ln805_reg_305">
+<comp id="305" class="1005" name="trunc_ln807_reg_305">
 <pin_list>
 <pin id="306" dir="0" index="0" bw="20" slack="2"/>
 <pin id="307" dir="1" index="1" bw="20" slack="2"/>
 </pin_list>
 <bind>
-<opset="trunc_ln805 "/>
+<opset="trunc_ln807 "/>
 </bind>
 </comp>
 
@@ -1217,15 +1217,15 @@ ret_ln977         (ret          ) [ 000000000000000]
   - Chain level:
 	State 1
 	State 2
-		mul_ln971 : 1
+		mul_ln973 : 1
 	State 3
 	State 4
 	State 5
 	State 6
-		mul_ln805 : 1
-		trunc_ln805 : 2
+		mul_ln807 : 1
+		trunc_ln807 : 2
 	State 7
-		sext_ln805 : 1
+		sext_ln807 : 1
 		gmem0_addr : 2
 		empty_95 : 3
 	State 8
@@ -1248,10 +1248,10 @@ ret_ln977         (ret          ) [ 000000000000000]
 |          |                         grp_upsample_curves_fu_135                         |    3    |    2    | 28.7033 |   5925  |   4045  |
 |   call   |                         grp_input_to_img_buf_fu_155                        |    0    |    4    |  19.056 |   2999  |   770   |
 |          |                          grp_enhance_image_fu_168                          |    0    |    4    |  6.4713 |   1292  |   876   |
-|          | grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178 |    0    |    1    |  6.4713 |   1282  |   950   |
+|          | grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178 |    0    |    1    |  6.4713 |   1282  |   950   |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|    mul   |                              mul_ln971_fu_197                              |    0    |    1    |    0    |    0    |    6    |
-|          |                              mul_ln805_fu_209                              |    0    |    1    |    0    |    0    |    6    |
+|    mul   |                              mul_ln973_fu_197                              |    0    |    1    |    0    |    0    |    6    |
+|          |                              mul_ln807_fu_209                              |    0    |    1    |    0    |    0    |    6    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
 |          |                           high_w_read_read_fu_74                           |    0    |    0    |    0    |    0    |    0    |
 |          |                           high_h_read_read_fu_80                           |    0    |    0    |    0    |    0    |    0    |
@@ -1265,17 +1265,17 @@ ret_ln977         (ret          ) [ 000000000000000]
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
 | writeresp|                            grp_writeresp_fu_128                            |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|          |                              zext_ln971_fu_191                             |    0    |    0    |    0    |    0    |    0    |
-|          |                             zext_ln971_1_fu_194                            |    0    |    0    |    0    |    0    |    0    |
+|          |                              zext_ln973_fu_191                             |    0    |    0    |    0    |    0    |    0    |
+|          |                             zext_ln973_1_fu_194                            |    0    |    0    |    0    |    0    |    0    |
 |   zext   |                             high_w_cast1_fu_203                            |    0    |    0    |    0    |    0    |    0    |
-|          |                              zext_ln805_fu_206                             |    0    |    0    |    0    |    0    |    0    |
-|          |                             zext_ln805_1_fu_219                            |    0    |    0    |    0    |    0    |    0    |
+|          |                              zext_ln807_fu_206                             |    0    |    0    |    0    |    0    |    0    |
+|          |                             zext_ln807_1_fu_219                            |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|   trunc  |                             trunc_ln805_fu_215                             |    0    |    0    |    0    |    0    |    0    |
+|   trunc  |                             trunc_ln807_fu_215                             |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
 |partselect|                               trunc_ln_fu_223                              |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|   sext   |                              sext_ln805_fu_233                             |    0    |    0    |    0    |    0    |    0    |
+|   sext   |                              sext_ln807_fu_233                             |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
 |   Total  |                                                                            |    3    |    13   | 60.7019 |  11498  |   6653  |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
@@ -1296,9 +1296,9 @@ N/A
 |  in_img_read_reg_288  |   64   |
 |   low_h_read_reg_267  |   31   |
 |   low_w_read_reg_262  |   31   |
-|   mul_ln805_reg_300   |   21   |
-|   mul_ln971_reg_283   |   20   |
-|  trunc_ln805_reg_305  |   20   |
+|   mul_ln807_reg_300   |   21   |
+|   mul_ln973_reg_283   |   20   |
+|  trunc_ln807_reg_305  |   20   |
 |    trunc_ln_reg_310   |   62   |
 +-----------------------+--------+
 |         Total         |   494  |

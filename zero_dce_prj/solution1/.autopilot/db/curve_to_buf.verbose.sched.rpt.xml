@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'curve_to_buf'" level="0">
-<item name = "Date">Fri Feb  6 08:57:04 2026
+<item name = "Date">Fri Feb  6 09:29:53 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -35,10 +35,10 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_725_1">9, 157034741760, 9 ~ 585, -, -, 1 ~ 268435456, no</column>
-<column name=" + VITIS_LOOP_730_2">0, 192, 12, -, -, 0 ~ 16, no</column>
-<column name=" + VITIS_LOOP_743_4">6, 390, 2 ~ 130, -, -, 3, no</column>
-<column name="  ++ VITIS_LOOP_745_5">0, 128, 8, -, -, 0 ~ 16, no</column>
+<column name="- VITIS_LOOP_727_1">9, 157034741760, 9 ~ 585, -, -, 1 ~ 268435456, no</column>
+<column name=" + VITIS_LOOP_732_2">0, 192, 12, -, -, 0 ~ 16, no</column>
+<column name=" + VITIS_LOOP_745_4">6, 390, 2 ~ 130, -, -, 3, no</column>
+<column name="  ++ VITIS_LOOP_747_5">0, 128, 8, -, -, 0 ~ 16, no</column>
 </table>
 </item>
 </section>

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'write_stream_to_mem'" level="0">
-<item name = "Date">Fri Feb  6 08:57:07 2026
+<item name = "Date">Fri Feb  6 09:29:56 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -31,7 +31,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65">write_stream_to_mem_Pipeline_VITIS_LOOP_854_1, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65">write_stream_to_mem_Pipeline_VITIS_LOOP_856_1, ?, ?, ?, ?, 0, 0, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
@@ -62,7 +62,7 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65">write_stream_to_mem_Pipeline_VITIS_LOOP_854_1, 0, 0, 293, 178, 0</column>
+<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65">write_stream_to_mem_Pipeline_VITIS_LOOP_856_1, 0, 0, 293, 178, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -79,7 +79,7 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="icmp_ln854_fu_75_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln856_fu_75_p2">icmp, 0, 0, 39, 32, 1</column>
 <column name="empty_fu_87_p3">select, 0, 0, 32, 1, 32</column>
 </table>
 </item>
@@ -108,7 +108,7 @@
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
 <column name="ap_CS_fsm">9, 0, 9, 0</column>
 <column name="empty_reg_125">32, 0, 32, 0</column>
-<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg">1, 0, 1, 0</column>
 <column name="trunc_ln_reg_130">60, 0, 60, 0</column>
 </table>
 </item>

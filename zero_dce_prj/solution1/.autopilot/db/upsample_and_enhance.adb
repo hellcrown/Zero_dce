@@ -455,7 +455,7 @@
               <name>high_w_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -471,7 +471,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -512,7 +512,7 @@
               <name>high_h_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -528,7 +528,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -569,7 +569,7 @@
               <name>low_w_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -585,7 +585,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -626,7 +626,7 @@
               <name>low_h_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -642,7 +642,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -683,7 +683,7 @@
               <name>out_img_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -699,7 +699,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -740,7 +740,7 @@
               <name>in_img_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -756,7 +756,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -797,7 +797,7 @@
               <name>img_buf_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -813,7 +813,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -854,7 +854,7 @@
               <name>curve_high_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -870,7 +870,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -911,7 +911,7 @@
               <name>curve_low_read</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -927,7 +927,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -965,10 +965,10 @@
             <Obj>
               <type>0</type>
               <id>22</id>
-              <name>zext_ln971</name>
+              <name>zext_ln973</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -984,13 +984,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_ln971_fu_197_p10</rtlName>
+              <rtlName>mul_ln973_fu_197_p10</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1021,10 +1021,10 @@
             <Obj>
               <type>0</type>
               <id>23</id>
-              <name>zext_ln971_1</name>
+              <name>zext_ln973_1</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1040,13 +1040,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_ln971_fu_197_p00</rtlName>
+              <rtlName>mul_ln973_fu_197_p00</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1077,10 +1077,10 @@
             <Obj>
               <type>0</type>
               <id>27</id>
-              <name>mul_ln971</name>
+              <name>mul_ln973</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1096,7 +1096,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
@@ -1134,10 +1134,10 @@
             <Obj>
               <type>0</type>
               <id>28</id>
-              <name>_ln973</name>
+              <name>_ln975</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>973</lineNumber>
+              <lineNumber>975</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1153,7 +1153,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>973</second>
+                      <second>975</second>
                     </item>
                   </second>
                 </item>
@@ -1198,10 +1198,10 @@
             <Obj>
               <type>0</type>
               <id>29</id>
-              <name>_ln974</name>
+              <name>_ln976</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>974</lineNumber>
+              <lineNumber>976</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1217,7 +1217,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>974</second>
+                      <second>976</second>
                     </item>
                   </second>
                 </item>
@@ -1261,10 +1261,10 @@
             <Obj>
               <type>0</type>
               <id>30</id>
-              <name>_ln975</name>
+              <name>_ln977</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>975</lineNumber>
+              <lineNumber>977</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1280,7 +1280,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>975</second>
+                      <second>977</second>
                     </item>
                   </second>
                 </item>
@@ -1327,7 +1327,7 @@
               <name>high_w_cast1</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>971</lineNumber>
+              <lineNumber>973</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1343,13 +1343,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>971</second>
+                      <second>973</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_ln805_fu_209_p00</rtlName>
+              <rtlName>mul_ln807_fu_209_p00</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1380,10 +1380,10 @@
             <Obj>
               <type>0</type>
               <id>32</id>
-              <name>zext_ln805</name>
+              <name>zext_ln807</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1399,20 +1399,20 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>mul_ln805_fu_209_p10</rtlName>
+              <rtlName>mul_ln807_fu_209_p10</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1443,10 +1443,10 @@
             <Obj>
               <type>0</type>
               <id>33</id>
-              <name>mul_ln805</name>
+              <name>mul_ln807</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1462,14 +1462,14 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
@@ -1507,10 +1507,10 @@
             <Obj>
               <type>0</type>
               <id>34</id>
-              <name>trunc_ln805</name>
+              <name>trunc_ln807</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1526,20 +1526,20 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>trunc_ln805_fu_215_p1</rtlName>
+              <rtlName>trunc_ln807_fu_215_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1570,10 +1570,10 @@
             <Obj>
               <type>0</type>
               <id>35</id>
-              <name>zext_ln805_1</name>
+              <name>zext_ln807_1</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1589,20 +1589,20 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>zext_ln805_1_fu_219_p1</rtlName>
+              <rtlName>zext_ln807_1_fu_219_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1636,7 +1636,7 @@
               <name>trunc_ln</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1652,14 +1652,14 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
@@ -1699,10 +1699,10 @@
             <Obj>
               <type>0</type>
               <id>37</id>
-              <name>sext_ln805</name>
+              <name>sext_ln807</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1718,20 +1718,20 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>sext_ln805_fu_233_p1</rtlName>
+              <rtlName>sext_ln807_fu_233_p1</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1765,7 +1765,7 @@
               <name>gmem0_addr</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1781,14 +1781,14 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
@@ -1829,7 +1829,7 @@
               <name>empty_95</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1845,14 +1845,14 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
@@ -1892,10 +1892,10 @@
             <Obj>
               <type>0</type>
               <id>40</id>
-              <name>_ln805</name>
+              <name>_ln807</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>805</lineNumber>
+              <lineNumber>807</lineNumber>
               <contextFuncName>output_from_buf</contextFuncName>
               <contextNormFuncName>output_from_buf</contextNormFuncName>
               <inlineStackInfo>
@@ -1911,20 +1911,20 @@
                         <first>code/zero_dce.cpp</first>
                         <second>output_from_buf</second>
                       </first>
-                      <second>805</second>
+                      <second>807</second>
                     </item>
                     <item>
                       <first>
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>976</second>
+                      <second>978</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178</rtlName>
+              <rtlName>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -1968,7 +1968,7 @@
               <name>empty_96</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>977</lineNumber>
+              <lineNumber>979</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -1984,7 +1984,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>977</second>
+                      <second>979</second>
                     </item>
                   </second>
                 </item>
@@ -2023,10 +2023,10 @@
             <Obj>
               <type>0</type>
               <id>42</id>
-              <name>_ln977</name>
+              <name>_ln979</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>977</lineNumber>
+              <lineNumber>979</lineNumber>
               <contextFuncName>upsample_and_enhance</contextFuncName>
               <contextNormFuncName>upsample_and_enhance</contextNormFuncName>
               <inlineStackInfo>
@@ -2042,7 +2042,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>upsample_and_enhance</second>
                       </first>
-                      <second>977</second>
+                      <second>979</second>
                     </item>
                   </second>
                 </item>
@@ -2237,7 +2237,7 @@
             <Obj>
               <type>2</type>
               <id>114</id>
-              <name>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</name>
+              <name>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -2261,7 +2261,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2&gt;</content>
+          <content>&lt;constant:upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2&gt;</content>
         </item>
       </consts>
       <blocks class_id="17" tracking_level="0" version="0">
@@ -3355,7 +3355,7 @@
           </second>
         </item>
         <item>
-          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178 (upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2)</first>
+          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178 (upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2)</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -4889,7 +4889,7 @@
           </second>
         </item>
         <item>
-          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178_ap_start_reg</first>
+          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -4927,7 +4927,7 @@
           </second>
         </item>
         <item>
-          <first>mul_ln805_reg_300</first>
+          <first>mul_ln807_reg_300</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -4946,7 +4946,7 @@
           </second>
         </item>
         <item>
-          <first>mul_ln971_reg_283</first>
+          <first>mul_ln973_reg_283</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -4965,7 +4965,7 @@
           </second>
         </item>
         <item>
-          <first>trunc_ln805_reg_305</first>
+          <first>trunc_ln807_reg_305</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -5021,7 +5021,7 @@
           </second>
         </item>
         <item>
-          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178</first>
+          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -5069,7 +5069,7 @@
           </second>
         </item>
         <item>
-          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178 (upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2)</first>
+          <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178 (upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -5555,7 +5555,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln805_fu_209</first>
+        <first>mul_ln807_fu_209</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5563,7 +5563,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln971_fu_197</first>
+        <first>mul_ln973_fu_197</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5571,7 +5571,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln805_fu_233</first>
+        <first>sext_ln807_fu_233</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5579,7 +5579,7 @@
         </second>
       </item>
       <item>
-        <first>trunc_ln805_fu_215</first>
+        <first>trunc_ln807_fu_215</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5595,7 +5595,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln805_1_fu_219</first>
+        <first>zext_ln807_1_fu_219</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5603,7 +5603,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln805_fu_206</first>
+        <first>zext_ln807_fu_206</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5611,7 +5611,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln971_1_fu_194</first>
+        <first>zext_ln973_1_fu_194</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5619,7 +5619,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln971_fu_191</first>
+        <first>zext_ln973_fu_191</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5649,7 +5649,7 @@
         </second>
       </item>
       <item>
-        <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178</first>
+        <first>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>
@@ -5948,7 +5948,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln805_reg_300</first>
+        <first>mul_ln807_reg_300</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5956,7 +5956,7 @@
         </second>
       </item>
       <item>
-        <first>mul_ln971_reg_283</first>
+        <first>mul_ln973_reg_283</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -5964,7 +5964,7 @@
         </second>
       </item>
       <item>
-        <first>trunc_ln805_reg_305</first>
+        <first>trunc_ln807_reg_305</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'fused_conv_block_Block_entry_proc_5'
 ================================================================
-* Date:           Fri Feb  6 08:57:02 2026
+* Date:           Fri Feb  6 09:29:51 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -75,12 +75,12 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 8.24>
-ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%width_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %width" [code/zero_dce.cpp:681]   --->   Operation 2 'read' 'width_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%height_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %height" [code/zero_dce.cpp:681]   --->   Operation 3 'read' 'height_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%zext_ln681 = zext i31 %width_read" [code/zero_dce.cpp:681]   --->   Operation 4 'zext' 'zext_ln681' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%zext_ln681_2 = zext i31 %height_read" [code/zero_dce.cpp:681]   --->   Operation 5 'zext' 'zext_ln681_2' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 6 [1/1] (8.24ns)   --->   "%mul_ln681 = mul i32 %zext_ln681, i32 %zext_ln681_2" [code/zero_dce.cpp:681]   --->   Operation 6 'mul' 'mul_ln681' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%ret_ln681 = ret i32 %mul_ln681" [code/zero_dce.cpp:681]   --->   Operation 7 'ret' 'ret_ln681' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 2 [1/1] (0.00ns)   --->   "%width_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %width" [code/zero_dce.cpp:683]   --->   Operation 2 'read' 'width_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%height_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %height" [code/zero_dce.cpp:683]   --->   Operation 3 'read' 'height_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%zext_ln683 = zext i31 %width_read" [code/zero_dce.cpp:683]   --->   Operation 4 'zext' 'zext_ln683' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%zext_ln683_2 = zext i31 %height_read" [code/zero_dce.cpp:683]   --->   Operation 5 'zext' 'zext_ln683_2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (8.24ns)   --->   "%mul_ln683 = mul i32 %zext_ln683, i32 %zext_ln683_2" [code/zero_dce.cpp:683]   --->   Operation 6 'mul' 'mul_ln683' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%ret_ln683 = ret i32 %mul_ln683" [code/zero_dce.cpp:683]   --->   Operation 7 'ret' 'ret_ln683' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -90,8 +90,8 @@ Target clock period: 20.000ns, clock uncertainty: 5.400ns.
 
  <State 1>: 8.244ns
 The critical path consists of the following:
-	wire read operation ('width_read', code/zero_dce.cpp:681) on port 'width' (code/zero_dce.cpp:681) [3]  (0.000 ns)
-	'mul' operation 32 bit ('mul_ln681', code/zero_dce.cpp:681) [7]  (8.244 ns)
+	wire read operation ('width_read', code/zero_dce.cpp:683) on port 'width' (code/zero_dce.cpp:683) [3]  (0.000 ns)
+	'mul' operation 32 bit ('mul_ln683', code/zero_dce.cpp:683) [7]  (8.244 ns)
 
 
 ============================================================

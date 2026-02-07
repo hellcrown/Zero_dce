@@ -82,10 +82,10 @@ entry:2 %npix_read = read i32 @_ssdm_op_Read.ap_auto.i32, i32 %npix
 
 <Node id="9" bw="1" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:4 %icmp_ln854 = icmp_sgt  i32 %npix_read, i32 0
+entry:4 %icmp_ln856 = icmp_sgt  i32 %npix_read, i32 0
 
 ]]></Node>
-<StgValue><ssdm name="icmp_ln854"/></StgValue>
+<StgValue><ssdm name="icmp_ln856"/></StgValue>
 </operation>
 
 <operation id="12" st_id="1" stage="1" lat="1">
@@ -97,10 +97,10 @@ entry:4 %icmp_ln854 = icmp_sgt  i32 %npix_read, i32 0
 
 <Node id="10" bw="32" op_0_bw="32" op_1_bw="32">
 <![CDATA[
-entry:5 %shl_ln854 = shl i32 %npix_read, i32 1
+entry:5 %shl_ln856 = shl i32 %npix_read, i32 1
 
 ]]></Node>
-<StgValue><ssdm name="shl_ln854"/></StgValue>
+<StgValue><ssdm name="shl_ln856"/></StgValue>
 </operation>
 
 <operation id="13" st_id="1" stage="1" lat="1">
@@ -112,7 +112,7 @@ entry:5 %shl_ln854 = shl i32 %npix_read, i32 1
 
 <Node id="14" bw="32" op_0_bw="1" op_1_bw="32" op_2_bw="32">
 <![CDATA[
-entry:9 %empty = select i1 %icmp_ln854, i32 %shl_ln854, i32 0
+entry:9 %empty = select i1 %icmp_ln856, i32 %shl_ln856, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="empty"/></StgValue>
@@ -160,10 +160,10 @@ entry:6 %trunc_ln = partselect i60 @_ssdm_op_PartSelect.i60.i64.i32.i32, i64 %ou
 
 <Node id="12" bw="64" op_0_bw="60">
 <![CDATA[
-entry:7 %sext_ln854 = sext i60 %trunc_ln
+entry:7 %sext_ln856 = sext i60 %trunc_ln
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln854"/></StgValue>
+<StgValue><ssdm name="sext_ln856"/></StgValue>
 </operation>
 
 <operation id="17" st_id="2" stage="1" lat="1">
@@ -175,7 +175,7 @@ entry:7 %sext_ln854 = sext i60 %trunc_ln
 
 <Node id="13" bw="128" op_0_bw="128" op_1_bw="64">
 <![CDATA[
-entry:8 %gmem1_addr = getelementptr i128 %gmem1, i64 %sext_ln854
+entry:8 %gmem1_addr = getelementptr i128 %gmem1, i64 %sext_ln856
 
 ]]></Node>
 <StgValue><ssdm name="gmem1_addr"/></StgValue>
@@ -190,10 +190,10 @@ entry:8 %gmem1_addr = getelementptr i128 %gmem1, i64 %sext_ln854
 
 <Node id="15" bw="64" op_0_bw="32">
 <![CDATA[
-entry:10 %zext_ln854 = zext i32 %empty
+entry:10 %zext_ln856 = zext i32 %empty
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln854"/></StgValue>
+<StgValue><ssdm name="zext_ln856"/></StgValue>
 </operation>
 
 <operation id="19" st_id="2" stage="1" lat="1">
@@ -205,7 +205,7 @@ entry:10 %zext_ln854 = zext i32 %empty
 
 <Node id="16" bw="1" op_0_bw="1" op_1_bw="128" op_2_bw="64">
 <![CDATA[
-entry:11 %empty_90 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i128, i128 %gmem1_addr, i64 %zext_ln854
+entry:11 %empty_90 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i128, i128 %gmem1_addr, i64 %zext_ln856
 
 ]]></Node>
 <StgValue><ssdm name="empty_90"/></StgValue>
@@ -223,10 +223,10 @@ entry:11 %empty_90 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i128, i128 %gmem1_ad
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="128" op_3_bw="60" op_4_bw="256" op_5_bw="0">
 <![CDATA[
-entry:12 %call_ln852 = call void @write_stream_to_mem_Pipeline_VITIS_LOOP_854_1, i32 %npix_read, i128 %gmem1, i60 %trunc_ln, i256 %s_out
+entry:12 %call_ln854 = call void @write_stream_to_mem_Pipeline_VITIS_LOOP_856_1, i32 %npix_read, i128 %gmem1, i60 %trunc_ln, i256 %s_out
 
 ]]></Node>
-<StgValue><ssdm name="call_ln852"/></StgValue>
+<StgValue><ssdm name="call_ln854"/></StgValue>
 </operation>
 </state>
 
@@ -241,10 +241,10 @@ entry:12 %call_ln852 = call void @write_stream_to_mem_Pipeline_VITIS_LOOP_854_1,
 
 <Node id="17" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="128" op_3_bw="60" op_4_bw="256" op_5_bw="0">
 <![CDATA[
-entry:12 %call_ln852 = call void @write_stream_to_mem_Pipeline_VITIS_LOOP_854_1, i32 %npix_read, i128 %gmem1, i60 %trunc_ln, i256 %s_out
+entry:12 %call_ln854 = call void @write_stream_to_mem_Pipeline_VITIS_LOOP_856_1, i32 %npix_read, i128 %gmem1, i60 %trunc_ln, i256 %s_out
 
 ]]></Node>
-<StgValue><ssdm name="call_ln852"/></StgValue>
+<StgValue><ssdm name="call_ln854"/></StgValue>
 </operation>
 </state>
 
@@ -346,7 +346,7 @@ entry:0 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s
 
 <Node id="6" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:1 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -376,10 +376,10 @@ entry:13 %empty_91 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i128, i128 %gmem1_
 
 <Node id="19" bw="0">
 <![CDATA[
-entry:14 %ret_ln870 = ret
+entry:14 %ret_ln872 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln870"/></StgValue>
+<StgValue><ssdm name="ret_ln872"/></StgValue>
 </operation>
 </state>
 </state_list>

@@ -17,8 +17,8 @@
 <ID>86</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284</InstName>
-<ModuleName>downsample_12x_Pipeline_VITIS_LOOP_188_3</ModuleName>
+<InstName>grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284</InstName>
+<ModuleName>downsample_12x_Pipeline_VITIS_LOOP_190_3</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>284</ID>
 </Instance>
@@ -39,8 +39,8 @@
 <ID>94</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62</InstName>
-<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</ModuleName>
+<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62</InstName>
+<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>62</ID>
 </Instance>
@@ -71,22 +71,22 @@
 <ID>127</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2_fu_594</InstName>
-<ModuleName>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2</ModuleName>
+<InstName>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_515_2_fu_594</InstName>
+<ModuleName>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_515_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>594</ID>
 </Instance>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5_fu_601</InstName>
-<ModuleName>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5</ModuleName>
+<InstName>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_540_5_fu_601</InstName>
+<ModuleName>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_540_5</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>601</ID>
 </Instance>
 </InstancesList>
 </Instance>
 <Instance>
-<InstName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0</InstName>
-<ModuleName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3</ModuleName>
+<InstName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0</InstName>
+<ModuleName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>139</ID>
 </Instance>
@@ -99,8 +99,8 @@
 <ID>122</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65</InstName>
-<ModuleName>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</ModuleName>
+<InstName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65</InstName>
+<ModuleName>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>65</ID>
 </Instance>
@@ -121,8 +121,8 @@
 <ID>94</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62</InstName>
-<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</ModuleName>
+<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62</InstName>
+<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>62</ID>
 </Instance>
@@ -147,14 +147,14 @@
 <ID>99</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2_fu_584</InstName>
-<ModuleName>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2</ModuleName>
+<InstName>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2_fu_584</InstName>
+<ModuleName>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>584</ID>
 </Instance>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5_fu_591</InstName>
-<ModuleName>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5</ModuleName>
+<InstName>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5_fu_591</InstName>
+<ModuleName>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>591</ID>
 </Instance>
@@ -167,8 +167,8 @@
 <ID>111</ID>
 </Instance>
 <Instance>
-<InstName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2_U0</InstName>
-<ModuleName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2</ModuleName>
+<InstName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_2_U0</InstName>
+<ModuleName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>117</ID>
 </Instance>
@@ -181,8 +181,8 @@
 <ID>122</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65</InstName>
-<ModuleName>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</ModuleName>
+<InstName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65</InstName>
+<ModuleName>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>65</ID>
 </Instance>
@@ -203,8 +203,8 @@
 <ID>116</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62</InstName>
-<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</ModuleName>
+<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62</InstName>
+<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>62</ID>
 </Instance>
@@ -235,14 +235,14 @@
 <ID>99</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584</InstName>
-<ModuleName>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2</ModuleName>
+<InstName>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584</InstName>
+<ModuleName>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>584</ID>
 </Instance>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5_fu_591</InstName>
-<ModuleName>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5</ModuleName>
+<InstName>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5_fu_591</InstName>
+<ModuleName>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>591</ID>
 </Instance>
@@ -255,8 +255,8 @@
 <ID>111</ID>
 </Instance>
 <Instance>
-<InstName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0</InstName>
-<ModuleName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1</ModuleName>
+<InstName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0</InstName>
+<ModuleName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>117</ID>
 </Instance>
@@ -269,8 +269,8 @@
 <ID>153</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65</InstName>
-<ModuleName>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</ModuleName>
+<InstName>grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65</InstName>
+<ModuleName>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>65</ID>
 </Instance>
@@ -291,8 +291,8 @@
 <ID>120</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_833_1_fu_62</InstName>
-<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</ModuleName>
+<InstName>grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62</InstName>
+<ModuleName>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>62</ID>
 </Instance>
@@ -329,22 +329,22 @@
 <ID>127</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2_fu_598</InstName>
-<ModuleName>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</ModuleName>
+<InstName>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2_fu_598</InstName>
+<ModuleName>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>598</ID>
 </Instance>
 <Instance>
-<InstName>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5_fu_605</InstName>
-<ModuleName>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</ModuleName>
+<InstName>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5_fu_605</InstName>
+<ModuleName>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>605</ID>
 </Instance>
 </InstancesList>
 </Instance>
 <Instance>
-<InstName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_U0</InstName>
-<ModuleName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</ModuleName>
+<InstName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_U0</InstName>
+<ModuleName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>139</ID>
 </Instance>
@@ -357,8 +357,8 @@
 <ID>157</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206</InstName>
-<ModuleName>curve_to_buf_Pipeline_VITIS_LOOP_733_3</ModuleName>
+<InstName>grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206</InstName>
+<ModuleName>curve_to_buf_Pipeline_VITIS_LOOP_735_3</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>206</ID>
 </Instance>
@@ -379,8 +379,8 @@
 <ID>135</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254</InstName>
-<ModuleName>upsample_curves_Pipeline_VITIS_LOOP_247_4</ModuleName>
+<InstName>grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254</InstName>
+<ModuleName>upsample_curves_Pipeline_VITIS_LOOP_249_4</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>254</ID>
 </Instance>
@@ -393,14 +393,14 @@
 <ID>155</ID>
 <InstancesList>
 <Instance>
-<InstName>grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180</InstName>
-<ModuleName>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</ModuleName>
+<InstName>grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180</InstName>
+<ModuleName>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>180</ID>
 </Instance>
 <Instance>
-<InstName>grp_input_to_img_buf_Pipeline_VITIS_LOOP_786_3_fu_203</InstName>
-<ModuleName>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</ModuleName>
+<InstName>grp_input_to_img_buf_Pipeline_VITIS_LOOP_788_3_fu_203</InstName>
+<ModuleName>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>203</ID>
 </Instance>
@@ -413,8 +413,8 @@
 <ID>168</ID>
 </Instance>
 <Instance>
-<InstName>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178</InstName>
-<ModuleName>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</ModuleName>
+<InstName>grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178</InstName>
+<ModuleName>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</ModuleName>
 <IsCompInst>true</IsCompInst>
 <ID>178</ID>
 </Instance>
@@ -426,9 +426,9 @@
 
 <ModuleInformation>
 <Module>
-<Name>downsample_12x_Pipeline_VITIS_LOOP_188_3</Name>
+<Name>downsample_12x_Pipeline_VITIS_LOOP_190_3</Name>
 <Loops>
-<VITIS_LOOP_188_3></VITIS_LOOP_188_3>
+<VITIS_LOOP_190_3></VITIS_LOOP_190_3>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -447,8 +447,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_188_3>
-<Name>VITIS_LOOP_188_3</Name>
+<VITIS_LOOP_190_3>
+<Name>VITIS_LOOP_190_3</Name>
 <Slack>14.60</Slack>
 <TripCount>8</TripCount>
 <Latency>8</Latency>
@@ -458,19 +458,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_188_3>
+</VITIS_LOOP_190_3>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:186</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:188</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_188_3>
-<Name>VITIS_LOOP_188_3</Name>
+<VITIS_LOOP_190_3>
+<Name>VITIS_LOOP_190_3</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:188</SourceLocation>
-</VITIS_LOOP_188_3>
+<SourceLocation>code/zero_dce.cpp:190</SourceLocation>
+</VITIS_LOOP_190_3>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -496,7 +496,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>downsample_12x_Pipeline_VITIS_LOOP_188_3</Object>
+<Object>downsample_12x_Pipeline_VITIS_LOOP_190_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -507,7 +507,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>downsample_12x_Pipeline_VITIS_LOOP_188_3</Object>
+<Object>downsample_12x_Pipeline_VITIS_LOOP_190_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -518,7 +518,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>downsample_12x_Pipeline_VITIS_LOOP_188_3</Object>
+<Object>downsample_12x_Pipeline_VITIS_LOOP_190_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -529,7 +529,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>downsample_12x_Pipeline_VITIS_LOOP_188_3</Object>
+<Object>downsample_12x_Pipeline_VITIS_LOOP_190_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -540,7 +540,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>downsample_12x_Pipeline_VITIS_LOOP_188_3</Object>
+<Object>downsample_12x_Pipeline_VITIS_LOOP_190_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -551,7 +551,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>downsample_12x_Pipeline_VITIS_LOOP_188_3</Object>
+<Object>downsample_12x_Pipeline_VITIS_LOOP_190_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -583,8 +583,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>zext_ln184_2</name>
-<Object>zext_ln184_2</Object>
+<name>zext_ln186_2</name>
+<Object>zext_ln186_2</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -620,9 +620,9 @@
 <Module>
 <Name>downsample_12x</Name>
 <Loops>
-<VITIS_LOOP_170_1>
-<VITIS_LOOP_174_2></VITIS_LOOP_174_2>
-</VITIS_LOOP_170_1>
+<VITIS_LOOP_172_1>
+<VITIS_LOOP_176_2></VITIS_LOOP_176_2>
+</VITIS_LOOP_172_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -641,8 +641,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_170_1>
-<Name>VITIS_LOOP_170_1</Name>
+<VITIS_LOOP_172_1>
+<Name>VITIS_LOOP_172_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -657,8 +657,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_174_2>
-<Name>VITIS_LOOP_174_2</Name>
+<VITIS_LOOP_176_2>
+<Name>VITIS_LOOP_176_2</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -677,28 +677,28 @@
 <PipelineDepth>15 ~ 24</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_downsample_12x_Pipeline_VITIS_LOOP_188_3_fu_284</Instance>
+<Instance>grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284</Instance>
 </InstanceList>
-</VITIS_LOOP_174_2>
-</VITIS_LOOP_170_1>
+</VITIS_LOOP_176_2>
+</VITIS_LOOP_172_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:169</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:171</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_170_1>
-<Name>VITIS_LOOP_170_1</Name>
+<VITIS_LOOP_172_1>
+<Name>VITIS_LOOP_172_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:170</SourceLocation>
-<VITIS_LOOP_174_2>
-<Name>VITIS_LOOP_174_2</Name>
+<SourceLocation>code/zero_dce.cpp:172</SourceLocation>
+<VITIS_LOOP_176_2>
+<Name>VITIS_LOOP_176_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:174</SourceLocation>
-</VITIS_LOOP_174_2>
-</VITIS_LOOP_170_1>
+<SourceLocation>code/zero_dce.cpp:176</SourceLocation>
+</VITIS_LOOP_176_2>
+</VITIS_LOOP_172_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -1911,7 +1911,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:208</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:210</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -3103,9 +3103,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Name>
+<Name>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Name>
 <Loops>
-<VITIS_LOOP_833_1></VITIS_LOOP_833_1>
+<VITIS_LOOP_835_1></VITIS_LOOP_835_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -3124,8 +3124,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_833_1>
-<Name>VITIS_LOOP_833_1</Name>
+<VITIS_LOOP_835_1>
+<Name>VITIS_LOOP_835_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -3135,20 +3135,20 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_833_1>
+</VITIS_LOOP_835_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:833</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:835</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_833_1>
-<Name>VITIS_LOOP_833_1</Name>
+<VITIS_LOOP_835_1>
+<Name>VITIS_LOOP_835_1</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Memory Dependency</ViolationType>
 <IterationDistance>1</IterationDistance>
-<SourceLocation>code/zero_dce.cpp:833</SourceLocation>
-</VITIS_LOOP_833_1>
+<SourceLocation>code/zero_dce.cpp:835</SourceLocation>
+</VITIS_LOOP_835_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -3174,7 +3174,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Object>
+<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3185,7 +3185,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Object>
+<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3196,7 +3196,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Object>
+<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3207,7 +3207,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Object>
+<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3218,7 +3218,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Object>
+<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3229,7 +3229,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_833_1</Object>
+<Object>read_mem_to_stream_Pipeline_VITIS_LOOP_835_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -3789,8 +3789,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>sext_ln833</name>
-<Object>sext_ln833</Object>
+<name>sext_ln835</name>
+<Object>sext_ln835</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -3822,7 +3822,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:831</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:833</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -4477,15 +4477,15 @@
 <Module>
 <Name>depthwise_3x3_stream_6</Name>
 <Loops>
-<VITIS_LOOP_412_1>
-<VITIS_LOOP_413_2>
-<VITIS_LOOP_434_4>
-<VITIS_LOOP_444_5>
-<VITIS_LOOP_445_6></VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<VITIS_LOOP_414_1>
+<VITIS_LOOP_415_2>
+<VITIS_LOOP_436_4>
+<VITIS_LOOP_446_5>
+<VITIS_LOOP_447_6></VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -4504,8 +4504,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -4520,8 +4520,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>17 ~ ?</Latency>
@@ -4536,8 +4536,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>32 ~ 720</Latency>
@@ -4552,8 +4552,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>42</Latency>
@@ -4563,8 +4563,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>12</Latency>
@@ -4574,47 +4574,47 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:413</SourceLocation>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<SourceLocation>code/zero_dce.cpp:415</SourceLocation>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:434</SourceLocation>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<SourceLocation>code/zero_dce.cpp:436</SourceLocation>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:444</SourceLocation>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<SourceLocation>code/zero_dce.cpp:446</SourceLocation>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:445</SourceLocation>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<SourceLocation>code/zero_dce.cpp:447</SourceLocation>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -5026,9 +5026,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2</Name>
+<Name>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_515_2</Name>
 <Loops>
-<VITIS_LOOP_513_2></VITIS_LOOP_513_2>
+<VITIS_LOOP_515_2></VITIS_LOOP_515_2>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -5047,8 +5047,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -5058,19 +5058,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_513_2>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
-</VITIS_LOOP_513_2>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -5096,7 +5096,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5107,7 +5107,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5118,7 +5118,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5129,7 +5129,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5140,7 +5140,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5151,7 +5151,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5207,9 +5207,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5</Name>
+<Name>pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_540_5</Name>
 <Loops>
-<VITIS_LOOP_538_5></VITIS_LOOP_538_5>
+<VITIS_LOOP_540_5></VITIS_LOOP_540_5>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -5228,8 +5228,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -5239,19 +5239,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_538_5>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
-</VITIS_LOOP_538_5>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -5277,7 +5277,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5288,7 +5288,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5299,7 +5299,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5310,7 +5310,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5321,7 +5321,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5332,7 +5332,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -5423,9 +5423,9 @@
 <Module>
 <Name>pointwise_1x1_stream_7</Name>
 <Loops>
-<VITIS_LOOP_498_1>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4></VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<VITIS_LOOP_500_1>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4></VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -5444,8 +5444,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -5454,11 +5454,11 @@
 <PipelineDepth>201</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_513_2_fu_594</Instance>
-<Instance>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_538_5_fu_601</Instance>
+<Instance>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_515_2_fu_594</Instance>
+<Instance>grp_pointwise_1x1_stream_7_Pipeline_VITIS_LOOP_540_5_fu_601</Instance>
 </InstanceList>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <Slack>14.60</Slack>
 <TripCount>48</TripCount>
 <Latency>145</Latency>
@@ -5468,26 +5468,26 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:499</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:501</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:498</SourceLocation>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<SourceLocation>code/zero_dce.cpp:500</SourceLocation>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>code/zero_dce.cpp:519</SourceLocation>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<SourceLocation>code/zero_dce.cpp:521</SourceLocation>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -5831,7 +5831,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:681</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:683</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -5967,9 +5967,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3</Name>
+<Name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3</Name>
 <Loops>
-<VITIS_LOOP_683_1></VITIS_LOOP_683_1>
+<VITIS_LOOP_685_1></VITIS_LOOP_685_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -5988,8 +5988,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -5999,19 +5999,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_683_1>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
-</VITIS_LOOP_683_1>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -6037,7 +6037,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6048,7 +6048,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6059,7 +6059,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6070,7 +6070,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6081,7 +6081,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6092,7 +6092,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6103,7 +6103,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.3</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6235,7 +6235,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:674</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:676</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -6503,9 +6503,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Name>
+<Name>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Name>
 <Loops>
-<VITIS_LOOP_854_1></VITIS_LOOP_854_1>
+<VITIS_LOOP_856_1></VITIS_LOOP_856_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -6524,8 +6524,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_854_1>
-<Name>VITIS_LOOP_854_1</Name>
+<VITIS_LOOP_856_1>
+<Name>VITIS_LOOP_856_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -6535,20 +6535,20 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_854_1>
+</VITIS_LOOP_856_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:854</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:856</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_854_1>
-<Name>VITIS_LOOP_854_1</Name>
+<VITIS_LOOP_856_1>
+<Name>VITIS_LOOP_856_1</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Memory Dependency</ViolationType>
 <IterationDistance>1</IterationDistance>
-<SourceLocation>code/zero_dce.cpp:854</SourceLocation>
-</VITIS_LOOP_854_1>
+<SourceLocation>code/zero_dce.cpp:856</SourceLocation>
+</VITIS_LOOP_856_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -6574,7 +6574,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Object>
+<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6585,7 +6585,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Object>
+<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6596,7 +6596,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Object>
+<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6607,7 +6607,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Object>
+<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6618,7 +6618,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Object>
+<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -6629,7 +6629,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_854_1</Object>
+<Object>write_stream_to_mem_Pipeline_VITIS_LOOP_856_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -7189,8 +7189,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>sext_ln854</name>
-<Object>sext_ln854</Object>
+<name>sext_ln856</name>
+<Object>sext_ln856</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -7222,7 +7222,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:852</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:854</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -7895,7 +7895,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:899</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:901</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -8594,15 +8594,15 @@
 <Module>
 <Name>depthwise_3x3_stream</Name>
 <Loops>
-<VITIS_LOOP_412_1>
-<VITIS_LOOP_413_2>
-<VITIS_LOOP_434_4>
-<VITIS_LOOP_444_5>
-<VITIS_LOOP_445_6></VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<VITIS_LOOP_414_1>
+<VITIS_LOOP_415_2>
+<VITIS_LOOP_436_4>
+<VITIS_LOOP_446_5>
+<VITIS_LOOP_447_6></VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -8621,8 +8621,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -8637,8 +8637,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>17 ~ ?</Latency>
@@ -8653,8 +8653,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>720</Latency>
@@ -8664,8 +8664,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>42</Latency>
@@ -8675,8 +8675,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>12</Latency>
@@ -8686,47 +8686,47 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:413</SourceLocation>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<SourceLocation>code/zero_dce.cpp:415</SourceLocation>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:434</SourceLocation>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<SourceLocation>code/zero_dce.cpp:436</SourceLocation>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:444</SourceLocation>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<SourceLocation>code/zero_dce.cpp:446</SourceLocation>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:445</SourceLocation>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<SourceLocation>code/zero_dce.cpp:447</SourceLocation>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -9061,9 +9061,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2</Name>
+<Name>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2</Name>
 <Loops>
-<VITIS_LOOP_513_2></VITIS_LOOP_513_2>
+<VITIS_LOOP_515_2></VITIS_LOOP_515_2>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -9082,8 +9082,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -9093,19 +9093,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_513_2>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
-</VITIS_LOOP_513_2>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -9131,7 +9131,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9142,7 +9142,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9153,7 +9153,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9164,7 +9164,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9175,7 +9175,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9186,7 +9186,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9275,9 +9275,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5</Name>
+<Name>pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5</Name>
 <Loops>
-<VITIS_LOOP_538_5></VITIS_LOOP_538_5>
+<VITIS_LOOP_540_5></VITIS_LOOP_540_5>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -9296,8 +9296,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -9307,19 +9307,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_538_5>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
-</VITIS_LOOP_538_5>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -9345,7 +9345,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9356,7 +9356,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9367,7 +9367,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9378,7 +9378,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9389,7 +9389,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9400,7 +9400,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -9491,9 +9491,9 @@
 <Module>
 <Name>pointwise_1x1_stream_4</Name>
 <Loops>
-<VITIS_LOOP_498_1>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4></VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<VITIS_LOOP_500_1>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4></VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -9512,8 +9512,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -9522,11 +9522,11 @@
 <PipelineDepth>825</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_513_2_fu_584</Instance>
-<Instance>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_538_5_fu_591</Instance>
+<Instance>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_515_2_fu_584</Instance>
+<Instance>grp_pointwise_1x1_stream_4_Pipeline_VITIS_LOOP_540_5_fu_591</Instance>
 </InstanceList>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <Slack>14.60</Slack>
 <TripCount>256</TripCount>
 <Latency>769</Latency>
@@ -9536,26 +9536,26 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:499</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:501</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:498</SourceLocation>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<SourceLocation>code/zero_dce.cpp:500</SourceLocation>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>code/zero_dce.cpp:519</SourceLocation>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<SourceLocation>code/zero_dce.cpp:521</SourceLocation>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -9877,7 +9877,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:681</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:683</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -10013,9 +10013,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_2</Name>
+<Name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_2</Name>
 <Loops>
-<VITIS_LOOP_683_1></VITIS_LOOP_683_1>
+<VITIS_LOOP_685_1></VITIS_LOOP_685_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -10034,8 +10034,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -10045,19 +10045,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_683_1>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
-</VITIS_LOOP_683_1>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -10083,7 +10083,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10094,7 +10094,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10105,7 +10105,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10116,7 +10116,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10127,7 +10127,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10138,7 +10138,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10149,7 +10149,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.2</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -10281,7 +10281,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:674</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:676</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -10789,7 +10789,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:899</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:901</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -11620,7 +11620,7 @@
 <Module>
 <Name>concat_op</Name>
 <Loops>
-<VITIS_LOOP_874_1></VITIS_LOOP_874_1>
+<VITIS_LOOP_876_1></VITIS_LOOP_876_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -11639,8 +11639,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_874_1>
-<Name>VITIS_LOOP_874_1</Name>
+<VITIS_LOOP_876_1>
+<Name>VITIS_LOOP_876_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -11650,19 +11650,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_874_1>
+</VITIS_LOOP_876_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:873</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:875</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_874_1>
-<Name>VITIS_LOOP_874_1</Name>
+<VITIS_LOOP_876_1>
+<Name>VITIS_LOOP_876_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:874</SourceLocation>
-</VITIS_LOOP_874_1>
+<SourceLocation>code/zero_dce.cpp:876</SourceLocation>
+</VITIS_LOOP_876_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -11867,15 +11867,15 @@
 <Module>
 <Name>depthwise_3x3_stream_86</Name>
 <Loops>
-<VITIS_LOOP_412_1>
-<VITIS_LOOP_413_2>
-<VITIS_LOOP_434_4>
-<VITIS_LOOP_444_5>
-<VITIS_LOOP_445_6></VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<VITIS_LOOP_414_1>
+<VITIS_LOOP_415_2>
+<VITIS_LOOP_436_4>
+<VITIS_LOOP_446_5>
+<VITIS_LOOP_447_6></VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -11894,8 +11894,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -11910,8 +11910,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>17 ~ ?</Latency>
@@ -11926,8 +11926,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>720</Latency>
@@ -11937,8 +11937,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>42</Latency>
@@ -11948,8 +11948,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>12</Latency>
@@ -11959,47 +11959,47 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:413</SourceLocation>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<SourceLocation>code/zero_dce.cpp:415</SourceLocation>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:434</SourceLocation>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<SourceLocation>code/zero_dce.cpp:436</SourceLocation>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:444</SourceLocation>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<SourceLocation>code/zero_dce.cpp:446</SourceLocation>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:445</SourceLocation>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<SourceLocation>code/zero_dce.cpp:447</SourceLocation>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -12334,9 +12334,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2</Name>
+<Name>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2</Name>
 <Loops>
-<VITIS_LOOP_513_2></VITIS_LOOP_513_2>
+<VITIS_LOOP_515_2></VITIS_LOOP_515_2>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -12355,8 +12355,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -12366,19 +12366,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_513_2>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
-</VITIS_LOOP_513_2>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -12404,7 +12404,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12415,7 +12415,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12426,7 +12426,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12437,7 +12437,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12448,7 +12448,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12459,7 +12459,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12548,9 +12548,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5</Name>
+<Name>pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5</Name>
 <Loops>
-<VITIS_LOOP_538_5></VITIS_LOOP_538_5>
+<VITIS_LOOP_540_5></VITIS_LOOP_540_5>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -12569,8 +12569,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -12580,19 +12580,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_538_5>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
-</VITIS_LOOP_538_5>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -12618,7 +12618,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12629,7 +12629,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12640,7 +12640,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12651,7 +12651,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12662,7 +12662,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12673,7 +12673,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -12764,9 +12764,9 @@
 <Module>
 <Name>pointwise_1x1_stream_2</Name>
 <Loops>
-<VITIS_LOOP_498_1>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4></VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<VITIS_LOOP_500_1>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4></VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -12785,8 +12785,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -12795,11 +12795,11 @@
 <PipelineDepth>825</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_513_2_fu_584</Instance>
-<Instance>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_538_5_fu_591</Instance>
+<Instance>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_515_2_fu_584</Instance>
+<Instance>grp_pointwise_1x1_stream_2_Pipeline_VITIS_LOOP_540_5_fu_591</Instance>
 </InstanceList>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <Slack>14.60</Slack>
 <TripCount>256</TripCount>
 <Latency>769</Latency>
@@ -12809,26 +12809,26 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:499</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:501</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:498</SourceLocation>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<SourceLocation>code/zero_dce.cpp:500</SourceLocation>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>code/zero_dce.cpp:519</SourceLocation>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<SourceLocation>code/zero_dce.cpp:521</SourceLocation>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -13150,7 +13150,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:681</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:683</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -13286,9 +13286,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1</Name>
+<Name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1</Name>
 <Loops>
-<VITIS_LOOP_683_1></VITIS_LOOP_683_1>
+<VITIS_LOOP_685_1></VITIS_LOOP_685_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -13307,8 +13307,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -13318,19 +13318,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_683_1>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
-</VITIS_LOOP_683_1>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -13356,7 +13356,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13367,7 +13367,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13378,7 +13378,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13389,7 +13389,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13400,7 +13400,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13411,7 +13411,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13422,7 +13422,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -13554,7 +13554,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:674</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:676</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -14062,7 +14062,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:926</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:928</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -14904,15 +14904,15 @@
 <Module>
 <Name>depthwise_3x3_stream_8</Name>
 <Loops>
-<VITIS_LOOP_412_1>
-<VITIS_LOOP_413_2>
-<VITIS_LOOP_434_4>
-<VITIS_LOOP_444_5>
-<VITIS_LOOP_445_6></VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<VITIS_LOOP_414_1>
+<VITIS_LOOP_415_2>
+<VITIS_LOOP_436_4>
+<VITIS_LOOP_446_5>
+<VITIS_LOOP_447_6></VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -14931,8 +14931,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -14947,8 +14947,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>17 ~ ?</Latency>
@@ -14963,8 +14963,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>720</Latency>
@@ -14974,8 +14974,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>42</Latency>
@@ -14985,8 +14985,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>12</Latency>
@@ -14996,47 +14996,47 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_412_1>
-<Name>VITIS_LOOP_412_1</Name>
+<VITIS_LOOP_414_1>
+<Name>VITIS_LOOP_414_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:412</SourceLocation>
-<VITIS_LOOP_413_2>
-<Name>VITIS_LOOP_413_2</Name>
+<SourceLocation>code/zero_dce.cpp:414</SourceLocation>
+<VITIS_LOOP_415_2>
+<Name>VITIS_LOOP_415_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:413</SourceLocation>
-<VITIS_LOOP_434_4>
-<Name>VITIS_LOOP_434_4</Name>
+<SourceLocation>code/zero_dce.cpp:415</SourceLocation>
+<VITIS_LOOP_436_4>
+<Name>VITIS_LOOP_436_4</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:434</SourceLocation>
-<VITIS_LOOP_444_5>
-<Name>VITIS_LOOP_444_5</Name>
+<SourceLocation>code/zero_dce.cpp:436</SourceLocation>
+<VITIS_LOOP_446_5>
+<Name>VITIS_LOOP_446_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:444</SourceLocation>
-<VITIS_LOOP_445_6>
-<Name>VITIS_LOOP_445_6</Name>
+<SourceLocation>code/zero_dce.cpp:446</SourceLocation>
+<VITIS_LOOP_447_6>
+<Name>VITIS_LOOP_447_6</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:445</SourceLocation>
-</VITIS_LOOP_445_6>
-</VITIS_LOOP_444_5>
-</VITIS_LOOP_434_4>
-</VITIS_LOOP_413_2>
-</VITIS_LOOP_412_1>
+<SourceLocation>code/zero_dce.cpp:447</SourceLocation>
+</VITIS_LOOP_447_6>
+</VITIS_LOOP_446_5>
+</VITIS_LOOP_436_4>
+</VITIS_LOOP_415_2>
+</VITIS_LOOP_414_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -15448,9 +15448,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Name>
+<Name>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Name>
 <Loops>
-<VITIS_LOOP_513_2></VITIS_LOOP_513_2>
+<VITIS_LOOP_515_2></VITIS_LOOP_515_2>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -15469,8 +15469,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -15480,19 +15480,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_513_2>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_513_2>
-<Name>VITIS_LOOP_513_2</Name>
+<VITIS_LOOP_515_2>
+<Name>VITIS_LOOP_515_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:513</SourceLocation>
-</VITIS_LOOP_513_2>
+<SourceLocation>code/zero_dce.cpp:515</SourceLocation>
+</VITIS_LOOP_515_2>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -15518,7 +15518,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15529,7 +15529,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15540,7 +15540,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15551,7 +15551,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15562,7 +15562,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15573,7 +15573,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15629,9 +15629,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Name>
+<Name>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Name>
 <Loops>
-<VITIS_LOOP_538_5></VITIS_LOOP_538_5>
+<VITIS_LOOP_540_5></VITIS_LOOP_540_5>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -15650,8 +15650,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <Slack>14.60</Slack>
 <TripCount>16</TripCount>
 <Latency>16</Latency>
@@ -15661,19 +15661,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_538_5>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_538_5>
-<Name>VITIS_LOOP_538_5</Name>
+<VITIS_LOOP_540_5>
+<Name>VITIS_LOOP_540_5</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:538</SourceLocation>
-</VITIS_LOOP_538_5>
+<SourceLocation>code/zero_dce.cpp:540</SourceLocation>
+</VITIS_LOOP_540_5>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -15699,7 +15699,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15710,7 +15710,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15721,7 +15721,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15732,7 +15732,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15743,7 +15743,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15754,7 +15754,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5</Object>
+<Object>pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -15845,9 +15845,9 @@
 <Module>
 <Name>pointwise_1x1_stream</Name>
 <Loops>
-<VITIS_LOOP_498_1>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4></VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<VITIS_LOOP_500_1>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4></VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -15866,8 +15866,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -15876,11 +15876,11 @@
 <PipelineDepth>201</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_513_2_fu_598</Instance>
-<Instance>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_538_5_fu_605</Instance>
+<Instance>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2_fu_598</Instance>
+<Instance>grp_pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5_fu_605</Instance>
 </InstanceList>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <Slack>14.60</Slack>
 <TripCount>48</TripCount>
 <Latency>145</Latency>
@@ -15890,26 +15890,26 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:499</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:501</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_498_1>
-<Name>VITIS_LOOP_498_1</Name>
+<VITIS_LOOP_500_1>
+<Name>VITIS_LOOP_500_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:498</SourceLocation>
-<VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-<Name>VITIS_LOOP_519_3_VITIS_LOOP_524_4</Name>
+<SourceLocation>code/zero_dce.cpp:500</SourceLocation>
+<VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+<Name>VITIS_LOOP_521_3_VITIS_LOOP_526_4</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>code/zero_dce.cpp:519</SourceLocation>
-</VITIS_LOOP_519_3_VITIS_LOOP_524_4>
-</VITIS_LOOP_498_1>
+<SourceLocation>code/zero_dce.cpp:521</SourceLocation>
+</VITIS_LOOP_521_3_VITIS_LOOP_526_4>
+</VITIS_LOOP_500_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -16253,7 +16253,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:681</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:683</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -16389,9 +16389,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Name>
+<Name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Name>
 <Loops>
-<VITIS_LOOP_683_1></VITIS_LOOP_683_1>
+<VITIS_LOOP_685_1></VITIS_LOOP_685_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -16410,8 +16410,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -16421,19 +16421,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_683_1>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_683_1>
-<Name>VITIS_LOOP_683_1</Name>
+<VITIS_LOOP_685_1>
+<Name>VITIS_LOOP_685_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:683~code/zero_dce.cpp:683</SourceLocation>
-</VITIS_LOOP_683_1>
+<SourceLocation>code/zero_dce.cpp:685~code/zero_dce.cpp:685</SourceLocation>
+</VITIS_LOOP_685_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -16459,7 +16459,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16470,7 +16470,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16481,7 +16481,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16492,7 +16492,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16503,7 +16503,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_continue</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16514,7 +16514,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16525,7 +16525,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>fused_conv_block_Loop_VITIS_LOOP_683_1_proc</Object>
+<Object>fused_conv_block_Loop_VITIS_LOOP_685_1_proc</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -16657,7 +16657,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:674</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:676</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -16925,9 +16925,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Name>
+<Name>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Name>
 <Loops>
-<VITIS_LOOP_733_3></VITIS_LOOP_733_3>
+<VITIS_LOOP_735_3></VITIS_LOOP_735_3>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -16946,8 +16946,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_733_3>
-<Name>VITIS_LOOP_733_3</Name>
+<VITIS_LOOP_735_3>
+<Name>VITIS_LOOP_735_3</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>8</Latency>
@@ -16957,19 +16957,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_733_3>
+</VITIS_LOOP_735_3>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:733</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:735</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_733_3>
-<Name>VITIS_LOOP_733_3</Name>
+<VITIS_LOOP_735_3>
+<Name>VITIS_LOOP_735_3</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:733</SourceLocation>
-</VITIS_LOOP_733_3>
+<SourceLocation>code/zero_dce.cpp:735</SourceLocation>
+</VITIS_LOOP_735_3>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -16995,7 +16995,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Object>
+<Object>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -17006,7 +17006,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Object>
+<Object>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -17017,7 +17017,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Object>
+<Object>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -17028,7 +17028,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Object>
+<Object>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -17039,7 +17039,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Object>
+<Object>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -17050,7 +17050,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>curve_to_buf_Pipeline_VITIS_LOOP_733_3</Object>
+<Object>curve_to_buf_Pipeline_VITIS_LOOP_735_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -17093,8 +17093,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>zext_ln733</name>
-<Object>zext_ln733</Object>
+<name>zext_ln735</name>
+<Object>zext_ln735</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -17152,12 +17152,12 @@
 <Module>
 <Name>curve_to_buf</Name>
 <Loops>
-<VITIS_LOOP_725_1>
-<VITIS_LOOP_730_2></VITIS_LOOP_730_2>
-<VITIS_LOOP_743_4>
-<VITIS_LOOP_745_5></VITIS_LOOP_745_5>
-</VITIS_LOOP_743_4>
-</VITIS_LOOP_725_1>
+<VITIS_LOOP_727_1>
+<VITIS_LOOP_732_2></VITIS_LOOP_732_2>
+<VITIS_LOOP_745_4>
+<VITIS_LOOP_747_5></VITIS_LOOP_747_5>
+</VITIS_LOOP_745_4>
+</VITIS_LOOP_727_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -17176,8 +17176,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_725_1>
-<Name>VITIS_LOOP_725_1</Name>
+<VITIS_LOOP_727_1>
+<Name>VITIS_LOOP_727_1</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -17197,8 +17197,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_730_2>
-<Name>VITIS_LOOP_730_2</Name>
+<VITIS_LOOP_732_2>
+<Name>VITIS_LOOP_732_2</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -17212,11 +17212,11 @@
 <PipelineDepth>12</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_curve_to_buf_Pipeline_VITIS_LOOP_733_3_fu_206</Instance>
+<Instance>grp_curve_to_buf_Pipeline_VITIS_LOOP_735_3_fu_206</Instance>
 </InstanceList>
-</VITIS_LOOP_730_2>
-<VITIS_LOOP_743_4>
-<Name>VITIS_LOOP_743_4</Name>
+</VITIS_LOOP_732_2>
+<VITIS_LOOP_745_4>
+<Name>VITIS_LOOP_745_4</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>6 ~ 390</Latency>
@@ -17231,8 +17231,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_745_5>
-<Name>VITIS_LOOP_745_5</Name>
+<VITIS_LOOP_747_5>
+<Name>VITIS_LOOP_747_5</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -17247,39 +17247,39 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_745_5>
-</VITIS_LOOP_743_4>
-</VITIS_LOOP_725_1>
+</VITIS_LOOP_747_5>
+</VITIS_LOOP_745_4>
+</VITIS_LOOP_727_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:725</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:727</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_725_1>
-<Name>VITIS_LOOP_725_1</Name>
+<VITIS_LOOP_727_1>
+<Name>VITIS_LOOP_727_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:725</SourceLocation>
-<VITIS_LOOP_730_2>
-<Name>VITIS_LOOP_730_2</Name>
+<SourceLocation>code/zero_dce.cpp:727</SourceLocation>
+<VITIS_LOOP_732_2>
+<Name>VITIS_LOOP_732_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:730</SourceLocation>
-</VITIS_LOOP_730_2>
-<VITIS_LOOP_743_4>
-<Name>VITIS_LOOP_743_4</Name>
-<IssueType>-</IssueType>
-<ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:743</SourceLocation>
-<VITIS_LOOP_745_5>
-<Name>VITIS_LOOP_745_5</Name>
+<SourceLocation>code/zero_dce.cpp:732</SourceLocation>
+</VITIS_LOOP_732_2>
+<VITIS_LOOP_745_4>
+<Name>VITIS_LOOP_745_4</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>code/zero_dce.cpp:745</SourceLocation>
-</VITIS_LOOP_745_5>
-</VITIS_LOOP_743_4>
-</VITIS_LOOP_725_1>
+<VITIS_LOOP_747_5>
+<Name>VITIS_LOOP_747_5</Name>
+<IssueType>-</IssueType>
+<ViolationType>-</ViolationType>
+<SourceLocation>code/zero_dce.cpp:747</SourceLocation>
+</VITIS_LOOP_747_5>
+</VITIS_LOOP_745_4>
+</VITIS_LOOP_727_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -17953,7 +17953,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:957</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:959</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -18661,9 +18661,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>upsample_curves_Pipeline_VITIS_LOOP_247_4</Name>
+<Name>upsample_curves_Pipeline_VITIS_LOOP_249_4</Name>
 <Loops>
-<VITIS_LOOP_247_4></VITIS_LOOP_247_4>
+<VITIS_LOOP_249_4></VITIS_LOOP_249_4>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -18682,8 +18682,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_247_4>
-<Name>VITIS_LOOP_247_4</Name>
+<VITIS_LOOP_249_4>
+<Name>VITIS_LOOP_249_4</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -18698,20 +18698,20 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_247_4>
+</VITIS_LOOP_249_4>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:247</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:249</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_247_4>
-<Name>VITIS_LOOP_247_4</Name>
+<VITIS_LOOP_249_4>
+<Name>VITIS_LOOP_249_4</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Memory Dependency</ViolationType>
 <IterationDistance>1</IterationDistance>
-<SourceLocation>code/zero_dce.cpp:247</SourceLocation>
-</VITIS_LOOP_247_4>
+<SourceLocation>code/zero_dce.cpp:249</SourceLocation>
+</VITIS_LOOP_249_4>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -18737,7 +18737,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>upsample_curves_Pipeline_VITIS_LOOP_247_4</Object>
+<Object>upsample_curves_Pipeline_VITIS_LOOP_249_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -18748,7 +18748,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>upsample_curves_Pipeline_VITIS_LOOP_247_4</Object>
+<Object>upsample_curves_Pipeline_VITIS_LOOP_249_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -18759,7 +18759,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>upsample_curves_Pipeline_VITIS_LOOP_247_4</Object>
+<Object>upsample_curves_Pipeline_VITIS_LOOP_249_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -18770,7 +18770,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>upsample_curves_Pipeline_VITIS_LOOP_247_4</Object>
+<Object>upsample_curves_Pipeline_VITIS_LOOP_249_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -18781,7 +18781,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>upsample_curves_Pipeline_VITIS_LOOP_247_4</Object>
+<Object>upsample_curves_Pipeline_VITIS_LOOP_249_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -18792,7 +18792,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>upsample_curves_Pipeline_VITIS_LOOP_247_4</Object>
+<Object>upsample_curves_Pipeline_VITIS_LOOP_249_4</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -19477,11 +19477,11 @@
 <Module>
 <Name>upsample_curves</Name>
 <Loops>
-<VITIS_LOOP_227_1>
-<VITIS_LOOP_237_2>
-<VITIS_LOOP_239_3></VITIS_LOOP_239_3>
-</VITIS_LOOP_237_2>
-</VITIS_LOOP_227_1>
+<VITIS_LOOP_229_1>
+<VITIS_LOOP_239_2>
+<VITIS_LOOP_241_3></VITIS_LOOP_241_3>
+</VITIS_LOOP_239_2>
+</VITIS_LOOP_229_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -19500,8 +19500,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_227_1>
-<Name>VITIS_LOOP_227_1</Name>
+<VITIS_LOOP_229_1>
+<Name>VITIS_LOOP_229_1</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -19520,10 +19520,10 @@
 <PipelineDepth>44 ~ ?</PipelineDepth>
 <PipelineType>no</PipelineType>
 <InstanceList>
-<Instance>grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254</Instance>
+<Instance>grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254</Instance>
 </InstanceList>
-<VITIS_LOOP_237_2>
-<Name>VITIS_LOOP_237_2</Name>
+<VITIS_LOOP_239_2>
+<Name>VITIS_LOOP_239_2</Name>
 <Slack>14.60</Slack>
 <TripCount>3</TripCount>
 <Latency>39 ~ ?</Latency>
@@ -19538,8 +19538,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_239_3>
-<Name>VITIS_LOOP_239_3</Name>
+<VITIS_LOOP_241_3>
+<Name>VITIS_LOOP_241_3</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>11 ~ ?</Latency>
@@ -19549,33 +19549,33 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_239_3>
-</VITIS_LOOP_237_2>
-</VITIS_LOOP_227_1>
+</VITIS_LOOP_241_3>
+</VITIS_LOOP_239_2>
+</VITIS_LOOP_229_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:227</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:229</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_227_1>
-<Name>VITIS_LOOP_227_1</Name>
+<VITIS_LOOP_229_1>
+<Name>VITIS_LOOP_229_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:227</SourceLocation>
-<VITIS_LOOP_237_2>
-<Name>VITIS_LOOP_237_2</Name>
-<IssueType>-</IssueType>
-<ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:237</SourceLocation>
-<VITIS_LOOP_239_3>
-<Name>VITIS_LOOP_239_3</Name>
+<SourceLocation>code/zero_dce.cpp:229</SourceLocation>
+<VITIS_LOOP_239_2>
+<Name>VITIS_LOOP_239_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>code/zero_dce.cpp:239</SourceLocation>
-</VITIS_LOOP_239_3>
-</VITIS_LOOP_237_2>
-</VITIS_LOOP_227_1>
+<VITIS_LOOP_241_3>
+<Name>VITIS_LOOP_241_3</Name>
+<IssueType>-</IssueType>
+<ViolationType>-</ViolationType>
+<SourceLocation>code/zero_dce.cpp:241</SourceLocation>
+</VITIS_LOOP_241_3>
+</VITIS_LOOP_239_2>
+</VITIS_LOOP_229_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -20746,9 +20746,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Name>
+<Name>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Name>
 <Loops>
-<VITIS_LOOP_763_1></VITIS_LOOP_763_1>
+<VITIS_LOOP_765_1></VITIS_LOOP_765_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -20767,8 +20767,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_763_1>
-<Name>VITIS_LOOP_763_1</Name>
+<VITIS_LOOP_765_1>
+<Name>VITIS_LOOP_765_1</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -20783,19 +20783,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_763_1>
+</VITIS_LOOP_765_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:760</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:762</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_763_1>
-<Name>VITIS_LOOP_763_1</Name>
+<VITIS_LOOP_765_1>
+<Name>VITIS_LOOP_765_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:763</SourceLocation>
-</VITIS_LOOP_763_1>
+<SourceLocation>code/zero_dce.cpp:765</SourceLocation>
+</VITIS_LOOP_765_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -20821,7 +20821,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -20832,7 +20832,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -20843,7 +20843,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -20854,7 +20854,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -20865,7 +20865,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -20876,7 +20876,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_763_1</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_765_1</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -21909,8 +21909,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>sext_ln763</name>
-<Object>sext_ln763</Object>
+<name>sext_ln765</name>
+<Object>sext_ln765</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -22151,8 +22151,8 @@
 <Attribute>control</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>zext_ln763_out</name>
-<Object>zext_ln763_out</Object>
+<name>zext_ln765_out</name>
+<Object>zext_ln765_out</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_vld</IOProtocol>
@@ -22162,8 +22162,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>zext_ln763_out_ap_vld</name>
-<Object>zext_ln763_out</Object>
+<name>zext_ln765_out_ap_vld</name>
+<Object>zext_ln765_out</Object>
 <Type>pointer</Type>
 <Scope></Scope>
 <IOProtocol>ap_vld</IOProtocol>
@@ -22175,9 +22175,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Name>
+<Name>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Name>
 <Loops>
-<VITIS_LOOP_786_3></VITIS_LOOP_786_3>
+<VITIS_LOOP_788_3></VITIS_LOOP_788_3>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -22196,8 +22196,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_786_3>
-<Name>VITIS_LOOP_786_3</Name>
+<VITIS_LOOP_788_3>
+<Name>VITIS_LOOP_788_3</Name>
 <Slack>14.60</Slack>
 <TripCount>undef</TripCount>
 <Latency>undef</Latency>
@@ -22207,19 +22207,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_786_3>
+</VITIS_LOOP_788_3>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:786</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:788</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_786_3>
-<Name>VITIS_LOOP_786_3</Name>
+<VITIS_LOOP_788_3>
+<Name>VITIS_LOOP_788_3</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:786</SourceLocation>
-</VITIS_LOOP_786_3>
+<SourceLocation>code/zero_dce.cpp:788</SourceLocation>
+</VITIS_LOOP_788_3>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -22245,7 +22245,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -22256,7 +22256,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -22267,7 +22267,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -22278,7 +22278,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -22289,7 +22289,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -22300,7 +22300,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>input_to_img_buf_Pipeline_VITIS_LOOP_786_3</Object>
+<Object>input_to_img_buf_Pipeline_VITIS_LOOP_788_3</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -22387,8 +22387,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>zext_ln763_reload</name>
-<Object>zext_ln763_reload</Object>
+<name>zext_ln765_reload</name>
+<Object>zext_ln765_reload</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -22574,7 +22574,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:763</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:765</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -23713,11 +23713,11 @@
 <Module>
 <Name>enhance_image</Name>
 <Loops>
-<VITIS_LOOP_555_1>
-<VITIS_LOOP_560_2>
-<VITIS_LOOP_575_3></VITIS_LOOP_575_3>
-</VITIS_LOOP_560_2>
-</VITIS_LOOP_555_1>
+<VITIS_LOOP_557_1>
+<VITIS_LOOP_562_2>
+<VITIS_LOOP_577_3></VITIS_LOOP_577_3>
+</VITIS_LOOP_562_2>
+</VITIS_LOOP_557_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -23736,8 +23736,8 @@
 <PipelineType>no</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_555_1>
-<Name>VITIS_LOOP_555_1</Name>
+<VITIS_LOOP_557_1>
+<Name>VITIS_LOOP_557_1</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -23757,8 +23757,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_560_2>
-<Name>VITIS_LOOP_560_2</Name>
+<VITIS_LOOP_562_2>
+<Name>VITIS_LOOP_562_2</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -23773,8 +23773,8 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-<VITIS_LOOP_575_3>
-<Name>VITIS_LOOP_575_3</Name>
+<VITIS_LOOP_577_3>
+<Name>VITIS_LOOP_577_3</Name>
 <Slack>14.60</Slack>
 <TripCount>8</TripCount>
 <Latency>16</Latency>
@@ -23784,33 +23784,33 @@
 <PipelineType>no</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_575_3>
-</VITIS_LOOP_560_2>
-</VITIS_LOOP_555_1>
+</VITIS_LOOP_577_3>
+</VITIS_LOOP_562_2>
+</VITIS_LOOP_557_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:555</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:557</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_555_1>
-<Name>VITIS_LOOP_555_1</Name>
+<VITIS_LOOP_557_1>
+<Name>VITIS_LOOP_557_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:555</SourceLocation>
-<VITIS_LOOP_560_2>
-<Name>VITIS_LOOP_560_2</Name>
+<SourceLocation>code/zero_dce.cpp:557</SourceLocation>
+<VITIS_LOOP_562_2>
+<Name>VITIS_LOOP_562_2</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:560</SourceLocation>
-<VITIS_LOOP_575_3>
-<Name>VITIS_LOOP_575_3</Name>
+<SourceLocation>code/zero_dce.cpp:562</SourceLocation>
+<VITIS_LOOP_577_3>
+<Name>VITIS_LOOP_577_3</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:575</SourceLocation>
-</VITIS_LOOP_575_3>
-</VITIS_LOOP_560_2>
-</VITIS_LOOP_555_1>
+<SourceLocation>code/zero_dce.cpp:577</SourceLocation>
+</VITIS_LOOP_577_3>
+</VITIS_LOOP_562_2>
+</VITIS_LOOP_557_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -24453,9 +24453,9 @@
 </InterfaceSummary>
 </Module>
 <Module>
-<Name>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Name>
+<Name>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Name>
 <Loops>
-<VITIS_LOOP_805_1_VITIS_LOOP_807_2></VITIS_LOOP_805_1_VITIS_LOOP_807_2>
+<VITIS_LOOP_807_1_VITIS_LOOP_809_2></VITIS_LOOP_807_1_VITIS_LOOP_809_2>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -24474,8 +24474,8 @@
 <PipelineType>loop auto-rewind stp (delay=0 clock cycles(s))</PipelineType>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_805_1_VITIS_LOOP_807_2>
-<Name>VITIS_LOOP_805_1_VITIS_LOOP_807_2</Name>
+<VITIS_LOOP_807_1_VITIS_LOOP_809_2>
+<Name>VITIS_LOOP_807_1_VITIS_LOOP_809_2</Name>
 <Slack>14.60</Slack>
 <TripCount>
 <range>
@@ -24490,19 +24490,19 @@
 <PipelineType>yes</PipelineType>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_805_1_VITIS_LOOP_807_2>
+</VITIS_LOOP_807_1_VITIS_LOOP_809_2>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:807~code/zero_dce.cpp:976</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:809~code/zero_dce.cpp:978</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_805_1_VITIS_LOOP_807_2>
-<Name>VITIS_LOOP_805_1_VITIS_LOOP_807_2</Name>
+<VITIS_LOOP_807_1_VITIS_LOOP_809_2>
+<Name>VITIS_LOOP_807_1_VITIS_LOOP_809_2</Name>
 <IssueType>II Violation</IssueType>
 <ViolationType>Resource Limitation</ViolationType>
-<SourceLocation>code/zero_dce.cpp:805~code/zero_dce.cpp:976</SourceLocation>
-</VITIS_LOOP_805_1_VITIS_LOOP_807_2>
+<SourceLocation>code/zero_dce.cpp:807~code/zero_dce.cpp:978</SourceLocation>
+</VITIS_LOOP_807_1_VITIS_LOOP_809_2>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
@@ -24528,7 +24528,7 @@
 <InterfaceSummary>
 <RtlPorts>
 <name>ap_clk</name>
-<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Object>
+<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -24539,7 +24539,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_rst</name>
-<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Object>
+<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -24550,7 +24550,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_start</name>
-<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Object>
+<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -24561,7 +24561,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_done</name>
-<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Object>
+<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -24572,7 +24572,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_idle</name>
-<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Object>
+<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -24583,7 +24583,7 @@
 </RtlPorts>
 <RtlPorts>
 <name>ap_ready</name>
-<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2</Object>
+<Object>upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2</Object>
 <Type>return value</Type>
 <Scope></Scope>
 <IOProtocol>ap_ctrl_hs</IOProtocol>
@@ -25605,8 +25605,8 @@
 <Attribute>unknown</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>mul_ln805</name>
-<Object>mul_ln805</Object>
+<name>mul_ln807</name>
+<Object>mul_ln807</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -25616,8 +25616,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>sext_ln805</name>
-<Object>sext_ln805</Object>
+<name>sext_ln807</name>
+<Object>sext_ln807</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -25638,8 +25638,8 @@
 <Attribute>data</Attribute>
 </RtlPorts>
 <RtlPorts>
-<name>zext_ln971_1</name>
-<Object>zext_ln971_1</Object>
+<name>zext_ln973_1</name>
+<Object>zext_ln973_1</Object>
 <Type>scalar</Type>
 <Scope></Scope>
 <IOProtocol>ap_none</IOProtocol>
@@ -25682,7 +25682,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:971</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:973</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
@@ -27411,7 +27411,7 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>code/zero_dce.cpp:980</SourceLocation>
+<SourceLocation>code/zero_dce.cpp:982</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>

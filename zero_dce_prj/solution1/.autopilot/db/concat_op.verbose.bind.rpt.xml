@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'concat_op'" level="0">
-<item name = "Date">Fri Feb  6 08:57:03 2026
+<item name = "Date">Fri Feb  6 09:29:52 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_874_1">?, ?, 2, 1, 1, ?, yes</column>
+<column name="- VITIS_LOOP_876_1">?, ?, 2, 1, 1, ?, yes</column>
 </table>
 </item>
 </section>

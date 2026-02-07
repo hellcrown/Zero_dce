@@ -514,10 +514,10 @@
             <Obj>
               <type>0</type>
               <id>22</id>
-              <name>_ln674</name>
+              <name>_ln676</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>674</lineNumber>
+              <lineNumber>676</lineNumber>
               <contextFuncName>fused_conv_block</contextFuncName>
               <contextNormFuncName>fused_conv_block</contextNormFuncName>
               <inlineStackInfo>
@@ -533,7 +533,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>fused_conv_block</second>
                       </first>
-                      <second>674</second>
+                      <second>676</second>
                     </item>
                   </second>
                 </item>
@@ -577,10 +577,10 @@
             <Obj>
               <type>0</type>
               <id>23</id>
-              <name>_ln677</name>
+              <name>_ln679</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>677</lineNumber>
+              <lineNumber>679</lineNumber>
               <contextFuncName>fused_conv_block</contextFuncName>
               <contextNormFuncName>fused_conv_block</contextNormFuncName>
               <inlineStackInfo>
@@ -596,7 +596,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>fused_conv_block</second>
                       </first>
-                      <second>677</second>
+                      <second>679</second>
                     </item>
                   </second>
                 </item>
@@ -645,7 +645,7 @@
               <name>mul_loc_channel</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>681</lineNumber>
+              <lineNumber>683</lineNumber>
               <contextFuncName>fused_conv_block</contextFuncName>
               <contextNormFuncName>fused_conv_block</contextNormFuncName>
               <inlineStackInfo>
@@ -661,7 +661,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>fused_conv_block</second>
                       </first>
-                      <second>681</second>
+                      <second>683</second>
                     </item>
                   </second>
                 </item>
@@ -700,10 +700,10 @@
             <Obj>
               <type>0</type>
               <id>25</id>
-              <name>_ln683</name>
+              <name>_ln685</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>683</lineNumber>
+              <lineNumber>685</lineNumber>
               <contextFuncName>fused_conv_block</contextFuncName>
               <contextNormFuncName>fused_conv_block</contextNormFuncName>
               <inlineStackInfo>
@@ -719,13 +719,13 @@
                         <first>code/zero_dce.cpp</first>
                         <second>fused_conv_block</second>
                       </first>
-                      <second>683</second>
+                      <second>685</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName/>
-              <rtlName>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0</rtlName>
+              <rtlName>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0</rtlName>
               <control/>
               <opType/>
               <implIndex/>
@@ -761,10 +761,10 @@
             <Obj>
               <type>0</type>
               <id>26</id>
-              <name>_ln714</name>
+              <name>_ln716</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>714</lineNumber>
+              <lineNumber>716</lineNumber>
               <contextFuncName>fused_conv_block</contextFuncName>
               <contextNormFuncName>fused_conv_block</contextNormFuncName>
               <inlineStackInfo>
@@ -780,7 +780,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>fused_conv_block</second>
                       </first>
-                      <second>714</second>
+                      <second>716</second>
                     </item>
                   </second>
                 </item>
@@ -944,7 +944,7 @@
             <Obj>
               <type>2</type>
               <id>56</id>
-              <name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1</name>
+              <name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1</name>
               <fileName/>
               <fileDirectory/>
               <lineNumber>0</lineNumber>
@@ -968,7 +968,7 @@
             <bitwidth>0</bitwidth>
           </Value>
           <const_type>6</const_type>
-          <content>&lt;constant:fused_conv_block_Loop_VITIS_LOOP_683_1_proc.1&gt;</content>
+          <content>&lt;constant:fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1&gt;</content>
         </item>
       </consts>
       <blocks class_id="17" tracking_level="0" version="0">
@@ -1522,7 +1522,7 @@
             </item>
             <item class_id_reference="28" object_id="_97">
               <type>0</type>
-              <name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0</name>
+              <name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0</name>
               <ssdmobj_id>25</ssdmobj_id>
               <pins>
                 <count>1</count>
@@ -1538,7 +1538,7 @@
                   </port>
                   <inst class_id_reference="31" object_id="_100">
                     <type>0</type>
-                    <name>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0</name>
+                    <name>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0</name>
                     <ssdmobj_id>25</ssdmobj_id>
                   </inst>
                 </item>
@@ -1966,7 +1966,7 @@
           </second>
         </item>
         <item>
-          <first>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0 (fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1)</first>
+          <first>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0 (fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1)</first>
           <second>
             <count>2</count>
             <item_version>0</item_version>
@@ -2495,7 +2495,7 @@
           </second>
         </item>
         <item>
-          <first>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0</first>
+          <first>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0</first>
           <second>
             <count>0</count>
             <item_version>0</item_version>
@@ -2529,7 +2529,7 @@
           </second>
         </item>
         <item>
-          <first>fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_U0 (fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1)</first>
+          <first>fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_U0 (fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1)</first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2805,7 +2805,7 @@
         </second>
       </item>
       <item>
-        <first>grp_fused_conv_block_Loop_VITIS_LOOP_683_1_proc_1_fu_117</first>
+        <first>grp_fused_conv_block_Loop_VITIS_LOOP_685_1_proc_1_fu_117</first>
         <second>
           <count>2</count>
           <item_version>0</item_version>

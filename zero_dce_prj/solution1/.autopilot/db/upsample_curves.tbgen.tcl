@@ -276,24 +276,24 @@ set RtlHierarchyInfo {[
 			{"Name" : "curve_buf_low", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem2", "Type" : "MAXI", "Direction" : "IO",
 				"SubConnect" : [
-					{"ID" : "4", "SubInstance" : "grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254", "Port" : "gmem2", "Inst_start_state" : "53", "Inst_end_state" : "65"}]},
+					{"ID" : "4", "SubInstance" : "grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254", "Port" : "gmem2", "Inst_start_state" : "53", "Inst_end_state" : "65"}]},
 			{"Name" : "curve_buf_high", "Type" : "None", "Direction" : "I"},
 			{"Name" : "low_h", "Type" : "None", "Direction" : "I"},
 			{"Name" : "low_w", "Type" : "None", "Direction" : "I"},
 			{"Name" : "high_h", "Type" : "None", "Direction" : "I"},
 			{"Name" : "high_w", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_239_3", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_241_3", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "65", "FirstState" : "ap_ST_fsm_state54", "LastState" : ["ap_ST_fsm_state64"], "QuitState" : ["ap_ST_fsm_state54"], "PreState" : ["ap_ST_fsm_state53"], "PostState" : ["ap_ST_fsm_state53"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_237_2", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_239_2", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "65", "FirstState" : "ap_ST_fsm_state53", "LastState" : ["ap_ST_fsm_state54"], "QuitState" : ["ap_ST_fsm_state53"], "PreState" : ["ap_ST_fsm_state52"], "PostState" : ["ap_ST_fsm_state65"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_227_1", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_229_1", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "65", "FirstState" : "ap_ST_fsm_state37", "LastState" : ["ap_ST_fsm_state65"], "QuitState" : ["ap_ST_fsm_state37"], "PreState" : ["ap_ST_fsm_state36"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
 	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.line_buf_1_1_U", "Parent" : "0"},
 	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.line_buf_1_U", "Parent" : "0"},
 	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.line_buf_2_U", "Parent" : "0"},
-	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254", "Parent" : "0", "Child" : ["5", "6", "7", "8", "9"],
-		"CDFG" : "upsample_curves_Pipeline_VITIS_LOOP_247_4",
+	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254", "Parent" : "0", "Child" : ["5", "6", "7", "8", "9"],
+		"CDFG" : "upsample_curves_Pipeline_VITIS_LOOP_249_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -324,13 +324,13 @@ set RtlHierarchyInfo {[
 			{"Name" : "line_buf_1", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "line_buf_2", "Type" : "Memory", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_247_4", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_249_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "18", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage6", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage6_subdone", "QuitState" : "ap_ST_fsm_pp0_stage6", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage6_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.sdiv_12ns_32ns_32_16_1_U277", "Parent" : "4"},
-	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U278", "Parent" : "4"},
-	{"ID" : "7", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U279", "Parent" : "4"},
-	{"ID" : "8", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U280", "Parent" : "4"},
-	{"ID" : "9", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.flow_control_loop_pipe_sequential_init_U", "Parent" : "4"},
+	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.sdiv_12ns_32ns_32_16_1_U277", "Parent" : "4"},
+	{"ID" : "6", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U278", "Parent" : "4"},
+	{"ID" : "7", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U279", "Parent" : "4"},
+	{"ID" : "8", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U280", "Parent" : "4"},
+	{"ID" : "9", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.flow_control_loop_pipe_sequential_init_U", "Parent" : "4"},
 	{"ID" : "10", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_31ns_11s_32_1_1_U292", "Parent" : "0"},
 	{"ID" : "11", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sdiv_32ns_32ns_32_36_seq_1_U293", "Parent" : "0"},
 	{"ID" : "12", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.sdiv_32ns_32ns_32_36_seq_1_U294", "Parent" : "0"},
@@ -348,7 +348,7 @@ set ArgLastReadFirstWriteLatency {
 		low_w {Type I LastRead 0 FirstWrite -1}
 		high_h {Type I LastRead 0 FirstWrite -1}
 		high_w {Type I LastRead 0 FirstWrite -1}}
-	upsample_curves_Pipeline_VITIS_LOOP_247_4 {
+	upsample_curves_Pipeline_VITIS_LOOP_249_4 {
 		high_w {Type I LastRead 0 FirstWrite -1}
 		scale_w {Type I LastRead 0 FirstWrite -1}
 		low_w_cast {Type I LastRead 0 FirstWrite -1}

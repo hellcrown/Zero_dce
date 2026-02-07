@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'run_curve_layer_ddr_16_3_s'
 ================================================================
-* Date:           Fri Feb  6 08:57:09 2026
+* Date:           Fri Feb  6 09:29:58 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -279,40 +279,40 @@ ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%s_main = alloca i64 1"   --->   Op
 ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%s_skip = alloca i64 1"   --->   Operation 17 'alloca' 's_skip' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.70> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 16> <FIFO>
 ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%s_sum = alloca i64 1"   --->   Operation 18 'alloca' 's_sum' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.70> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 16> <FIFO>
 ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%s_curve_pw = alloca i64 1"   --->   Operation 19 'alloca' 's_curve_pw' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO">   --->   Core 77 'FIFO' <Latency = 0> <II = 1> <Delay = 3.70> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 256> <Depth = 16> <FIFO>
-ST_1 : Operation 20 [1/1] (8.24ns)   --->   "%npix = mul i32 %width_cast, i32 %height_cast" [code/zero_dce.cpp:957]   --->   Operation 20 'mul' 'npix' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 20 [1/1] (8.24ns)   --->   "%npix = mul i32 %width_cast, i32 %height_cast" [code/zero_dce.cpp:959]   --->   Operation 20 'mul' 'npix' <Predicate = true> <Delay = 8.24> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 8.24> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 2 <SV = 1> <Delay = 14.6>
 ST_2 : Operation 21 [1/1] (0.00ns)   --->   "%main_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %main_ddr"   --->   Operation 21 'read' 'main_ddr_read' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 22 [2/2] (14.6ns)   --->   "%call_ln958 = call void @read_mem_to_stream, i128 %gmem1, i64 %main_ddr_read, i256 %s_main, i32 %npix" [code/zero_dce.cpp:958]   --->   Operation 22 'call' 'call_ln958' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 22 [2/2] (14.6ns)   --->   "%call_ln960 = call void @read_mem_to_stream, i128 %gmem1, i64 %main_ddr_read, i256 %s_main, i32 %npix" [code/zero_dce.cpp:960]   --->   Operation 22 'call' 'call_ln960' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 23 [1/2] (0.00ns)   --->   "%call_ln958 = call void @read_mem_to_stream, i128 %gmem1, i64 %main_ddr_read, i256 %s_main, i32 %npix" [code/zero_dce.cpp:958]   --->   Operation 23 'call' 'call_ln958' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 23 [1/2] (0.00ns)   --->   "%call_ln960 = call void @read_mem_to_stream, i128 %gmem1, i64 %main_ddr_read, i256 %s_main, i32 %npix" [code/zero_dce.cpp:960]   --->   Operation 23 'call' 'call_ln960' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 4 <SV = 3> <Delay = 14.6>
 ST_4 : Operation 24 [1/1] (0.00ns)   --->   "%skip_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %skip_ddr"   --->   Operation 24 'read' 'skip_ddr_read' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 25 [2/2] (14.6ns)   --->   "%call_ln959 = call void @read_mem_to_stream, i128 %gmem1, i64 %skip_ddr_read, i256 %s_skip, i32 %npix" [code/zero_dce.cpp:959]   --->   Operation 25 'call' 'call_ln959' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_4 : Operation 25 [2/2] (14.6ns)   --->   "%call_ln961 = call void @read_mem_to_stream, i128 %gmem1, i64 %skip_ddr_read, i256 %s_skip, i32 %npix" [code/zero_dce.cpp:961]   --->   Operation 25 'call' 'call_ln961' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 5 <SV = 4> <Delay = 0.00>
-ST_5 : Operation 26 [1/2] (0.00ns)   --->   "%call_ln959 = call void @read_mem_to_stream, i128 %gmem1, i64 %skip_ddr_read, i256 %s_skip, i32 %npix" [code/zero_dce.cpp:959]   --->   Operation 26 'call' 'call_ln959' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 26 [1/2] (0.00ns)   --->   "%call_ln961 = call void @read_mem_to_stream, i128 %gmem1, i64 %skip_ddr_read, i256 %s_skip, i32 %npix" [code/zero_dce.cpp:961]   --->   Operation 26 'call' 'call_ln961' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 6 <SV = 5> <Delay = 4.14>
-ST_6 : Operation 27 [2/2] (4.14ns)   --->   "%call_ln961 = call void @concat_op, i256 %s_main, i256 %s_skip, i256 %s_sum, i32 %npix" [code/zero_dce.cpp:961]   --->   Operation 27 'call' 'call_ln961' <Predicate = true> <Delay = 4.14> <CoreType = "Generic">   --->   Generic Core
+ST_6 : Operation 27 [2/2] (4.14ns)   --->   "%call_ln963 = call void @concat_op, i256 %s_main, i256 %s_skip, i256 %s_sum, i32 %npix" [code/zero_dce.cpp:963]   --->   Operation 27 'call' 'call_ln963' <Predicate = true> <Delay = 4.14> <CoreType = "Generic">   --->   Generic Core
 
 State 7 <SV = 6> <Delay = 5.72>
-ST_7 : Operation 28 [1/2] (5.72ns)   --->   "%call_ln961 = call void @concat_op, i256 %s_main, i256 %s_skip, i256 %s_sum, i32 %npix" [code/zero_dce.cpp:961]   --->   Operation 28 'call' 'call_ln961' <Predicate = true> <Delay = 5.72> <CoreType = "Generic">   --->   Generic Core
+ST_7 : Operation 28 [1/2] (5.72ns)   --->   "%call_ln963 = call void @concat_op, i256 %s_main, i256 %s_skip, i256 %s_sum, i32 %npix" [code/zero_dce.cpp:963]   --->   Operation 28 'call' 'call_ln963' <Predicate = true> <Delay = 5.72> <CoreType = "Generic">   --->   Generic Core
 
 State 8 <SV = 7> <Delay = 8.24>
-ST_8 : Operation 29 [2/2] (8.24ns)   --->   "%call_ln963 = call void @fused_conv_block, i256 %s_sum, i256 %s_curve_pw, i31 %height_read, i31 %width_read, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w" [code/zero_dce.cpp:963]   --->   Operation 29 'call' 'call_ln963' <Predicate = true> <Delay = 8.24> <CoreType = "Generic">   --->   Generic Core
+ST_8 : Operation 29 [2/2] (8.24ns)   --->   "%call_ln965 = call void @fused_conv_block, i256 %s_sum, i256 %s_curve_pw, i31 %height_read, i31 %width_read, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w" [code/zero_dce.cpp:965]   --->   Operation 29 'call' 'call_ln965' <Predicate = true> <Delay = 8.24> <CoreType = "Generic">   --->   Generic Core
 
 State 9 <SV = 8> <Delay = 0.00>
-ST_9 : Operation 30 [1/2] (0.00ns)   --->   "%call_ln963 = call void @fused_conv_block, i256 %s_sum, i256 %s_curve_pw, i31 %height_read, i31 %width_read, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w" [code/zero_dce.cpp:963]   --->   Operation 30 'call' 'call_ln963' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_9 : Operation 30 [1/2] (0.00ns)   --->   "%call_ln965 = call void @fused_conv_block, i256 %s_sum, i256 %s_curve_pw, i31 %height_read, i31 %width_read, i7 %e_conv7_depth_b, i7 %e_conv7_depth_w, i16 %line_buf, i5 %e_conv7_point_b, i6 %e_conv7_point_w" [code/zero_dce.cpp:965]   --->   Operation 30 'call' 'call_ln965' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 10 <SV = 9> <Delay = 0.00>
 ST_10 : Operation 31 [1/1] (0.00ns)   --->   "%out_ddr_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_ddr"   --->   Operation 31 'read' 'out_ddr_read' <Predicate = true> <Delay = 0.00>
-ST_10 : Operation 32 [2/2] (0.00ns)   --->   "%call_ln965 = call void @curve_to_buf, i256 %s_curve_pw, i128 %gmem1, i64 %out_ddr_read, i32 %npix, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:965]   --->   Operation 32 'call' 'call_ln965' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_10 : Operation 32 [2/2] (0.00ns)   --->   "%call_ln967 = call void @curve_to_buf, i256 %s_curve_pw, i128 %gmem1, i64 %out_ddr_read, i32 %npix, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:967]   --->   Operation 32 'call' 'call_ln967' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 11 <SV = 10> <Delay = 2.55>
-ST_11 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 307200, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_11 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_11 : Operation 34 [1/1] (0.00ns)   --->   "%empty_104 = specchannel i32 @_ssdm_op_SpecChannel, void @s_main_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i256 %s_main, i256 %s_main"   --->   Operation 34 'specchannel' 'empty_104' <Predicate = true> <Delay = 0.00>
 ST_11 : Operation 35 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s_main, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 35 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_11 : Operation 36 [1/1] (0.00ns)   --->   "%empty_105 = specchannel i32 @_ssdm_op_SpecChannel, void @s_skip_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i256 %s_skip, i256 %s_skip"   --->   Operation 36 'specchannel' 'empty_105' <Predicate = true> <Delay = 0.00>
@@ -321,8 +321,8 @@ ST_11 : Operation 38 [1/1] (0.00ns)   --->   "%empty_106 = specchannel i32 @_ssd
 ST_11 : Operation 39 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s_sum, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 39 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
 ST_11 : Operation 40 [1/1] (0.00ns)   --->   "%empty_107 = specchannel i32 @_ssdm_op_SpecChannel, void @s_curve_pw_str, i32 1, void @p_str, void @p_str, i32 16, i32 16, i256 %s_curve_pw, i256 %s_curve_pw"   --->   Operation 40 'specchannel' 'empty_107' <Predicate = true> <Delay = 0.00>
 ST_11 : Operation 41 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i256 %s_curve_pw, void @empty_33, i32 0, i32 0, void @empty_11, i32 0, i32 0, void @empty_11, void @empty_11, void @empty_11, i32 0, i32 0, i32 0, i32 0, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 41 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_11 : Operation 42 [1/2] (2.55ns)   --->   "%call_ln965 = call void @curve_to_buf, i256 %s_curve_pw, i128 %gmem1, i64 %out_ddr_read, i32 %npix, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:965]   --->   Operation 42 'call' 'call_ln965' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Generic Core
-ST_11 : Operation 43 [1/1] (0.00ns)   --->   "%ret_ln966 = ret" [code/zero_dce.cpp:966]   --->   Operation 43 'ret' 'ret_ln966' <Predicate = true> <Delay = 0.00>
+ST_11 : Operation 42 [1/2] (2.55ns)   --->   "%call_ln967 = call void @curve_to_buf, i256 %s_curve_pw, i128 %gmem1, i64 %out_ddr_read, i32 %npix, i9 %tanh_table, i9 %rgb_gain" [code/zero_dce.cpp:967]   --->   Operation 42 'call' 'call_ln967' <Predicate = true> <Delay = 2.55> <CoreType = "Generic">   --->   Generic Core
+ST_11 : Operation 43 [1/1] (0.00ns)   --->   "%ret_ln968 = ret" [code/zero_dce.cpp:968]   --->   Operation 43 'ret' 'ret_ln968' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -365,11 +365,11 @@ s_sum             (alloca       ) [ 001111111111]
 s_curve_pw        (alloca       ) [ 001111111111]
 npix              (mul          ) [ 001111111111]
 main_ddr_read     (read         ) [ 000100000000]
-call_ln958        (call         ) [ 000000000000]
+call_ln960        (call         ) [ 000000000000]
 skip_ddr_read     (read         ) [ 000001000000]
-call_ln959        (call         ) [ 000000000000]
 call_ln961        (call         ) [ 000000000000]
 call_ln963        (call         ) [ 000000000000]
+call_ln965        (call         ) [ 000000000000]
 out_ddr_read      (read         ) [ 000000000001]
 specinterface_ln0 (specinterface) [ 000000000000]
 empty_104         (specchannel  ) [ 000000000000]
@@ -380,8 +380,8 @@ empty_106         (specchannel  ) [ 000000000000]
 specinterface_ln0 (specinterface) [ 000000000000]
 empty_107         (specchannel  ) [ 000000000000]
 specinterface_ln0 (specinterface) [ 000000000000]
-call_ln965        (call         ) [ 000000000000]
-ret_ln966         (ret          ) [ 000000000000]
+call_ln967        (call         ) [ 000000000000]
+ret_ln968         (ret          ) [ 000000000000]
 </LifeTime>
 
 <model>
@@ -843,7 +843,7 @@ ret_ln966         (ret          ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln958/2 call_ln959/4 "/>
+<opset="call_ln960/2 call_ln961/4 "/>
 </bind>
 </comp>
 
@@ -858,7 +858,7 @@ ret_ln966         (ret          ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln961/6 "/>
+<opset="call_ln963/6 "/>
 </bind>
 </comp>
 
@@ -878,7 +878,7 @@ ret_ln966         (ret          ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln963/8 "/>
+<opset="call_ln965/8 "/>
 </bind>
 </comp>
 
@@ -895,7 +895,7 @@ ret_ln966         (ret          ) [ 000000000000]
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln965/10 "/>
+<opset="call_ln967/10 "/>
 </bind>
 </comp>
 

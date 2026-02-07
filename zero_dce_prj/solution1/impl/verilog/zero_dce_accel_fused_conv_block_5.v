@@ -91,14 +91,14 @@ wire    fused_conv_block_Block_entry_proc_6_U0_ap_idle;
 wire    fused_conv_block_Block_entry_proc_6_U0_ap_ready;
 wire   [31:0] fused_conv_block_Block_entry_proc_6_U0_ap_return;
 wire    mul_loc_channel_full_n;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_start;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_done;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_continue;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_idle;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_ready;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_temp_stream2_read;
-wire   [255:0] fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_s_out_din;
-wire    fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_s_out_write;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_start;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_done;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_continue;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_idle;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_ready;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_temp_stream2_read;
+wire   [255:0] fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_s_out_din;
+wire    fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_s_out_write;
 wire    temp_stream_full_n;
 wire   [255:0] temp_stream_dout;
 wire    temp_stream_empty_n;
@@ -222,22 +222,22 @@ zero_dce_accel_fused_conv_block_Block_entry_proc_6 fused_conv_block_Block_entry_
     .ap_return(fused_conv_block_Block_entry_proc_6_U0_ap_return)
 );
 
-zero_dce_accel_fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3 fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0(
+zero_dce_accel_fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3 fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_start),
-    .ap_done(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_done),
-    .ap_continue(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_continue),
-    .ap_idle(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_idle),
-    .ap_ready(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_ready),
+    .ap_start(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_start),
+    .ap_done(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_done),
+    .ap_continue(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_continue),
+    .ap_idle(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_idle),
+    .ap_ready(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_ready),
     .temp_stream2_dout(temp_stream2_dout),
     .temp_stream2_empty_n(temp_stream2_empty_n),
-    .temp_stream2_read(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_temp_stream2_read),
+    .temp_stream2_read(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_temp_stream2_read),
     .temp_stream2_num_data_valid(temp_stream2_num_data_valid),
     .temp_stream2_fifo_cap(temp_stream2_fifo_cap),
-    .s_out_din(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_s_out_din),
+    .s_out_din(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_s_out_din),
     .s_out_full_n(s_out_full_n),
-    .s_out_write(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_s_out_write),
+    .s_out_write(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_s_out_write),
     .p_read(mul_loc_channel_dout)
 );
 
@@ -296,7 +296,7 @@ zero_dce_accel_fifo_w256_d4_S temp_stream2_U(
     .if_write(pointwise_1x1_stream_7_U0_temp_stream2_write),
     .if_dout(temp_stream2_dout),
     .if_empty_n(temp_stream2_empty_n),
-    .if_read(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_temp_stream2_read),
+    .if_read(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_temp_stream2_read),
     .if_num_data_valid(temp_stream2_num_data_valid),
     .if_fifo_cap(temp_stream2_fifo_cap)
 );
@@ -311,7 +311,7 @@ zero_dce_accel_fifo_w32_d3_S mul_loc_channel_U(
     .if_write(fused_conv_block_Block_entry_proc_6_U0_ap_done),
     .if_dout(mul_loc_channel_dout),
     .if_empty_n(mul_loc_channel_empty_n),
-    .if_read(fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_ready),
+    .if_read(fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_ready),
     .if_num_data_valid(mul_loc_channel_num_data_valid),
     .if_fifo_cap(mul_loc_channel_fifo_cap)
 );
@@ -355,7 +355,7 @@ end
 
 assign ap_done = ap_sync_done;
 
-assign ap_idle = (pointwise_1x1_stream_7_U0_ap_idle & fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_idle & fused_conv_block_Block_entry_proc_6_U0_ap_idle & (mul_loc_channel_empty_n ^ 1'b1) & depthwise_3x3_stream_6_U0_ap_idle);
+assign ap_idle = (pointwise_1x1_stream_7_U0_ap_idle & fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_idle & fused_conv_block_Block_entry_proc_6_U0_ap_idle & (mul_loc_channel_empty_n ^ 1'b1) & depthwise_3x3_stream_6_U0_ap_idle);
 
 assign ap_ready = ap_sync_ready;
 
@@ -363,7 +363,7 @@ assign ap_sync_continue = (ap_sync_done & ap_continue);
 
 assign ap_sync_depthwise_3x3_stream_6_U0_ap_ready = (depthwise_3x3_stream_6_U0_ap_ready | ap_sync_reg_depthwise_3x3_stream_6_U0_ap_ready);
 
-assign ap_sync_done = (fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_done & depthwise_3x3_stream_6_U0_ap_done);
+assign ap_sync_done = (fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_done & depthwise_3x3_stream_6_U0_ap_done);
 
 assign ap_sync_fused_conv_block_Block_entry_proc_6_U0_ap_ready = (fused_conv_block_Block_entry_proc_6_U0_ap_ready | ap_sync_reg_fused_conv_block_Block_entry_proc_6_U0_ap_ready);
 
@@ -377,9 +377,9 @@ assign fused_conv_block_Block_entry_proc_6_U0_ap_continue = mul_loc_channel_full
 
 assign fused_conv_block_Block_entry_proc_6_U0_ap_start = ((ap_sync_reg_fused_conv_block_Block_entry_proc_6_U0_ap_ready ^ 1'b1) & ap_start);
 
-assign fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_continue = ap_sync_continue;
+assign fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_continue = ap_sync_continue;
 
-assign fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_ap_start = mul_loc_channel_empty_n;
+assign fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_ap_start = mul_loc_channel_empty_n;
 
 assign line_buf_address0 = depthwise_3x3_stream_6_U0_line_buf_address0;
 
@@ -395,9 +395,9 @@ assign pointwise_1x1_stream_7_U0_ap_start = start_for_pointwise_1x1_stream_7_U0_
 
 assign s_in_read = depthwise_3x3_stream_6_U0_s_in_read;
 
-assign s_out_din = fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_s_out_din;
+assign s_out_din = fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_s_out_din;
 
-assign s_out_write = fused_conv_block_Loop_VITIS_LOOP_683_1_proc_3_U0_s_out_write;
+assign s_out_write = fused_conv_block_Loop_VITIS_LOOP_685_1_proc_3_U0_s_out_write;
 
 assign start_for_pointwise_1x1_stream_7_U0_din = 1'b1;
 

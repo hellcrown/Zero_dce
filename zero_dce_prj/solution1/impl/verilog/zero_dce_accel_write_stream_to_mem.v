@@ -162,50 +162,50 @@ wire   [31:0] empty_fu_87_p3;
 reg   [31:0] empty_reg_125;
 wire  signed [59:0] trunc_ln_fu_95_p4;
 reg   [59:0] trunc_ln_reg_130;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_done;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_idle;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_ready;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWVALID;
-wire   [63:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWADDR;
-wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWID;
-wire   [31:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWLEN;
-wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWSIZE;
-wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWBURST;
-wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWLOCK;
-wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWCACHE;
-wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWPROT;
-wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWQOS;
-wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWREGION;
-wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWUSER;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WVALID;
-wire   [127:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WDATA;
-wire   [15:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WSTRB;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WLAST;
-wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WID;
-wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WUSER;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARVALID;
-wire   [63:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARADDR;
-wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARID;
-wire   [31:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARLEN;
-wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARSIZE;
-wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARBURST;
-wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARLOCK;
-wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARCACHE;
-wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARPROT;
-wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARQOS;
-wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARREGION;
-wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARUSER;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_RREADY;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_BREADY;
-wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_s_out_read;
-reg    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_done;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_idle;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_ready;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWVALID;
+wire   [63:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWADDR;
+wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWID;
+wire   [31:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWLEN;
+wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWSIZE;
+wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWBURST;
+wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWLOCK;
+wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWCACHE;
+wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWPROT;
+wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWQOS;
+wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWREGION;
+wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWUSER;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WVALID;
+wire   [127:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WDATA;
+wire   [15:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WSTRB;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WLAST;
+wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WID;
+wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WUSER;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARVALID;
+wire   [63:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARADDR;
+wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARID;
+wire   [31:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARLEN;
+wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARSIZE;
+wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARBURST;
+wire   [1:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARLOCK;
+wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARCACHE;
+wire   [2:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARPROT;
+wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARQOS;
+wire   [3:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARREGION;
+wire   [0:0] grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARUSER;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_RREADY;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_BREADY;
+wire    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_s_out_read;
+reg    grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg;
 wire    ap_CS_fsm_state3;
 wire    ap_CS_fsm_state4;
-wire  signed [63:0] sext_ln854_fu_105_p1;
-wire   [63:0] zext_ln854_fu_116_p1;
-wire   [0:0] icmp_ln854_fu_75_p2;
-wire   [31:0] shl_ln854_fu_81_p2;
+wire  signed [63:0] sext_ln856_fu_105_p1;
+wire   [63:0] zext_ln856_fu_116_p1;
+wire   [0:0] icmp_ln856_fu_75_p2;
+wire   [31:0] shl_ln856_fu_81_p2;
 reg   [8:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 reg    ap_ST_fsm_state2_blk;
@@ -221,51 +221,51 @@ wire    ap_ce_reg;
 // power-on initialization
 initial begin
 #0 ap_CS_fsm = 9'd1;
-#0 grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg = 1'b0;
+#0 grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg = 1'b0;
 end
 
-zero_dce_accel_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1 grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65(
+zero_dce_accel_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1 grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start),
-    .ap_done(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_done),
-    .ap_idle(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_idle),
-    .ap_ready(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_ready),
-    .m_axi_gmem1_0_AWVALID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWVALID),
+    .ap_start(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start),
+    .ap_done(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_done),
+    .ap_idle(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_idle),
+    .ap_ready(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_ready),
+    .m_axi_gmem1_0_AWVALID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWVALID),
     .m_axi_gmem1_0_AWREADY(m_axi_gmem1_0_AWREADY),
-    .m_axi_gmem1_0_AWADDR(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWADDR),
-    .m_axi_gmem1_0_AWID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWID),
-    .m_axi_gmem1_0_AWLEN(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWLEN),
-    .m_axi_gmem1_0_AWSIZE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWSIZE),
-    .m_axi_gmem1_0_AWBURST(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWBURST),
-    .m_axi_gmem1_0_AWLOCK(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWLOCK),
-    .m_axi_gmem1_0_AWCACHE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWCACHE),
-    .m_axi_gmem1_0_AWPROT(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWPROT),
-    .m_axi_gmem1_0_AWQOS(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWQOS),
-    .m_axi_gmem1_0_AWREGION(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWREGION),
-    .m_axi_gmem1_0_AWUSER(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWUSER),
-    .m_axi_gmem1_0_WVALID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WVALID),
+    .m_axi_gmem1_0_AWADDR(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWADDR),
+    .m_axi_gmem1_0_AWID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWID),
+    .m_axi_gmem1_0_AWLEN(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWLEN),
+    .m_axi_gmem1_0_AWSIZE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWSIZE),
+    .m_axi_gmem1_0_AWBURST(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWBURST),
+    .m_axi_gmem1_0_AWLOCK(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWLOCK),
+    .m_axi_gmem1_0_AWCACHE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWCACHE),
+    .m_axi_gmem1_0_AWPROT(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWPROT),
+    .m_axi_gmem1_0_AWQOS(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWQOS),
+    .m_axi_gmem1_0_AWREGION(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWREGION),
+    .m_axi_gmem1_0_AWUSER(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWUSER),
+    .m_axi_gmem1_0_WVALID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WVALID),
     .m_axi_gmem1_0_WREADY(m_axi_gmem1_0_WREADY),
-    .m_axi_gmem1_0_WDATA(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WDATA),
-    .m_axi_gmem1_0_WSTRB(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WSTRB),
-    .m_axi_gmem1_0_WLAST(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WLAST),
-    .m_axi_gmem1_0_WID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WID),
-    .m_axi_gmem1_0_WUSER(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WUSER),
-    .m_axi_gmem1_0_ARVALID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARVALID),
+    .m_axi_gmem1_0_WDATA(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WDATA),
+    .m_axi_gmem1_0_WSTRB(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WSTRB),
+    .m_axi_gmem1_0_WLAST(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WLAST),
+    .m_axi_gmem1_0_WID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WID),
+    .m_axi_gmem1_0_WUSER(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WUSER),
+    .m_axi_gmem1_0_ARVALID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARVALID),
     .m_axi_gmem1_0_ARREADY(1'b0),
-    .m_axi_gmem1_0_ARADDR(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARADDR),
-    .m_axi_gmem1_0_ARID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARID),
-    .m_axi_gmem1_0_ARLEN(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARLEN),
-    .m_axi_gmem1_0_ARSIZE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARSIZE),
-    .m_axi_gmem1_0_ARBURST(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARBURST),
-    .m_axi_gmem1_0_ARLOCK(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARLOCK),
-    .m_axi_gmem1_0_ARCACHE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARCACHE),
-    .m_axi_gmem1_0_ARPROT(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARPROT),
-    .m_axi_gmem1_0_ARQOS(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARQOS),
-    .m_axi_gmem1_0_ARREGION(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARREGION),
-    .m_axi_gmem1_0_ARUSER(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_ARUSER),
+    .m_axi_gmem1_0_ARADDR(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARADDR),
+    .m_axi_gmem1_0_ARID(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARID),
+    .m_axi_gmem1_0_ARLEN(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARLEN),
+    .m_axi_gmem1_0_ARSIZE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARSIZE),
+    .m_axi_gmem1_0_ARBURST(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARBURST),
+    .m_axi_gmem1_0_ARLOCK(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARLOCK),
+    .m_axi_gmem1_0_ARCACHE(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARCACHE),
+    .m_axi_gmem1_0_ARPROT(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARPROT),
+    .m_axi_gmem1_0_ARQOS(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARQOS),
+    .m_axi_gmem1_0_ARREGION(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARREGION),
+    .m_axi_gmem1_0_ARUSER(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_ARUSER),
     .m_axi_gmem1_0_RVALID(1'b0),
-    .m_axi_gmem1_0_RREADY(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_RREADY),
+    .m_axi_gmem1_0_RREADY(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_RREADY),
     .m_axi_gmem1_0_RDATA(128'd0),
     .m_axi_gmem1_0_RLAST(1'b0),
     .m_axi_gmem1_0_RID(1'd0),
@@ -273,15 +273,15 @@ zero_dce_accel_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1 grp_write_stream_to
     .m_axi_gmem1_0_RUSER(1'd0),
     .m_axi_gmem1_0_RRESP(2'd0),
     .m_axi_gmem1_0_BVALID(m_axi_gmem1_0_BVALID),
-    .m_axi_gmem1_0_BREADY(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_BREADY),
+    .m_axi_gmem1_0_BREADY(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_BREADY),
     .m_axi_gmem1_0_BRESP(m_axi_gmem1_0_BRESP),
     .m_axi_gmem1_0_BID(m_axi_gmem1_0_BID),
     .m_axi_gmem1_0_BUSER(m_axi_gmem1_0_BUSER),
     .s_out_dout(s_out_dout),
     .s_out_empty_n(s_out_empty_n),
-    .s_out_read(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_s_out_read),
+    .s_out_read(grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_s_out_read),
     .npix(npix),
-    .sext_ln854(trunc_ln_reg_130)
+    .sext_ln856(trunc_ln_reg_130)
 );
 
 always @ (posedge ap_clk) begin
@@ -294,12 +294,12 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg <= 1'b0;
+        grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg <= 1'b0;
     end else begin
         if ((1'b1 == ap_CS_fsm_state3)) begin
-            grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg <= 1'b1;
-        end else if ((grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_ready == 1'b1)) begin
-            grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg <= 1'b0;
+            grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg <= 1'b1;
+        end else if ((grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_ready == 1'b1)) begin
+            grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg <= 1'b0;
         end
     end
 end
@@ -335,7 +335,7 @@ end
 assign ap_ST_fsm_state3_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_done == 1'b0)) begin
+    if ((grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_done == 1'b0)) begin
         ap_ST_fsm_state4_blk = 1'b1;
     end else begin
         ap_ST_fsm_state4_blk = 1'b0;
@@ -400,9 +400,9 @@ end
 
 always @ (*) begin
     if (((m_axi_gmem1_0_AWREADY == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-        m_axi_gmem1_0_AWADDR = sext_ln854_fu_105_p1;
+        m_axi_gmem1_0_AWADDR = sext_ln856_fu_105_p1;
     end else if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWADDR = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWADDR;
+        m_axi_gmem1_0_AWADDR = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWADDR;
     end else begin
         m_axi_gmem1_0_AWADDR = 'bx;
     end
@@ -410,7 +410,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWBURST = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWBURST;
+        m_axi_gmem1_0_AWBURST = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWBURST;
     end else begin
         m_axi_gmem1_0_AWBURST = 2'd0;
     end
@@ -418,7 +418,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWCACHE = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWCACHE;
+        m_axi_gmem1_0_AWCACHE = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWCACHE;
     end else begin
         m_axi_gmem1_0_AWCACHE = 4'd0;
     end
@@ -426,7 +426,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWID;
+        m_axi_gmem1_0_AWID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWID;
     end else begin
         m_axi_gmem1_0_AWID = 1'd0;
     end
@@ -434,9 +434,9 @@ end
 
 always @ (*) begin
     if (((m_axi_gmem1_0_AWREADY == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
-        m_axi_gmem1_0_AWLEN = zext_ln854_fu_116_p1;
+        m_axi_gmem1_0_AWLEN = zext_ln856_fu_116_p1;
     end else if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWLEN = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWLEN;
+        m_axi_gmem1_0_AWLEN = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWLEN;
     end else begin
         m_axi_gmem1_0_AWLEN = 'bx;
     end
@@ -444,7 +444,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWLOCK = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWLOCK;
+        m_axi_gmem1_0_AWLOCK = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWLOCK;
     end else begin
         m_axi_gmem1_0_AWLOCK = 2'd0;
     end
@@ -452,7 +452,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWPROT = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWPROT;
+        m_axi_gmem1_0_AWPROT = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWPROT;
     end else begin
         m_axi_gmem1_0_AWPROT = 3'd0;
     end
@@ -460,7 +460,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWQOS = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWQOS;
+        m_axi_gmem1_0_AWQOS = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWQOS;
     end else begin
         m_axi_gmem1_0_AWQOS = 4'd0;
     end
@@ -468,7 +468,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWREGION = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWREGION;
+        m_axi_gmem1_0_AWREGION = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWREGION;
     end else begin
         m_axi_gmem1_0_AWREGION = 4'd0;
     end
@@ -476,7 +476,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWSIZE = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWSIZE;
+        m_axi_gmem1_0_AWSIZE = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWSIZE;
     end else begin
         m_axi_gmem1_0_AWSIZE = 3'd0;
     end
@@ -484,7 +484,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWUSER = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWUSER;
+        m_axi_gmem1_0_AWUSER = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWUSER;
     end else begin
         m_axi_gmem1_0_AWUSER = 1'd0;
     end
@@ -494,7 +494,7 @@ always @ (*) begin
     if (((m_axi_gmem1_0_AWREADY == 1'b1) & (1'b1 == ap_CS_fsm_state2))) begin
         m_axi_gmem1_0_AWVALID = 1'b1;
     end else if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_AWVALID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_AWVALID;
+        m_axi_gmem1_0_AWVALID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_AWVALID;
     end else begin
         m_axi_gmem1_0_AWVALID = 1'b0;
     end
@@ -504,7 +504,7 @@ always @ (*) begin
     if (((m_axi_gmem1_0_BVALID == 1'b1) & (1'b1 == ap_CS_fsm_state9))) begin
         m_axi_gmem1_0_BREADY = 1'b1;
     end else if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_BREADY = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_BREADY;
+        m_axi_gmem1_0_BREADY = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_BREADY;
     end else begin
         m_axi_gmem1_0_BREADY = 1'b0;
     end
@@ -512,7 +512,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state4) | (1'b1 == ap_CS_fsm_state3))) begin
-        m_axi_gmem1_0_WVALID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WVALID;
+        m_axi_gmem1_0_WVALID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WVALID;
     end else begin
         m_axi_gmem1_0_WVALID = 1'b0;
     end
@@ -538,7 +538,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state4;
         end
         ap_ST_fsm_state4 : begin
-            if (((1'b1 == ap_CS_fsm_state4) & (grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_done == 1'b1))) begin
+            if (((1'b1 == ap_CS_fsm_state4) & (grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_done == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state5;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state4;
@@ -579,11 +579,11 @@ assign ap_CS_fsm_state4 = ap_CS_fsm[32'd3];
 
 assign ap_CS_fsm_state9 = ap_CS_fsm[32'd8];
 
-assign empty_fu_87_p3 = ((icmp_ln854_fu_75_p2[0:0] == 1'b1) ? shl_ln854_fu_81_p2 : 32'd0);
+assign empty_fu_87_p3 = ((icmp_ln856_fu_75_p2[0:0] == 1'b1) ? shl_ln856_fu_81_p2 : 32'd0);
 
-assign grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_ap_start_reg;
+assign grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_ap_start_reg;
 
-assign icmp_ln854_fu_75_p2 = (($signed(npix) > $signed(32'd0)) ? 1'b1 : 1'b0);
+assign icmp_ln856_fu_75_p2 = (($signed(npix) > $signed(32'd0)) ? 1'b1 : 1'b0);
 
 assign m_axi_gmem1_0_ARADDR = 64'd0;
 
@@ -611,24 +611,24 @@ assign m_axi_gmem1_0_ARVALID = 1'b0;
 
 assign m_axi_gmem1_0_RREADY = 1'b0;
 
-assign m_axi_gmem1_0_WDATA = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WDATA;
+assign m_axi_gmem1_0_WDATA = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WDATA;
 
-assign m_axi_gmem1_0_WID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WID;
+assign m_axi_gmem1_0_WID = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WID;
 
-assign m_axi_gmem1_0_WLAST = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WLAST;
+assign m_axi_gmem1_0_WLAST = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WLAST;
 
-assign m_axi_gmem1_0_WSTRB = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WSTRB;
+assign m_axi_gmem1_0_WSTRB = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WSTRB;
 
-assign m_axi_gmem1_0_WUSER = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_m_axi_gmem1_0_WUSER;
+assign m_axi_gmem1_0_WUSER = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_m_axi_gmem1_0_WUSER;
 
-assign s_out_read = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_854_1_fu_65_s_out_read;
+assign s_out_read = grp_write_stream_to_mem_Pipeline_VITIS_LOOP_856_1_fu_65_s_out_read;
 
-assign sext_ln854_fu_105_p1 = trunc_ln_fu_95_p4;
+assign sext_ln856_fu_105_p1 = trunc_ln_fu_95_p4;
 
-assign shl_ln854_fu_81_p2 = npix << 32'd1;
+assign shl_ln856_fu_81_p2 = npix << 32'd1;
 
 assign trunc_ln_fu_95_p4 = {{out_ddr[63:4]}};
 
-assign zext_ln854_fu_116_p1 = empty_reg_125;
+assign zext_ln856_fu_116_p1 = empty_reg_125;
 
 endmodule //zero_dce_accel_write_stream_to_mem

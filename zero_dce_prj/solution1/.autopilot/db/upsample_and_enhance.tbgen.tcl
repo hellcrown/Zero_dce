@@ -384,7 +384,7 @@ set RtlHierarchyInfo {[
 					{"ID" : "1", "SubInstance" : "grp_upsample_curves_fu_135", "Port" : "gmem2", "Inst_start_state" : "1", "Inst_end_state" : "2"},
 					{"ID" : "16", "SubInstance" : "grp_input_to_img_buf_fu_155", "Port" : "gmem2", "Inst_start_state" : "3", "Inst_end_state" : "4"},
 					{"ID" : "23", "SubInstance" : "grp_enhance_image_fu_168", "Port" : "gmem2", "Inst_start_state" : "5", "Inst_end_state" : "6"},
-					{"ID" : "30", "SubInstance" : "grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178", "Port" : "gmem2", "Inst_start_state" : "8", "Inst_end_state" : "9"}]},
+					{"ID" : "30", "SubInstance" : "grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178", "Port" : "gmem2", "Inst_start_state" : "8", "Inst_end_state" : "9"}]},
 			{"Name" : "curve_high", "Type" : "None", "Direction" : "I"},
 			{"Name" : "img_buf", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem0", "Type" : "MAXI", "Direction" : "IO",
@@ -393,7 +393,7 @@ set RtlHierarchyInfo {[
 					{"Name" : "gmem0_blk_n_B", "Type" : "RtlSignal"}],
 				"SubConnect" : [
 					{"ID" : "16", "SubInstance" : "grp_input_to_img_buf_fu_155", "Port" : "gmem0", "Inst_start_state" : "3", "Inst_end_state" : "4"},
-					{"ID" : "30", "SubInstance" : "grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178", "Port" : "gmem0", "Inst_start_state" : "8", "Inst_end_state" : "9"}]},
+					{"ID" : "30", "SubInstance" : "grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178", "Port" : "gmem0", "Inst_start_state" : "8", "Inst_end_state" : "9"}]},
 			{"Name" : "in_img", "Type" : "None", "Direction" : "I"},
 			{"Name" : "out_img", "Type" : "None", "Direction" : "I"},
 			{"Name" : "low_h", "Type" : "None", "Direction" : "I"},
@@ -422,24 +422,24 @@ set RtlHierarchyInfo {[
 			{"Name" : "curve_buf_low", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem2", "Type" : "MAXI", "Direction" : "IO",
 				"SubConnect" : [
-					{"ID" : "5", "SubInstance" : "grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254", "Port" : "gmem2", "Inst_start_state" : "53", "Inst_end_state" : "65"}]},
+					{"ID" : "5", "SubInstance" : "grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254", "Port" : "gmem2", "Inst_start_state" : "53", "Inst_end_state" : "65"}]},
 			{"Name" : "curve_buf_high", "Type" : "None", "Direction" : "I"},
 			{"Name" : "low_h", "Type" : "None", "Direction" : "I"},
 			{"Name" : "low_w", "Type" : "None", "Direction" : "I"},
 			{"Name" : "high_h", "Type" : "None", "Direction" : "I"},
 			{"Name" : "high_w", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_239_3", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_241_3", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "65", "FirstState" : "ap_ST_fsm_state54", "LastState" : ["ap_ST_fsm_state64"], "QuitState" : ["ap_ST_fsm_state54"], "PreState" : ["ap_ST_fsm_state53"], "PostState" : ["ap_ST_fsm_state53"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_237_2", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_239_2", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "65", "FirstState" : "ap_ST_fsm_state53", "LastState" : ["ap_ST_fsm_state54"], "QuitState" : ["ap_ST_fsm_state53"], "PreState" : ["ap_ST_fsm_state52"], "PostState" : ["ap_ST_fsm_state65"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_227_1", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_229_1", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "65", "FirstState" : "ap_ST_fsm_state37", "LastState" : ["ap_ST_fsm_state65"], "QuitState" : ["ap_ST_fsm_state37"], "PreState" : ["ap_ST_fsm_state36"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
 	{"ID" : "2", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.line_buf_1_1_U", "Parent" : "1"},
 	{"ID" : "3", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.line_buf_1_U", "Parent" : "1"},
 	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.line_buf_2_U", "Parent" : "1"},
-	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254", "Parent" : "1", "Child" : ["6", "7", "8", "9", "10"],
-		"CDFG" : "upsample_curves_Pipeline_VITIS_LOOP_247_4",
+	{"ID" : "5", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254", "Parent" : "1", "Child" : ["6", "7", "8", "9", "10"],
+		"CDFG" : "upsample_curves_Pipeline_VITIS_LOOP_249_4",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -470,13 +470,13 @@ set RtlHierarchyInfo {[
 			{"Name" : "line_buf_1", "Type" : "Memory", "Direction" : "I"},
 			{"Name" : "line_buf_2", "Type" : "Memory", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_247_4", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_249_4", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "18", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage6", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage6_subdone", "QuitState" : "ap_ST_fsm_pp0_stage6", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage6_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "6", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.sdiv_12ns_32ns_32_16_1_U277", "Parent" : "5"},
-	{"ID" : "7", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U278", "Parent" : "5"},
-	{"ID" : "8", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U279", "Parent" : "5"},
-	{"ID" : "9", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U280", "Parent" : "5"},
-	{"ID" : "10", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_247_4_fu_254.flow_control_loop_pipe_sequential_init_U", "Parent" : "5"},
+	{"ID" : "6", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.sdiv_12ns_32ns_32_16_1_U277", "Parent" : "5"},
+	{"ID" : "7", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U278", "Parent" : "5"},
+	{"ID" : "8", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U279", "Parent" : "5"},
+	{"ID" : "9", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.partset_128ns_128ns_16ns_32ns_128_1_1_U280", "Parent" : "5"},
+	{"ID" : "10", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254.flow_control_loop_pipe_sequential_init_U", "Parent" : "5"},
 	{"ID" : "11", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.mul_31ns_11s_32_1_1_U292", "Parent" : "1"},
 	{"ID" : "12", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.sdiv_32ns_32ns_32_36_seq_1_U293", "Parent" : "1"},
 	{"ID" : "13", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_curves_fu_135.sdiv_32ns_32ns_32_36_seq_1_U294", "Parent" : "1"},
@@ -501,7 +501,7 @@ set RtlHierarchyInfo {[
 				"BlockSignal" : [
 					{"Name" : "gmem0_blk_n_AR", "Type" : "RtlSignal"}],
 				"SubConnect" : [
-					{"ID" : "17", "SubInstance" : "grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180", "Port" : "gmem0", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+					{"ID" : "17", "SubInstance" : "grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180", "Port" : "gmem0", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
 			{"Name" : "in_img", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem2", "Type" : "MAXI", "Direction" : "O",
 				"BlockSignal" : [
@@ -509,11 +509,11 @@ set RtlHierarchyInfo {[
 					{"Name" : "gmem2_blk_n_W", "Type" : "RtlSignal"},
 					{"Name" : "gmem2_blk_n_B", "Type" : "RtlSignal"}],
 				"SubConnect" : [
-					{"ID" : "17", "SubInstance" : "grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180", "Port" : "gmem2", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+					{"ID" : "17", "SubInstance" : "grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180", "Port" : "gmem2", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
 			{"Name" : "img_buf", "Type" : "None", "Direction" : "I"},
 			{"Name" : "npix", "Type" : "None", "Direction" : "I"}]},
-	{"ID" : "17", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180", "Parent" : "16", "Child" : ["18", "19", "20"],
-		"CDFG" : "input_to_img_buf_Pipeline_VITIS_LOOP_763_1",
+	{"ID" : "17", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180", "Parent" : "16", "Child" : ["18", "19", "20"],
+		"CDFG" : "input_to_img_buf_Pipeline_VITIS_LOOP_765_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -531,7 +531,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "gmem0", "Type" : "MAXI", "Direction" : "I",
 				"BlockSignal" : [
 					{"Name" : "gmem0_blk_n_R", "Type" : "RtlSignal"}]},
-			{"Name" : "sext_ln763", "Type" : "None", "Direction" : "I"},
+			{"Name" : "sext_ln765", "Type" : "None", "Direction" : "I"},
 			{"Name" : "img_buf", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem2", "Type" : "MAXI", "Direction" : "O",
 				"BlockSignal" : [
@@ -548,15 +548,15 @@ set RtlHierarchyInfo {[
 			{"Name" : "p_0_027216_out", "Type" : "Vld", "Direction" : "O"},
 			{"Name" : "k_2_out", "Type" : "Vld", "Direction" : "O"},
 			{"Name" : "word_idx_out", "Type" : "Vld", "Direction" : "O"},
-			{"Name" : "zext_ln763_out", "Type" : "Vld", "Direction" : "O"}],
+			{"Name" : "zext_ln765_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_763_1", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_765_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "3", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter3", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter3", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "18", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180.mul_24ns_26ns_49_1_1_U310", "Parent" : "17"},
-	{"ID" : "19", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180.mul_24ns_26ns_49_1_1_U311", "Parent" : "17"},
-	{"ID" : "20", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_763_1_fu_180.flow_control_loop_pipe_sequential_init_U", "Parent" : "17"},
-	{"ID" : "21", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_786_3_fu_203", "Parent" : "16", "Child" : ["22"],
-		"CDFG" : "input_to_img_buf_Pipeline_VITIS_LOOP_786_3",
+	{"ID" : "18", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180.mul_24ns_26ns_49_1_1_U310", "Parent" : "17"},
+	{"ID" : "19", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180.mul_24ns_26ns_49_1_1_U311", "Parent" : "17"},
+	{"ID" : "20", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_765_1_fu_180.flow_control_loop_pipe_sequential_init_U", "Parent" : "17"},
+	{"ID" : "21", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_788_3_fu_203", "Parent" : "16", "Child" : ["22"],
+		"CDFG" : "input_to_img_buf_Pipeline_VITIS_LOOP_788_3",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -577,7 +577,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "p_0_026649_reload", "Type" : "None", "Direction" : "I"},
 			{"Name" : "p_0_026838_reload", "Type" : "None", "Direction" : "I"},
 			{"Name" : "p_0_027027_reload", "Type" : "None", "Direction" : "I"},
-			{"Name" : "zext_ln763_reload", "Type" : "None", "Direction" : "I"},
+			{"Name" : "zext_ln765_reload", "Type" : "None", "Direction" : "I"},
 			{"Name" : "p_0_025885_out", "Type" : "Vld", "Direction" : "O"},
 			{"Name" : "p_0_026074_out", "Type" : "Vld", "Direction" : "O"},
 			{"Name" : "p_0_026263_out", "Type" : "Vld", "Direction" : "O"},
@@ -586,9 +586,9 @@ set RtlHierarchyInfo {[
 			{"Name" : "p_0_026830_out", "Type" : "Vld", "Direction" : "O"},
 			{"Name" : "p_0_027019_out", "Type" : "Vld", "Direction" : "O"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_786_3", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_788_3", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "1", "FirstState" : "ap_ST_fsm_state1", "FirstStateIter" : "", "FirstStateBlock" : "ap_ST_fsm_state1_blk", "LastState" : "ap_ST_fsm_state1", "LastStateIter" : "", "LastStateBlock" : "ap_ST_fsm_state1_blk", "QuitState" : "ap_ST_fsm_state1", "QuitStateIter" : "", "QuitStateBlock" : "ap_ST_fsm_state1_blk", "OneDepthLoop" : "1", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "22", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_786_3_fu_203.flow_control_loop_pipe_sequential_init_U", "Parent" : "21"},
+	{"ID" : "22", "Level" : "3", "Path" : "`AUTOTB_DUT_INST.grp_input_to_img_buf_fu_155.grp_input_to_img_buf_Pipeline_VITIS_LOOP_788_3_fu_203.flow_control_loop_pipe_sequential_init_U", "Parent" : "21"},
 	{"ID" : "23", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_enhance_image_fu_168", "Parent" : "0", "Child" : ["24", "25", "26", "27", "28", "29"],
 		"CDFG" : "enhance_image",
 		"Protocol" : "ap_ctrl_hs",
@@ -616,11 +616,11 @@ set RtlHierarchyInfo {[
 			{"Name" : "height", "Type" : "None", "Direction" : "I"},
 			{"Name" : "width", "Type" : "None", "Direction" : "I"}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_575_3", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_577_3", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "22", "FirstState" : "ap_ST_fsm_state14", "LastState" : ["ap_ST_fsm_state15"], "QuitState" : ["ap_ST_fsm_state14"], "PreState" : ["ap_ST_fsm_state13"], "PostState" : ["ap_ST_fsm_state13"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_560_2", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_562_2", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "22", "FirstState" : "ap_ST_fsm_state13", "LastState" : ["ap_ST_fsm_state14"], "QuitState" : ["ap_ST_fsm_state13"], "PreState" : ["ap_ST_fsm_state12"], "PostState" : ["ap_ST_fsm_state16"], "OneDepthLoop" : "0", "OneStateBlock": ""}},
-			{"Name" : "VITIS_LOOP_555_1", "PipelineType" : "no",
+			{"Name" : "VITIS_LOOP_557_1", "PipelineType" : "no",
 				"LoopDec" : {"FSMBitwidth" : "22", "FirstState" : "ap_ST_fsm_state2", "LastState" : ["ap_ST_fsm_state22"], "QuitState" : ["ap_ST_fsm_state2"], "PreState" : ["ap_ST_fsm_state1"], "PostState" : ["ap_ST_fsm_state1"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
 	{"ID" : "24", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_enhance_image_fu_168.mul_32s_17s_49_1_1_U349", "Parent" : "23"},
 	{"ID" : "25", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_enhance_image_fu_168.mul_12ns_11ns_23_1_1_U350", "Parent" : "23"},
@@ -628,8 +628,8 @@ set RtlHierarchyInfo {[
 	{"ID" : "27", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_enhance_image_fu_168.partselect_16ns_128ns_32ns_16_1_1_U352", "Parent" : "23"},
 	{"ID" : "28", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_enhance_image_fu_168.mul_16s_16s_32_1_1_U353", "Parent" : "23"},
 	{"ID" : "29", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_enhance_image_fu_168.partset_128ns_128ns_16ns_32ns_128_1_1_U354", "Parent" : "23"},
-	{"ID" : "30", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178", "Parent" : "0", "Child" : ["31", "32", "33", "34", "35"],
-		"CDFG" : "upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2",
+	{"ID" : "30", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178", "Parent" : "0", "Child" : ["31", "32", "33", "34", "35"],
+		"CDFG" : "upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -643,26 +643,26 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "mul_ln805", "Type" : "None", "Direction" : "I"},
+			{"Name" : "mul_ln807", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem0", "Type" : "MAXI", "Direction" : "O",
 				"BlockSignal" : [
 					{"Name" : "gmem0_blk_n_W", "Type" : "RtlSignal"}]},
-			{"Name" : "sext_ln805", "Type" : "None", "Direction" : "I"},
+			{"Name" : "sext_ln807", "Type" : "None", "Direction" : "I"},
 			{"Name" : "high_w", "Type" : "None", "Direction" : "I"},
-			{"Name" : "zext_ln971_1", "Type" : "None", "Direction" : "I"},
+			{"Name" : "zext_ln973_1", "Type" : "None", "Direction" : "I"},
 			{"Name" : "img_buf", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem2", "Type" : "MAXI", "Direction" : "I",
 				"BlockSignal" : [
 					{"Name" : "gmem2_blk_n_AR", "Type" : "RtlSignal"},
 					{"Name" : "gmem2_blk_n_R", "Type" : "RtlSignal"}]}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_805_1_VITIS_LOOP_807_2", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_807_1_VITIS_LOOP_809_2", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "3", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage2", "LastStateIter" : "ap_enable_reg_pp0_iter5", "LastStateBlock" : "ap_block_pp0_stage2_subdone", "QuitState" : "ap_ST_fsm_pp0_stage2", "QuitStateIter" : "ap_enable_reg_pp0_iter5", "QuitStateBlock" : "ap_block_pp0_stage2_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "31", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178.partselect_16ns_128ns_32ns_16_1_1_U363", "Parent" : "30"},
-	{"ID" : "32", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178.partselect_16ns_128ns_32ns_16_1_1_U364", "Parent" : "30"},
-	{"ID" : "33", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178.partselect_16ns_128ns_32ns_16_1_1_U365", "Parent" : "30"},
-	{"ID" : "34", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178.mac_muladd_11ns_10ns_11ns_20_4_1_U366", "Parent" : "30"},
-	{"ID" : "35", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2_fu_178.flow_control_loop_pipe_sequential_init_U", "Parent" : "30"},
+	{"ID" : "31", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178.partselect_16ns_128ns_32ns_16_1_1_U363", "Parent" : "30"},
+	{"ID" : "32", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178.partselect_16ns_128ns_32ns_16_1_1_U364", "Parent" : "30"},
+	{"ID" : "33", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178.partselect_16ns_128ns_32ns_16_1_1_U365", "Parent" : "30"},
+	{"ID" : "34", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178.mac_muladd_11ns_10ns_11ns_20_4_1_U366", "Parent" : "30"},
+	{"ID" : "35", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178.flow_control_loop_pipe_sequential_init_U", "Parent" : "30"},
 	{"ID" : "36", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_11ns_10ns_20_1_1_U375", "Parent" : "0"},
 	{"ID" : "37", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.mul_11ns_10ns_21_1_1_U376", "Parent" : "0"}]}
 
@@ -690,7 +690,7 @@ set ArgLastReadFirstWriteLatency {
 		low_w {Type I LastRead 0 FirstWrite -1}
 		high_h {Type I LastRead 0 FirstWrite -1}
 		high_w {Type I LastRead 0 FirstWrite -1}}
-	upsample_curves_Pipeline_VITIS_LOOP_247_4 {
+	upsample_curves_Pipeline_VITIS_LOOP_249_4 {
 		high_w {Type I LastRead 0 FirstWrite -1}
 		scale_w {Type I LastRead 0 FirstWrite -1}
 		low_w_cast {Type I LastRead 0 FirstWrite -1}
@@ -707,10 +707,10 @@ set ArgLastReadFirstWriteLatency {
 		gmem2 {Type O LastRead 14 FirstWrite 3}
 		img_buf {Type I LastRead 8 FirstWrite -1}
 		npix {Type I LastRead 0 FirstWrite -1}}
-	input_to_img_buf_Pipeline_VITIS_LOOP_763_1 {
+	input_to_img_buf_Pipeline_VITIS_LOOP_765_1 {
 		npix {Type I LastRead 0 FirstWrite -1}
 		gmem0 {Type I LastRead 1 FirstWrite -1}
-		sext_ln763 {Type I LastRead 0 FirstWrite -1}
+		sext_ln765 {Type I LastRead 0 FirstWrite -1}
 		img_buf {Type I LastRead 0 FirstWrite -1}
 		gmem2 {Type O LastRead 6 FirstWrite 3}
 		p_0_025893_out {Type O LastRead -1 FirstWrite 7}
@@ -723,8 +723,8 @@ set ArgLastReadFirstWriteLatency {
 		p_0_027216_out {Type O LastRead -1 FirstWrite 7}
 		k_2_out {Type O LastRead -1 FirstWrite 7}
 		word_idx_out {Type O LastRead -1 FirstWrite 7}
-		zext_ln763_out {Type O LastRead -1 FirstWrite 7}}
-	input_to_img_buf_Pipeline_VITIS_LOOP_786_3 {
+		zext_ln765_out {Type O LastRead -1 FirstWrite 7}}
+	input_to_img_buf_Pipeline_VITIS_LOOP_788_3 {
 		p_0_025893_reload {Type I LastRead 0 FirstWrite -1}
 		p_0_026082_reload {Type I LastRead 0 FirstWrite -1}
 		p_0_026271_reload {Type I LastRead 0 FirstWrite -1}
@@ -732,7 +732,7 @@ set ArgLastReadFirstWriteLatency {
 		p_0_026649_reload {Type I LastRead 0 FirstWrite -1}
 		p_0_026838_reload {Type I LastRead 0 FirstWrite -1}
 		p_0_027027_reload {Type I LastRead 0 FirstWrite -1}
-		zext_ln763_reload {Type I LastRead 0 FirstWrite -1}
+		zext_ln765_reload {Type I LastRead 0 FirstWrite -1}
 		p_0_025885_out {Type O LastRead -1 FirstWrite 0}
 		p_0_026074_out {Type O LastRead -1 FirstWrite 0}
 		p_0_026263_out {Type O LastRead -1 FirstWrite 0}
@@ -746,12 +746,12 @@ set ArgLastReadFirstWriteLatency {
 		curve_buf {Type I LastRead 0 FirstWrite -1}
 		height {Type I LastRead 0 FirstWrite -1}
 		width {Type I LastRead 0 FirstWrite -1}}
-	upsample_and_enhance_Pipeline_VITIS_LOOP_805_1_VITIS_LOOP_807_2 {
-		mul_ln805 {Type I LastRead 0 FirstWrite -1}
+	upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2 {
+		mul_ln807 {Type I LastRead 0 FirstWrite -1}
 		gmem0 {Type O LastRead -1 FirstWrite 17}
-		sext_ln805 {Type I LastRead 0 FirstWrite -1}
+		sext_ln807 {Type I LastRead 0 FirstWrite -1}
 		high_w {Type I LastRead 0 FirstWrite -1}
-		zext_ln971_1 {Type I LastRead 0 FirstWrite -1}
+		zext_ln973_1 {Type I LastRead 0 FirstWrite -1}
 		img_buf {Type I LastRead 0 FirstWrite -1}
 		gmem2 {Type I LastRead 15 FirstWrite -1}}}
 

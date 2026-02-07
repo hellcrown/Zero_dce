@@ -1,9 +1,9 @@
 {
   "0": {
     "basicblocks": 13,
-    "calls": "16 22 25 25 25 27 27 39 10",
+    "calls": "41 46 45 45 45 56 56 1 32",
     "file": "zero_dce.cpp",
-    "fileloc": 980,
+    "fileloc": 982,
     "instructions": 92,
     "loads": {
       "L": 18
@@ -16,335 +16,14 @@
   },
   "1": {
     "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 17,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.2",
-    "total_instructions": 12385
+    "calls": "18 18 34 43 14",
+    "file": "zero_dce.cpp",
+    "fileloc": 941,
+    "instructions": 35,
+    "name": "run_curve_layer_ddr<16, 3>",
+    "total_instructions": 18851
   },
   "10": {
-    "basicblocks": 1,
-    "calls": "26 32 47 56",
-    "file": "zero_dce.cpp",
-    "fileloc": 969,
-    "instructions": 6,
-    "name": "upsample_and_enhance",
-    "total_instructions": 19400
-  },
-  "11": {
-    "basicblocks": 4,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 39,
-    "instructions": 16,
-    "loads": {
-      "L": 1
-    },
-    "name": "relu",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 632
-  },
-  "12": {
-    "basicblocks": 1,
-    "calls": "15 18 1 7 53 51 48 58 6 14 17 28 37 42 34 40 3 38 23 24 19 13 54 55 50 52 41 33 35",
-    "file": "zero_dce.pp.0.cpp",
-    "fileloc": 0,
-    "instructions": 30,
-    "name": "",
-    "total_instructions": 4270206
-  },
-  "13": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 1477,
-    "instructions": 577,
-    "name": "__cxx_global_var_init.21",
-    "total_instructions": 222913
-  },
-  "14": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 344,
-    "instructions": 289,
-    "name": "__cxx_global_var_init.9",
-    "total_instructions": 111457
-  },
-  "15": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 7,
-    "instructions": 4,
-    "name": "__cxx_global_var_init",
-    "total_instructions": 1162
-  },
-  "16": {
-    "basicblocks": 1,
-    "calls": "49",
-    "file": "zero_dce.cpp",
-    "fileloc": 205,
-    "instructions": 2,
-    "name": "downsample_to_ddr",
-    "total_instructions": 5225
-  },
-  "17": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 404,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.10",
-    "total_instructions": 12385
-  },
-  "18": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 9,
-    "instructions": 28,
-    "name": "__cxx_global_var_init.1",
-    "total_instructions": 10450
-  },
-  "19": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 1462,
-    "instructions": 65,
-    "name": "__cxx_global_var_init.20",
-    "total_instructions": 24769
-  },
-  "2": {
-    "basicblocks": 19,
-    "calls": "21 21",
-    "file": "zero_dce.cpp",
-    "fileloc": 852,
-    "instructions": 98,
-    "loads": {
-      "L": 4
-    },
-    "name": "write_stream_to_mem",
-    "stores": {
-      "L": 4
-    },
-    "total_instructions": 248
-  },
-  "20": {
-    "basicblocks": 36,
-    "calls": "4 30 45",
-    "file": "zero_dce.cpp",
-    "fileloc": 659,
-    "instructions": 131,
-    "loads": {
-      "L": 6
-    },
-    "name": "fused_conv_block",
-    "stores": {
-      "L": 6
-    },
-    "total_instructions": 5556
-  },
-  "21": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 596,
-    "instructions": 4,
-    "loads": {
-      "L": 1
-    },
-    "name": "fm_to_bits",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 4
-  },
-  "22": {
-    "basicblocks": 1,
-    "calls": "8 20 2",
-    "file": "zero_dce.cpp",
-    "fileloc": 886,
-    "instructions": 19,
-    "name": "run_layer_ddr_to_ddr<3, 16>",
-    "total_instructions": 6643
-  },
-  "23": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 1040,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.18",
-    "total_instructions": 12385
-  },
-  "24": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 1049,
-    "instructions": 2049,
-    "name": "__cxx_global_var_init.19",
-    "total_instructions": 792577
-  },
-  "25": {
-    "basicblocks": 1,
-    "calls": "8 20 2",
-    "file": "zero_dce.cpp",
-    "fileloc": 886,
-    "instructions": 19,
-    "name": "run_layer_ddr_to_ddr<16, 16>",
-    "total_instructions": 6643
-  },
-  "26": {
-    "basicblocks": 37,
-    "calls": "29 31",
-    "file": "zero_dce.cpp",
-    "fileloc": 212,
-    "instructions": 104,
-    "loads": {
-      "L": 2
-    },
-    "name": "upsample_curves",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 573
-  },
-  "27": {
-    "basicblocks": 1,
-    "calls": "8 8 9 20 2",
-    "file": "zero_dce.cpp",
-    "fileloc": 909,
-    "instructions": 35,
-    "name": "run_concat_layer_ddr<16, 16>",
-    "total_instructions": 7871
-  },
-  "28": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 413,
-    "instructions": 1025,
-    "name": "__cxx_global_var_init.11",
-    "total_instructions": 396289
-  },
-  "29": {
-    "basicblocks": 1,
-    "calls": "46",
-    "file": "zero_dce.cpp",
-    "fileloc": 649,
-    "instructions": 32,
-    "loads": {
-      "L": 2
-    },
-    "name": "read_mem_enhance",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 381
-  },
-  "3": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 907,
-    "instructions": 65,
-    "name": "__cxx_global_var_init.16",
-    "total_instructions": 24769
-  },
-  "30": {
-    "basicblocks": 37,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 490,
-    "instructions": 139,
-    "loads": {
-      "L": 5
-    },
-    "name": "pointwise_1x1_stream",
-    "stores": {
-      "L": 5
-    },
-    "total_instructions": 1543
-  },
-  "31": {
-    "basicblocks": 1,
-    "calls": "36",
-    "file": "zero_dce.cpp",
-    "fileloc": 639,
-    "instructions": 33,
-    "loads": {
-      "L": 3
-    },
-    "name": "write_mem_enhance",
-    "stores": {
-      "L": 3
-    },
-    "total_instructions": 88
-  },
-  "32": {
-    "basicblocks": 23,
-    "calls": "36",
-    "file": "zero_dce.cpp",
-    "fileloc": 752,
-    "instructions": 209,
-    "loads": {
-      "L": 6
-    },
-    "name": "input_to_img_buf",
-    "stores": {
-      "L": 6
-    },
-    "total_instructions": 3088
-  },
-  "33": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 2152,
-    "instructions": 193,
-    "name": "__cxx_global_var_init.27",
-    "total_instructions": 74305
-  },
-  "34": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 690,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.14",
-    "total_instructions": 12385
-  },
-  "35": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 79,
-    "instructions": 257,
-    "name": "__cxx_global_var_init.28",
-    "total_instructions": 183041
-  },
-  "36": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 608,
-    "instructions": 4,
-    "loads": {
-      "L": 1
-    },
-    "name": "enhance_to_bits",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 4
-  },
-  "37": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
@@ -353,73 +32,38 @@
     "name": "__cxx_global_var_init.12",
     "total_instructions": 12385
   },
-  "38": {
+  "11": {
     "basicblocks": 1,
     "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 922,
-    "instructions": 577,
-    "name": "__cxx_global_var_init.17",
-    "total_instructions": 222913
-  },
-  "39": {
-    "basicblocks": 1,
-    "calls": "8 8 9 20 43",
     "file": "zero_dce.cpp",
-    "fileloc": 939,
-    "instructions": 35,
-    "name": "run_curve_layer_ddr<16, 3>",
-    "total_instructions": 18851
+    "fileloc": 81,
+    "instructions": 257,
+    "name": "__cxx_global_var_init.28",
+    "total_instructions": 183041
   },
-  "4": {
-    "basicblocks": 58,
-    "calls": "11",
-    "file": "zero_dce.cpp",
-    "fileloc": 399,
-    "instructions": 221,
-    "loads": {
-      "G": 1,
-      "L": 8
-    },
-    "name": "depthwise_3x3_stream",
-    "stores": {
-      "G": 2,
-      "L": 7
-    },
-    "total_instructions": 2863
-  },
-  "40": {
+  "12": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
-    "fileloc": 699,
-    "instructions": 1025,
-    "name": "__cxx_global_var_init.15",
-    "total_instructions": 396289
+    "fileloc": 2152,
+    "instructions": 193,
+    "name": "__cxx_global_var_init.27",
+    "total_instructions": 74305
   },
-  "41": {
+  "13": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
-    "fileloc": 2150,
-    "instructions": 4,
-    "name": "__cxx_global_var_init.26",
-    "total_instructions": 1162
+    "fileloc": 690,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.14",
+    "total_instructions": 12385
   },
-  "42": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 630,
-    "instructions": 289,
-    "name": "__cxx_global_var_init.13",
-    "total_instructions": 111457
-  },
-  "43": {
+  "14": {
     "basicblocks": 40,
-    "calls": "57 31",
+    "calls": "2 51",
     "file": "zero_dce.cpp",
-    "fileloc": 718,
+    "fileloc": 720,
     "instructions": 161,
     "loads": {
       "G": 1,
@@ -432,26 +76,20 @@
     },
     "total_instructions": 11228
   },
-  "44": {
-    "basicblocks": 15,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 797,
-    "instructions": 83,
-    "loads": {
-      "L": 2
-    },
-    "name": "operator()",
-    "stores": {
-      "L": 2
-    },
-    "total_instructions": 3601
-  },
-  "45": {
+  "15": {
     "basicblocks": 1,
-    "calls": "21",
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 127,
+    "instructions": 1025,
+    "name": "__cxx_global_var_init.7",
+    "total_instructions": 396289
+  },
+  "16": {
+    "basicblocks": 1,
+    "calls": "9",
     "file": "zero_dce.cpp",
-    "fileloc": 620,
+    "fileloc": 622,
     "instructions": 33,
     "loads": {
       "L": 3
@@ -462,85 +100,7 @@
     },
     "total_instructions": 88
   },
-  "46": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 613,
-    "instructions": 5,
-    "loads": {
-      "L": 1
-    },
-    "name": "bits_to_enhance",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 308
-  },
-  "47": {
-    "basicblocks": 27,
-    "calls": "46 46 36",
-    "file": "zero_dce.cpp",
-    "fileloc": 548,
-    "instructions": 215,
-    "loads": {
-      "L": 9
-    },
-    "name": "enhance_image",
-    "stores": {
-      "L": 9
-    },
-    "total_instructions": 3511
-  },
-  "48": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 118,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.6",
-    "total_instructions": 12385
-  },
-  "49": {
-    "basicblocks": 36,
-    "calls": "21 21",
-    "file": "zero_dce.cpp",
-    "fileloc": 163,
-    "instructions": 258,
-    "loads": {
-      "L": 10
-    },
-    "name": "downsample_12x",
-    "stores": {
-      "L": 9
-    },
-    "total_instructions": 5223
-  },
-  "5": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 601,
-    "instructions": 5,
-    "loads": {
-      "L": 1
-    },
-    "name": "bits_to_fm",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 308
-  },
-  "50": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 2017,
-    "instructions": 65,
-    "name": "__cxx_global_var_init.24",
-    "total_instructions": 24769
-  },
-  "51": {
+  "17": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
@@ -549,34 +109,22 @@
     "name": "__cxx_global_var_init.5",
     "total_instructions": 111457
   },
-  "52": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 2032,
-    "instructions": 577,
-    "name": "__cxx_global_var_init.25",
-    "total_instructions": 222913
+  "18": {
+    "basicblocks": 19,
+    "calls": "21 21",
+    "file": "zero_dce.cpp",
+    "fileloc": 833,
+    "instructions": 116,
+    "loads": {
+      "L": 6
+    },
+    "name": "read_mem_to_stream",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 818
   },
-  "53": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 49,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.4",
-    "total_instructions": 12385
-  },
-  "54": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 1595,
-    "instructions": 33,
-    "name": "__cxx_global_var_init.22",
-    "total_instructions": 12385
-  },
-  "55": {
+  "19": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
@@ -585,26 +133,11 @@
     "name": "__cxx_global_var_init.23",
     "total_instructions": 792577
   },
-  "56": {
-    "basicblocks": 13,
-    "calls": "29 29 29 44 44 44",
-    "file": "zero_dce.cpp",
-    "fileloc": 792,
-    "instructions": 108,
-    "loads": {
-      "L": 4
-    },
-    "name": "output_from_buf",
-    "stores": {
-      "L": 4
-    },
-    "total_instructions": 12222
-  },
-  "57": {
+  "2": {
     "basicblocks": 10,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 139,
+    "fileloc": 141,
     "instructions": 157,
     "loads": {
       "G": 4,
@@ -616,25 +149,157 @@
     },
     "total_instructions": 5478
   },
-  "58": {
+  "20": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
-    "fileloc": 127,
-    "instructions": 1025,
-    "name": "__cxx_global_var_init.7",
-    "total_instructions": 396289
-  },
-  "6": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "weights_fixed_pruned.h",
-    "fileloc": 335,
+    "fileloc": 118,
     "instructions": 33,
-    "name": "__cxx_global_var_init.8",
+    "name": "__cxx_global_var_init.6",
     "total_instructions": 12385
   },
-  "7": {
+  "21": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 603,
+    "instructions": 5,
+    "loads": {
+      "L": 1
+    },
+    "name": "bits_to_fm",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 308
+  },
+  "22": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 1595,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.22",
+    "total_instructions": 12385
+  },
+  "23": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 2032,
+    "instructions": 577,
+    "name": "__cxx_global_var_init.25",
+    "total_instructions": 222913
+  },
+  "24": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 49,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.4",
+    "total_instructions": 12385
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 2017,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.24",
+    "total_instructions": 24769
+  },
+  "26": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 404,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.10",
+    "total_instructions": 12385
+  },
+  "27": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 41,
+    "instructions": 16,
+    "loads": {
+      "L": 1
+    },
+    "name": "relu",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 632
+  },
+  "28": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 344,
+    "instructions": 289,
+    "name": "__cxx_global_var_init.9",
+    "total_instructions": 111457
+  },
+  "29": {
+    "basicblocks": 1,
+    "calls": "38 37 35 33 24 17 20 15 42 28 26 47 10 7 13 54 44 58 53 50 55 31 22 19 25 23 4 12 11",
+    "file": "zero_dce.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 30,
+    "name": "",
+    "total_instructions": 4270206
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 615,
+    "instructions": 5,
+    "loads": {
+      "L": 1
+    },
+    "name": "bits_to_enhance",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 308
+  },
+  "30": {
+    "basicblocks": 13,
+    "calls": "52 52 52 48 48 48",
+    "file": "zero_dce.cpp",
+    "fileloc": 794,
+    "instructions": 108,
+    "loads": {
+      "L": 4
+    },
+    "name": "output_from_buf",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 12222
+  },
+  "31": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 1477,
+    "instructions": 577,
+    "name": "__cxx_global_var_init.21",
+    "total_instructions": 222913
+  },
+  "32": {
+    "basicblocks": 1,
+    "calls": "57 8 6 30",
+    "file": "zero_dce.cpp",
+    "fileloc": 971,
+    "instructions": 6,
+    "name": "upsample_and_enhance",
+    "total_instructions": 19400
+  },
+  "33": {
     "basicblocks": 1,
     "calls": "",
     "file": "weights_fixed_pruned.h",
@@ -643,26 +308,11 @@
     "name": "__cxx_global_var_init.3",
     "total_instructions": 37153
   },
-  "8": {
-    "basicblocks": 19,
-    "calls": "5 5",
-    "file": "zero_dce.cpp",
-    "fileloc": 831,
-    "instructions": 116,
-    "loads": {
-      "L": 6
-    },
-    "name": "read_mem_to_stream",
-    "stores": {
-      "L": 6
-    },
-    "total_instructions": 818
-  },
-  "9": {
+  "34": {
     "basicblocks": 13,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 873,
+    "fileloc": 875,
     "instructions": 63,
     "loads": {
       "L": 1
@@ -672,5 +322,355 @@
       "L": 1
     },
     "total_instructions": 392
+  },
+  "35": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 17,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.2",
+    "total_instructions": 12385
+  },
+  "36": {
+    "basicblocks": 19,
+    "calls": "9 9",
+    "file": "zero_dce.cpp",
+    "fileloc": 854,
+    "instructions": 98,
+    "loads": {
+      "L": 4
+    },
+    "name": "write_stream_to_mem",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 248
+  },
+  "37": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 9,
+    "instructions": 28,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 10450
+  },
+  "38": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 7,
+    "instructions": 4,
+    "name": "__cxx_global_var_init",
+    "total_instructions": 1162
+  },
+  "39": {
+    "basicblocks": 36,
+    "calls": "9 9",
+    "file": "zero_dce.cpp",
+    "fileloc": 165,
+    "instructions": 258,
+    "loads": {
+      "L": 10
+    },
+    "name": "downsample_12x",
+    "stores": {
+      "L": 9
+    },
+    "total_instructions": 5223
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 2150,
+    "instructions": 4,
+    "name": "__cxx_global_var_init.26",
+    "total_instructions": 1162
+  },
+  "40": {
+    "basicblocks": 58,
+    "calls": "27",
+    "file": "zero_dce.cpp",
+    "fileloc": 401,
+    "instructions": 221,
+    "loads": {
+      "G": 1,
+      "L": 8
+    },
+    "name": "depthwise_3x3_stream",
+    "stores": {
+      "G": 2,
+      "L": 7
+    },
+    "total_instructions": 2863
+  },
+  "41": {
+    "basicblocks": 1,
+    "calls": "39",
+    "file": "zero_dce.cpp",
+    "fileloc": 207,
+    "instructions": 2,
+    "name": "downsample_to_ddr",
+    "total_instructions": 5225
+  },
+  "42": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 335,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.8",
+    "total_instructions": 12385
+  },
+  "43": {
+    "basicblocks": 36,
+    "calls": "40 49 16",
+    "file": "zero_dce.cpp",
+    "fileloc": 661,
+    "instructions": 131,
+    "loads": {
+      "L": 6
+    },
+    "name": "fused_conv_block",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 5556
+  },
+  "44": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 907,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.16",
+    "total_instructions": 24769
+  },
+  "45": {
+    "basicblocks": 1,
+    "calls": "18 43 36",
+    "file": "zero_dce.cpp",
+    "fileloc": 888,
+    "instructions": 19,
+    "name": "run_layer_ddr_to_ddr<16, 16>",
+    "total_instructions": 6643
+  },
+  "46": {
+    "basicblocks": 1,
+    "calls": "18 43 36",
+    "file": "zero_dce.cpp",
+    "fileloc": 888,
+    "instructions": 19,
+    "name": "run_layer_ddr_to_ddr<3, 16>",
+    "total_instructions": 6643
+  },
+  "47": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 413,
+    "instructions": 1025,
+    "name": "__cxx_global_var_init.11",
+    "total_instructions": 396289
+  },
+  "48": {
+    "basicblocks": 15,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 799,
+    "instructions": 83,
+    "loads": {
+      "L": 2
+    },
+    "name": "operator()",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 3601
+  },
+  "49": {
+    "basicblocks": 37,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 492,
+    "instructions": 139,
+    "loads": {
+      "L": 5
+    },
+    "name": "pointwise_1x1_stream",
+    "stores": {
+      "L": 5
+    },
+    "total_instructions": 1543
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 610,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "enhance_to_bits",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "50": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 1049,
+    "instructions": 2049,
+    "name": "__cxx_global_var_init.19",
+    "total_instructions": 792577
+  },
+  "51": {
+    "basicblocks": 1,
+    "calls": "5",
+    "file": "zero_dce.cpp",
+    "fileloc": 641,
+    "instructions": 33,
+    "loads": {
+      "L": 3
+    },
+    "name": "write_mem_enhance",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 88
+  },
+  "52": {
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "zero_dce.cpp",
+    "fileloc": 651,
+    "instructions": 32,
+    "loads": {
+      "L": 2
+    },
+    "name": "read_mem_enhance",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 381
+  },
+  "53": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 1040,
+    "instructions": 33,
+    "name": "__cxx_global_var_init.18",
+    "total_instructions": 12385
+  },
+  "54": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 699,
+    "instructions": 1025,
+    "name": "__cxx_global_var_init.15",
+    "total_instructions": 396289
+  },
+  "55": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 1462,
+    "instructions": 65,
+    "name": "__cxx_global_var_init.20",
+    "total_instructions": 24769
+  },
+  "56": {
+    "basicblocks": 1,
+    "calls": "18 18 34 43 36",
+    "file": "zero_dce.cpp",
+    "fileloc": 911,
+    "instructions": 35,
+    "name": "run_concat_layer_ddr<16, 16>",
+    "total_instructions": 7871
+  },
+  "57": {
+    "basicblocks": 37,
+    "calls": "52 51",
+    "file": "zero_dce.cpp",
+    "fileloc": 214,
+    "instructions": 104,
+    "loads": {
+      "L": 2
+    },
+    "name": "upsample_curves",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 573
+  },
+  "58": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 922,
+    "instructions": 577,
+    "name": "__cxx_global_var_init.17",
+    "total_instructions": 222913
+  },
+  "6": {
+    "basicblocks": 27,
+    "calls": "3 3 5",
+    "file": "zero_dce.cpp",
+    "fileloc": 550,
+    "instructions": 215,
+    "loads": {
+      "L": 9
+    },
+    "name": "enhance_image",
+    "stores": {
+      "L": 9
+    },
+    "total_instructions": 3511
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "weights_fixed_pruned.h",
+    "fileloc": 630,
+    "instructions": 289,
+    "name": "__cxx_global_var_init.13",
+    "total_instructions": 111457
+  },
+  "8": {
+    "basicblocks": 23,
+    "calls": "5",
+    "file": "zero_dce.cpp",
+    "fileloc": 754,
+    "instructions": 209,
+    "loads": {
+      "L": 6
+    },
+    "name": "input_to_img_buf",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 3088
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 598,
+    "instructions": 4,
+    "loads": {
+      "L": 1
+    },
+    "name": "fm_to_bits",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
   }
 }
