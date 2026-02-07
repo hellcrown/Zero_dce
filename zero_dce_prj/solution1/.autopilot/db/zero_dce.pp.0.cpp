@@ -45921,7 +45921,7 @@ namespace std
 
 # 1 "/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/ap_int.h" 1
 # 14 "code/zero_dce.cpp" 2
-# 30 "code/zero_dce.cpp"
+# 33 "code/zero_dce.cpp"
 template <int CH>
 struct PixelFM_t {
     fm_t ch[CH];
@@ -46064,11 +46064,11 @@ void downsample_12x(ap_uint<32>* in_img, mem_t* lowres_ddr, int& out_height, int
     int low_npix = out_height * out_width;
 
     int low_idx = 0;
-    VITIS_LOOP_172_1: for (int i = 0; i < height; i += 3) {
+    VITIS_LOOP_175_1: for (int i = 0; i < height; i += 3) {
         int row_idx = i * width;
 
 
-        VITIS_LOOP_176_2: for (int j = 0; j < out_width; j++) {
+        VITIS_LOOP_179_2: for (int j = 0; j < out_width; j++) {
             ap_uint<32> px = 0;
 
             int cx = j * 4 + 1;
@@ -46082,12 +46082,12 @@ void downsample_12x(ap_uint<32>* in_img, mem_t* lowres_ddr, int& out_height, int
 
             ap_uint<128> w0 = 0;
             ap_uint<128> w1 = 0;
-            VITIS_LOOP_190_3: for (int c = 0; c < 8; c++) {
+            VITIS_LOOP_193_3: for (int c = 0; c < 8; c++) {
 #pragma HLS UNROLL factor = 1
  fm_t v = (c == 0) ? r : (c == 1) ? g : (c == 2) ? b : fm_t(0);
                 w0.range(c * 16 + 15, c * 16) = fm_to_bits(v);
             }
-            VITIS_LOOP_195_4: for (int c = 0; c < 8; c++) {
+            VITIS_LOOP_198_4: for (int c = 0; c < 8; c++) {
 #pragma HLS UNROLL factor = 1
  w1.range(c * 16 + 15, c * 16) = fm_to_bits(fm_t(0));
             }
@@ -46121,7 +46121,7 @@ void upsample_curves(mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int
 
     int low_row = -1;
 
-    VITIS_LOOP_229_1: for (int hi = 0; hi < high_h; hi++) {
+    VITIS_LOOP_232_1: for (int hi = 0; hi < high_h; hi++) {
 
         int target_low_row = hi / scale_h;
         if (target_low_row >= low_h) target_low_row = low_h - 1;
@@ -46131,9 +46131,9 @@ void upsample_curves(mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int
             low_row = target_low_row;
 
 
-            VITIS_LOOP_239_2: for (int c = 0; c < CH; c++) {
+            VITIS_LOOP_242_2: for (int c = 0; c < CH; c++) {
 #pragma HLS PIPELINE II = 1
- VITIS_LOOP_241_3: for (int lw = 0; lw < low_w; lw++) {
+ VITIS_LOOP_244_3: for (int lw = 0; lw < low_w; lw++) {
                     int src_idx = (low_row * low_w + lw) * CH + c;
                     line_buf[lw][c] = read_mem_enhance(curve_buf_low, src_idx);
                 }
@@ -46141,7 +46141,7 @@ void upsample_curves(mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int
         }
 
 
-        VITIS_LOOP_249_4: for (int hj = 0; hj < high_w; hj++) {
+        VITIS_LOOP_252_4: for (int hj = 0; hj < high_w; hj++) {
 #pragma HLS PIPELINE II = 1
 
  int target_low_col = hj / scale_w;
@@ -46150,7 +46150,7 @@ void upsample_curves(mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int
             int dst_idx_base = (hi * high_w + hj) * CH;
 
 
-            VITIS_LOOP_258_5: for (int c = 0; c < CH; c++) {
+            VITIS_LOOP_261_5: for (int c = 0; c < CH; c++) {
 #pragma HLS UNROLL factor = 1
  enhance_t v = line_buf[target_low_col][c];
                 write_mem_enhance(curve_buf_high, dst_idx_base + c, v);
@@ -46158,7 +46158,7 @@ void upsample_curves(mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int
         }
     }
 }
-# 276 "code/zero_dce.cpp"
+# 279 "code/zero_dce.cpp"
 void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fixed_t* weights, const fixed_t* bias,
                        int channels, int height, int width) {
 #pragma HLS INLINE off
@@ -46175,10 +46175,10 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
  int idx_top = 0, idx_mid = 1, idx_bot = 2;
 
 
-    VITIS_LOOP_292_1: for (int r = 0; r < 3; r++) {
+    VITIS_LOOP_295_1: for (int r = 0; r < 3; r++) {
 #pragma HLS PIPELINE II = 4
- VITIS_LOOP_294_2: for (int x = 0; x < width; x++) {
-            VITIS_LOOP_295_3: for (int c = 0; c < 16; c++) {
+ VITIS_LOOP_297_2: for (int x = 0; x < width; x++) {
+            VITIS_LOOP_298_3: for (int c = 0; c < 16; c++) {
 #pragma HLS UNROLL factor = 1
  line_buf[r][x][c] = fm_t(0);
             }
@@ -46187,9 +46187,9 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 
 
     if (height >= 1) {
-        VITIS_LOOP_304_4: for (int c = 0; c < channels; c++) {
+        VITIS_LOOP_307_4: for (int c = 0; c < channels; c++) {
 #pragma HLS PIPELINE II = 1
- VITIS_LOOP_306_5: for (int x = 0; x < width; x++) {
+ VITIS_LOOP_309_5: for (int x = 0; x < width; x++) {
 #pragma HLS UNROLL factor = 1
  line_buf[idx_mid][x][c] = read_mem_fm(lowres_ddr, c * low_npix + (0 * width + x));
             }
@@ -46198,9 +46198,9 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 
 
     if (height >= 2) {
-        VITIS_LOOP_315_6: for (int c = 0; c < channels; c++) {
+        VITIS_LOOP_318_6: for (int c = 0; c < channels; c++) {
 #pragma HLS PIPELINE II = 8
- VITIS_LOOP_317_7: for (int x = 0; x < width; x++) {
+ VITIS_LOOP_320_7: for (int x = 0; x < width; x++) {
 #pragma HLS UNROLL factor = 1
  line_buf[idx_bot][x][c] = read_mem_fm(lowres_ddr, c * low_npix + (1 * width + x));
             }
@@ -46208,8 +46208,8 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
     }
 
 
-    VITIS_LOOP_325_8: for (int y = 0; y < height; y++) {
-        VITIS_LOOP_326_9: for (int x = 0; x < width; x++) {
+    VITIS_LOOP_328_8: for (int y = 0; y < height; y++) {
+        VITIS_LOOP_329_9: for (int x = 0; x < width; x++) {
 #pragma HLS PIPELINE II = 1
 
 
@@ -46218,7 +46218,7 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 
  PixelFM16 outp;
 
-            VITIS_LOOP_335_10: for (int c = 0; c < channels; c++) {
+            VITIS_LOOP_338_10: for (int c = 0; c < channels; c++) {
 #pragma HLS PIPELINE off
 
 
@@ -46226,8 +46226,8 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
                 int wbase = c * 3 * 3;
 
 
-                VITIS_LOOP_343_11: for (int ky = 0; ky < 3; ky++) {
-                    VITIS_LOOP_344_12: for (int kx = 0; kx < 3; kx++) {
+                VITIS_LOOP_346_11: for (int ky = 0; ky < 3; ky++) {
+                    VITIS_LOOP_347_12: for (int kx = 0; kx < 3; kx++) {
 
                         fm_t pixel_val;
                         int r_idx = (ky == 0) ? idx_top : (ky == 1) ? idx_mid : idx_bot;
@@ -46249,7 +46249,7 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
             }
 
 
-            VITIS_LOOP_366_13: for (int c = 0; c < 16; c++) {
+            VITIS_LOOP_369_13: for (int c = 0; c < 16; c++) {
                 outp.ch[c] = (c < channels) ? outp.ch[c] : fm_t(0);
             }
             out.write(outp);
@@ -46258,15 +46258,15 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 
         if (y + 2 < height) {
             int next_row = y + 2;
-            VITIS_LOOP_375_14: for (int c = 0; c < channels; c++) {
+            VITIS_LOOP_378_14: for (int c = 0; c < channels; c++) {
 #pragma HLS LOOP_TRIPCOUNT min = 1 max = 64
- VITIS_LOOP_377_15: for (int x = 0; x < width; x++) {
+ VITIS_LOOP_380_15: for (int x = 0; x < width; x++) {
                     line_buf[idx_top][x][c] = read_mem_fm(lowres_ddr, c * low_npix + (next_row * width + x));
                 }
             }
         } else {
-            VITIS_LOOP_382_16: for (int x = 0; x < width; x++) {
-                VITIS_LOOP_383_17: for (int c = 0; c < channels; c++) line_buf[idx_top][x][c] = fm_t(0);
+            VITIS_LOOP_385_16: for (int x = 0; x < width; x++) {
+                VITIS_LOOP_386_17: for (int c = 0; c < channels; c++) line_buf[idx_top][x][c] = fm_t(0);
             }
         }
 
@@ -46284,21 +46284,22 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 
 
 
+template<int MAX_W>
 void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* weights,
                           const fixed_t* bias, int height, int width, int channels) {
 #pragma HLS INLINE off
 
 
 
- static PixelFM16 line_buf[3][((1280 + 3) / 4)];
+ static PixelFM16 line_buf[3][MAX_W];
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
 
 
  int idx_top = 0, idx_mid = 1, idx_bot = 2;
 
 
-    VITIS_LOOP_414_1: for (int y = 0; y < height + 1; y++) {
-        VITIS_LOOP_415_2: for (int x = 0; x < width; x++) {
+    VITIS_LOOP_418_1: for (int y = 0; y < height + 1; y++) {
+        VITIS_LOOP_419_2: for (int x = 0; x < width; x++) {
 
 
 #pragma HLS PIPELINE off
@@ -46310,7 +46311,7 @@ void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
             } else {
 
                 PixelFM16 zero_p;
-                VITIS_LOOP_427_3: for (int c = 0; c < 16; c++) zero_p.ch[c] = fm_t(0);
+                VITIS_LOOP_431_3: for (int c = 0; c < 16; c++) zero_p.ch[c] = fm_t(0);
                 line_buf[idx_bot][x] = zero_p;
             }
 
@@ -46319,7 +46320,7 @@ void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
                 PixelFM16 outp;
 
 
-                VITIS_LOOP_436_4: for (int c = 0; c < 16; c++) {
+                VITIS_LOOP_440_4: for (int c = 0; c < 16; c++) {
 
 #pragma HLS PIPELINE off
 
@@ -46329,8 +46330,8 @@ void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
                     if (c < channels) {
 
 
-                        VITIS_LOOP_446_5: for (int ky = 0; ky < 3; ky++) {
-                            VITIS_LOOP_447_6: for (int kx = 0; kx < 3; kx++) {
+                        VITIS_LOOP_450_5: for (int ky = 0; ky < 3; ky++) {
+                            VITIS_LOOP_451_6: for (int kx = 0; kx < 3; kx++) {
 #pragma HLS PIPELINE off
  int cur_y_idx;
 
@@ -46383,7 +46384,7 @@ void pointwise_1x1_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
 
 
 
-    VITIS_LOOP_500_1: for (int pix = 0; pix < npix; pix++) {
+    VITIS_LOOP_504_1: for (int pix = 0; pix < npix; pix++) {
         PixelFM16 p = in.read();
 
 
@@ -46398,18 +46399,18 @@ void pointwise_1x1_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
 #pragma HLS BIND_STORAGE variable = local_out type = ram_1p impl = lutram
 
 
- VITIS_LOOP_515_2: for (int oc = 0; oc < 16; oc++) {
+ VITIS_LOOP_519_2: for (int oc = 0; oc < 16; oc++) {
 #pragma HLS UNROLL factor = 1
  local_out[oc] = (oc < out_ch) ? (fm_t)bias[oc] : fm_t(0);
             }
 
 
-            VITIS_LOOP_521_3: for (int ic = 0; ic < in_ch; ic++) {
+            VITIS_LOOP_525_3: for (int ic = 0; ic < in_ch; ic++) {
 #pragma HLS PIPELINE off
 
 
  fm_t in_v = p.ch[ic];
-                VITIS_LOOP_526_4: for (int oc = 0; oc < out_ch; oc++) {
+                loop_relax: for (int oc = 0; oc < out_ch; oc++) {
 
                     int widx = oc * in_ch + ic;
                     fixed_t w = weights[widx];
@@ -46423,7 +46424,7 @@ void pointwise_1x1_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
             PixelFM16 o;
 
 
-            VITIS_LOOP_540_5: for (int oc = 0; oc < 16; oc++) {
+            VITIS_LOOP_544_4: for (int oc = 0; oc < 16; oc++) {
 #pragma HLS PIPELINE II = 1
  o.ch[oc] = (oc < out_ch) ? local_out[oc] : fm_t(0);
             }
@@ -46440,12 +46441,12 @@ void enhance_image(mem_t* img_buf, mem_t* curve_buf, int height, int width) {
     int total_elements = npix * 3;
     int num_words = (total_elements + 7) / 8;
 
-    VITIS_LOOP_557_1: for (int w = 0; w < num_words; w++) {
+    VITIS_LOOP_561_1: for (int w = 0; w < num_words; w++) {
         ap_uint<128> data_img = img_buf[w];
         ap_uint<128> data_crv = curve_buf[w];
         ap_uint<128> data_out = 0;
 
-        VITIS_LOOP_562_2: for (int k = 0; k < 8; k++) {
+        VITIS_LOOP_566_2: for (int k = 0; k < 8; k++) {
 
 
 
@@ -46460,7 +46461,7 @@ void enhance_image(mem_t* img_buf, mem_t* curve_buf, int height, int width) {
             enhance_t x = bits_to_enhance(raw_img);
             enhance_t r = bits_to_enhance(raw_crv);
 
-            VITIS_LOOP_577_3: for (int iter = 0; iter < 8; iter++) {
+            VITIS_LOOP_581_3: for (int iter = 0; iter < 8; iter++) {
 
 
 
@@ -46544,61 +46545,72 @@ inline enhance_t read_mem_enhance(mem_t* mem, int idx) {
 }
 
 
-void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* dw_weights,
-                      const fixed_t* dw_bias, const fixed_t* pw_weights, const fixed_t* pw_bias, int in_ch, int out_ch,
-                      int height, int width, mem_t* store = nullptr, bool store_x = false, bool apply_relu = false) {
+void activation_and_pack(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, int npix, int out_ch,
+                         bool apply_relu) {
 #pragma HLS INLINE off
-#pragma HLS DATAFLOW
-
-
- hls::stream<PixelFM16> temp_stream;
-#pragma HLS STREAM variable = temp_stream depth = 4
-
-
- hls::stream<PixelFM16> temp_stream2;
-#pragma HLS STREAM variable = temp_stream2 depth = 4
-
-
- depthwise_3x3_stream(in, temp_stream, dw_weights, dw_bias, height, width, in_ch);
-
-
-    pointwise_1x1_stream(temp_stream, temp_stream2, pw_weights, pw_bias, in_ch, out_ch, height, width);
-
-
-
-    int npix = height * width;
-
-    VITIS_LOOP_685_1: for (int i = 0; i < npix; i++) {
-        PixelFM16 p = temp_stream2.read();
-
+ VITIS_LOOP_668_1: for (int i = 0; i < npix; i++) {
+#pragma HLS PIPELINE II = 1
+ PixelFM16 p = in.read();
 
         if (apply_relu) {
-            VITIS_LOOP_690_2: for (int c = 0; c < out_ch; c++) {
+            VITIS_LOOP_673_2: for (int c = 0; c < out_ch; c++) {
                 fm_t v = p.ch[c];
                 p.ch[c] = (v > fm_t(0)) ? v : fm_t(0);
             }
         }
 
-
-        if (store != nullptr && store_x) {
-            VITIS_LOOP_698_3: for (int c = 0; c < out_ch; c++) {
-                write_mem_fm(store, c * npix + i, p.ch[c]);
-            }
+        VITIS_LOOP_679_3: for (int c = 0; c < 16; c++) {
+            p.ch[c] = (c < out_ch) ? p.ch[c] : fm_t(0);
         }
-
-
-#pragma HLS PIPELINE II = 1
- VITIS_LOOP_705_4: for (int c = 0; c < 16; c++) p.ch[c] = (c < out_ch) ? p.ch[c] : fm_t(0);
 
         out.write(p);
     }
+}
 
 
+void write_and_store_ddr(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, mem_t* store, int npix,
+                         bool do_store, bool do_forward) {
+#pragma HLS INLINE off
+ VITIS_LOOP_691_1: for (int i = 0; i < npix; i++) {
+#pragma HLS PIPELINE II = 2
+ PixelFM16 p = in.read();
+
+        if (do_store) {
+            mem_t m1 = 0;
+            mem_t m2 = 0;
+            VITIS_LOOP_698_2: for (int j = 0; j < 8; j++) {
+                m1.range(j * 16 + 15, j * 16) = fm_to_bits(p.ch[j]);
+                m2.range(j * 16 + 15, j * 16) = fm_to_bits(p.ch[j + 8]);
+            }
+            store[i * 2] = m1;
+            store[i * 2 + 1] = m2;
+        }
+
+        if (do_forward) {
+            out.write(p);
+        }
+    }
+}
 
 
+template<int MAX_W>
+void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* dw_weights,
+                      const fixed_t* dw_bias, const fixed_t* pw_weights, const fixed_t* pw_bias, int in_ch, int out_ch,
+                      int height, int width, bool apply_relu) {
+#pragma HLS INLINE off
+#pragma HLS DATAFLOW
 
+ hls::stream<PixelFM16> temp_s1;
+#pragma HLS STREAM variable = temp_s1 depth = 16
 
+ hls::stream<PixelFM16> temp_s2;
+#pragma HLS STREAM variable = temp_s2 depth = 16
 
+ depthwise_3x3_stream<MAX_W>(in, temp_s1, dw_weights, dw_bias, height, width, in_ch);
+    pointwise_1x1_stream(temp_s1, temp_s2, pw_weights, pw_bias, in_ch, out_ch, height, width);
+
+    int npix = height * width;
+    activation_and_pack(temp_s2, out, npix, out_ch, apply_relu);
 }
 
 
@@ -46606,34 +46618,44 @@ void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, c
 void curve_to_buf(hls::stream<PixelFM16>& s_curve_pw, mem_t* curve_buf, int npix) {
     static const enhance_t rgb_gain[3] = {enhance_t(1.0), enhance_t(0.92), enhance_t(1.05)};
 
-    const int TILE = 16;
-    enhance_t local_buf[TILE * 3];
-#pragma HLS BIND_STORAGE variable = local_buf type = ram_1p impl = lutram
-
- VITIS_LOOP_727_1: for (int i = 0; i < npix; i += TILE) {
-
-        int chunk = (npix - i > TILE) ? TILE : (npix - i);
 
 
-        VITIS_LOOP_732_2: for (int j = 0; j < chunk; j++) {
+    ap_uint<16> pack_buf[8];
+#pragma HLS ARRAY_PARTITION variable=pack_buf complete
 
-            PixelFM16 p = s_curve_pw.read();
-            VITIS_LOOP_735_3: for (int c = 0; c < 3; c++) {
-#pragma HLS PIPELINE II = 1
- fm_t x = p.ch[c];
-                if (x > fm_t(2.0)) x = fm_t(2.0);
-                if (x < fm_t(-2.0)) x = fm_t(-2.0);
-                local_buf[j * 3 + c] = tanh_lut(x) * rgb_gain[c];
+ int pack_idx = 0;
+    int word_idx = 0;
+
+    VITIS_LOOP_746_1: for (int i = 0; i < npix; i++) {
+#pragma HLS PIPELINE II=2
+ PixelFM16 p = s_curve_pw.read();
+
+        VITIS_LOOP_750_2: for (int c = 0; c < 3; c++) {
+            fm_t x = p.ch[c];
+
+            if (x > fm_t(2.0)) x = fm_t(2.0);
+            if (x < fm_t(-2.0)) x = fm_t(-2.0);
+
+            enhance_t val = tanh_lut(x) * rgb_gain[c];
+
+            pack_buf[pack_idx++] = enhance_to_bits(val);
+
+
+            if (pack_idx == 8) {
+                ap_uint<128> w;
+                VITIS_LOOP_763_3: for(int k=0; k<8; k++) w.range(k*16+15, k*16) = pack_buf[k];
+                curve_buf[word_idx++] = w;
+                pack_idx = 0;
             }
         }
+    }
 
 
-        VITIS_LOOP_745_4: for (int c = 0; c < 3; c++) {
-#pragma HLS PIPELINE II = 1
- VITIS_LOOP_747_5: for (int j = 0; j < chunk; j++) {
-                write_mem_enhance(curve_buf, (i + j) * 3 + c, local_buf[j * 3 + c]);
-            }
-        }
+
+    if (pack_idx > 0) {
+        ap_uint<128> w = 0;
+        VITIS_LOOP_774_4: for(int k=0; k<pack_idx; k++) w.range(k*16+15, k*16) = pack_buf[k];
+        curve_buf[word_idx] = w;
     }
 }
 
@@ -46648,12 +46670,12 @@ void input_to_img_buf(ap_uint<32>* in_img, mem_t* img_buf, int npix) {
  int count = 0;
     int word_idx = 0;
 
-    VITIS_LOOP_765_1: for (int i = 0; i < npix; i++) {
+    VITIS_LOOP_790_1: for (int i = 0; i < npix; i++) {
 
 
 #pragma HLS PIPELINE II = 3
  ap_uint<32> px = in_img[i];
-        VITIS_LOOP_770_2: for (int c = 0; c < 3; c++) {
+        VITIS_LOOP_795_2: for (int c = 0; c < 3; c++) {
             ap_uint<8> sub = px.range((c + 1) * 8 - 1, c * 8);
             enhance_t v = (enhance_t)sub / enhance_t(255.0);
 
@@ -46671,7 +46693,7 @@ void input_to_img_buf(ap_uint<32>* in_img, mem_t* img_buf, int npix) {
 
     if (count > 0) {
 
-        VITIS_LOOP_788_3: for (int k = count; k < 8; k++) chunks[k] = 0;
+        VITIS_LOOP_813_3: for (int k = count; k < 8; k++) chunks[k] = 0;
         ap_uint<128> w_rem = (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
         img_buf[word_idx] = w_rem;
     }
@@ -46690,9 +46712,9 @@ void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width
         return (ap_uint<8>)iv;
     };
 
-    VITIS_LOOP_807_1: for (int r = 0; r < height; r++) {
+    VITIS_LOOP_832_1: for (int r = 0; r < height; r++) {
         int base = r * width;
-        VITIS_LOOP_809_2: for (int c = 0; c < width; c++) {
+        VITIS_LOOP_834_2: for (int c = 0; c < width; c++) {
 #pragma HLS PIPELINE II = 1
  int idx = base + c;
             enhance_t r_val = read_mem_enhance(img_buf, idx * 3 + 0);
@@ -46718,17 +46740,17 @@ void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width
 
 void read_mem_to_stream(mem_t* in_ddr, hls::stream<PixelFM16>& out, int npix) {
 #pragma HLS INLINE off
- VITIS_LOOP_835_1: for (int i = 0; i < npix; i++) {
+ VITIS_LOOP_860_1: for (int i = 0; i < npix; i++) {
 #pragma HLS PIPELINE II=1
  ap_uint<128> w0 = in_ddr[i * 2];
         ap_uint<128> w1 = in_ddr[i * 2 + 1];
 
         PixelFM16 p;
-        VITIS_LOOP_841_2: for (int c = 0; c < 8; c++) {
+        VITIS_LOOP_866_2: for (int c = 0; c < 8; c++) {
             ap_uint<16> b = w0.range(c * 16 + 15, c * 16);
             p.ch[c] = bits_to_fm(b);
         }
-        VITIS_LOOP_845_3: for (int c = 0; c < 8; c++) {
+        VITIS_LOOP_870_3: for (int c = 0; c < 8; c++) {
             ap_uint<16> b = w1.range(c * 16 + 15, c * 16);
             p.ch[c + 8] = bits_to_fm(b);
         }
@@ -46737,18 +46759,45 @@ void read_mem_to_stream(mem_t* in_ddr, hls::stream<PixelFM16>& out, int npix) {
 }
 
 
+void read_add_mems_to_stream(mem_t* m1, mem_t* m2, hls::stream<PixelFM16>& out, int npix) {
+#pragma HLS INLINE off
+ VITIS_LOOP_881_1: for (int i = 0; i < npix; i++) {
+#pragma HLS PIPELINE II=1
+
+ ap_uint<128> w1_0 = m1[i * 2];
+        ap_uint<128> w1_1 = m1[i * 2 + 1];
+
+        ap_uint<128> w2_0 = m2[i * 2];
+        ap_uint<128> w2_1 = m2[i * 2 + 1];
+
+        PixelFM16 p;
+        VITIS_LOOP_891_2: for (int c = 0; c < 8; c++) {
+            ap_uint<16> b1 = w1_0.range(c * 16 + 15, c * 16);
+            ap_uint<16> b2 = w2_0.range(c * 16 + 15, c * 16);
+            p.ch[c] = bits_to_fm(b1) + bits_to_fm(b2);
+        }
+        VITIS_LOOP_896_3: for (int c = 0; c < 8; c++) {
+            ap_uint<16> b1 = w1_1.range(c * 16 + 15, c * 16);
+            ap_uint<16> b2 = w2_1.range(c * 16 + 15, c * 16);
+            p.ch[c + 8] = bits_to_fm(b1) + bits_to_fm(b2);
+        }
+        out.write(p);
+    }
+}
+
+
 void write_stream_to_mem(hls::stream<PixelFM16>& in, mem_t* out_ddr, int npix) {
 #pragma HLS INLINE off
- VITIS_LOOP_856_1: for (int i = 0; i < npix; i++) {
+ VITIS_LOOP_908_1: for (int i = 0; i < npix; i++) {
 #pragma HLS PIPELINE II=1
  PixelFM16 p = in.read();
 
         ap_uint<128> w0 = 0;
         ap_uint<128> w1 = 0;
-        VITIS_LOOP_862_2: for (int c = 0; c < 8; c++) {
+        VITIS_LOOP_914_2: for (int c = 0; c < 8; c++) {
             w0.range(c * 16 + 15, c * 16) = fm_to_bits(p.ch[c]);
         }
-        VITIS_LOOP_865_3: for (int c = 0; c < 8; c++) {
+        VITIS_LOOP_917_3: for (int c = 0; c < 8; c++) {
             w1.range(c * 16 + 15, c * 16) = fm_to_bits(p.ch[c + 8]);
         }
 
@@ -46759,96 +46808,85 @@ void write_stream_to_mem(hls::stream<PixelFM16>& in, mem_t* out_ddr, int npix) {
 
 
 void concat_op(hls::stream<PixelFM16>& s1, hls::stream<PixelFM16>& s2, hls::stream<PixelFM16>& out, int n) {
-    VITIS_LOOP_876_1: for(int i=0; i<n; i++) {
+    VITIS_LOOP_928_1: for(int i=0; i<n; i++) {
 #pragma HLS PIPELINE II=1
  PixelFM16 p1 = s1.read();
         PixelFM16 p2 = s2.read();
         PixelFM16 po;
-        VITIS_LOOP_881_2: for(int c=0; c<16; c++) po.ch[c] = p1.ch[c] + p2.ch[c];
+        VITIS_LOOP_933_2: for(int c=0; c<16; c++) po.ch[c] = p1.ch[c] + p2.ch[c];
         out.write(po);
     }
 }
 
 
-template <int IN_CH, int OUT_CH>
+template <int IN_CH, int OUT_CH, int MAX_W>
 void run_layer_ddr_to_ddr(mem_t* in_ddr, mem_t* out_ddr,
                           const fixed_t* dw_w, const fixed_t* dw_b,
                           const fixed_t* pw_w, const fixed_t* pw_b,
                           int height, int width, bool apply_relu) {
 #pragma HLS INLINE off
-
+#pragma HLS DATAFLOW
 
  hls::stream<PixelFM16> s_in;
-    hls::stream<PixelFM16> s_out;
+    hls::stream<PixelFM16> s_comp;
+    hls::stream<PixelFM16> s_dummy;
 
-#pragma HLS STREAM variable=s_in depth=16
-#pragma HLS STREAM variable=s_out depth=16
+#pragma HLS STREAM variable=s_in depth=4
+#pragma HLS STREAM variable=s_comp depth=16
+#pragma HLS STREAM variable=s_dummy depth=2
 
  int npix = height * width;
     read_mem_to_stream(in_ddr, s_in, npix);
 
-    fused_conv_block(s_in, s_out, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, nullptr, false, apply_relu);
+    fused_conv_block<MAX_W>(s_in, s_comp, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, apply_relu);
 
-    write_stream_to_mem(s_out, out_ddr, npix);
+    write_and_store_ddr(s_comp, s_dummy, out_ddr, npix, true, false);
 }
 
 
-template <int IN_CH, int OUT_CH>
+template <int IN_CH, int OUT_CH, int MAX_W>
 void run_concat_layer_ddr(mem_t* main_ddr, mem_t* skip_ddr, mem_t* out_ddr,
                           const fixed_t* dw_w, const fixed_t* dw_b,
                           const fixed_t* pw_w, const fixed_t* pw_b,
                           int height, int width, bool apply_relu) {
 #pragma HLS INLINE off
+#pragma HLS DATAFLOW
 
+ hls::stream<PixelFM16> s_sum;
+    hls::stream<PixelFM16> s_comp;
+    hls::stream<PixelFM16> s_dummy;
 
- hls::stream<PixelFM16> s_main;
-    hls::stream<PixelFM16> s_skip;
-    hls::stream<PixelFM16> s_sum;
-    hls::stream<PixelFM16> s_out;
-
-#pragma HLS STREAM variable=s_main depth=16
-#pragma HLS STREAM variable=s_skip depth=16
-#pragma HLS STREAM variable=s_sum depth=16
-#pragma HLS STREAM variable=s_out depth=16
+#pragma HLS STREAM variable=s_sum depth=4
+#pragma HLS STREAM variable=s_comp depth=16
+#pragma HLS STREAM variable=s_dummy depth=2
 
  int npix = height * width;
-    read_mem_to_stream(main_ddr, s_main, npix);
-    read_mem_to_stream(skip_ddr, s_skip, npix);
+    read_add_mems_to_stream(main_ddr, skip_ddr, s_sum, npix);
 
-    concat_op(s_main, s_skip, s_sum, npix);
+    fused_conv_block<MAX_W>(s_sum, s_comp, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, apply_relu);
 
-    fused_conv_block(s_sum, s_out, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, nullptr, false, apply_relu);
-
-    write_stream_to_mem(s_out, out_ddr, npix);
+    write_and_store_ddr(s_comp, s_dummy, out_ddr, npix, true, false);
 }
 
 
-template <int IN_CH, int OUT_CH>
+template <int IN_CH, int OUT_CH, int MAX_W>
 void run_curve_layer_ddr(mem_t* main_ddr, mem_t* skip_ddr, mem_t* out_ddr,
                          const fixed_t* dw_w, const fixed_t* dw_b,
                          const fixed_t* pw_w, const fixed_t* pw_b,
                          int height, int width) {
 #pragma HLS INLINE off
+#pragma HLS DATAFLOW
 
-
- hls::stream<PixelFM16> s_main;
-    hls::stream<PixelFM16> s_skip;
-    hls::stream<PixelFM16> s_sum;
+ hls::stream<PixelFM16> s_sum;
     hls::stream<PixelFM16> s_curve_pw;
 
-
-#pragma HLS STREAM variable=s_main depth=16
-#pragma HLS STREAM variable=s_skip depth=16
 #pragma HLS STREAM variable=s_sum depth=16
 #pragma HLS STREAM variable=s_curve_pw depth=16
 
  int npix = height * width;
-    read_mem_to_stream(main_ddr, s_main, npix);
-    read_mem_to_stream(skip_ddr, s_skip, npix);
+    read_add_mems_to_stream(main_ddr, skip_ddr, s_sum, npix);
 
-    concat_op(s_main, s_skip, s_sum, npix);
-
-    fused_conv_block(s_sum, s_curve_pw, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, nullptr, false, false);
+    fused_conv_block<MAX_W>(s_sum, s_curve_pw, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, false);
 
     curve_to_buf(s_curve_pw, out_ddr, npix);
 }
@@ -46881,7 +46919,7 @@ __attribute__((sdx_kernel("zero_dce_accel", 0))) void zero_dce_accel(ap_uint<32>
                     int height, int width) {
 #line 67 "/home/mingya/zero_dce/run_hls.tcl"
 #pragma HLSDIRECTIVE TOP name=zero_dce_accel
-# 995 "code/zero_dce.cpp"
+# 1036 "code/zero_dce.cpp"
 
 #pragma HLS INTERFACE ap_ctrl_hs port=return
 
@@ -46915,7 +46953,7 @@ __attribute__((sdx_kernel("zero_dce_accel", 0))) void zero_dce_accel(ap_uint<32>
 #pragma HLS INTERFACE m_axi port=x6_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)
 #pragma HLS INTERFACE s_axilite port=x6_store_ddr bundle=control
 
-#pragma HLS INTERFACE m_axi port=curve_buf_low_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 3 + 7) / 8)
+#pragma HLS INTERFACE m_axi port=curve_buf_low_ddr offset=slave bundle=gmem2 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 3 + 7) / 8)
 #pragma HLS INTERFACE s_axilite port=curve_buf_low_ddr bundle=control
 
 #pragma HLS INTERFACE m_axi port=curve_buf_high_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8)
@@ -46939,32 +46977,32 @@ __attribute__((sdx_kernel("zero_dce_accel", 0))) void zero_dce_accel(ap_uint<32>
 
     if (low_height > 0 && low_width > 0) {
 
-        run_layer_ddr_to_ddr<3, 16>(lowres_ddr, x1_store_ddr,
+        run_layer_ddr_to_ddr<3, 16, ((1280 + 3) / 4)>(lowres_ddr, x1_store_ddr,
                              e_conv1_depth_w, e_conv1_depth_b, e_conv1_point_w, e_conv1_point_b,
                      low_height, low_width, true);
 
-        run_layer_ddr_to_ddr<16, 16>(x1_store_ddr, x2_store_ddr,
+        run_layer_ddr_to_ddr<16, 16, ((1280 + 3) / 4)>(x1_store_ddr, x2_store_ddr,
                              e_conv2_depth_w, e_conv2_depth_b, e_conv2_point_w, e_conv2_point_b,
                      low_height, low_width, true);
 
-        run_layer_ddr_to_ddr<16, 16>(x2_store_ddr, x3_store_ddr,
+        run_layer_ddr_to_ddr<16, 16, ((1280 + 3) / 4)>(x2_store_ddr, x3_store_ddr,
                              e_conv3_depth_w, e_conv3_depth_b, e_conv3_point_w, e_conv3_point_b,
                      low_height, low_width, true);
 
-        run_layer_ddr_to_ddr<16, 16>(x3_store_ddr, x4_store_ddr,
+        run_layer_ddr_to_ddr<16, 16, ((1280 + 3) / 4)>(x3_store_ddr, x4_store_ddr,
                              e_conv4_depth_w, e_conv4_depth_b, e_conv4_point_w, e_conv4_point_b,
                      low_height, low_width, true);
 
 
-        run_concat_layer_ddr<16, 16>(x4_store_ddr, x3_store_ddr, x5_store_ddr,
+        run_concat_layer_ddr<16, 16, ((1280 + 3) / 4)>(x4_store_ddr, x3_store_ddr, x5_store_ddr,
                              e_conv5_depth_w, e_conv5_depth_b, e_conv5_point_w, e_conv5_point_b,
                      low_height, low_width, true);
 
-        run_concat_layer_ddr<16, 16>(x5_store_ddr, x2_store_ddr, x6_store_ddr,
+        run_concat_layer_ddr<16, 16, ((1280 + 3) / 4)>(x5_store_ddr, x2_store_ddr, x6_store_ddr,
                              e_conv6_depth_w, e_conv6_depth_b, e_conv6_point_w, e_conv6_point_b,
                      low_height, low_width, true);
 
-        run_curve_layer_ddr<16, 3>(x6_store_ddr, x1_store_ddr, curve_buf_low_ddr,
+        run_curve_layer_ddr<16, 3, ((1280 + 3) / 4)>(x6_store_ddr, x1_store_ddr, curve_buf_low_ddr,
                             e_conv7_depth_w, e_conv7_depth_b, e_conv7_point_w, e_conv7_point_b,
                     low_height, low_width);
 

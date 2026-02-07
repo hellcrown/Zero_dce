@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'upsample_and_enhance'
 ================================================================
-* Date:           Fri Feb  6 09:29:54 2026
+* Date:           Sat Feb  7 16:00:48 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -38,10 +38,10 @@
         |                                                                            |                                                                 |  Latency (cycles)  |  Latency (absolute)  |    Interval    |                    Pipeline                    |
         |                                  Instance                                  |                              Module                             |   min   |    max   |    min   |    max    | min |    max   |                      Type                      |
         +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----------+----------+-----------+-----+----------+------------------------------------------------+
-        |grp_upsample_curves_fu_135                                                  |upsample_curves                                                  |       80|         ?|  1.600 us|          ?|   80|         ?|                                              no|
-        |grp_input_to_img_buf_fu_155                                                 |input_to_img_buf                                                 |        ?|         ?|         ?|          ?|    ?|         ?|                                              no|
-        |grp_enhance_image_fu_168                                                    |enhance_image                                                    |       20|  56332801|  0.400 us|  1.127 sec|   20|  56332801|                                              no|
-        |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178  |upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2  |       18|   2764815|  0.360 us|  55.296 ms|    6|   2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_upsample_curves_fu_131                                                  |upsample_curves                                                  |       80|         ?|  1.600 us|          ?|   80|         ?|                                              no|
+        |grp_input_to_img_buf_fu_149                                                 |input_to_img_buf                                                 |        ?|         ?|         ?|          ?|    ?|         ?|                                              no|
+        |grp_enhance_image_fu_162                                                    |enhance_image                                                    |       20|  56332801|  0.400 us|  1.127 sec|   20|  56332801|                                              no|
+        |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2_fu_172  |upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2  |       18|   2764815|  0.360 us|  55.296 ms|    6|   2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
         +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----------+----------+-----------+-----+----------+------------------------------------------------+
 
         * Loop: 
@@ -96,70 +96,69 @@ IsGatedGlobalClock: 0
 * FSM state operations: 
 
 State 1 <SV = 0> <Delay = 9.17>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%high_w_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %high_w" [code/zero_dce.cpp:973]   --->   Operation 15 'read' 'high_w_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%high_h_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %high_h" [code/zero_dce.cpp:973]   --->   Operation 16 'read' 'high_h_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%low_w_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_w" [code/zero_dce.cpp:973]   --->   Operation 17 'read' 'low_w_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%low_h_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_h" [code/zero_dce.cpp:973]   --->   Operation 18 'read' 'low_h_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%curve_high_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_high" [code/zero_dce.cpp:973]   --->   Operation 19 'read' 'curve_high_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low" [code/zero_dce.cpp:973]   --->   Operation 20 'read' 'curve_low_read' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 21 [2/2] (9.17ns)   --->   "%call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:975]   --->   Operation 21 'call' 'call_ln975' <Predicate = true> <Delay = 9.17> <CoreType = "Generic">   --->   Generic Core
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%high_w_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %high_w" [code/zero_dce.cpp:1014]   --->   Operation 15 'read' 'high_w_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%high_h_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %high_h" [code/zero_dce.cpp:1014]   --->   Operation 16 'read' 'high_h_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%low_w_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_w" [code/zero_dce.cpp:1014]   --->   Operation 17 'read' 'low_w_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%low_h_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_h" [code/zero_dce.cpp:1014]   --->   Operation 18 'read' 'low_h_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%curve_high_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_high" [code/zero_dce.cpp:1014]   --->   Operation 19 'read' 'curve_high_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low" [code/zero_dce.cpp:1014]   --->   Operation 20 'read' 'curve_low_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [2/2] (9.17ns)   --->   "%call_ln1016 = call void @upsample_curves, i128 %gmem2, i64 %curve_low_read, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:1016]   --->   Operation 21 'call' 'call_ln1016' <Predicate = true> <Delay = 9.17> <CoreType = "Generic">   --->   Generic Core
 
 State 2 <SV = 1> <Delay = 5.63>
-ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%zext_ln973 = zext i10 %high_h_read" [code/zero_dce.cpp:973]   --->   Operation 22 'zext' 'zext_ln973' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%zext_ln973_1 = zext i11 %high_w_read" [code/zero_dce.cpp:973]   --->   Operation 23 'zext' 'zext_ln973_1' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 24 [1/1] (5.63ns)   --->   "%mul_ln973 = mul i20 %zext_ln973_1, i20 %zext_ln973" [code/zero_dce.cpp:973]   --->   Operation 24 'mul' 'mul_ln973' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 25 [1/2] (1.73ns)   --->   "%call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:975]   --->   Operation 25 'call' 'call_ln975' <Predicate = true> <Delay = 1.73> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 22 [1/1] (0.00ns)   --->   "%zext_ln1014 = zext i10 %high_h_read" [code/zero_dce.cpp:1014]   --->   Operation 22 'zext' 'zext_ln1014' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 23 [1/1] (0.00ns)   --->   "%zext_ln1014_1 = zext i11 %high_w_read" [code/zero_dce.cpp:1014]   --->   Operation 23 'zext' 'zext_ln1014_1' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 24 [1/1] (5.63ns)   --->   "%mul_ln1014 = mul i20 %zext_ln1014_1, i20 %zext_ln1014" [code/zero_dce.cpp:1014]   --->   Operation 24 'mul' 'mul_ln1014' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 25 [1/2] (1.73ns)   --->   "%call_ln1016 = call void @upsample_curves, i128 %gmem2, i64 %curve_low_read, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:1016]   --->   Operation 25 'call' 'call_ln1016' <Predicate = true> <Delay = 1.73> <CoreType = "Generic">   --->   Generic Core
 
 State 3 <SV = 2> <Delay = 14.6>
-ST_3 : Operation 26 [1/1] (0.00ns)   --->   "%in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img" [code/zero_dce.cpp:973]   --->   Operation 26 'read' 'in_img_read' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf" [code/zero_dce.cpp:973]   --->   Operation 27 'read' 'img_buf_read' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 28 [2/2] (14.6ns)   --->   "%call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973" [code/zero_dce.cpp:976]   --->   Operation 28 'call' 'call_ln976' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
+ST_3 : Operation 26 [1/1] (0.00ns)   --->   "%in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img" [code/zero_dce.cpp:1014]   --->   Operation 26 'read' 'in_img_read' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 27 [1/1] (0.00ns)   --->   "%img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf" [code/zero_dce.cpp:1014]   --->   Operation 27 'read' 'img_buf_read' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 28 [2/2] (14.6ns)   --->   "%call_ln1017 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln1014" [code/zero_dce.cpp:1017]   --->   Operation 28 'call' 'call_ln1017' <Predicate = true> <Delay = 14.6> <CoreType = "Generic">   --->   Generic Core
 
 State 4 <SV = 3> <Delay = 0.00>
-ST_4 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973" [code/zero_dce.cpp:976]   --->   Operation 29 'call' 'call_ln976' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_4 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln1017 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln1014" [code/zero_dce.cpp:1017]   --->   Operation 29 'call' 'call_ln1017' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 5 <SV = 4> <Delay = 9.42>
-ST_5 : Operation 30 [2/2] (9.42ns)   --->   "%call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:977]   --->   Operation 30 'call' 'call_ln977' <Predicate = true> <Delay = 9.42> <CoreType = "Generic">   --->   Generic Core
+ST_5 : Operation 30 [2/2] (9.42ns)   --->   "%call_ln1018 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:1018]   --->   Operation 30 'call' 'call_ln1018' <Predicate = true> <Delay = 9.42> <CoreType = "Generic">   --->   Generic Core
 
 State 6 <SV = 5> <Delay = 5.63>
-ST_6 : Operation 31 [1/2] (2.16ns)   --->   "%call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:977]   --->   Operation 31 'call' 'call_ln977' <Predicate = true> <Delay = 2.16> <CoreType = "Generic">   --->   Generic Core
-ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%high_w_cast1 = zext i11 %high_w_read" [code/zero_dce.cpp:973]   --->   Operation 32 'zext' 'high_w_cast1' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%zext_ln807 = zext i10 %high_h_read" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 33 'zext' 'zext_ln807' <Predicate = true> <Delay = 0.00>
-ST_6 : Operation 34 [1/1] (5.63ns)   --->   "%mul_ln807 = mul i21 %high_w_cast1, i21 %zext_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 34 'mul' 'mul_ln807' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
-ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln807 = trunc i21 %mul_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 35 'trunc' 'trunc_ln807' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 31 [1/2] (2.16ns)   --->   "%call_ln1018 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read" [code/zero_dce.cpp:1018]   --->   Operation 31 'call' 'call_ln1018' <Predicate = true> <Delay = 2.16> <CoreType = "Generic">   --->   Generic Core
+ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%high_w_cast1 = zext i11 %high_w_read" [code/zero_dce.cpp:1014]   --->   Operation 32 'zext' 'high_w_cast1' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%zext_ln832 = zext i10 %high_h_read" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 33 'zext' 'zext_ln832' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 34 [1/1] (5.63ns)   --->   "%mul_ln832 = mul i21 %high_w_cast1, i21 %zext_ln832" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 34 'mul' 'mul_ln832' <Predicate = true> <Delay = 5.63> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 0> <II = 1> <Delay = 5.63> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
+ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%trunc_ln832 = trunc i21 %mul_ln832" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 35 'trunc' 'trunc_ln832' <Predicate = true> <Delay = 0.00>
 
 State 7 <SV = 6> <Delay = 14.6>
-ST_7 : Operation 36 [1/1] (0.00ns)   --->   "%out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img" [code/zero_dce.cpp:973]   --->   Operation 36 'read' 'out_img_read' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 37 [1/1] (0.00ns)   --->   "%zext_ln807_1 = zext i21 %mul_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 37 'zext' 'zext_ln807_1' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 38 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %out_img_read, i32 2, i32 63" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 38 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 39 [1/1] (0.00ns)   --->   "%sext_ln807 = sext i62 %trunc_ln" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 39 'sext' 'sext_ln807' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 40 [1/1] (0.00ns)   --->   "%gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln807" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 40 'getelementptr' 'gmem0_addr' <Predicate = true> <Delay = 0.00>
-ST_7 : Operation 41 [1/1] (14.6ns)   --->   "%empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln807_1" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 41 'writereq' 'empty_95' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_7 : Operation 36 [1/1] (0.00ns)   --->   "%out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img" [code/zero_dce.cpp:1014]   --->   Operation 36 'read' 'out_img_read' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 37 [1/1] (0.00ns)   --->   "%zext_ln832_1 = zext i21 %mul_ln832" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 37 'zext' 'zext_ln832_1' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 38 [1/1] (0.00ns)   --->   "%trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %out_img_read, i32 2, i32 63" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 38 'partselect' 'trunc_ln' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 39 [1/1] (0.00ns)   --->   "%sext_ln832 = sext i62 %trunc_ln" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 39 'sext' 'sext_ln832' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 40 [1/1] (0.00ns)   --->   "%gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln832" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 40 'getelementptr' 'gmem0_addr' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 41 [1/1] (14.6ns)   --->   "%empty_100 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln832_1" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 41 'writereq' 'empty_100' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 9> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 8 <SV = 7> <Delay = 0.00>
-ST_8 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 42 'call' 'call_ln807' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_8 : Operation 42 [2/2] (0.00ns)   --->   "%call_ln832 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2, i20 %trunc_ln832, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 42 'call' 'call_ln832' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 9 <SV = 8> <Delay = 0.00>
-ST_9 : Operation 43 [1/2] (0.00ns)   --->   "%call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:807->code/zero_dce.cpp:978]   --->   Operation 43 'call' 'call_ln807' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_9 : Operation 43 [1/2] (0.00ns)   --->   "%call_ln832 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2, i20 %trunc_ln832, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2" [code/zero_dce.cpp:832->code/zero_dce.cpp:1019]   --->   Operation 43 'call' 'call_ln832' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
 
 State 10 <SV = 9> <Delay = 14.6>
-ST_10 : Operation 44 [5/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 44 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_10 : Operation 44 [5/5] (14.6ns)   --->   "%empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:1020]   --->   Operation 44 'writeresp' 'empty_101' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 11 <SV = 10> <Delay = 14.6>
-ST_11 : Operation 45 [4/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 45 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_11 : Operation 45 [4/5] (14.6ns)   --->   "%empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:1020]   --->   Operation 45 'writeresp' 'empty_101' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 12 <SV = 11> <Delay = 14.6>
-ST_12 : Operation 46 [3/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 46 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_12 : Operation 46 [3/5] (14.6ns)   --->   "%empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:1020]   --->   Operation 46 'writeresp' 'empty_101' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 13 <SV = 12> <Delay = 14.6>
-ST_13 : Operation 47 [2/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 47 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_13 : Operation 47 [2/5] (14.6ns)   --->   "%empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:1020]   --->   Operation 47 'writeresp' 'empty_101' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
 
 State 14 <SV = 13> <Delay = 14.6>
-ST_14 : Operation 48 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 48 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 49 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 49 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 50 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0"   --->   Operation 50 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
-ST_14 : Operation 51 [1/5] (14.6ns)   --->   "%empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:979]   --->   Operation 51 'writeresp' 'empty_96' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
-ST_14 : Operation 52 [1/1] (0.00ns)   --->   "%ret_ln979 = ret" [code/zero_dce.cpp:979]   --->   Operation 52 'ret' 'ret_ln979' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 48 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_48, i32 0, i32 0, void @empty_7, i32 0, i32 28800, void @empty_19, void @empty_21, void @empty_7, i32 16, i32 16, i32 16, i32 16, void @empty_7, void @empty_7, i32 4294967295, i32 0, i32 0"   --->   Operation 48 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 49 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_48, i32 0, i32 0, void @empty_7, i32 0, i32 345600, void @empty_22, void @empty_21, void @empty_7, i32 16, i32 16, i32 16, i32 16, void @empty_7, void @empty_7, i32 4294967295, i32 0, i32 0"   --->   Operation 49 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_14 : Operation 50 [1/5] (14.6ns)   --->   "%empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr" [code/zero_dce.cpp:1020]   --->   Operation 50 'writeresp' 'empty_101' <Predicate = true> <Delay = 14.6> <CoreInst = "m_axi">   --->   Core 111 'm_axi' <Latency = 3> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write' 'readreq' 'writereq' 'writeresp'>
+ST_14 : Operation 51 [1/1] (0.00ns)   --->   "%ret_ln1020 = ret" [code/zero_dce.cpp:1020]   --->   Operation 51 'ret' 'ret_ln1020' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -173,9 +172,8 @@ STG Binding:
 - Is pipelined: 0
 - Is top level: 0
 Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
-Port [ gmem1]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=4; pingpong=0; private_global=0; IO mode=m_axi:ce=0
-Port [ curve_low]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
 Port [ gmem2]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=2; type=4; pingpong=0; private_global=0; IO mode=m_axi:ce=0
+Port [ curve_low]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
 Port [ curve_high]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
 Port [ img_buf]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
 Port [ gmem0]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=2; type=4; pingpong=0; private_global=0; IO mode=m_axi:ce=0
@@ -197,41 +195,40 @@ low_w_read        (read         ) [ 001000000000000]
 low_h_read        (read         ) [ 001000000000000]
 curve_high_read   (read         ) [ 001111100000000]
 curve_low_read    (read         ) [ 001000000000000]
-zext_ln973        (zext         ) [ 000000000000000]
-zext_ln973_1      (zext         ) [ 000000000000000]
-mul_ln973         (mul          ) [ 000110000000000]
-call_ln975        (call         ) [ 000000000000000]
+zext_ln1014       (zext         ) [ 000000000000000]
+zext_ln1014_1     (zext         ) [ 000000000000000]
+mul_ln1014        (mul          ) [ 000110000000000]
+call_ln1016       (call         ) [ 000000000000000]
 in_img_read       (read         ) [ 000010000000000]
 img_buf_read      (read         ) [ 000011111100000]
-call_ln976        (call         ) [ 000000000000000]
-call_ln977        (call         ) [ 000000000000000]
+call_ln1017       (call         ) [ 000000000000000]
+call_ln1018       (call         ) [ 000000000000000]
 high_w_cast1      (zext         ) [ 000000000000000]
-zext_ln807        (zext         ) [ 000000000000000]
-mul_ln807         (mul          ) [ 000000010000000]
-trunc_ln807       (trunc        ) [ 000000011100000]
+zext_ln832        (zext         ) [ 000000000000000]
+mul_ln832         (mul          ) [ 000000010000000]
+trunc_ln832       (trunc        ) [ 000000011100000]
 out_img_read      (read         ) [ 000000000000000]
-zext_ln807_1      (zext         ) [ 000000000000000]
+zext_ln832_1      (zext         ) [ 000000000000000]
 trunc_ln          (partselect   ) [ 000000001100000]
-sext_ln807        (sext         ) [ 000000000000000]
+sext_ln832        (sext         ) [ 000000000000000]
 gmem0_addr        (getelementptr) [ 000000001111111]
-empty_95          (writereq     ) [ 000000000000000]
-call_ln807        (call         ) [ 000000000000000]
+empty_100         (writereq     ) [ 000000000000000]
+call_ln832        (call         ) [ 000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000]
 specinterface_ln0 (specinterface) [ 000000000000000]
-specinterface_ln0 (specinterface) [ 000000000000000]
-empty_96          (writeresp    ) [ 000000000000000]
-ret_ln979         (ret          ) [ 000000000000000]
+empty_101         (writeresp    ) [ 000000000000000]
+ret_ln1020        (ret          ) [ 000000000000000]
 </LifeTime>
 
 <model>
 
 <comp_list>
-<comp id="0" class="1000" name="gmem1">
+<comp id="0" class="1000" name="gmem2">
 <pin_list>
 <pin id="1" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="gmem1"/><MemPortTyVec>0 </MemPortTyVec>
+<StgValue><ssdm name="gmem2"/><MemPortTyVec>2 </MemPortTyVec>
 </StgValue>
 </bind>
 </comp>
@@ -245,37 +242,27 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="4" class="1000" name="gmem2">
+<comp id="4" class="1000" name="curve_high">
 <pin_list>
 <pin id="5" dir="1" index="0" bw="1" slack="0"/>
-</pin_list>
-<bind>
-<StgValue><ssdm name="gmem2"/><MemPortTyVec>2 </MemPortTyVec>
-</StgValue>
-</bind>
-</comp>
-
-<comp id="6" class="1000" name="curve_high">
-<pin_list>
-<pin id="7" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="curve_high"/></StgValue>
 </bind>
 </comp>
 
-<comp id="8" class="1000" name="img_buf">
+<comp id="6" class="1000" name="img_buf">
 <pin_list>
-<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="img_buf"/></StgValue>
 </bind>
 </comp>
 
-<comp id="10" class="1000" name="gmem0">
+<comp id="8" class="1000" name="gmem0">
 <pin_list>
-<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="gmem0"/><MemPortTyVec>2 </MemPortTyVec>
@@ -283,57 +270,66 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="12" class="1000" name="in_img">
+<comp id="10" class="1000" name="in_img">
 <pin_list>
-<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="in_img"/></StgValue>
 </bind>
 </comp>
 
-<comp id="14" class="1000" name="out_img">
+<comp id="12" class="1000" name="out_img">
 <pin_list>
-<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="out_img"/></StgValue>
 </bind>
 </comp>
 
-<comp id="16" class="1000" name="low_h">
+<comp id="14" class="1000" name="low_h">
 <pin_list>
-<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="low_h"/></StgValue>
 </bind>
 </comp>
 
-<comp id="18" class="1000" name="low_w">
+<comp id="16" class="1000" name="low_w">
 <pin_list>
-<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="low_w"/></StgValue>
 </bind>
 </comp>
 
-<comp id="20" class="1000" name="high_h">
+<comp id="18" class="1000" name="high_h">
 <pin_list>
-<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
 <StgValue><ssdm name="high_h"/></StgValue>
 </bind>
 </comp>
 
-<comp id="22" class="1000" name="high_w">
+<comp id="20" class="1000" name="high_w">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="high_w"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1001" name="const_22">
 <pin_list>
 <pin id="23" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="high_w"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i11"/></StgValue>
 </bind>
 </comp>
 
@@ -342,7 +338,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="25" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i11"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i10"/></StgValue>
 </bind>
 </comp>
 
@@ -351,7 +347,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="27" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i10"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i31"/></StgValue>
 </bind>
 </comp>
 
@@ -360,7 +356,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="29" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i31"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i64"/></StgValue>
 </bind>
 </comp>
 
@@ -369,7 +365,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="31" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_Read.ap_auto.i64"/></StgValue>
+<StgValue><ssdm name="upsample_curves"/></StgValue>
 </bind>
 </comp>
 
@@ -378,7 +374,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="33" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="upsample_curves"/></StgValue>
+<StgValue><ssdm name="input_to_img_buf"/></StgValue>
 </bind>
 </comp>
 
@@ -387,7 +383,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="35" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="input_to_img_buf"/></StgValue>
+<StgValue><ssdm name="enhance_image"/></StgValue>
 </bind>
 </comp>
 
@@ -396,7 +392,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="37" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="enhance_image"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_PartSelect.i62.i64.i32.i32"/></StgValue>
 </bind>
 </comp>
 
@@ -405,7 +401,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="39" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_PartSelect.i62.i64.i32.i32"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -423,7 +419,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="43" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="_ssdm_op_WriteReq.m_axi.p1i32"/></StgValue>
 </bind>
 </comp>
 
@@ -432,7 +428,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="45" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_WriteReq.m_axi.p1i32"/></StgValue>
+<StgValue><ssdm name="upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2"/></StgValue>
 </bind>
 </comp>
 
@@ -441,16 +437,16 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="47" dir="1" index="0" bw="1" slack="0"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_WriteResp.m_axi.p1i32"/></StgValue>
 </bind>
 </comp>
 
 <comp id="48" class="1001" name="const_48">
 <pin_list>
-<pin id="49" dir="1" index="0" bw="1" slack="0"/>
+<pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_WriteResp.m_axi.p1i32"/></StgValue>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
 </bind>
 </comp>
 
@@ -459,7 +455,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+<StgValue><ssdm name="empty_48"/></StgValue>
 </bind>
 </comp>
 
@@ -468,7 +464,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_41"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -477,7 +473,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="empty_7"/></StgValue>
 </bind>
 </comp>
 
@@ -486,7 +482,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_11"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -495,7 +491,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="empty_19"/></StgValue>
 </bind>
 </comp>
 
@@ -504,7 +500,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_35"/></StgValue>
+<StgValue><ssdm name="empty_21"/></StgValue>
 </bind>
 </comp>
 
@@ -513,7 +509,7 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="63" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name="empty_13"/></StgValue>
+<StgValue><ssdm name=""/></StgValue>
 </bind>
 </comp>
 
@@ -540,33 +536,15 @@ ret_ln979         (ret          ) [ 000000000000000]
 <pin id="69" dir="1" index="0" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
-<StgValue><ssdm name=""/></StgValue>
+<StgValue><ssdm name="empty_22"/></StgValue>
 </bind>
 </comp>
 
-<comp id="70" class="1001" name="const_70">
+<comp id="70" class="1004" name="high_w_read_read_fu_70">
 <pin_list>
-<pin id="71" dir="1" index="0" bw="1" slack="2147483647"/>
-</pin_list>
-<bind>
-<StgValue><ssdm name="empty_26"/></StgValue>
-</bind>
-</comp>
-
-<comp id="72" class="1001" name="const_72">
-<pin_list>
-<pin id="73" dir="1" index="0" bw="1" slack="2147483647"/>
-</pin_list>
-<bind>
-<StgValue><ssdm name="empty_12"/></StgValue>
-</bind>
-</comp>
-
-<comp id="74" class="1004" name="high_w_read_read_fu_74">
-<pin_list>
-<pin id="75" dir="0" index="0" bw="11" slack="0"/>
-<pin id="76" dir="0" index="1" bw="11" slack="0"/>
-<pin id="77" dir="1" index="2" bw="11" slack="0"/>
+<pin id="71" dir="0" index="0" bw="11" slack="0"/>
+<pin id="72" dir="0" index="1" bw="11" slack="0"/>
+<pin id="73" dir="1" index="2" bw="11" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -574,11 +552,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="80" class="1004" name="high_h_read_read_fu_80">
+<comp id="76" class="1004" name="high_h_read_read_fu_76">
 <pin_list>
-<pin id="81" dir="0" index="0" bw="10" slack="0"/>
-<pin id="82" dir="0" index="1" bw="10" slack="0"/>
-<pin id="83" dir="1" index="2" bw="10" slack="0"/>
+<pin id="77" dir="0" index="0" bw="10" slack="0"/>
+<pin id="78" dir="0" index="1" bw="10" slack="0"/>
+<pin id="79" dir="1" index="2" bw="10" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -586,11 +564,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="86" class="1004" name="low_w_read_read_fu_86">
+<comp id="82" class="1004" name="low_w_read_read_fu_82">
 <pin_list>
-<pin id="87" dir="0" index="0" bw="31" slack="0"/>
-<pin id="88" dir="0" index="1" bw="31" slack="0"/>
-<pin id="89" dir="1" index="2" bw="31" slack="0"/>
+<pin id="83" dir="0" index="0" bw="31" slack="0"/>
+<pin id="84" dir="0" index="1" bw="31" slack="0"/>
+<pin id="85" dir="1" index="2" bw="31" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -598,11 +576,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="92" class="1004" name="low_h_read_read_fu_92">
+<comp id="88" class="1004" name="low_h_read_read_fu_88">
 <pin_list>
-<pin id="93" dir="0" index="0" bw="31" slack="0"/>
-<pin id="94" dir="0" index="1" bw="31" slack="0"/>
-<pin id="95" dir="1" index="2" bw="31" slack="0"/>
+<pin id="89" dir="0" index="0" bw="31" slack="0"/>
+<pin id="90" dir="0" index="1" bw="31" slack="0"/>
+<pin id="91" dir="1" index="2" bw="31" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -610,11 +588,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="98" class="1004" name="curve_high_read_read_fu_98">
+<comp id="94" class="1004" name="curve_high_read_read_fu_94">
 <pin_list>
-<pin id="99" dir="0" index="0" bw="64" slack="0"/>
-<pin id="100" dir="0" index="1" bw="64" slack="0"/>
-<pin id="101" dir="1" index="2" bw="64" slack="0"/>
+<pin id="95" dir="0" index="0" bw="64" slack="0"/>
+<pin id="96" dir="0" index="1" bw="64" slack="0"/>
+<pin id="97" dir="1" index="2" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -622,11 +600,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="104" class="1004" name="curve_low_read_read_fu_104">
+<comp id="100" class="1004" name="curve_low_read_read_fu_100">
 <pin_list>
-<pin id="105" dir="0" index="0" bw="64" slack="0"/>
-<pin id="106" dir="0" index="1" bw="64" slack="0"/>
-<pin id="107" dir="1" index="2" bw="64" slack="0"/>
+<pin id="101" dir="0" index="0" bw="64" slack="0"/>
+<pin id="102" dir="0" index="1" bw="64" slack="0"/>
+<pin id="103" dir="1" index="2" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -634,11 +612,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="110" class="1004" name="in_img_read_read_fu_110">
+<comp id="106" class="1004" name="in_img_read_read_fu_106">
 <pin_list>
-<pin id="111" dir="0" index="0" bw="64" slack="0"/>
-<pin id="112" dir="0" index="1" bw="64" slack="0"/>
-<pin id="113" dir="1" index="2" bw="64" slack="0"/>
+<pin id="107" dir="0" index="0" bw="64" slack="0"/>
+<pin id="108" dir="0" index="1" bw="64" slack="0"/>
+<pin id="109" dir="1" index="2" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -646,11 +624,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="116" class="1004" name="img_buf_read_read_fu_116">
+<comp id="112" class="1004" name="img_buf_read_read_fu_112">
 <pin_list>
-<pin id="117" dir="0" index="0" bw="64" slack="0"/>
-<pin id="118" dir="0" index="1" bw="64" slack="0"/>
-<pin id="119" dir="1" index="2" bw="64" slack="0"/>
+<pin id="113" dir="0" index="0" bw="64" slack="0"/>
+<pin id="114" dir="0" index="1" bw="64" slack="0"/>
+<pin id="115" dir="1" index="2" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -658,11 +636,11 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="122" class="1004" name="out_img_read_read_fu_122">
+<comp id="118" class="1004" name="out_img_read_read_fu_118">
 <pin_list>
-<pin id="123" dir="0" index="0" bw="64" slack="0"/>
-<pin id="124" dir="0" index="1" bw="64" slack="0"/>
-<pin id="125" dir="1" index="2" bw="64" slack="0"/>
+<pin id="119" dir="0" index="0" bw="64" slack="0"/>
+<pin id="120" dir="0" index="1" bw="64" slack="0"/>
+<pin id="121" dir="1" index="2" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="read(1150) " fcode="read"/>
@@ -670,126 +648,125 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="128" class="1004" name="grp_writeresp_fu_128">
+<comp id="124" class="1004" name="grp_writeresp_fu_124">
 <pin_list>
-<pin id="129" dir="0" index="0" bw="1" slack="0"/>
-<pin id="130" dir="0" index="1" bw="32" slack="0"/>
-<pin id="131" dir="0" index="2" bw="21" slack="0"/>
-<pin id="132" dir="1" index="3" bw="1" slack="2147483647"/>
+<pin id="125" dir="0" index="0" bw="1" slack="0"/>
+<pin id="126" dir="0" index="1" bw="32" slack="0"/>
+<pin id="127" dir="0" index="2" bw="21" slack="0"/>
+<pin id="128" dir="1" index="3" bw="1" slack="2147483647"/>
 </pin_list>
 <bind>
 <opcode="writereq(1155) writeresp(1158) " fcode="writeresp"/>
-<opset="empty_95/7 empty_96/10 "/>
+<opset="empty_100/7 empty_101/10 "/>
 </bind>
 </comp>
 
-<comp id="135" class="1004" name="grp_upsample_curves_fu_135">
+<comp id="131" class="1004" name="grp_upsample_curves_fu_131">
 <pin_list>
-<pin id="136" dir="0" index="0" bw="0" slack="0"/>
-<pin id="137" dir="0" index="1" bw="128" slack="0"/>
-<pin id="138" dir="0" index="2" bw="64" slack="0"/>
-<pin id="139" dir="0" index="3" bw="128" slack="0"/>
-<pin id="140" dir="0" index="4" bw="64" slack="0"/>
-<pin id="141" dir="0" index="5" bw="31" slack="0"/>
-<pin id="142" dir="0" index="6" bw="31" slack="0"/>
-<pin id="143" dir="0" index="7" bw="10" slack="0"/>
-<pin id="144" dir="0" index="8" bw="11" slack="0"/>
-<pin id="145" dir="1" index="9" bw="0" slack="2147483647"/>
+<pin id="132" dir="0" index="0" bw="0" slack="0"/>
+<pin id="133" dir="0" index="1" bw="128" slack="0"/>
+<pin id="134" dir="0" index="2" bw="64" slack="0"/>
+<pin id="135" dir="0" index="3" bw="64" slack="0"/>
+<pin id="136" dir="0" index="4" bw="31" slack="0"/>
+<pin id="137" dir="0" index="5" bw="31" slack="0"/>
+<pin id="138" dir="0" index="6" bw="10" slack="0"/>
+<pin id="139" dir="0" index="7" bw="11" slack="0"/>
+<pin id="140" dir="1" index="8" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln975/1 "/>
+<opset="call_ln1016/1 "/>
 </bind>
 </comp>
 
-<comp id="155" class="1004" name="grp_input_to_img_buf_fu_155">
+<comp id="149" class="1004" name="grp_input_to_img_buf_fu_149">
 <pin_list>
-<pin id="156" dir="0" index="0" bw="0" slack="0"/>
-<pin id="157" dir="0" index="1" bw="32" slack="0"/>
-<pin id="158" dir="0" index="2" bw="64" slack="0"/>
-<pin id="159" dir="0" index="3" bw="128" slack="0"/>
-<pin id="160" dir="0" index="4" bw="64" slack="0"/>
-<pin id="161" dir="0" index="5" bw="20" slack="1"/>
-<pin id="162" dir="1" index="6" bw="0" slack="2147483647"/>
+<pin id="150" dir="0" index="0" bw="0" slack="0"/>
+<pin id="151" dir="0" index="1" bw="32" slack="0"/>
+<pin id="152" dir="0" index="2" bw="64" slack="0"/>
+<pin id="153" dir="0" index="3" bw="128" slack="0"/>
+<pin id="154" dir="0" index="4" bw="64" slack="0"/>
+<pin id="155" dir="0" index="5" bw="20" slack="1"/>
+<pin id="156" dir="1" index="6" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln976/3 "/>
+<opset="call_ln1017/3 "/>
 </bind>
 </comp>
 
-<comp id="168" class="1004" name="grp_enhance_image_fu_168">
+<comp id="162" class="1004" name="grp_enhance_image_fu_162">
 <pin_list>
-<pin id="169" dir="0" index="0" bw="0" slack="0"/>
-<pin id="170" dir="0" index="1" bw="128" slack="0"/>
-<pin id="171" dir="0" index="2" bw="64" slack="2"/>
-<pin id="172" dir="0" index="3" bw="64" slack="4"/>
-<pin id="173" dir="0" index="4" bw="10" slack="4"/>
-<pin id="174" dir="0" index="5" bw="11" slack="4"/>
-<pin id="175" dir="1" index="6" bw="0" slack="2147483647"/>
+<pin id="163" dir="0" index="0" bw="0" slack="0"/>
+<pin id="164" dir="0" index="1" bw="128" slack="0"/>
+<pin id="165" dir="0" index="2" bw="64" slack="2"/>
+<pin id="166" dir="0" index="3" bw="64" slack="4"/>
+<pin id="167" dir="0" index="4" bw="10" slack="4"/>
+<pin id="168" dir="0" index="5" bw="11" slack="4"/>
+<pin id="169" dir="1" index="6" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln977/5 "/>
+<opset="call_ln1018/5 "/>
 </bind>
 </comp>
 
-<comp id="178" class="1004" name="grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178">
+<comp id="172" class="1004" name="grp_upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2_fu_172">
 <pin_list>
-<pin id="179" dir="0" index="0" bw="0" slack="0"/>
-<pin id="180" dir="0" index="1" bw="20" slack="2"/>
-<pin id="181" dir="0" index="2" bw="32" slack="0"/>
-<pin id="182" dir="0" index="3" bw="62" slack="1"/>
-<pin id="183" dir="0" index="4" bw="11" slack="7"/>
-<pin id="184" dir="0" index="5" bw="11" slack="7"/>
-<pin id="185" dir="0" index="6" bw="64" slack="5"/>
-<pin id="186" dir="0" index="7" bw="128" slack="0"/>
-<pin id="187" dir="1" index="8" bw="0" slack="2147483647"/>
+<pin id="173" dir="0" index="0" bw="0" slack="0"/>
+<pin id="174" dir="0" index="1" bw="20" slack="2"/>
+<pin id="175" dir="0" index="2" bw="32" slack="0"/>
+<pin id="176" dir="0" index="3" bw="62" slack="1"/>
+<pin id="177" dir="0" index="4" bw="11" slack="7"/>
+<pin id="178" dir="0" index="5" bw="11" slack="7"/>
+<pin id="179" dir="0" index="6" bw="64" slack="5"/>
+<pin id="180" dir="0" index="7" bw="128" slack="0"/>
+<pin id="181" dir="1" index="8" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
 <opcode="call(48) " fcode="call"/>
-<opset="call_ln807/8 "/>
+<opset="call_ln832/8 "/>
 </bind>
 </comp>
 
-<comp id="191" class="1004" name="zext_ln973_fu_191">
+<comp id="185" class="1004" name="zext_ln1014_fu_185">
 <pin_list>
-<pin id="192" dir="0" index="0" bw="10" slack="1"/>
-<pin id="193" dir="1" index="1" bw="20" slack="0"/>
+<pin id="186" dir="0" index="0" bw="10" slack="1"/>
+<pin id="187" dir="1" index="1" bw="20" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln973/2 "/>
+<opset="zext_ln1014/2 "/>
 </bind>
 </comp>
 
-<comp id="194" class="1004" name="zext_ln973_1_fu_194">
+<comp id="188" class="1004" name="zext_ln1014_1_fu_188">
 <pin_list>
-<pin id="195" dir="0" index="0" bw="11" slack="1"/>
-<pin id="196" dir="1" index="1" bw="20" slack="0"/>
+<pin id="189" dir="0" index="0" bw="11" slack="1"/>
+<pin id="190" dir="1" index="1" bw="20" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln973_1/2 "/>
+<opset="zext_ln1014_1/2 "/>
 </bind>
 </comp>
 
-<comp id="197" class="1004" name="mul_ln973_fu_197">
+<comp id="191" class="1004" name="mul_ln1014_fu_191">
 <pin_list>
-<pin id="198" dir="0" index="0" bw="11" slack="0"/>
-<pin id="199" dir="0" index="1" bw="10" slack="0"/>
-<pin id="200" dir="1" index="2" bw="20" slack="1"/>
+<pin id="192" dir="0" index="0" bw="11" slack="0"/>
+<pin id="193" dir="0" index="1" bw="10" slack="0"/>
+<pin id="194" dir="1" index="2" bw="20" slack="1"/>
 </pin_list>
 <bind>
 <opcode="mul(12) " fcode="mul"/>
-<opset="mul_ln973/2 "/>
+<opset="mul_ln1014/2 "/>
 </bind>
 </comp>
 
-<comp id="203" class="1004" name="high_w_cast1_fu_203">
+<comp id="197" class="1004" name="high_w_cast1_fu_197">
 <pin_list>
-<pin id="204" dir="0" index="0" bw="11" slack="5"/>
-<pin id="205" dir="1" index="1" bw="21" slack="0"/>
+<pin id="198" dir="0" index="0" bw="11" slack="5"/>
+<pin id="199" dir="1" index="1" bw="21" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
@@ -797,58 +774,58 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="206" class="1004" name="zext_ln807_fu_206">
+<comp id="200" class="1004" name="zext_ln832_fu_200">
 <pin_list>
-<pin id="207" dir="0" index="0" bw="10" slack="5"/>
-<pin id="208" dir="1" index="1" bw="21" slack="0"/>
+<pin id="201" dir="0" index="0" bw="10" slack="5"/>
+<pin id="202" dir="1" index="1" bw="21" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln807/6 "/>
+<opset="zext_ln832/6 "/>
 </bind>
 </comp>
 
-<comp id="209" class="1004" name="mul_ln807_fu_209">
+<comp id="203" class="1004" name="mul_ln832_fu_203">
 <pin_list>
-<pin id="210" dir="0" index="0" bw="11" slack="0"/>
-<pin id="211" dir="0" index="1" bw="10" slack="0"/>
-<pin id="212" dir="1" index="2" bw="21" slack="0"/>
+<pin id="204" dir="0" index="0" bw="11" slack="0"/>
+<pin id="205" dir="0" index="1" bw="10" slack="0"/>
+<pin id="206" dir="1" index="2" bw="21" slack="0"/>
 </pin_list>
 <bind>
 <opcode="mul(12) " fcode="mul"/>
-<opset="mul_ln807/6 "/>
+<opset="mul_ln832/6 "/>
 </bind>
 </comp>
 
-<comp id="215" class="1004" name="trunc_ln807_fu_215">
+<comp id="209" class="1004" name="trunc_ln832_fu_209">
 <pin_list>
-<pin id="216" dir="0" index="0" bw="21" slack="0"/>
-<pin id="217" dir="1" index="1" bw="20" slack="2"/>
+<pin id="210" dir="0" index="0" bw="21" slack="0"/>
+<pin id="211" dir="1" index="1" bw="20" slack="2"/>
 </pin_list>
 <bind>
 <opcode="trunc(33) " fcode="trunc"/>
-<opset="trunc_ln807/6 "/>
+<opset="trunc_ln832/6 "/>
 </bind>
 </comp>
 
-<comp id="219" class="1004" name="zext_ln807_1_fu_219">
+<comp id="213" class="1004" name="zext_ln832_1_fu_213">
 <pin_list>
-<pin id="220" dir="0" index="0" bw="21" slack="1"/>
-<pin id="221" dir="1" index="1" bw="64" slack="0"/>
+<pin id="214" dir="0" index="0" bw="21" slack="1"/>
+<pin id="215" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="zext(34) " fcode="zext"/>
-<opset="zext_ln807_1/7 "/>
+<opset="zext_ln832_1/7 "/>
 </bind>
 </comp>
 
-<comp id="223" class="1004" name="trunc_ln_fu_223">
+<comp id="217" class="1004" name="trunc_ln_fu_217">
 <pin_list>
-<pin id="224" dir="0" index="0" bw="62" slack="0"/>
-<pin id="225" dir="0" index="1" bw="64" slack="0"/>
-<pin id="226" dir="0" index="2" bw="3" slack="0"/>
-<pin id="227" dir="0" index="3" bw="7" slack="0"/>
-<pin id="228" dir="1" index="4" bw="62" slack="0"/>
+<pin id="218" dir="0" index="0" bw="62" slack="0"/>
+<pin id="219" dir="0" index="1" bw="64" slack="0"/>
+<pin id="220" dir="0" index="2" bw="3" slack="0"/>
+<pin id="221" dir="0" index="3" bw="7" slack="0"/>
+<pin id="222" dir="1" index="4" bw="62" slack="0"/>
 </pin_list>
 <bind>
 <opcode="partselect(1002) " fcode="partselect"/>
@@ -856,22 +833,22 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="233" class="1004" name="sext_ln807_fu_233">
+<comp id="227" class="1004" name="sext_ln832_fu_227">
 <pin_list>
-<pin id="234" dir="0" index="0" bw="62" slack="0"/>
-<pin id="235" dir="1" index="1" bw="64" slack="0"/>
+<pin id="228" dir="0" index="0" bw="62" slack="0"/>
+<pin id="229" dir="1" index="1" bw="64" slack="0"/>
 </pin_list>
 <bind>
 <opcode="sext(35) " fcode="sext"/>
-<opset="sext_ln807/7 "/>
+<opset="sext_ln832/7 "/>
 </bind>
 </comp>
 
-<comp id="237" class="1004" name="gmem0_addr_fu_237">
+<comp id="231" class="1004" name="gmem0_addr_fu_231">
 <pin_list>
-<pin id="238" dir="0" index="0" bw="32" slack="0"/>
-<pin id="239" dir="0" index="1" bw="62" slack="0"/>
-<pin id="240" dir="1" index="2" bw="32" slack="0"/>
+<pin id="232" dir="0" index="0" bw="32" slack="0"/>
+<pin id="233" dir="0" index="1" bw="62" slack="0"/>
+<pin id="234" dir="1" index="2" bw="32" slack="0"/>
 </pin_list>
 <bind>
 <opcode="getelementptr(29) " fcode="getelementptr"/>
@@ -879,130 +856,130 @@ ret_ln979         (ret          ) [ 000000000000000]
 </bind>
 </comp>
 
-<comp id="244" class="1005" name="high_w_read_reg_244">
+<comp id="238" class="1005" name="high_w_read_reg_238">
 <pin_list>
-<pin id="245" dir="0" index="0" bw="11" slack="1"/>
-<pin id="246" dir="1" index="1" bw="11" slack="1"/>
+<pin id="239" dir="0" index="0" bw="11" slack="1"/>
+<pin id="240" dir="1" index="1" bw="11" slack="1"/>
 </pin_list>
 <bind>
 <opset="high_w_read "/>
 </bind>
 </comp>
 
-<comp id="254" class="1005" name="high_h_read_reg_254">
+<comp id="248" class="1005" name="high_h_read_reg_248">
 <pin_list>
-<pin id="255" dir="0" index="0" bw="10" slack="1"/>
-<pin id="256" dir="1" index="1" bw="10" slack="1"/>
+<pin id="249" dir="0" index="0" bw="10" slack="1"/>
+<pin id="250" dir="1" index="1" bw="10" slack="1"/>
 </pin_list>
 <bind>
 <opset="high_h_read "/>
 </bind>
 </comp>
 
-<comp id="262" class="1005" name="low_w_read_reg_262">
+<comp id="256" class="1005" name="low_w_read_reg_256">
 <pin_list>
-<pin id="263" dir="0" index="0" bw="31" slack="1"/>
-<pin id="264" dir="1" index="1" bw="31" slack="1"/>
+<pin id="257" dir="0" index="0" bw="31" slack="1"/>
+<pin id="258" dir="1" index="1" bw="31" slack="1"/>
 </pin_list>
 <bind>
 <opset="low_w_read "/>
 </bind>
 </comp>
 
-<comp id="267" class="1005" name="low_h_read_reg_267">
+<comp id="261" class="1005" name="low_h_read_reg_261">
 <pin_list>
-<pin id="268" dir="0" index="0" bw="31" slack="1"/>
-<pin id="269" dir="1" index="1" bw="31" slack="1"/>
+<pin id="262" dir="0" index="0" bw="31" slack="1"/>
+<pin id="263" dir="1" index="1" bw="31" slack="1"/>
 </pin_list>
 <bind>
 <opset="low_h_read "/>
 </bind>
 </comp>
 
-<comp id="272" class="1005" name="curve_high_read_reg_272">
+<comp id="266" class="1005" name="curve_high_read_reg_266">
 <pin_list>
-<pin id="273" dir="0" index="0" bw="64" slack="1"/>
-<pin id="274" dir="1" index="1" bw="64" slack="1"/>
+<pin id="267" dir="0" index="0" bw="64" slack="1"/>
+<pin id="268" dir="1" index="1" bw="64" slack="1"/>
 </pin_list>
 <bind>
 <opset="curve_high_read "/>
 </bind>
 </comp>
 
-<comp id="278" class="1005" name="curve_low_read_reg_278">
+<comp id="272" class="1005" name="curve_low_read_reg_272">
 <pin_list>
-<pin id="279" dir="0" index="0" bw="64" slack="1"/>
-<pin id="280" dir="1" index="1" bw="64" slack="1"/>
+<pin id="273" dir="0" index="0" bw="64" slack="1"/>
+<pin id="274" dir="1" index="1" bw="64" slack="1"/>
 </pin_list>
 <bind>
 <opset="curve_low_read "/>
 </bind>
 </comp>
 
-<comp id="283" class="1005" name="mul_ln973_reg_283">
+<comp id="277" class="1005" name="mul_ln1014_reg_277">
 <pin_list>
-<pin id="284" dir="0" index="0" bw="20" slack="1"/>
-<pin id="285" dir="1" index="1" bw="20" slack="1"/>
+<pin id="278" dir="0" index="0" bw="20" slack="1"/>
+<pin id="279" dir="1" index="1" bw="20" slack="1"/>
 </pin_list>
 <bind>
-<opset="mul_ln973 "/>
+<opset="mul_ln1014 "/>
 </bind>
 </comp>
 
-<comp id="288" class="1005" name="in_img_read_reg_288">
+<comp id="282" class="1005" name="in_img_read_reg_282">
 <pin_list>
-<pin id="289" dir="0" index="0" bw="64" slack="1"/>
-<pin id="290" dir="1" index="1" bw="64" slack="1"/>
+<pin id="283" dir="0" index="0" bw="64" slack="1"/>
+<pin id="284" dir="1" index="1" bw="64" slack="1"/>
 </pin_list>
 <bind>
 <opset="in_img_read "/>
 </bind>
 </comp>
 
-<comp id="293" class="1005" name="img_buf_read_reg_293">
+<comp id="287" class="1005" name="img_buf_read_reg_287">
 <pin_list>
-<pin id="294" dir="0" index="0" bw="64" slack="1"/>
-<pin id="295" dir="1" index="1" bw="64" slack="1"/>
+<pin id="288" dir="0" index="0" bw="64" slack="1"/>
+<pin id="289" dir="1" index="1" bw="64" slack="1"/>
 </pin_list>
 <bind>
 <opset="img_buf_read "/>
 </bind>
 </comp>
 
-<comp id="300" class="1005" name="mul_ln807_reg_300">
+<comp id="294" class="1005" name="mul_ln832_reg_294">
 <pin_list>
-<pin id="301" dir="0" index="0" bw="21" slack="1"/>
-<pin id="302" dir="1" index="1" bw="21" slack="1"/>
+<pin id="295" dir="0" index="0" bw="21" slack="1"/>
+<pin id="296" dir="1" index="1" bw="21" slack="1"/>
 </pin_list>
 <bind>
-<opset="mul_ln807 "/>
+<opset="mul_ln832 "/>
 </bind>
 </comp>
 
-<comp id="305" class="1005" name="trunc_ln807_reg_305">
+<comp id="299" class="1005" name="trunc_ln832_reg_299">
 <pin_list>
-<pin id="306" dir="0" index="0" bw="20" slack="2"/>
-<pin id="307" dir="1" index="1" bw="20" slack="2"/>
+<pin id="300" dir="0" index="0" bw="20" slack="2"/>
+<pin id="301" dir="1" index="1" bw="20" slack="2"/>
 </pin_list>
 <bind>
-<opset="trunc_ln807 "/>
+<opset="trunc_ln832 "/>
 </bind>
 </comp>
 
-<comp id="310" class="1005" name="trunc_ln_reg_310">
+<comp id="304" class="1005" name="trunc_ln_reg_304">
 <pin_list>
-<pin id="311" dir="0" index="0" bw="62" slack="1"/>
-<pin id="312" dir="1" index="1" bw="62" slack="1"/>
+<pin id="305" dir="0" index="0" bw="62" slack="1"/>
+<pin id="306" dir="1" index="1" bw="62" slack="1"/>
 </pin_list>
 <bind>
 <opset="trunc_ln "/>
 </bind>
 </comp>
 
-<comp id="315" class="1005" name="gmem0_addr_reg_315">
+<comp id="309" class="1005" name="gmem0_addr_reg_309">
 <pin_list>
-<pin id="316" dir="0" index="0" bw="32" slack="3"/>
-<pin id="317" dir="1" index="1" bw="32" slack="3"/>
+<pin id="310" dir="0" index="0" bw="32" slack="3"/>
+<pin id="311" dir="1" index="1" bw="32" slack="3"/>
 </pin_list>
 <bind>
 <opset="gmem0_addr "/>
@@ -1012,185 +989,183 @@ ret_ln979         (ret          ) [ 000000000000000]
 </comp_list>
 
 <net_list>
-<net id="78"><net_src comp="24" pin="0"/><net_sink comp="74" pin=0"/></net>
+<net id="74"><net_src comp="22" pin="0"/><net_sink comp="70" pin=0"/></net>
 
-<net id="79"><net_src comp="22" pin="0"/><net_sink comp="74" pin=1"/></net>
+<net id="75"><net_src comp="20" pin="0"/><net_sink comp="70" pin=1"/></net>
 
-<net id="84"><net_src comp="26" pin="0"/><net_sink comp="80" pin=0"/></net>
+<net id="80"><net_src comp="24" pin="0"/><net_sink comp="76" pin=0"/></net>
 
-<net id="85"><net_src comp="20" pin="0"/><net_sink comp="80" pin=1"/></net>
+<net id="81"><net_src comp="18" pin="0"/><net_sink comp="76" pin=1"/></net>
 
-<net id="90"><net_src comp="28" pin="0"/><net_sink comp="86" pin=0"/></net>
+<net id="86"><net_src comp="26" pin="0"/><net_sink comp="82" pin=0"/></net>
 
-<net id="91"><net_src comp="18" pin="0"/><net_sink comp="86" pin=1"/></net>
+<net id="87"><net_src comp="16" pin="0"/><net_sink comp="82" pin=1"/></net>
 
-<net id="96"><net_src comp="28" pin="0"/><net_sink comp="92" pin=0"/></net>
+<net id="92"><net_src comp="26" pin="0"/><net_sink comp="88" pin=0"/></net>
 
-<net id="97"><net_src comp="16" pin="0"/><net_sink comp="92" pin=1"/></net>
+<net id="93"><net_src comp="14" pin="0"/><net_sink comp="88" pin=1"/></net>
 
-<net id="102"><net_src comp="30" pin="0"/><net_sink comp="98" pin=0"/></net>
+<net id="98"><net_src comp="28" pin="0"/><net_sink comp="94" pin=0"/></net>
 
-<net id="103"><net_src comp="6" pin="0"/><net_sink comp="98" pin=1"/></net>
+<net id="99"><net_src comp="4" pin="0"/><net_sink comp="94" pin=1"/></net>
 
-<net id="108"><net_src comp="30" pin="0"/><net_sink comp="104" pin=0"/></net>
+<net id="104"><net_src comp="28" pin="0"/><net_sink comp="100" pin=0"/></net>
 
-<net id="109"><net_src comp="2" pin="0"/><net_sink comp="104" pin=1"/></net>
+<net id="105"><net_src comp="2" pin="0"/><net_sink comp="100" pin=1"/></net>
 
-<net id="114"><net_src comp="30" pin="0"/><net_sink comp="110" pin=0"/></net>
+<net id="110"><net_src comp="28" pin="0"/><net_sink comp="106" pin=0"/></net>
 
-<net id="115"><net_src comp="12" pin="0"/><net_sink comp="110" pin=1"/></net>
+<net id="111"><net_src comp="10" pin="0"/><net_sink comp="106" pin=1"/></net>
 
-<net id="120"><net_src comp="30" pin="0"/><net_sink comp="116" pin=0"/></net>
+<net id="116"><net_src comp="28" pin="0"/><net_sink comp="112" pin=0"/></net>
 
-<net id="121"><net_src comp="8" pin="0"/><net_sink comp="116" pin=1"/></net>
+<net id="117"><net_src comp="6" pin="0"/><net_sink comp="112" pin=1"/></net>
 
-<net id="126"><net_src comp="30" pin="0"/><net_sink comp="122" pin=0"/></net>
+<net id="122"><net_src comp="28" pin="0"/><net_sink comp="118" pin=0"/></net>
 
-<net id="127"><net_src comp="14" pin="0"/><net_sink comp="122" pin=1"/></net>
+<net id="123"><net_src comp="12" pin="0"/><net_sink comp="118" pin=1"/></net>
 
-<net id="133"><net_src comp="44" pin="0"/><net_sink comp="128" pin=0"/></net>
+<net id="129"><net_src comp="42" pin="0"/><net_sink comp="124" pin=0"/></net>
 
-<net id="134"><net_src comp="48" pin="0"/><net_sink comp="128" pin=0"/></net>
+<net id="130"><net_src comp="46" pin="0"/><net_sink comp="124" pin=0"/></net>
 
-<net id="146"><net_src comp="32" pin="0"/><net_sink comp="135" pin=0"/></net>
+<net id="141"><net_src comp="30" pin="0"/><net_sink comp="131" pin=0"/></net>
 
-<net id="147"><net_src comp="0" pin="0"/><net_sink comp="135" pin=1"/></net>
+<net id="142"><net_src comp="0" pin="0"/><net_sink comp="131" pin=1"/></net>
 
-<net id="148"><net_src comp="104" pin="2"/><net_sink comp="135" pin=2"/></net>
+<net id="143"><net_src comp="100" pin="2"/><net_sink comp="131" pin=2"/></net>
 
-<net id="149"><net_src comp="4" pin="0"/><net_sink comp="135" pin=3"/></net>
+<net id="144"><net_src comp="94" pin="2"/><net_sink comp="131" pin=3"/></net>
 
-<net id="150"><net_src comp="98" pin="2"/><net_sink comp="135" pin=4"/></net>
+<net id="145"><net_src comp="88" pin="2"/><net_sink comp="131" pin=4"/></net>
 
-<net id="151"><net_src comp="92" pin="2"/><net_sink comp="135" pin=5"/></net>
+<net id="146"><net_src comp="82" pin="2"/><net_sink comp="131" pin=5"/></net>
 
-<net id="152"><net_src comp="86" pin="2"/><net_sink comp="135" pin=6"/></net>
+<net id="147"><net_src comp="76" pin="2"/><net_sink comp="131" pin=6"/></net>
 
-<net id="153"><net_src comp="80" pin="2"/><net_sink comp="135" pin=7"/></net>
+<net id="148"><net_src comp="70" pin="2"/><net_sink comp="131" pin=7"/></net>
 
-<net id="154"><net_src comp="74" pin="2"/><net_sink comp="135" pin=8"/></net>
+<net id="157"><net_src comp="32" pin="0"/><net_sink comp="149" pin=0"/></net>
 
-<net id="163"><net_src comp="34" pin="0"/><net_sink comp="155" pin=0"/></net>
+<net id="158"><net_src comp="8" pin="0"/><net_sink comp="149" pin=1"/></net>
 
-<net id="164"><net_src comp="10" pin="0"/><net_sink comp="155" pin=1"/></net>
+<net id="159"><net_src comp="106" pin="2"/><net_sink comp="149" pin=2"/></net>
 
-<net id="165"><net_src comp="110" pin="2"/><net_sink comp="155" pin=2"/></net>
+<net id="160"><net_src comp="0" pin="0"/><net_sink comp="149" pin=3"/></net>
 
-<net id="166"><net_src comp="4" pin="0"/><net_sink comp="155" pin=3"/></net>
+<net id="161"><net_src comp="112" pin="2"/><net_sink comp="149" pin=4"/></net>
 
-<net id="167"><net_src comp="116" pin="2"/><net_sink comp="155" pin=4"/></net>
+<net id="170"><net_src comp="34" pin="0"/><net_sink comp="162" pin=0"/></net>
 
-<net id="176"><net_src comp="36" pin="0"/><net_sink comp="168" pin=0"/></net>
+<net id="171"><net_src comp="0" pin="0"/><net_sink comp="162" pin=1"/></net>
 
-<net id="177"><net_src comp="4" pin="0"/><net_sink comp="168" pin=1"/></net>
+<net id="182"><net_src comp="44" pin="0"/><net_sink comp="172" pin=0"/></net>
 
-<net id="188"><net_src comp="46" pin="0"/><net_sink comp="178" pin=0"/></net>
+<net id="183"><net_src comp="8" pin="0"/><net_sink comp="172" pin=2"/></net>
 
-<net id="189"><net_src comp="10" pin="0"/><net_sink comp="178" pin=2"/></net>
+<net id="184"><net_src comp="0" pin="0"/><net_sink comp="172" pin=7"/></net>
 
-<net id="190"><net_src comp="4" pin="0"/><net_sink comp="178" pin=7"/></net>
+<net id="195"><net_src comp="188" pin="1"/><net_sink comp="191" pin=0"/></net>
 
-<net id="201"><net_src comp="194" pin="1"/><net_sink comp="197" pin=0"/></net>
+<net id="196"><net_src comp="185" pin="1"/><net_sink comp="191" pin=1"/></net>
 
-<net id="202"><net_src comp="191" pin="1"/><net_sink comp="197" pin=1"/></net>
+<net id="207"><net_src comp="197" pin="1"/><net_sink comp="203" pin=0"/></net>
 
-<net id="213"><net_src comp="203" pin="1"/><net_sink comp="209" pin=0"/></net>
+<net id="208"><net_src comp="200" pin="1"/><net_sink comp="203" pin=1"/></net>
 
-<net id="214"><net_src comp="206" pin="1"/><net_sink comp="209" pin=1"/></net>
+<net id="212"><net_src comp="203" pin="2"/><net_sink comp="209" pin=0"/></net>
 
-<net id="218"><net_src comp="209" pin="2"/><net_sink comp="215" pin=0"/></net>
+<net id="216"><net_src comp="213" pin="1"/><net_sink comp="124" pin=2"/></net>
 
-<net id="222"><net_src comp="219" pin="1"/><net_sink comp="128" pin=2"/></net>
+<net id="223"><net_src comp="36" pin="0"/><net_sink comp="217" pin=0"/></net>
 
-<net id="229"><net_src comp="38" pin="0"/><net_sink comp="223" pin=0"/></net>
+<net id="224"><net_src comp="118" pin="2"/><net_sink comp="217" pin=1"/></net>
 
-<net id="230"><net_src comp="122" pin="2"/><net_sink comp="223" pin=1"/></net>
+<net id="225"><net_src comp="38" pin="0"/><net_sink comp="217" pin=2"/></net>
 
-<net id="231"><net_src comp="40" pin="0"/><net_sink comp="223" pin=2"/></net>
+<net id="226"><net_src comp="40" pin="0"/><net_sink comp="217" pin=3"/></net>
 
-<net id="232"><net_src comp="42" pin="0"/><net_sink comp="223" pin=3"/></net>
+<net id="230"><net_src comp="217" pin="4"/><net_sink comp="227" pin=0"/></net>
 
-<net id="236"><net_src comp="223" pin="4"/><net_sink comp="233" pin=0"/></net>
+<net id="235"><net_src comp="8" pin="0"/><net_sink comp="231" pin=0"/></net>
 
-<net id="241"><net_src comp="10" pin="0"/><net_sink comp="237" pin=0"/></net>
+<net id="236"><net_src comp="227" pin="1"/><net_sink comp="231" pin=1"/></net>
 
-<net id="242"><net_src comp="233" pin="1"/><net_sink comp="237" pin=1"/></net>
+<net id="237"><net_src comp="231" pin="2"/><net_sink comp="124" pin=1"/></net>
 
-<net id="243"><net_src comp="237" pin="2"/><net_sink comp="128" pin=1"/></net>
+<net id="241"><net_src comp="70" pin="2"/><net_sink comp="238" pin=0"/></net>
 
-<net id="247"><net_src comp="74" pin="2"/><net_sink comp="244" pin=0"/></net>
+<net id="242"><net_src comp="238" pin="1"/><net_sink comp="188" pin=0"/></net>
 
-<net id="248"><net_src comp="244" pin="1"/><net_sink comp="194" pin=0"/></net>
+<net id="243"><net_src comp="238" pin="1"/><net_sink comp="131" pin=7"/></net>
 
-<net id="249"><net_src comp="244" pin="1"/><net_sink comp="135" pin=8"/></net>
+<net id="244"><net_src comp="238" pin="1"/><net_sink comp="162" pin=5"/></net>
 
-<net id="250"><net_src comp="244" pin="1"/><net_sink comp="168" pin=5"/></net>
+<net id="245"><net_src comp="238" pin="1"/><net_sink comp="197" pin=0"/></net>
 
-<net id="251"><net_src comp="244" pin="1"/><net_sink comp="203" pin=0"/></net>
+<net id="246"><net_src comp="238" pin="1"/><net_sink comp="172" pin=4"/></net>
 
-<net id="252"><net_src comp="244" pin="1"/><net_sink comp="178" pin=4"/></net>
+<net id="247"><net_src comp="238" pin="1"/><net_sink comp="172" pin=5"/></net>
 
-<net id="253"><net_src comp="244" pin="1"/><net_sink comp="178" pin=5"/></net>
+<net id="251"><net_src comp="76" pin="2"/><net_sink comp="248" pin=0"/></net>
 
-<net id="257"><net_src comp="80" pin="2"/><net_sink comp="254" pin=0"/></net>
+<net id="252"><net_src comp="248" pin="1"/><net_sink comp="185" pin=0"/></net>
 
-<net id="258"><net_src comp="254" pin="1"/><net_sink comp="191" pin=0"/></net>
+<net id="253"><net_src comp="248" pin="1"/><net_sink comp="131" pin=6"/></net>
 
-<net id="259"><net_src comp="254" pin="1"/><net_sink comp="135" pin=7"/></net>
+<net id="254"><net_src comp="248" pin="1"/><net_sink comp="162" pin=4"/></net>
 
-<net id="260"><net_src comp="254" pin="1"/><net_sink comp="168" pin=4"/></net>
+<net id="255"><net_src comp="248" pin="1"/><net_sink comp="200" pin=0"/></net>
 
-<net id="261"><net_src comp="254" pin="1"/><net_sink comp="206" pin=0"/></net>
+<net id="259"><net_src comp="82" pin="2"/><net_sink comp="256" pin=0"/></net>
 
-<net id="265"><net_src comp="86" pin="2"/><net_sink comp="262" pin=0"/></net>
+<net id="260"><net_src comp="256" pin="1"/><net_sink comp="131" pin=5"/></net>
 
-<net id="266"><net_src comp="262" pin="1"/><net_sink comp="135" pin=6"/></net>
+<net id="264"><net_src comp="88" pin="2"/><net_sink comp="261" pin=0"/></net>
 
-<net id="270"><net_src comp="92" pin="2"/><net_sink comp="267" pin=0"/></net>
+<net id="265"><net_src comp="261" pin="1"/><net_sink comp="131" pin=4"/></net>
 
-<net id="271"><net_src comp="267" pin="1"/><net_sink comp="135" pin=5"/></net>
+<net id="269"><net_src comp="94" pin="2"/><net_sink comp="266" pin=0"/></net>
 
-<net id="275"><net_src comp="98" pin="2"/><net_sink comp="272" pin=0"/></net>
+<net id="270"><net_src comp="266" pin="1"/><net_sink comp="131" pin=3"/></net>
 
-<net id="276"><net_src comp="272" pin="1"/><net_sink comp="135" pin=4"/></net>
+<net id="271"><net_src comp="266" pin="1"/><net_sink comp="162" pin=3"/></net>
 
-<net id="277"><net_src comp="272" pin="1"/><net_sink comp="168" pin=3"/></net>
+<net id="275"><net_src comp="100" pin="2"/><net_sink comp="272" pin=0"/></net>
 
-<net id="281"><net_src comp="104" pin="2"/><net_sink comp="278" pin=0"/></net>
+<net id="276"><net_src comp="272" pin="1"/><net_sink comp="131" pin=2"/></net>
 
-<net id="282"><net_src comp="278" pin="1"/><net_sink comp="135" pin=2"/></net>
+<net id="280"><net_src comp="191" pin="2"/><net_sink comp="277" pin=0"/></net>
 
-<net id="286"><net_src comp="197" pin="2"/><net_sink comp="283" pin=0"/></net>
+<net id="281"><net_src comp="277" pin="1"/><net_sink comp="149" pin=5"/></net>
 
-<net id="287"><net_src comp="283" pin="1"/><net_sink comp="155" pin=5"/></net>
+<net id="285"><net_src comp="106" pin="2"/><net_sink comp="282" pin=0"/></net>
 
-<net id="291"><net_src comp="110" pin="2"/><net_sink comp="288" pin=0"/></net>
+<net id="286"><net_src comp="282" pin="1"/><net_sink comp="149" pin=2"/></net>
 
-<net id="292"><net_src comp="288" pin="1"/><net_sink comp="155" pin=2"/></net>
+<net id="290"><net_src comp="112" pin="2"/><net_sink comp="287" pin=0"/></net>
 
-<net id="296"><net_src comp="116" pin="2"/><net_sink comp="293" pin=0"/></net>
+<net id="291"><net_src comp="287" pin="1"/><net_sink comp="149" pin=4"/></net>
 
-<net id="297"><net_src comp="293" pin="1"/><net_sink comp="155" pin=4"/></net>
+<net id="292"><net_src comp="287" pin="1"/><net_sink comp="162" pin=2"/></net>
 
-<net id="298"><net_src comp="293" pin="1"/><net_sink comp="168" pin=2"/></net>
+<net id="293"><net_src comp="287" pin="1"/><net_sink comp="172" pin=6"/></net>
 
-<net id="299"><net_src comp="293" pin="1"/><net_sink comp="178" pin=6"/></net>
+<net id="297"><net_src comp="203" pin="2"/><net_sink comp="294" pin=0"/></net>
 
-<net id="303"><net_src comp="209" pin="2"/><net_sink comp="300" pin=0"/></net>
+<net id="298"><net_src comp="294" pin="1"/><net_sink comp="213" pin=0"/></net>
 
-<net id="304"><net_src comp="300" pin="1"/><net_sink comp="219" pin=0"/></net>
+<net id="302"><net_src comp="209" pin="1"/><net_sink comp="299" pin=0"/></net>
 
-<net id="308"><net_src comp="215" pin="1"/><net_sink comp="305" pin=0"/></net>
+<net id="303"><net_src comp="299" pin="1"/><net_sink comp="172" pin=1"/></net>
 
-<net id="309"><net_src comp="305" pin="1"/><net_sink comp="178" pin=1"/></net>
+<net id="307"><net_src comp="217" pin="4"/><net_sink comp="304" pin=0"/></net>
 
-<net id="313"><net_src comp="223" pin="4"/><net_sink comp="310" pin=0"/></net>
+<net id="308"><net_src comp="304" pin="1"/><net_sink comp="172" pin=3"/></net>
 
-<net id="314"><net_src comp="310" pin="1"/><net_sink comp="178" pin=3"/></net>
+<net id="312"><net_src comp="231" pin="2"/><net_sink comp="309" pin=0"/></net>
 
-<net id="318"><net_src comp="237" pin="2"/><net_sink comp="315" pin=0"/></net>
-
-<net id="319"><net_src comp="315" pin="1"/><net_sink comp="128" pin=1"/></net>
+<net id="313"><net_src comp="309" pin="1"/><net_sink comp="124" pin=1"/></net>
 
 </net_list>
 
@@ -1202,9 +1177,8 @@ ret_ln979         (ret          ) [ 000000000000000]
 	Port: gmem2 | {1 2 3 4 5 6 }
 	Port: gmem0 | {7 8 9 10 11 12 13 14 }
  - Input state : 
-	Port: upsample_and_enhance : gmem1 | {1 2 }
-	Port: upsample_and_enhance : curve_low | {1 }
 	Port: upsample_and_enhance : gmem2 | {1 2 5 6 8 9 }
+	Port: upsample_and_enhance : curve_low | {1 }
 	Port: upsample_and_enhance : curve_high | {1 }
 	Port: upsample_and_enhance : img_buf | {3 }
 	Port: upsample_and_enhance : gmem0 | {3 4 }
@@ -1217,17 +1191,17 @@ ret_ln979         (ret          ) [ 000000000000000]
   - Chain level:
 	State 1
 	State 2
-		mul_ln973 : 1
+		mul_ln1014 : 1
 	State 3
 	State 4
 	State 5
 	State 6
-		mul_ln807 : 1
-		trunc_ln807 : 2
+		mul_ln832 : 1
+		trunc_ln832 : 2
 	State 7
-		sext_ln807 : 1
+		sext_ln832 : 1
 		gmem0_addr : 2
-		empty_95 : 3
+		empty_100 : 3
 	State 8
 	State 9
 	State 10
@@ -1245,37 +1219,37 @@ ret_ln979         (ret          ) [ 000000000000000]
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
 | Operation|                               Functional Unit                              |   BRAM  |   DSP   |  Delay  |    FF   |   LUT   |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|          |                         grp_upsample_curves_fu_135                         |    3    |    2    | 28.7033 |   5925  |   4045  |
-|   call   |                         grp_input_to_img_buf_fu_155                        |    0    |    4    |  19.056 |   2999  |   770   |
-|          |                          grp_enhance_image_fu_168                          |    0    |    4    |  6.4713 |   1292  |   876   |
-|          | grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178 |    0    |    1    |  6.4713 |   1282  |   950   |
+|          |                         grp_upsample_curves_fu_131                         |    3    |    2    | 28.7033 |   5925  |   4045  |
+|   call   |                         grp_input_to_img_buf_fu_149                        |    0    |    4    |  19.056 |   2999  |   770   |
+|          |                          grp_enhance_image_fu_162                          |    0    |    4    |  6.4713 |   1292  |   876   |
+|          | grp_upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2_fu_172 |    0    |    1    |  6.4713 |   1282  |   950   |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|    mul   |                              mul_ln973_fu_197                              |    0    |    1    |    0    |    0    |    6    |
-|          |                              mul_ln807_fu_209                              |    0    |    1    |    0    |    0    |    6    |
+|    mul   |                              mul_ln1014_fu_191                             |    0    |    1    |    0    |    0    |    6    |
+|          |                              mul_ln832_fu_203                              |    0    |    1    |    0    |    0    |    6    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|          |                           high_w_read_read_fu_74                           |    0    |    0    |    0    |    0    |    0    |
-|          |                           high_h_read_read_fu_80                           |    0    |    0    |    0    |    0    |    0    |
-|          |                            low_w_read_read_fu_86                           |    0    |    0    |    0    |    0    |    0    |
-|          |                            low_h_read_read_fu_92                           |    0    |    0    |    0    |    0    |    0    |
-|   read   |                         curve_high_read_read_fu_98                         |    0    |    0    |    0    |    0    |    0    |
-|          |                         curve_low_read_read_fu_104                         |    0    |    0    |    0    |    0    |    0    |
-|          |                           in_img_read_read_fu_110                          |    0    |    0    |    0    |    0    |    0    |
-|          |                          img_buf_read_read_fu_116                          |    0    |    0    |    0    |    0    |    0    |
-|          |                          out_img_read_read_fu_122                          |    0    |    0    |    0    |    0    |    0    |
+|          |                           high_w_read_read_fu_70                           |    0    |    0    |    0    |    0    |    0    |
+|          |                           high_h_read_read_fu_76                           |    0    |    0    |    0    |    0    |    0    |
+|          |                            low_w_read_read_fu_82                           |    0    |    0    |    0    |    0    |    0    |
+|          |                            low_h_read_read_fu_88                           |    0    |    0    |    0    |    0    |    0    |
+|   read   |                         curve_high_read_read_fu_94                         |    0    |    0    |    0    |    0    |    0    |
+|          |                         curve_low_read_read_fu_100                         |    0    |    0    |    0    |    0    |    0    |
+|          |                           in_img_read_read_fu_106                          |    0    |    0    |    0    |    0    |    0    |
+|          |                          img_buf_read_read_fu_112                          |    0    |    0    |    0    |    0    |    0    |
+|          |                          out_img_read_read_fu_118                          |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-| writeresp|                            grp_writeresp_fu_128                            |    0    |    0    |    0    |    0    |    0    |
+| writeresp|                            grp_writeresp_fu_124                            |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|          |                              zext_ln973_fu_191                             |    0    |    0    |    0    |    0    |    0    |
-|          |                             zext_ln973_1_fu_194                            |    0    |    0    |    0    |    0    |    0    |
-|   zext   |                             high_w_cast1_fu_203                            |    0    |    0    |    0    |    0    |    0    |
-|          |                              zext_ln807_fu_206                             |    0    |    0    |    0    |    0    |    0    |
-|          |                             zext_ln807_1_fu_219                            |    0    |    0    |    0    |    0    |    0    |
+|          |                             zext_ln1014_fu_185                             |    0    |    0    |    0    |    0    |    0    |
+|          |                            zext_ln1014_1_fu_188                            |    0    |    0    |    0    |    0    |    0    |
+|   zext   |                             high_w_cast1_fu_197                            |    0    |    0    |    0    |    0    |    0    |
+|          |                              zext_ln832_fu_200                             |    0    |    0    |    0    |    0    |    0    |
+|          |                             zext_ln832_1_fu_213                            |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|   trunc  |                             trunc_ln807_fu_215                             |    0    |    0    |    0    |    0    |    0    |
+|   trunc  |                             trunc_ln832_fu_209                             |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|partselect|                               trunc_ln_fu_223                              |    0    |    0    |    0    |    0    |    0    |
+|partselect|                               trunc_ln_fu_217                              |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
-|   sext   |                              sext_ln807_fu_233                             |    0    |    0    |    0    |    0    |    0    |
+|   sext   |                              sext_ln832_fu_227                             |    0    |    0    |    0    |    0    |    0    |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
 |   Total  |                                                                            |    3    |    13   | 60.7019 |  11498  |   6653  |
 |----------|----------------------------------------------------------------------------|---------|---------|---------|---------|---------|
@@ -1287,19 +1261,19 @@ N/A
 +-----------------------+--------+
 |                       |   FF   |
 +-----------------------+--------+
-|curve_high_read_reg_272|   64   |
-| curve_low_read_reg_278|   64   |
-|   gmem0_addr_reg_315  |   32   |
-|  high_h_read_reg_254  |   10   |
-|  high_w_read_reg_244  |   11   |
-|  img_buf_read_reg_293 |   64   |
-|  in_img_read_reg_288  |   64   |
-|   low_h_read_reg_267  |   31   |
-|   low_w_read_reg_262  |   31   |
-|   mul_ln807_reg_300   |   21   |
-|   mul_ln973_reg_283   |   20   |
-|  trunc_ln807_reg_305  |   20   |
-|    trunc_ln_reg_310   |   62   |
+|curve_high_read_reg_266|   64   |
+| curve_low_read_reg_272|   64   |
+|   gmem0_addr_reg_309  |   32   |
+|  high_h_read_reg_248  |   10   |
+|  high_w_read_reg_238  |   11   |
+|  img_buf_read_reg_287 |   64   |
+|  in_img_read_reg_282  |   64   |
+|   low_h_read_reg_261  |   31   |
+|   low_w_read_reg_256  |   31   |
+|   mul_ln1014_reg_277  |   20   |
+|   mul_ln832_reg_294   |   21   |
+|  trunc_ln832_reg_299  |   20   |
+|    trunc_ln_reg_304   |   62   |
 +-----------------------+--------+
 |         Total         |   494  |
 +-----------------------+--------+
@@ -1308,16 +1282,16 @@ N/A
 |-----------------------------|------|------|------|--------||---------||---------||---------|
 |             Comp            |  Pin | Size |  BW  | S x BW ||  Delay  ||    FF   ||   LUT   |
 |-----------------------------|------|------|------|--------||---------||---------||---------|
-|     grp_writeresp_fu_128    |  p0  |   2  |   1  |    2   |
-|     grp_writeresp_fu_128    |  p1  |   2  |  32  |   64   ||    0    ||    9    |
-|  grp_upsample_curves_fu_135 |  p2  |   2  |  64  |   128  ||    0    ||    9    |
-|  grp_upsample_curves_fu_135 |  p4  |   2  |  64  |   128  ||    0    ||    9    |
-|  grp_upsample_curves_fu_135 |  p5  |   2  |  31  |   62   ||    0    ||    9    |
-|  grp_upsample_curves_fu_135 |  p6  |   2  |  31  |   62   ||    0    ||    9    |
-|  grp_upsample_curves_fu_135 |  p7  |   2  |  10  |   20   ||    0    ||    9    |
-|  grp_upsample_curves_fu_135 |  p8  |   2  |  11  |   22   ||    0    ||    9    |
-| grp_input_to_img_buf_fu_155 |  p2  |   2  |  64  |   128  ||    0    ||    9    |
-| grp_input_to_img_buf_fu_155 |  p4  |   2  |  64  |   128  ||    0    ||    9    |
+|     grp_writeresp_fu_124    |  p0  |   2  |   1  |    2   |
+|     grp_writeresp_fu_124    |  p1  |   2  |  32  |   64   ||    0    ||    9    |
+|  grp_upsample_curves_fu_131 |  p2  |   2  |  64  |   128  ||    0    ||    9    |
+|  grp_upsample_curves_fu_131 |  p3  |   2  |  64  |   128  ||    0    ||    9    |
+|  grp_upsample_curves_fu_131 |  p4  |   2  |  31  |   62   ||    0    ||    9    |
+|  grp_upsample_curves_fu_131 |  p5  |   2  |  31  |   62   ||    0    ||    9    |
+|  grp_upsample_curves_fu_131 |  p6  |   2  |  10  |   20   ||    0    ||    9    |
+|  grp_upsample_curves_fu_131 |  p7  |   2  |  11  |   22   ||    0    ||    9    |
+| grp_input_to_img_buf_fu_149 |  p2  |   2  |  64  |   128  ||    0    ||    9    |
+| grp_input_to_img_buf_fu_149 |  p4  |   2  |  64  |   128  ||    0    ||    9    |
 |-----------------------------|------|------|------|--------||---------||---------||---------|
 |            Total            |      |      |      |   744  ||  15.88  ||    0    ||    81   |
 |-----------------------------|------|------|------|--------||---------||---------||---------|

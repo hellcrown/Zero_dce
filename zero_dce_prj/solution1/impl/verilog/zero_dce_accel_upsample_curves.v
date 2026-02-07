@@ -13,53 +13,6 @@ module zero_dce_accel_upsample_curves (
         ap_done,
         ap_idle,
         ap_ready,
-        m_axi_gmem1_0_AWVALID,
-        m_axi_gmem1_0_AWREADY,
-        m_axi_gmem1_0_AWADDR,
-        m_axi_gmem1_0_AWID,
-        m_axi_gmem1_0_AWLEN,
-        m_axi_gmem1_0_AWSIZE,
-        m_axi_gmem1_0_AWBURST,
-        m_axi_gmem1_0_AWLOCK,
-        m_axi_gmem1_0_AWCACHE,
-        m_axi_gmem1_0_AWPROT,
-        m_axi_gmem1_0_AWQOS,
-        m_axi_gmem1_0_AWREGION,
-        m_axi_gmem1_0_AWUSER,
-        m_axi_gmem1_0_WVALID,
-        m_axi_gmem1_0_WREADY,
-        m_axi_gmem1_0_WDATA,
-        m_axi_gmem1_0_WSTRB,
-        m_axi_gmem1_0_WLAST,
-        m_axi_gmem1_0_WID,
-        m_axi_gmem1_0_WUSER,
-        m_axi_gmem1_0_ARVALID,
-        m_axi_gmem1_0_ARREADY,
-        m_axi_gmem1_0_ARADDR,
-        m_axi_gmem1_0_ARID,
-        m_axi_gmem1_0_ARLEN,
-        m_axi_gmem1_0_ARSIZE,
-        m_axi_gmem1_0_ARBURST,
-        m_axi_gmem1_0_ARLOCK,
-        m_axi_gmem1_0_ARCACHE,
-        m_axi_gmem1_0_ARPROT,
-        m_axi_gmem1_0_ARQOS,
-        m_axi_gmem1_0_ARREGION,
-        m_axi_gmem1_0_ARUSER,
-        m_axi_gmem1_0_RVALID,
-        m_axi_gmem1_0_RREADY,
-        m_axi_gmem1_0_RDATA,
-        m_axi_gmem1_0_RLAST,
-        m_axi_gmem1_0_RID,
-        m_axi_gmem1_0_RFIFONUM,
-        m_axi_gmem1_0_RUSER,
-        m_axi_gmem1_0_RRESP,
-        m_axi_gmem1_0_BVALID,
-        m_axi_gmem1_0_BREADY,
-        m_axi_gmem1_0_BRESP,
-        m_axi_gmem1_0_BID,
-        m_axi_gmem1_0_BUSER,
-        curve_buf_low,
         m_axi_gmem2_0_AWVALID,
         m_axi_gmem2_0_AWREADY,
         m_axi_gmem2_0_AWADDR,
@@ -106,6 +59,7 @@ module zero_dce_accel_upsample_curves (
         m_axi_gmem2_0_BRESP,
         m_axi_gmem2_0_BID,
         m_axi_gmem2_0_BUSER,
+        curve_buf_low,
         curve_buf_high,
         low_h,
         low_w,
@@ -185,53 +139,6 @@ input   ap_start;
 output   ap_done;
 output   ap_idle;
 output   ap_ready;
-output   m_axi_gmem1_0_AWVALID;
-input   m_axi_gmem1_0_AWREADY;
-output  [63:0] m_axi_gmem1_0_AWADDR;
-output  [0:0] m_axi_gmem1_0_AWID;
-output  [31:0] m_axi_gmem1_0_AWLEN;
-output  [2:0] m_axi_gmem1_0_AWSIZE;
-output  [1:0] m_axi_gmem1_0_AWBURST;
-output  [1:0] m_axi_gmem1_0_AWLOCK;
-output  [3:0] m_axi_gmem1_0_AWCACHE;
-output  [2:0] m_axi_gmem1_0_AWPROT;
-output  [3:0] m_axi_gmem1_0_AWQOS;
-output  [3:0] m_axi_gmem1_0_AWREGION;
-output  [0:0] m_axi_gmem1_0_AWUSER;
-output   m_axi_gmem1_0_WVALID;
-input   m_axi_gmem1_0_WREADY;
-output  [127:0] m_axi_gmem1_0_WDATA;
-output  [15:0] m_axi_gmem1_0_WSTRB;
-output   m_axi_gmem1_0_WLAST;
-output  [0:0] m_axi_gmem1_0_WID;
-output  [0:0] m_axi_gmem1_0_WUSER;
-output   m_axi_gmem1_0_ARVALID;
-input   m_axi_gmem1_0_ARREADY;
-output  [63:0] m_axi_gmem1_0_ARADDR;
-output  [0:0] m_axi_gmem1_0_ARID;
-output  [31:0] m_axi_gmem1_0_ARLEN;
-output  [2:0] m_axi_gmem1_0_ARSIZE;
-output  [1:0] m_axi_gmem1_0_ARBURST;
-output  [1:0] m_axi_gmem1_0_ARLOCK;
-output  [3:0] m_axi_gmem1_0_ARCACHE;
-output  [2:0] m_axi_gmem1_0_ARPROT;
-output  [3:0] m_axi_gmem1_0_ARQOS;
-output  [3:0] m_axi_gmem1_0_ARREGION;
-output  [0:0] m_axi_gmem1_0_ARUSER;
-input   m_axi_gmem1_0_RVALID;
-output   m_axi_gmem1_0_RREADY;
-input  [127:0] m_axi_gmem1_0_RDATA;
-input   m_axi_gmem1_0_RLAST;
-input  [0:0] m_axi_gmem1_0_RID;
-input  [8:0] m_axi_gmem1_0_RFIFONUM;
-input  [0:0] m_axi_gmem1_0_RUSER;
-input  [1:0] m_axi_gmem1_0_RRESP;
-input   m_axi_gmem1_0_BVALID;
-output   m_axi_gmem1_0_BREADY;
-input  [1:0] m_axi_gmem1_0_BRESP;
-input  [0:0] m_axi_gmem1_0_BID;
-input  [0:0] m_axi_gmem1_0_BUSER;
-input  [63:0] curve_buf_low;
 output   m_axi_gmem2_0_AWVALID;
 input   m_axi_gmem2_0_AWREADY;
 output  [63:0] m_axi_gmem2_0_AWADDR;
@@ -278,6 +185,7 @@ output   m_axi_gmem2_0_BREADY;
 input  [1:0] m_axi_gmem2_0_BRESP;
 input  [0:0] m_axi_gmem2_0_BID;
 input  [0:0] m_axi_gmem2_0_BUSER;
+input  [63:0] curve_buf_low;
 input  [63:0] curve_buf_high;
 input  [30:0] low_h;
 input  [30:0] low_w;
@@ -287,59 +195,73 @@ input  [10:0] high_w;
 reg ap_done;
 reg ap_idle;
 reg ap_ready;
-reg m_axi_gmem1_0_ARVALID;
-reg m_axi_gmem1_0_RREADY;
+reg m_axi_gmem2_0_AWVALID;
+reg m_axi_gmem2_0_WVALID;
+reg m_axi_gmem2_0_ARVALID;
+reg[63:0] m_axi_gmem2_0_ARADDR;
+reg[0:0] m_axi_gmem2_0_ARID;
+reg[31:0] m_axi_gmem2_0_ARLEN;
+reg[2:0] m_axi_gmem2_0_ARSIZE;
+reg[1:0] m_axi_gmem2_0_ARBURST;
+reg[1:0] m_axi_gmem2_0_ARLOCK;
+reg[3:0] m_axi_gmem2_0_ARCACHE;
+reg[2:0] m_axi_gmem2_0_ARPROT;
+reg[3:0] m_axi_gmem2_0_ARQOS;
+reg[3:0] m_axi_gmem2_0_ARREGION;
+reg[0:0] m_axi_gmem2_0_ARUSER;
+reg m_axi_gmem2_0_RREADY;
+reg m_axi_gmem2_0_BREADY;
 
 (* fsm_encoding = "none" *) reg   [64:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
-reg    gmem1_blk_n_AR;
+reg    gmem2_blk_n_AR;
 wire    ap_CS_fsm_state55;
-reg    gmem1_blk_n_R;
+reg    gmem2_blk_n_R;
 wire    ap_CS_fsm_state63;
-wire   [31:0] low_w_cast_fu_281_p1;
-reg   [31:0] low_w_cast_reg_606;
-wire   [31:0] low_h_cast_fu_285_p1;
-reg   [31:0] low_h_cast_reg_612;
-wire   [10:0] trunc_ln224_fu_299_p1;
-reg   [10:0] trunc_ln224_reg_618;
-wire   [8:0] trunc_ln225_fu_325_p1;
-reg   [8:0] trunc_ln225_reg_628;
+wire   [31:0] low_w_cast_fu_275_p1;
+reg   [31:0] low_w_cast_reg_600;
+wire   [31:0] low_h_cast_fu_279_p1;
+reg   [31:0] low_h_cast_reg_606;
+wire   [10:0] trunc_ln227_fu_293_p1;
+reg   [10:0] trunc_ln227_reg_612;
+wire   [8:0] trunc_ln228_fu_319_p1;
+reg   [8:0] trunc_ln228_reg_622;
 wire    ap_CS_fsm_state36;
-wire   [19:0] zext_ln249_fu_356_p1;
-reg   [19:0] zext_ln249_reg_648;
-wire   [31:0] grp_fu_309_p2;
-reg   [31:0] scale_h_reg_653;
-wire   [31:0] grp_fu_335_p2;
-reg   [31:0] scale_w_reg_658;
-reg   [19:0] phi_mul_load_reg_663;
+wire   [19:0] zext_ln252_fu_350_p1;
+reg   [19:0] zext_ln252_reg_642;
+wire   [31:0] grp_fu_303_p2;
+reg   [31:0] scale_h_reg_647;
+wire   [31:0] grp_fu_329_p2;
+reg   [31:0] scale_w_reg_652;
+reg   [19:0] phi_mul_load_reg_657;
 wire    ap_CS_fsm_state37;
-wire   [19:0] next_mul_fu_365_p2;
-reg   [19:0] next_mul_reg_668;
-wire   [9:0] hi_2_fu_375_p2;
-reg   [9:0] hi_2_reg_676;
-wire  signed [10:0] target_low_row_2_fu_405_p3;
-reg  signed [10:0] target_low_row_2_reg_686;
+wire   [19:0] next_mul_fu_359_p2;
+reg   [19:0] next_mul_reg_662;
+wire   [9:0] hi_2_fu_369_p2;
+reg   [9:0] hi_2_reg_670;
+wire  signed [10:0] target_low_row_2_fu_399_p3;
+reg  signed [10:0] target_low_row_2_reg_680;
 wire    ap_CS_fsm_state51;
-wire   [0:0] icmp_ln235_fu_419_p2;
-reg   [0:0] icmp_ln235_reg_693;
+wire   [0:0] icmp_ln238_fu_413_p2;
+reg   [0:0] icmp_ln238_reg_687;
 wire    ap_CS_fsm_state52;
-wire   [31:0] mul_fu_269_p2;
-reg   [31:0] mul_reg_697;
-wire   [1:0] add_ln239_fu_430_p2;
-reg   [1:0] add_ln239_reg_705;
+wire   [31:0] mul_fu_263_p2;
+reg   [31:0] mul_reg_691;
+wire   [1:0] add_ln242_fu_424_p2;
+reg   [1:0] add_ln242_reg_699;
 wire    ap_CS_fsm_state53;
-wire   [31:0] zext_ln239_fu_436_p1;
-reg   [31:0] zext_ln239_reg_710;
-wire   [30:0] add_ln241_fu_457_p2;
-reg   [30:0] add_ln241_reg_718;
+wire   [31:0] zext_ln242_fu_430_p1;
+reg   [31:0] zext_ln242_reg_704;
+wire   [30:0] add_ln244_fu_451_p2;
+reg   [30:0] add_ln244_reg_712;
 wire    ap_CS_fsm_state54;
-reg   [59:0] trunc_ln5_reg_723;
-wire   [2:0] trunc_ln656_fu_533_p1;
-reg   [2:0] trunc_ln656_reg_728;
-reg   [8:0] line_buf_addr_reg_733;
-reg   [8:0] line_buf_1_addr_reg_738;
-reg   [8:0] line_buf_2_addr_reg_743;
-reg   [127:0] w_reg_754;
+reg   [59:0] trunc_ln5_reg_717;
+wire   [2:0] trunc_ln660_fu_527_p1;
+reg   [2:0] trunc_ln660_reg_722;
+reg   [8:0] line_buf_addr_reg_727;
+reg   [8:0] line_buf_1_addr_reg_732;
+reg   [8:0] line_buf_2_addr_reg_737;
+reg   [127:0] w_reg_748;
 reg   [8:0] line_buf_1_1_address0;
 reg    line_buf_1_1_ce0;
 wire   [15:0] line_buf_1_1_q0;
@@ -349,101 +271,101 @@ wire   [15:0] line_buf_1_q0;
 reg   [8:0] line_buf_2_address0;
 reg    line_buf_2_ce0;
 wire   [15:0] line_buf_2_q0;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_done;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_idle;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_ready;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWVALID;
-wire   [63:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWADDR;
-wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWID;
-wire   [31:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWLEN;
-wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWSIZE;
-wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWBURST;
-wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWLOCK;
-wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWCACHE;
-wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWPROT;
-wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWQOS;
-wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWREGION;
-wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWUSER;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WVALID;
-wire   [127:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WDATA;
-wire   [15:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WSTRB;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WLAST;
-wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WID;
-wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WUSER;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARVALID;
-wire   [63:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARADDR;
-wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARID;
-wire   [31:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARLEN;
-wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARSIZE;
-wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARBURST;
-wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARLOCK;
-wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARCACHE;
-wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARPROT;
-wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARQOS;
-wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARREGION;
-wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARUSER;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_RREADY;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_BREADY;
-wire   [8:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_1_address0;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_1_ce0;
-wire   [8:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_address0;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_ce0;
-wire   [8:0] grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_2_address0;
-wire    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_2_ce0;
-reg   [1:0] c_reg_231;
-wire   [0:0] icmp_ln241_fu_452_p2;
-reg   [30:0] lw_reg_243;
-wire   [0:0] icmp_ln239_fu_424_p2;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_done;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_idle;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_ready;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWVALID;
+wire   [63:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWADDR;
+wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWID;
+wire   [31:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWLEN;
+wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWSIZE;
+wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWBURST;
+wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWLOCK;
+wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWCACHE;
+wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWPROT;
+wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWQOS;
+wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWREGION;
+wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWUSER;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WVALID;
+wire   [127:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WDATA;
+wire   [15:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WSTRB;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WLAST;
+wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WID;
+wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WUSER;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARVALID;
+wire   [63:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARADDR;
+wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARID;
+wire   [31:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARLEN;
+wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARSIZE;
+wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARBURST;
+wire   [1:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARLOCK;
+wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARCACHE;
+wire   [2:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARPROT;
+wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARQOS;
+wire   [3:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARREGION;
+wire   [0:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARUSER;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_RREADY;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_BREADY;
+wire   [8:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_1_address0;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_1_ce0;
+wire   [8:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_address0;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_ce0;
+wire   [8:0] grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_2_address0;
+wire    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_2_ce0;
+reg   [1:0] c_reg_225;
+wire   [0:0] icmp_ln244_fu_446_p2;
+reg   [30:0] lw_reg_237;
+wire   [0:0] icmp_ln242_fu_418_p2;
 wire    ap_CS_fsm_state64;
-reg    grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start_reg;
+reg    grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start_reg;
 wire    ap_CS_fsm_state65;
-wire   [63:0] zext_ln241_fu_463_p1;
-wire  signed [63:0] sext_ln655_1_fu_537_p1;
-reg   [19:0] phi_mul_fu_126;
-reg   [9:0] hi_fu_130;
-reg   [10:0] low_row_fu_134;
+wire   [63:0] zext_ln244_fu_457_p1;
+wire  signed [63:0] sext_ln659_1_fu_531_p1;
+reg   [19:0] phi_mul_fu_120;
+reg   [9:0] hi_fu_124;
+reg   [10:0] low_row_fu_128;
 reg    line_buf_1_we0_local;
-wire   [15:0] b_fu_558_p3;
+wire   [15:0] b_fu_552_p3;
 reg    line_buf_1_ce0_local;
 reg    line_buf_1_1_we0_local;
 reg    line_buf_1_1_ce0_local;
 reg    line_buf_2_we0_local;
 reg    line_buf_2_ce0_local;
-wire   [30:0] mul_fu_269_p0;
-wire   [30:0] add_ln224_fu_289_p2;
-wire   [31:0] zext_ln224_fu_295_p1;
-wire   [31:0] high_h_cast_fu_277_p1;
-wire   [31:0] grp_fu_309_p0;
-wire   [31:0] grp_fu_309_p1;
-wire   [30:0] add_ln225_fu_315_p2;
-wire   [31:0] zext_ln225_fu_321_p1;
-wire   [31:0] high_w_cast2_fu_273_p1;
-wire   [31:0] grp_fu_335_p0;
-wire   [31:0] grp_fu_335_p1;
-wire   [10:0] grp_fu_385_p0;
-wire   [31:0] grp_fu_385_p2;
-wire   [0:0] icmp_ln232_fu_394_p2;
-wire   [0:0] xor_ln232_fu_399_p2;
-wire   [10:0] trunc_ln231_fu_390_p1;
-wire   [31:0] zext_ln241_1_fu_470_p1;
-wire   [31:0] add_ln242_fu_474_p2;
-wire   [31:0] shl_ln242_fu_479_p2;
-wire   [31:0] sub_ln242_fu_485_p2;
-wire   [31:0] add_ln653_fu_491_p2;
-wire   [28:0] tmp_fu_496_p4;
-wire   [32:0] shl_ln_fu_506_p3;
-wire  signed [63:0] sext_ln655_fu_514_p1;
-wire   [63:0] add_ln655_fu_518_p2;
-wire   [6:0] shl_ln1_fu_547_p3;
-wire   [31:0] b_fu_558_p2;
-reg    grp_fu_309_ap_start;
-wire    grp_fu_309_ap_done;
-reg    grp_fu_335_ap_start;
-wire    grp_fu_335_ap_done;
-wire   [0:0] icmp_ln229_fu_370_p2;
-reg    grp_fu_385_ap_start;
-wire    grp_fu_385_ap_done;
+wire   [30:0] mul_fu_263_p0;
+wire   [30:0] add_ln227_fu_283_p2;
+wire   [31:0] zext_ln227_fu_289_p1;
+wire   [31:0] high_h_cast_fu_271_p1;
+wire   [31:0] grp_fu_303_p0;
+wire   [31:0] grp_fu_303_p1;
+wire   [30:0] add_ln228_fu_309_p2;
+wire   [31:0] zext_ln228_fu_315_p1;
+wire   [31:0] high_w_cast2_fu_267_p1;
+wire   [31:0] grp_fu_329_p0;
+wire   [31:0] grp_fu_329_p1;
+wire   [10:0] grp_fu_379_p0;
+wire   [31:0] grp_fu_379_p2;
+wire   [0:0] icmp_ln235_fu_388_p2;
+wire   [0:0] xor_ln235_fu_393_p2;
+wire   [10:0] trunc_ln234_fu_384_p1;
+wire   [31:0] zext_ln244_1_fu_464_p1;
+wire   [31:0] add_ln245_fu_468_p2;
+wire   [31:0] shl_ln245_fu_473_p2;
+wire   [31:0] sub_ln245_fu_479_p2;
+wire   [31:0] add_ln657_fu_485_p2;
+wire   [28:0] tmp_fu_490_p4;
+wire   [32:0] shl_ln_fu_500_p3;
+wire  signed [63:0] sext_ln659_fu_508_p1;
+wire   [63:0] add_ln659_fu_512_p2;
+wire   [6:0] shl_ln1_fu_541_p3;
+wire   [31:0] b_fu_552_p2;
+reg    grp_fu_303_ap_start;
+wire    grp_fu_303_ap_done;
+reg    grp_fu_329_ap_start;
+wire    grp_fu_329_ap_done;
+wire   [0:0] icmp_ln232_fu_364_p2;
+reg    grp_fu_379_ap_start;
+wire    grp_fu_379_ap_done;
 reg   [64:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 wire    ap_ST_fsm_state2_blk;
@@ -510,17 +432,17 @@ wire    ap_ST_fsm_state62_blk;
 reg    ap_ST_fsm_state63_blk;
 wire    ap_ST_fsm_state64_blk;
 reg    ap_ST_fsm_state65_blk;
-wire   [31:0] grp_fu_385_p00;
-wire   [15:0] b_fu_558_p0;
+wire   [31:0] grp_fu_379_p00;
+wire   [15:0] b_fu_552_p0;
 wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
 #0 ap_CS_fsm = 65'd1;
-#0 grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start_reg = 1'b0;
-#0 phi_mul_fu_126 = 20'd0;
-#0 hi_fu_130 = 10'd0;
-#0 low_row_fu_134 = 11'd0;
+#0 grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start_reg = 1'b0;
+#0 phi_mul_fu_120 = 20'd0;
+#0 hi_fu_124 = 10'd0;
+#0 low_row_fu_128 = 11'd0;
 end
 
 zero_dce_accel_upsample_curves_line_buf_1_1_RAM_1P_BRAM_1R1W #(
@@ -533,7 +455,7 @@ line_buf_1_1_U(
     .address0(line_buf_1_1_address0),
     .ce0(line_buf_1_1_ce0),
     .we0(line_buf_1_1_we0_local),
-    .d0(b_fu_558_p3),
+    .d0(b_fu_552_p3),
     .q0(line_buf_1_1_q0)
 );
 
@@ -547,7 +469,7 @@ line_buf_1_U(
     .address0(line_buf_1_address0),
     .ce0(line_buf_1_ce0),
     .we0(line_buf_1_we0_local),
-    .d0(b_fu_558_p3),
+    .d0(b_fu_552_p3),
     .q0(line_buf_1_q0)
 );
 
@@ -561,52 +483,52 @@ line_buf_2_U(
     .address0(line_buf_2_address0),
     .ce0(line_buf_2_ce0),
     .we0(line_buf_2_we0_local),
-    .d0(b_fu_558_p3),
+    .d0(b_fu_552_p3),
     .q0(line_buf_2_q0)
 );
 
-zero_dce_accel_upsample_curves_Pipeline_VITIS_LOOP_249_4 grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254(
+zero_dce_accel_upsample_curves_Pipeline_VITIS_LOOP_252_4 grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst),
-    .ap_start(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start),
-    .ap_done(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_done),
-    .ap_idle(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_idle),
-    .ap_ready(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_ready),
-    .m_axi_gmem2_0_AWVALID(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWVALID),
+    .ap_start(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start),
+    .ap_done(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_done),
+    .ap_idle(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_idle),
+    .ap_ready(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_ready),
+    .m_axi_gmem2_0_AWVALID(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWVALID),
     .m_axi_gmem2_0_AWREADY(m_axi_gmem2_0_AWREADY),
-    .m_axi_gmem2_0_AWADDR(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWADDR),
-    .m_axi_gmem2_0_AWID(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWID),
-    .m_axi_gmem2_0_AWLEN(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWLEN),
-    .m_axi_gmem2_0_AWSIZE(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWSIZE),
-    .m_axi_gmem2_0_AWBURST(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWBURST),
-    .m_axi_gmem2_0_AWLOCK(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWLOCK),
-    .m_axi_gmem2_0_AWCACHE(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWCACHE),
-    .m_axi_gmem2_0_AWPROT(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWPROT),
-    .m_axi_gmem2_0_AWQOS(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWQOS),
-    .m_axi_gmem2_0_AWREGION(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWREGION),
-    .m_axi_gmem2_0_AWUSER(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWUSER),
-    .m_axi_gmem2_0_WVALID(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WVALID),
+    .m_axi_gmem2_0_AWADDR(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWADDR),
+    .m_axi_gmem2_0_AWID(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWID),
+    .m_axi_gmem2_0_AWLEN(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWLEN),
+    .m_axi_gmem2_0_AWSIZE(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWSIZE),
+    .m_axi_gmem2_0_AWBURST(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWBURST),
+    .m_axi_gmem2_0_AWLOCK(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWLOCK),
+    .m_axi_gmem2_0_AWCACHE(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWCACHE),
+    .m_axi_gmem2_0_AWPROT(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWPROT),
+    .m_axi_gmem2_0_AWQOS(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWQOS),
+    .m_axi_gmem2_0_AWREGION(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWREGION),
+    .m_axi_gmem2_0_AWUSER(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWUSER),
+    .m_axi_gmem2_0_WVALID(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WVALID),
     .m_axi_gmem2_0_WREADY(m_axi_gmem2_0_WREADY),
-    .m_axi_gmem2_0_WDATA(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WDATA),
-    .m_axi_gmem2_0_WSTRB(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WSTRB),
-    .m_axi_gmem2_0_WLAST(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WLAST),
-    .m_axi_gmem2_0_WID(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WID),
-    .m_axi_gmem2_0_WUSER(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WUSER),
-    .m_axi_gmem2_0_ARVALID(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARVALID),
+    .m_axi_gmem2_0_WDATA(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WDATA),
+    .m_axi_gmem2_0_WSTRB(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WSTRB),
+    .m_axi_gmem2_0_WLAST(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WLAST),
+    .m_axi_gmem2_0_WID(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WID),
+    .m_axi_gmem2_0_WUSER(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WUSER),
+    .m_axi_gmem2_0_ARVALID(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARVALID),
     .m_axi_gmem2_0_ARREADY(m_axi_gmem2_0_ARREADY),
-    .m_axi_gmem2_0_ARADDR(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARADDR),
-    .m_axi_gmem2_0_ARID(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARID),
-    .m_axi_gmem2_0_ARLEN(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARLEN),
-    .m_axi_gmem2_0_ARSIZE(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARSIZE),
-    .m_axi_gmem2_0_ARBURST(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARBURST),
-    .m_axi_gmem2_0_ARLOCK(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARLOCK),
-    .m_axi_gmem2_0_ARCACHE(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARCACHE),
-    .m_axi_gmem2_0_ARPROT(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARPROT),
-    .m_axi_gmem2_0_ARQOS(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARQOS),
-    .m_axi_gmem2_0_ARREGION(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARREGION),
-    .m_axi_gmem2_0_ARUSER(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARUSER),
+    .m_axi_gmem2_0_ARADDR(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARADDR),
+    .m_axi_gmem2_0_ARID(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARID),
+    .m_axi_gmem2_0_ARLEN(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARLEN),
+    .m_axi_gmem2_0_ARSIZE(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARSIZE),
+    .m_axi_gmem2_0_ARBURST(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARBURST),
+    .m_axi_gmem2_0_ARLOCK(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARLOCK),
+    .m_axi_gmem2_0_ARCACHE(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARCACHE),
+    .m_axi_gmem2_0_ARPROT(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARPROT),
+    .m_axi_gmem2_0_ARQOS(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARQOS),
+    .m_axi_gmem2_0_ARREGION(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARREGION),
+    .m_axi_gmem2_0_ARUSER(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARUSER),
     .m_axi_gmem2_0_RVALID(m_axi_gmem2_0_RVALID),
-    .m_axi_gmem2_0_RREADY(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_RREADY),
+    .m_axi_gmem2_0_RREADY(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_RREADY),
     .m_axi_gmem2_0_RDATA(m_axi_gmem2_0_RDATA),
     .m_axi_gmem2_0_RLAST(m_axi_gmem2_0_RLAST),
     .m_axi_gmem2_0_RID(m_axi_gmem2_0_RID),
@@ -614,24 +536,24 @@ zero_dce_accel_upsample_curves_Pipeline_VITIS_LOOP_249_4 grp_upsample_curves_Pip
     .m_axi_gmem2_0_RUSER(m_axi_gmem2_0_RUSER),
     .m_axi_gmem2_0_RRESP(m_axi_gmem2_0_RRESP),
     .m_axi_gmem2_0_BVALID(m_axi_gmem2_0_BVALID),
-    .m_axi_gmem2_0_BREADY(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_BREADY),
+    .m_axi_gmem2_0_BREADY(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_BREADY),
     .m_axi_gmem2_0_BRESP(m_axi_gmem2_0_BRESP),
     .m_axi_gmem2_0_BID(m_axi_gmem2_0_BID),
     .m_axi_gmem2_0_BUSER(m_axi_gmem2_0_BUSER),
     .high_w(high_w),
-    .scale_w(scale_w_reg_658),
+    .scale_w(scale_w_reg_652),
     .low_w_cast(low_w),
-    .empty(trunc_ln225_reg_628),
-    .phi_mul(phi_mul_load_reg_663),
-    .line_buf_1_1_address0(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_1_address0),
-    .line_buf_1_1_ce0(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_1_ce0),
+    .empty(trunc_ln228_reg_622),
+    .phi_mul(phi_mul_load_reg_657),
+    .line_buf_1_1_address0(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_1_address0),
+    .line_buf_1_1_ce0(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_1_ce0),
     .line_buf_1_1_q0(line_buf_1_1_q0),
     .curve_buf_high(curve_buf_high),
-    .line_buf_1_address0(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_address0),
-    .line_buf_1_ce0(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_ce0),
+    .line_buf_1_address0(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_address0),
+    .line_buf_1_ce0(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_ce0),
     .line_buf_1_q0(line_buf_1_q0),
-    .line_buf_2_address0(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_2_address0),
-    .line_buf_2_ce0(grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_2_ce0),
+    .line_buf_2_address0(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_2_address0),
+    .line_buf_2_ce0(grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_2_ce0),
     .line_buf_2_q0(line_buf_2_q0)
 );
 
@@ -641,10 +563,10 @@ zero_dce_accel_mul_31ns_11s_32_1_1 #(
     .din0_WIDTH( 31 ),
     .din1_WIDTH( 11 ),
     .dout_WIDTH( 32 ))
-mul_31ns_11s_32_1_1_U292(
-    .din0(mul_fu_269_p0),
-    .din1(target_low_row_2_reg_686),
-    .dout(mul_fu_269_p2)
+mul_31ns_11s_32_1_1_U408(
+    .din0(mul_fu_263_p0),
+    .din1(target_low_row_2_reg_680),
+    .dout(mul_fu_263_p2)
 );
 
 zero_dce_accel_sdiv_32ns_32ns_32_36_seq_1 #(
@@ -653,15 +575,15 @@ zero_dce_accel_sdiv_32ns_32ns_32_36_seq_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-sdiv_32ns_32ns_32_36_seq_1_U293(
+sdiv_32ns_32ns_32_36_seq_1_U409(
     .clk(ap_clk),
     .reset(ap_rst),
-    .start(grp_fu_309_ap_start),
-    .done(grp_fu_309_ap_done),
-    .din0(grp_fu_309_p0),
-    .din1(grp_fu_309_p1),
+    .start(grp_fu_303_ap_start),
+    .done(grp_fu_303_ap_done),
+    .din0(grp_fu_303_p0),
+    .din1(grp_fu_303_p1),
     .ce(1'b1),
-    .dout(grp_fu_309_p2)
+    .dout(grp_fu_303_p2)
 );
 
 zero_dce_accel_sdiv_32ns_32ns_32_36_seq_1 #(
@@ -670,15 +592,15 @@ zero_dce_accel_sdiv_32ns_32ns_32_36_seq_1 #(
     .din0_WIDTH( 32 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-sdiv_32ns_32ns_32_36_seq_1_U294(
+sdiv_32ns_32ns_32_36_seq_1_U410(
     .clk(ap_clk),
     .reset(ap_rst),
-    .start(grp_fu_335_ap_start),
-    .done(grp_fu_335_ap_done),
-    .din0(grp_fu_335_p0),
-    .din1(grp_fu_335_p1),
+    .start(grp_fu_329_ap_start),
+    .done(grp_fu_329_ap_done),
+    .din0(grp_fu_329_p0),
+    .din1(grp_fu_329_p1),
     .ce(1'b1),
-    .dout(grp_fu_335_p2)
+    .dout(grp_fu_329_p2)
 );
 
 zero_dce_accel_sdiv_11ns_32ns_32_15_seq_1 #(
@@ -687,25 +609,25 @@ zero_dce_accel_sdiv_11ns_32ns_32_15_seq_1 #(
     .din0_WIDTH( 11 ),
     .din1_WIDTH( 32 ),
     .dout_WIDTH( 32 ))
-sdiv_11ns_32ns_32_15_seq_1_U295(
+sdiv_11ns_32ns_32_15_seq_1_U411(
     .clk(ap_clk),
     .reset(ap_rst),
-    .start(grp_fu_385_ap_start),
-    .done(grp_fu_385_ap_done),
-    .din0(grp_fu_385_p0),
-    .din1(scale_h_reg_653),
+    .start(grp_fu_379_ap_start),
+    .done(grp_fu_379_ap_done),
+    .din0(grp_fu_379_p0),
+    .din1(scale_h_reg_647),
     .ce(1'b1),
-    .dout(grp_fu_385_p2)
+    .dout(grp_fu_379_p2)
 );
 
 zero_dce_accel_partselect_16ns_128ns_32ns_16_1_1 #(
     .DATAWIDTH( 128 ),
     .ADDRWIDTH( 32 ),
     .DATA1WIDTH( 16 ))
-partselect_16ns_128ns_32ns_16_1_1_U296(
-    .din(w_reg_754),
-    .sel(b_fu_558_p2),
-    .dout(b_fu_558_p3)
+partselect_16ns_128ns_32ns_16_1_1_U412(
+    .din(w_reg_748),
+    .sel(b_fu_552_p2),
+    .dout(b_fu_552_p3)
 );
 
 always @ (posedge ap_clk) begin
@@ -718,115 +640,115 @@ end
 
 always @ (posedge ap_clk) begin
     if (ap_rst == 1'b1) begin
-        grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start_reg <= 1'b0;
+        grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start_reg <= 1'b0;
     end else begin
-        if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln239_fu_424_p2 == 1'd1) | (icmp_ln235_reg_693 == 1'd1)))) begin
-            grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start_reg <= 1'b1;
-        end else if ((grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_ready == 1'b1)) begin
-            grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start_reg <= 1'b0;
+        if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln242_fu_418_p2 == 1'd1) | (icmp_ln238_reg_687 == 1'd1)))) begin
+            grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start_reg <= 1'b1;
+        end else if ((grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_ready == 1'b1)) begin
+            grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start_reg <= 1'b0;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
-    if (((icmp_ln241_fu_452_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state54))) begin
-        c_reg_231 <= add_ln239_reg_705;
-    end else if (((icmp_ln235_fu_419_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state52))) begin
-        c_reg_231 <= 2'd0;
+    if (((icmp_ln244_fu_446_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state54))) begin
+        c_reg_225 <= add_ln242_reg_699;
+    end else if (((icmp_ln238_fu_413_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state52))) begin
+        c_reg_225 <= 2'd0;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        hi_fu_130 <= 10'd0;
-    end else if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln239_fu_424_p2 == 1'd1) | (icmp_ln235_reg_693 == 1'd1)))) begin
-        hi_fu_130 <= hi_2_reg_676;
+        hi_fu_124 <= 10'd0;
+    end else if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln242_fu_418_p2 == 1'd1) | (icmp_ln238_reg_687 == 1'd1)))) begin
+        hi_fu_124 <= hi_2_reg_670;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        low_row_fu_134 <= 11'd2047;
-    end else if (((icmp_ln239_fu_424_p2 == 1'd1) & (icmp_ln235_reg_693 == 1'd0) & (1'b1 == ap_CS_fsm_state53))) begin
-        low_row_fu_134 <= target_low_row_2_reg_686;
+        low_row_fu_128 <= 11'd2047;
+    end else if (((icmp_ln242_fu_418_p2 == 1'd1) & (icmp_ln238_reg_687 == 1'd0) & (1'b1 == ap_CS_fsm_state53))) begin
+        low_row_fu_128 <= target_low_row_2_reg_680;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state64)) begin
-        lw_reg_243 <= add_ln241_reg_718;
-    end else if (((icmp_ln239_fu_424_p2 == 1'd0) & (icmp_ln235_reg_693 == 1'd0) & (1'b1 == ap_CS_fsm_state53))) begin
-        lw_reg_243 <= 31'd0;
+        lw_reg_237 <= add_ln244_reg_712;
+    end else if (((icmp_ln242_fu_418_p2 == 1'd0) & (icmp_ln238_reg_687 == 1'd0) & (1'b1 == ap_CS_fsm_state53))) begin
+        lw_reg_237 <= 31'd0;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        phi_mul_fu_126 <= 20'd0;
-    end else if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln239_fu_424_p2 == 1'd1) | (icmp_ln235_reg_693 == 1'd1)))) begin
-        phi_mul_fu_126 <= next_mul_reg_668;
+        phi_mul_fu_120 <= 20'd0;
+    end else if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln242_fu_418_p2 == 1'd1) | (icmp_ln238_reg_687 == 1'd1)))) begin
+        phi_mul_fu_120 <= next_mul_reg_662;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state53)) begin
-        add_ln239_reg_705 <= add_ln239_fu_430_p2;
-        zext_ln239_reg_710[1 : 0] <= zext_ln239_fu_436_p1[1 : 0];
+        add_ln242_reg_699 <= add_ln242_fu_424_p2;
+        zext_ln242_reg_704[1 : 0] <= zext_ln242_fu_430_p1[1 : 0];
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state54)) begin
-        add_ln241_reg_718 <= add_ln241_fu_457_p2;
-        line_buf_1_addr_reg_738 <= zext_ln241_fu_463_p1;
-        line_buf_2_addr_reg_743 <= zext_ln241_fu_463_p1;
-        line_buf_addr_reg_733 <= zext_ln241_fu_463_p1;
-        trunc_ln5_reg_723 <= {{add_ln655_fu_518_p2[63:4]}};
-        trunc_ln656_reg_728 <= trunc_ln656_fu_533_p1;
+        add_ln244_reg_712 <= add_ln244_fu_451_p2;
+        line_buf_1_addr_reg_732 <= zext_ln244_fu_457_p1;
+        line_buf_2_addr_reg_737 <= zext_ln244_fu_457_p1;
+        line_buf_addr_reg_727 <= zext_ln244_fu_457_p1;
+        trunc_ln5_reg_717 <= {{add_ln659_fu_512_p2[63:4]}};
+        trunc_ln660_reg_722 <= trunc_ln660_fu_527_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state37)) begin
-        hi_2_reg_676 <= hi_2_fu_375_p2;
-        next_mul_reg_668 <= next_mul_fu_365_p2;
-        phi_mul_load_reg_663 <= phi_mul_fu_126;
+        hi_2_reg_670 <= hi_2_fu_369_p2;
+        next_mul_reg_662 <= next_mul_fu_359_p2;
+        phi_mul_load_reg_657 <= phi_mul_fu_120;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state52)) begin
-        icmp_ln235_reg_693 <= icmp_ln235_fu_419_p2;
-        mul_reg_697 <= mul_fu_269_p2;
+        icmp_ln238_reg_687 <= icmp_ln238_fu_413_p2;
+        mul_reg_691 <= mul_fu_263_p2;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state1)) begin
-        low_h_cast_reg_612[30 : 0] <= low_h_cast_fu_285_p1[30 : 0];
-        low_w_cast_reg_606[30 : 0] <= low_w_cast_fu_281_p1[30 : 0];
-        trunc_ln224_reg_618 <= trunc_ln224_fu_299_p1;
-        trunc_ln225_reg_628 <= trunc_ln225_fu_325_p1;
+        low_h_cast_reg_606[30 : 0] <= low_h_cast_fu_279_p1[30 : 0];
+        low_w_cast_reg_600[30 : 0] <= low_w_cast_fu_275_p1[30 : 0];
+        trunc_ln227_reg_612 <= trunc_ln227_fu_293_p1;
+        trunc_ln228_reg_622 <= trunc_ln228_fu_319_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state36)) begin
-        scale_h_reg_653 <= grp_fu_309_p2;
-        scale_w_reg_658 <= grp_fu_335_p2;
-        zext_ln249_reg_648[10 : 0] <= zext_ln249_fu_356_p1[10 : 0];
+        scale_h_reg_647 <= grp_fu_303_p2;
+        scale_w_reg_652 <= grp_fu_329_p2;
+        zext_ln252_reg_642[10 : 0] <= zext_ln252_fu_350_p1[10 : 0];
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state51)) begin
-        target_low_row_2_reg_686 <= target_low_row_2_fu_405_p3;
+        target_low_row_2_reg_680 <= target_low_row_2_fu_399_p3;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state63)) begin
-        w_reg_754 <= m_axi_gmem1_0_RDATA;
+        w_reg_748 <= m_axi_gmem2_0_RDATA;
     end
 end
 
@@ -935,7 +857,7 @@ assign ap_ST_fsm_state53_blk = 1'b0;
 assign ap_ST_fsm_state54_blk = 1'b0;
 
 always @ (*) begin
-    if ((m_axi_gmem1_0_ARREADY == 1'b0)) begin
+    if ((m_axi_gmem2_0_ARREADY == 1'b0)) begin
         ap_ST_fsm_state55_blk = 1'b1;
     end else begin
         ap_ST_fsm_state55_blk = 1'b0;
@@ -959,7 +881,7 @@ assign ap_ST_fsm_state61_blk = 1'b0;
 assign ap_ST_fsm_state62_blk = 1'b0;
 
 always @ (*) begin
-    if ((m_axi_gmem1_0_RVALID == 1'b0)) begin
+    if ((m_axi_gmem2_0_RVALID == 1'b0)) begin
         ap_ST_fsm_state63_blk = 1'b1;
     end else begin
         ap_ST_fsm_state63_blk = 1'b0;
@@ -969,7 +891,7 @@ end
 assign ap_ST_fsm_state64_blk = 1'b0;
 
 always @ (*) begin
-    if ((grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_done == 1'b0)) begin
+    if ((grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_done == 1'b0)) begin
         ap_ST_fsm_state65_blk = 1'b1;
     end else begin
         ap_ST_fsm_state65_blk = 1'b0;
@@ -985,7 +907,7 @@ assign ap_ST_fsm_state8_blk = 1'b0;
 assign ap_ST_fsm_state9_blk = 1'b0;
 
 always @ (*) begin
-    if ((((ap_start == 1'b0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln229_fu_370_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state37)))) begin
+    if ((((ap_start == 1'b0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln232_fu_364_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state37)))) begin
         ap_done = 1'b1;
     end else begin
         ap_done = 1'b0;
@@ -1001,7 +923,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((icmp_ln229_fu_370_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state37))) begin
+    if (((icmp_ln232_fu_364_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state37))) begin
         ap_ready = 1'b1;
     end else begin
         ap_ready = 1'b0;
@@ -1010,55 +932,55 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state55)) begin
-        gmem1_blk_n_AR = m_axi_gmem1_0_ARREADY;
+        gmem2_blk_n_AR = m_axi_gmem2_0_ARREADY;
     end else begin
-        gmem1_blk_n_AR = 1'b1;
+        gmem2_blk_n_AR = 1'b1;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state63)) begin
-        gmem1_blk_n_R = m_axi_gmem1_0_RVALID;
+        gmem2_blk_n_R = m_axi_gmem2_0_RVALID;
     end else begin
-        gmem1_blk_n_R = 1'b1;
+        gmem2_blk_n_R = 1'b1;
     end
 end
 
 always @ (*) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        grp_fu_309_ap_start = 1'b1;
+        grp_fu_303_ap_start = 1'b1;
     end else begin
-        grp_fu_309_ap_start = 1'b0;
+        grp_fu_303_ap_start = 1'b0;
     end
 end
 
 always @ (*) begin
     if (((ap_start == 1'b1) & (1'b1 == ap_CS_fsm_state1))) begin
-        grp_fu_335_ap_start = 1'b1;
+        grp_fu_329_ap_start = 1'b1;
     end else begin
-        grp_fu_335_ap_start = 1'b0;
+        grp_fu_329_ap_start = 1'b0;
     end
 end
 
 always @ (*) begin
-    if (((icmp_ln229_fu_370_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state37))) begin
-        grp_fu_385_ap_start = 1'b1;
+    if (((icmp_ln232_fu_364_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state37))) begin
+        grp_fu_379_ap_start = 1'b1;
     end else begin
-        grp_fu_385_ap_start = 1'b0;
-    end
-end
-
-always @ (*) begin
-    if ((1'b1 == ap_CS_fsm_state65)) begin
-        line_buf_1_1_address0 = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_1_address0;
-    end else begin
-        line_buf_1_1_address0 = line_buf_addr_reg_733;
+        grp_fu_379_ap_start = 1'b0;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state65)) begin
-        line_buf_1_1_ce0 = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_1_ce0;
+        line_buf_1_1_address0 = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_1_address0;
+    end else begin
+        line_buf_1_1_address0 = line_buf_addr_reg_727;
+    end
+end
+
+always @ (*) begin
+    if ((1'b1 == ap_CS_fsm_state65)) begin
+        line_buf_1_1_ce0 = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_1_ce0;
     end else begin
         line_buf_1_1_ce0 = line_buf_1_1_ce0_local;
     end
@@ -1073,7 +995,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((c_reg_231 == 2'd0) & (1'b1 == ap_CS_fsm_state64))) begin
+    if (((c_reg_225 == 2'd0) & (1'b1 == ap_CS_fsm_state64))) begin
         line_buf_1_1_we0_local = 1'b1;
     end else begin
         line_buf_1_1_we0_local = 1'b0;
@@ -1082,15 +1004,15 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state65)) begin
-        line_buf_1_address0 = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_address0;
+        line_buf_1_address0 = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_address0;
     end else begin
-        line_buf_1_address0 = line_buf_1_addr_reg_738;
+        line_buf_1_address0 = line_buf_1_addr_reg_732;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state65)) begin
-        line_buf_1_ce0 = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_1_ce0;
+        line_buf_1_ce0 = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_1_ce0;
     end else begin
         line_buf_1_ce0 = line_buf_1_ce0_local;
     end
@@ -1105,7 +1027,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((c_reg_231 == 2'd1) & (1'b1 == ap_CS_fsm_state64))) begin
+    if (((c_reg_225 == 2'd1) & (1'b1 == ap_CS_fsm_state64))) begin
         line_buf_1_we0_local = 1'b1;
     end else begin
         line_buf_1_we0_local = 1'b0;
@@ -1114,15 +1036,15 @@ end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state65)) begin
-        line_buf_2_address0 = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_2_address0;
+        line_buf_2_address0 = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_2_address0;
     end else begin
-        line_buf_2_address0 = line_buf_2_addr_reg_743;
+        line_buf_2_address0 = line_buf_2_addr_reg_737;
     end
 end
 
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state65)) begin
-        line_buf_2_ce0 = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_line_buf_2_ce0;
+        line_buf_2_ce0 = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_line_buf_2_ce0;
     end else begin
         line_buf_2_ce0 = line_buf_2_ce0_local;
     end
@@ -1137,7 +1059,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((~(c_reg_231 == 2'd0) & ~(c_reg_231 == 2'd1) & (1'b1 == ap_CS_fsm_state64))) begin
+    if ((~(c_reg_225 == 2'd0) & ~(c_reg_225 == 2'd1) & (1'b1 == ap_CS_fsm_state64))) begin
         line_buf_2_we0_local = 1'b1;
     end else begin
         line_buf_2_we0_local = 1'b0;
@@ -1145,18 +1067,138 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state55) & (m_axi_gmem1_0_ARREADY == 1'b1))) begin
-        m_axi_gmem1_0_ARVALID = 1'b1;
+    if (((1'b1 == ap_CS_fsm_state55) & (m_axi_gmem2_0_ARREADY == 1'b1))) begin
+        m_axi_gmem2_0_ARADDR = sext_ln659_1_fu_531_p1;
+    end else if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARADDR = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARADDR;
     end else begin
-        m_axi_gmem1_0_ARVALID = 1'b0;
+        m_axi_gmem2_0_ARADDR = 'bx;
     end
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state63) & (m_axi_gmem1_0_RVALID == 1'b1))) begin
-        m_axi_gmem1_0_RREADY = 1'b1;
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARBURST = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARBURST;
     end else begin
-        m_axi_gmem1_0_RREADY = 1'b0;
+        m_axi_gmem2_0_ARBURST = 2'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARCACHE = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARCACHE;
+    end else begin
+        m_axi_gmem2_0_ARCACHE = 4'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARID = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARID;
+    end else begin
+        m_axi_gmem2_0_ARID = 1'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state55) & (m_axi_gmem2_0_ARREADY == 1'b1))) begin
+        m_axi_gmem2_0_ARLEN = 64'd1;
+    end else if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARLEN = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARLEN;
+    end else begin
+        m_axi_gmem2_0_ARLEN = 'bx;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARLOCK = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARLOCK;
+    end else begin
+        m_axi_gmem2_0_ARLOCK = 2'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARPROT = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARPROT;
+    end else begin
+        m_axi_gmem2_0_ARPROT = 3'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARQOS = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARQOS;
+    end else begin
+        m_axi_gmem2_0_ARQOS = 4'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARREGION = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARREGION;
+    end else begin
+        m_axi_gmem2_0_ARREGION = 4'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARSIZE = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARSIZE;
+    end else begin
+        m_axi_gmem2_0_ARSIZE = 3'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARUSER = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARUSER;
+    end else begin
+        m_axi_gmem2_0_ARUSER = 1'd0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state55) & (m_axi_gmem2_0_ARREADY == 1'b1))) begin
+        m_axi_gmem2_0_ARVALID = 1'b1;
+    end else if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_ARVALID = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_ARVALID;
+    end else begin
+        m_axi_gmem2_0_ARVALID = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_AWVALID = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWVALID;
+    end else begin
+        m_axi_gmem2_0_AWVALID = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_BREADY = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_BREADY;
+    end else begin
+        m_axi_gmem2_0_BREADY = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state63) & (m_axi_gmem2_0_RVALID == 1'b1))) begin
+        m_axi_gmem2_0_RREADY = 1'b1;
+    end else if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_RREADY = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_RREADY;
+    end else begin
+        m_axi_gmem2_0_RREADY = 1'b0;
+    end
+end
+
+always @ (*) begin
+    if (((1'b1 == ap_CS_fsm_state65) | (1'b1 == ap_CS_fsm_state53))) begin
+        m_axi_gmem2_0_WVALID = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WVALID;
+    end else begin
+        m_axi_gmem2_0_WVALID = 1'b0;
     end
 end
 
@@ -1275,7 +1317,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state37;
         end
         ap_ST_fsm_state37 : begin
-            if (((icmp_ln229_fu_370_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state37))) begin
+            if (((icmp_ln232_fu_364_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state37))) begin
                 ap_NS_fsm = ap_ST_fsm_state1;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state38;
@@ -1327,21 +1369,21 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state53;
         end
         ap_ST_fsm_state53 : begin
-            if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln239_fu_424_p2 == 1'd1) | (icmp_ln235_reg_693 == 1'd1)))) begin
+            if (((1'b1 == ap_CS_fsm_state53) & ((icmp_ln242_fu_418_p2 == 1'd1) | (icmp_ln238_reg_687 == 1'd1)))) begin
                 ap_NS_fsm = ap_ST_fsm_state65;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state54;
             end
         end
         ap_ST_fsm_state54 : begin
-            if (((icmp_ln241_fu_452_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state54))) begin
+            if (((icmp_ln244_fu_446_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state54))) begin
                 ap_NS_fsm = ap_ST_fsm_state53;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state55;
             end
         end
         ap_ST_fsm_state55 : begin
-            if (((1'b1 == ap_CS_fsm_state55) & (m_axi_gmem1_0_ARREADY == 1'b1))) begin
+            if (((1'b1 == ap_CS_fsm_state55) & (m_axi_gmem2_0_ARREADY == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state56;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state55;
@@ -1369,7 +1411,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state63;
         end
         ap_ST_fsm_state63 : begin
-            if (((1'b1 == ap_CS_fsm_state63) & (m_axi_gmem1_0_RVALID == 1'b1))) begin
+            if (((1'b1 == ap_CS_fsm_state63) & (m_axi_gmem2_0_RVALID == 1'b1))) begin
                 ap_NS_fsm = ap_ST_fsm_state64;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state63;
@@ -1379,7 +1421,7 @@ always @ (*) begin
             ap_NS_fsm = ap_ST_fsm_state54;
         end
         ap_ST_fsm_state65 : begin
-            if (((grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state65))) begin
+            if (((grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_done == 1'b1) & (1'b1 == ap_CS_fsm_state65))) begin
                 ap_NS_fsm = ap_ST_fsm_state37;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state65;
@@ -1391,19 +1433,19 @@ always @ (*) begin
     endcase
 end
 
-assign add_ln224_fu_289_p2 = ($signed(low_h) + $signed(31'd2147483647));
+assign add_ln227_fu_283_p2 = ($signed(low_h) + $signed(31'd2147483647));
 
-assign add_ln225_fu_315_p2 = ($signed(low_w) + $signed(31'd2147483647));
+assign add_ln228_fu_309_p2 = ($signed(low_w) + $signed(31'd2147483647));
 
-assign add_ln239_fu_430_p2 = (c_reg_231 + 2'd1);
+assign add_ln242_fu_424_p2 = (c_reg_225 + 2'd1);
 
-assign add_ln241_fu_457_p2 = (lw_reg_243 + 31'd1);
+assign add_ln244_fu_451_p2 = (lw_reg_237 + 31'd1);
 
-assign add_ln242_fu_474_p2 = (mul_reg_697 + zext_ln241_1_fu_470_p1);
+assign add_ln245_fu_468_p2 = (mul_reg_691 + zext_ln244_1_fu_464_p1);
 
-assign add_ln653_fu_491_p2 = (sub_ln242_fu_485_p2 + zext_ln239_reg_710);
+assign add_ln657_fu_485_p2 = (sub_ln245_fu_479_p2 + zext_ln242_reg_704);
 
-assign add_ln655_fu_518_p2 = ($signed(sext_ln655_fu_514_p1) + $signed(curve_buf_low));
+assign add_ln659_fu_512_p2 = ($signed(sext_ln659_fu_508_p1) + $signed(curve_buf_low));
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -1427,213 +1469,121 @@ assign ap_CS_fsm_state64 = ap_CS_fsm[32'd63];
 
 assign ap_CS_fsm_state65 = ap_CS_fsm[32'd64];
 
-assign b_fu_558_p2 = shl_ln1_fu_547_p3;
+assign b_fu_552_p2 = shl_ln1_fu_541_p3;
 
-assign grp_fu_309_p0 = (zext_ln224_fu_295_p1 + high_h_cast_fu_277_p1);
+assign grp_fu_303_p0 = (zext_ln227_fu_289_p1 + high_h_cast_fu_271_p1);
 
-assign grp_fu_309_p1 = low_h;
+assign grp_fu_303_p1 = low_h;
 
-assign grp_fu_335_p0 = (zext_ln225_fu_321_p1 + high_w_cast2_fu_273_p1);
+assign grp_fu_329_p0 = (zext_ln228_fu_315_p1 + high_w_cast2_fu_267_p1);
 
-assign grp_fu_335_p1 = low_w;
+assign grp_fu_329_p1 = low_w;
 
-assign grp_fu_385_p0 = grp_fu_385_p00;
+assign grp_fu_379_p0 = grp_fu_379_p00;
 
-assign grp_fu_385_p00 = hi_fu_130;
+assign grp_fu_379_p00 = hi_fu_124;
 
-assign grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_ap_start_reg;
+assign grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_ap_start_reg;
 
-assign hi_2_fu_375_p2 = (hi_fu_130 + 10'd1);
+assign hi_2_fu_369_p2 = (hi_fu_124 + 10'd1);
 
-assign high_h_cast_fu_277_p1 = high_h;
+assign high_h_cast_fu_271_p1 = high_h;
 
-assign high_w_cast2_fu_273_p1 = high_w;
+assign high_w_cast2_fu_267_p1 = high_w;
 
-assign icmp_ln229_fu_370_p2 = ((hi_fu_130 == high_h) ? 1'b1 : 1'b0);
+assign icmp_ln232_fu_364_p2 = ((hi_fu_124 == high_h) ? 1'b1 : 1'b0);
 
-assign icmp_ln232_fu_394_p2 = (($signed(grp_fu_385_p2) < $signed(low_h_cast_reg_612)) ? 1'b1 : 1'b0);
+assign icmp_ln235_fu_388_p2 = (($signed(grp_fu_379_p2) < $signed(low_h_cast_reg_606)) ? 1'b1 : 1'b0);
 
-assign icmp_ln235_fu_419_p2 = ((target_low_row_2_reg_686 == low_row_fu_134) ? 1'b1 : 1'b0);
+assign icmp_ln238_fu_413_p2 = ((target_low_row_2_reg_680 == low_row_fu_128) ? 1'b1 : 1'b0);
 
-assign icmp_ln239_fu_424_p2 = ((c_reg_231 == 2'd3) ? 1'b1 : 1'b0);
+assign icmp_ln242_fu_418_p2 = ((c_reg_225 == 2'd3) ? 1'b1 : 1'b0);
 
-assign icmp_ln241_fu_452_p2 = ((lw_reg_243 == low_w) ? 1'b1 : 1'b0);
+assign icmp_ln244_fu_446_p2 = ((lw_reg_237 == low_w) ? 1'b1 : 1'b0);
 
-assign low_h_cast_fu_285_p1 = low_h;
+assign low_h_cast_fu_279_p1 = low_h;
 
-assign low_w_cast_fu_281_p1 = low_w;
+assign low_w_cast_fu_275_p1 = low_w;
 
-assign m_axi_gmem1_0_ARADDR = sext_ln655_1_fu_537_p1;
+assign m_axi_gmem2_0_AWADDR = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWADDR;
 
-assign m_axi_gmem1_0_ARBURST = 2'd0;
+assign m_axi_gmem2_0_AWBURST = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWBURST;
 
-assign m_axi_gmem1_0_ARCACHE = 4'd0;
+assign m_axi_gmem2_0_AWCACHE = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWCACHE;
 
-assign m_axi_gmem1_0_ARID = 1'd0;
+assign m_axi_gmem2_0_AWID = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWID;
 
-assign m_axi_gmem1_0_ARLEN = 64'd1;
+assign m_axi_gmem2_0_AWLEN = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWLEN;
 
-assign m_axi_gmem1_0_ARLOCK = 2'd0;
+assign m_axi_gmem2_0_AWLOCK = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWLOCK;
 
-assign m_axi_gmem1_0_ARPROT = 3'd0;
+assign m_axi_gmem2_0_AWPROT = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWPROT;
 
-assign m_axi_gmem1_0_ARQOS = 4'd0;
+assign m_axi_gmem2_0_AWQOS = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWQOS;
 
-assign m_axi_gmem1_0_ARREGION = 4'd0;
+assign m_axi_gmem2_0_AWREGION = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWREGION;
 
-assign m_axi_gmem1_0_ARSIZE = 3'd0;
+assign m_axi_gmem2_0_AWSIZE = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWSIZE;
 
-assign m_axi_gmem1_0_ARUSER = 1'd0;
+assign m_axi_gmem2_0_AWUSER = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_AWUSER;
 
-assign m_axi_gmem1_0_AWADDR = 64'd0;
+assign m_axi_gmem2_0_WDATA = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WDATA;
 
-assign m_axi_gmem1_0_AWBURST = 2'd0;
+assign m_axi_gmem2_0_WID = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WID;
 
-assign m_axi_gmem1_0_AWCACHE = 4'd0;
+assign m_axi_gmem2_0_WLAST = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WLAST;
 
-assign m_axi_gmem1_0_AWID = 1'd0;
+assign m_axi_gmem2_0_WSTRB = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WSTRB;
 
-assign m_axi_gmem1_0_AWLEN = 32'd0;
+assign m_axi_gmem2_0_WUSER = grp_upsample_curves_Pipeline_VITIS_LOOP_252_4_fu_248_m_axi_gmem2_0_WUSER;
 
-assign m_axi_gmem1_0_AWLOCK = 2'd0;
+assign mul_fu_263_p0 = low_w_cast_reg_600;
 
-assign m_axi_gmem1_0_AWPROT = 3'd0;
+assign next_mul_fu_359_p2 = (phi_mul_fu_120 + zext_ln252_reg_642);
 
-assign m_axi_gmem1_0_AWQOS = 4'd0;
+assign sext_ln659_1_fu_531_p1 = $signed(trunc_ln5_reg_717);
 
-assign m_axi_gmem1_0_AWREGION = 4'd0;
+assign sext_ln659_fu_508_p1 = $signed(shl_ln_fu_500_p3);
 
-assign m_axi_gmem1_0_AWSIZE = 3'd0;
+assign shl_ln1_fu_541_p3 = {{trunc_ln660_reg_722}, {4'd0}};
 
-assign m_axi_gmem1_0_AWUSER = 1'd0;
+assign shl_ln245_fu_473_p2 = add_ln245_fu_468_p2 << 32'd2;
 
-assign m_axi_gmem1_0_AWVALID = 1'b0;
+assign shl_ln_fu_500_p3 = {{tmp_fu_490_p4}, {4'd0}};
 
-assign m_axi_gmem1_0_BREADY = 1'b0;
+assign sub_ln245_fu_479_p2 = (shl_ln245_fu_473_p2 - add_ln245_fu_468_p2);
 
-assign m_axi_gmem1_0_WDATA = 128'd0;
+assign target_low_row_2_fu_399_p3 = ((xor_ln235_fu_393_p2[0:0] == 1'b1) ? trunc_ln227_reg_612 : trunc_ln234_fu_384_p1);
 
-assign m_axi_gmem1_0_WID = 1'd0;
+assign tmp_fu_490_p4 = {{add_ln657_fu_485_p2[31:3]}};
 
-assign m_axi_gmem1_0_WLAST = 1'b0;
+assign trunc_ln227_fu_293_p1 = add_ln227_fu_283_p2[10:0];
 
-assign m_axi_gmem1_0_WSTRB = 16'd0;
+assign trunc_ln228_fu_319_p1 = add_ln228_fu_309_p2[8:0];
 
-assign m_axi_gmem1_0_WUSER = 1'd0;
+assign trunc_ln234_fu_384_p1 = grp_fu_379_p2[10:0];
 
-assign m_axi_gmem1_0_WVALID = 1'b0;
+assign trunc_ln660_fu_527_p1 = add_ln657_fu_485_p2[2:0];
 
-assign m_axi_gmem2_0_ARADDR = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARADDR;
+assign xor_ln235_fu_393_p2 = (icmp_ln235_fu_388_p2 ^ 1'd1);
 
-assign m_axi_gmem2_0_ARBURST = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARBURST;
+assign zext_ln227_fu_289_p1 = add_ln227_fu_283_p2;
 
-assign m_axi_gmem2_0_ARCACHE = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARCACHE;
+assign zext_ln228_fu_315_p1 = add_ln228_fu_309_p2;
 
-assign m_axi_gmem2_0_ARID = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARID;
+assign zext_ln242_fu_430_p1 = c_reg_225;
 
-assign m_axi_gmem2_0_ARLEN = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARLEN;
+assign zext_ln244_1_fu_464_p1 = lw_reg_237;
 
-assign m_axi_gmem2_0_ARLOCK = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARLOCK;
+assign zext_ln244_fu_457_p1 = lw_reg_237;
 
-assign m_axi_gmem2_0_ARPROT = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARPROT;
-
-assign m_axi_gmem2_0_ARQOS = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARQOS;
-
-assign m_axi_gmem2_0_ARREGION = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARREGION;
-
-assign m_axi_gmem2_0_ARSIZE = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARSIZE;
-
-assign m_axi_gmem2_0_ARUSER = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARUSER;
-
-assign m_axi_gmem2_0_ARVALID = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_ARVALID;
-
-assign m_axi_gmem2_0_AWADDR = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWADDR;
-
-assign m_axi_gmem2_0_AWBURST = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWBURST;
-
-assign m_axi_gmem2_0_AWCACHE = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWCACHE;
-
-assign m_axi_gmem2_0_AWID = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWID;
-
-assign m_axi_gmem2_0_AWLEN = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWLEN;
-
-assign m_axi_gmem2_0_AWLOCK = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWLOCK;
-
-assign m_axi_gmem2_0_AWPROT = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWPROT;
-
-assign m_axi_gmem2_0_AWQOS = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWQOS;
-
-assign m_axi_gmem2_0_AWREGION = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWREGION;
-
-assign m_axi_gmem2_0_AWSIZE = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWSIZE;
-
-assign m_axi_gmem2_0_AWUSER = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWUSER;
-
-assign m_axi_gmem2_0_AWVALID = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_AWVALID;
-
-assign m_axi_gmem2_0_BREADY = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_BREADY;
-
-assign m_axi_gmem2_0_RREADY = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_RREADY;
-
-assign m_axi_gmem2_0_WDATA = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WDATA;
-
-assign m_axi_gmem2_0_WID = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WID;
-
-assign m_axi_gmem2_0_WLAST = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WLAST;
-
-assign m_axi_gmem2_0_WSTRB = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WSTRB;
-
-assign m_axi_gmem2_0_WUSER = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WUSER;
-
-assign m_axi_gmem2_0_WVALID = grp_upsample_curves_Pipeline_VITIS_LOOP_249_4_fu_254_m_axi_gmem2_0_WVALID;
-
-assign mul_fu_269_p0 = low_w_cast_reg_606;
-
-assign next_mul_fu_365_p2 = (phi_mul_fu_126 + zext_ln249_reg_648);
-
-assign sext_ln655_1_fu_537_p1 = $signed(trunc_ln5_reg_723);
-
-assign sext_ln655_fu_514_p1 = $signed(shl_ln_fu_506_p3);
-
-assign shl_ln1_fu_547_p3 = {{trunc_ln656_reg_728}, {4'd0}};
-
-assign shl_ln242_fu_479_p2 = add_ln242_fu_474_p2 << 32'd2;
-
-assign shl_ln_fu_506_p3 = {{tmp_fu_496_p4}, {4'd0}};
-
-assign sub_ln242_fu_485_p2 = (shl_ln242_fu_479_p2 - add_ln242_fu_474_p2);
-
-assign target_low_row_2_fu_405_p3 = ((xor_ln232_fu_399_p2[0:0] == 1'b1) ? trunc_ln224_reg_618 : trunc_ln231_fu_390_p1);
-
-assign tmp_fu_496_p4 = {{add_ln653_fu_491_p2[31:3]}};
-
-assign trunc_ln224_fu_299_p1 = add_ln224_fu_289_p2[10:0];
-
-assign trunc_ln225_fu_325_p1 = add_ln225_fu_315_p2[8:0];
-
-assign trunc_ln231_fu_390_p1 = grp_fu_385_p2[10:0];
-
-assign trunc_ln656_fu_533_p1 = add_ln653_fu_491_p2[2:0];
-
-assign xor_ln232_fu_399_p2 = (icmp_ln232_fu_394_p2 ^ 1'd1);
-
-assign zext_ln224_fu_295_p1 = add_ln224_fu_289_p2;
-
-assign zext_ln225_fu_321_p1 = add_ln225_fu_315_p2;
-
-assign zext_ln239_fu_436_p1 = c_reg_231;
-
-assign zext_ln241_1_fu_470_p1 = lw_reg_243;
-
-assign zext_ln241_fu_463_p1 = lw_reg_243;
-
-assign zext_ln249_fu_356_p1 = high_w;
+assign zext_ln252_fu_350_p1 = high_w;
 
 always @ (posedge ap_clk) begin
-    low_w_cast_reg_606[31] <= 1'b0;
-    low_h_cast_reg_612[31] <= 1'b0;
-    zext_ln249_reg_648[19:11] <= 9'b000000000;
-    zext_ln239_reg_710[31:2] <= 30'b000000000000000000000000000000;
+    low_w_cast_reg_600[31] <= 1'b0;
+    low_h_cast_reg_606[31] <= 1'b0;
+    zext_ln252_reg_642[19:11] <= 9'b000000000;
+    zext_ln242_reg_704[31:2] <= 30'b000000000000000000000000000000;
 end
 
 endmodule //zero_dce_accel_upsample_curves

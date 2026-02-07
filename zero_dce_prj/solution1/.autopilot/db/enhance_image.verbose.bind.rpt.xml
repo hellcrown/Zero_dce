@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'enhance_image'" level="0">
-<item name = "Date">Fri Feb  6 09:29:54 2026
+<item name = "Date">Sat Feb  7 16:00:48 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -35,9 +35,9 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_557_1">19, 56332800, 19 ~ 163, -, -, 1 ~ 345600, no</column>
-<column name=" + VITIS_LOOP_562_2">0, 144, 18, -, -, 0 ~ 8, no</column>
-<column name="  ++ VITIS_LOOP_577_3">16, 16, 2, -, -, 8, no</column>
+<column name="- VITIS_LOOP_561_1">19, 56332800, 19 ~ 163, -, -, 1 ~ 345600, no</column>
+<column name=" + VITIS_LOOP_566_2">0, 144, 18, -, -, 0 ~ 8, no</column>
+<column name="  ++ VITIS_LOOP_581_3">16, 16, 2, -, -, 8, no</column>
 </table>
 </item>
 </section>

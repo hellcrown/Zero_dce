@@ -28,9 +28,9 @@
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="515" pragmaType="inline" parentfunction="_ZN8ssdm_intILi13ELb1EEC2EDq13_i" off="0" region="0" recursive="0"/>
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="515" pragmaType="inline" parentfunction="_ZN8ssdm_intILi12ELb1EEC2EDq12_i" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<8, 1, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed(double)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="166" pragmaType="inline" parentfunction="downsample_12x" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="191" pragmaType="unroll" parentfunction="downsample_12x" factor="1" skip_exit_check="0"/>
-<pragma file="code/zero_dce.cpp" line="196" pragmaType="unroll" parentfunction="downsample_12x" factor="1" skip_exit_check="0"/>
+<pragma file="code/zero_dce.cpp" line="169" pragmaType="inline" parentfunction="downsample_12x" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="194" pragmaType="unroll" parentfunction="downsample_12x" factor="1" skip_exit_check="0"/>
+<pragma file="code/zero_dce.cpp" line="199" pragmaType="unroll" parentfunction="downsample_12x" factor="1" skip_exit_check="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint(int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<8>::ap_uint<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
@@ -39,7 +39,7 @@
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<128>::ap_uint(int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed(int)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="599" pragmaType="inline" parentfunction="fm_to_bits" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="603" pragmaType="inline" parentfunction="fm_to_bits" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<128, false>::ap_int_base<16, false>(ap_int_base<16, false> const&)" off="0" region="0" recursive="0"/>
@@ -71,31 +71,28 @@
 <pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>::ap_range_ref(ap_int_base<32, false>*, int, int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator+=<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="209" pragmaType="inline" parentfunction="downsample_to_ddr" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="215" pragmaType="inline" parentfunction="upsample_curves" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="240" pragmaType="pipeline" parentfunction="upsample_curves" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="250" pragmaType="pipeline" parentfunction="upsample_curves" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="259" pragmaType="unroll" parentfunction="upsample_curves" factor="1" skip_exit_check="0"/>
-<pragma file="code/zero_dce.cpp" line="221" pragmaType="bind_storage" parentfunction="upsample_curves" op="666" impl="18" latency="-1" variable="line_buf"/>
-<pragma file="code/zero_dce.cpp" line="222" pragmaType="array_partition" parentfunction="upsample_curves" dim="2" factor="0" mode="complete" dynamic="0" variable="line_buf"/>
-<pragma file="code/zero_dce.cpp" line="652" pragmaType="inline" parentfunction="read_mem_enhance" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="642" pragmaType="inline" parentfunction="write_mem_enhance" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="611" pragmaType="inline" parentfunction="enhance_to_bits" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="212" pragmaType="inline" parentfunction="downsample_to_ddr" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="218" pragmaType="inline" parentfunction="upsample_curves" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="243" pragmaType="pipeline" parentfunction="upsample_curves" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="253" pragmaType="pipeline" parentfunction="upsample_curves" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="262" pragmaType="unroll" parentfunction="upsample_curves" factor="1" skip_exit_check="0"/>
+<pragma file="code/zero_dce.cpp" line="224" pragmaType="bind_storage" parentfunction="upsample_curves" op="666" impl="18" latency="-1" variable="line_buf"/>
+<pragma file="code/zero_dce.cpp" line="225" pragmaType="array_partition" parentfunction="upsample_curves" dim="2" factor="0" mode="complete" dynamic="0" variable="line_buf"/>
+<pragma file="code/zero_dce.cpp" line="656" pragmaType="inline" parentfunction="read_mem_enhance" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="646" pragmaType="inline" parentfunction="write_mem_enhance" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="615" pragmaType="inline" parentfunction="enhance_to_bits" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<16>::ap_uint<128, false>(ap_range_ref<128, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="616" pragmaType="inline" parentfunction="bits_to_enhance" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="620" pragmaType="inline" parentfunction="bits_to_enhance" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<16, false>::ap_int_base<128, false>(ap_range_ref<128, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="403" pragmaType="inline" parentfunction="depthwise_3x3_stream" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="418" pragmaType="pipeline" parentfunction="depthwise_3x3_stream" off="1" ii="0" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="438" pragmaType="pipeline" parentfunction="depthwise_3x3_stream" off="1" ii="0" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="448" pragmaType="pipeline" parentfunction="depthwise_3x3_stream" off="1" ii="0" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="408" pragmaType="bind_storage" parentfunction="depthwise_3x3_stream" op="666" impl="18" latency="-1" variable="_ZZ20depthwise_3x3_streamRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_iiiE8line_buf"/>
+<pragma file="code/zero_dce.cpp" line="498" pragmaType="inline" parentfunction="pointwise_1x1_stream" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="520" pragmaType="unroll" parentfunction="pointwise_1x1_stream" factor="1" skip_exit_check="0"/>
+<pragma file="code/zero_dce.cpp" line="526" pragmaType="pipeline" parentfunction="pointwise_1x1_stream" off="1" ii="0" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="545" pragmaType="pipeline" parentfunction="pointwise_1x1_stream" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="516" pragmaType="bind_storage" parentfunction="pointwise_1x1_stream" op="666" impl="19" latency="-1" variable="local_out"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed<8, 1, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<8, 1, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="42" pragmaType="inline" parentfunction="relu" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="bool ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator><16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::RType<32, 16, true>::plus ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator+<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const" off="0" region="0" recursive="0"/>
@@ -117,19 +114,15 @@
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<8, 1, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="494" pragmaType="inline" parentfunction="pointwise_1x1_stream" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="516" pragmaType="unroll" parentfunction="pointwise_1x1_stream" factor="1" skip_exit_check="0"/>
-<pragma file="code/zero_dce.cpp" line="522" pragmaType="pipeline" parentfunction="pointwise_1x1_stream" off="1" ii="0" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="541" pragmaType="pipeline" parentfunction="pointwise_1x1_stream" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="512" pragmaType="bind_storage" parentfunction="pointwise_1x1_stream" op="666" impl="19" latency="-1" variable="local_out"/>
-<pragma file="code/zero_dce.cpp" line="551" pragmaType="inline" parentfunction="enhance_image" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="566" pragmaType="pipeline" parentfunction="enhance_image" off="1" ii="0" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="582" pragmaType="pipeline" parentfunction="enhance_image" off="1" ii="0" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="555" pragmaType="inline" parentfunction="enhance_image" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="570" pragmaType="pipeline" parentfunction="enhance_image" off="1" ii="0" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="586" pragmaType="pipeline" parentfunction="enhance_image" off="1" ii="0" rewind="0" style=""/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::RType<16, 8, true>::minus ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator-<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<17, 9, true>::mult ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator*<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::RType<49, 25, true>::plus ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator+<49, 25, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<49, 25, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="bool ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator<<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="bool ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator><16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<49, 25, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<49, 25, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator!() const" off="0" region="0" recursive="0"/>
@@ -155,18 +148,15 @@
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<17, 9, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="515" pragmaType="inline" parentfunction="_ZN8ssdm_intILi17ELb1EEC2EDq17_i" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="report" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<PixelFM_t<16>, 0>::stream()" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="664" pragmaType="inline" parentfunction="fused_conv_block" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="665" pragmaType="dataflow" parentfunction="fused_conv_block" disable_start_propagation="0"/>
-<pragma file="code/zero_dce.cpp" line="704" pragmaType="pipeline" parentfunction="fused_conv_block" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="669" pragmaType="stream" parentfunction="fused_conv_block" depth="4" type="fifo" variable="temp_stream"/>
-<pragma file="code/zero_dce.cpp" line="673" pragmaType="stream" parentfunction="fused_conv_block" depth="4" type="fifo" variable="temp_stream2"/>
-<pragma file="code/zero_dce.cpp" line="623" pragmaType="inline" parentfunction="write_mem_fm" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="746" pragmaType="pipeline" parentfunction="curve_to_buf" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="736" pragmaType="pipeline" parentfunction="curve_to_buf" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="725" pragmaType="bind_storage" parentfunction="curve_to_buf" op="666" impl="19" latency="-1" variable="local_buf"/>
-<pragma file="code/zero_dce.cpp" line="142" pragmaType="inline" parentfunction="tanh_lut" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="144" pragmaType="bind_storage" parentfunction="tanh_lut" op="666" impl="36" latency="-1" variable="_ZL10tanh_table"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="667" pragmaType="inline" parentfunction="activation_and_pack" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="669" pragmaType="pipeline" parentfunction="activation_and_pack" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="690" pragmaType="inline" parentfunction="write_and_store_ddr" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="692" pragmaType="pipeline" parentfunction="write_and_store_ddr" off="0" ii="2" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="747" pragmaType="pipeline" parentfunction="curve_to_buf" off="0" ii="2" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="741" pragmaType="array_partition" parentfunction="curve_to_buf" dim="1" factor="0" mode="complete" dynamic="0" variable="pack_buf"/>
+<pragma file="code/zero_dce.cpp" line="145" pragmaType="inline" parentfunction="tanh_lut" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="147" pragmaType="bind_storage" parentfunction="tanh_lut" op="666" impl="36" latency="-1" variable="_ZL10tanh_table"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="bool ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator<=<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="bool ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator>=<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::RType<16, 8, true>::plus ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator+<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
@@ -193,8 +183,8 @@
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="515" pragmaType="inline" parentfunction="ssdm_int<32, true>::ssdm_int(int)" off="0" region="0" recursive="0"/>
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="515" pragmaType="inline" parentfunction="ssdm_int<8, true>::ssdm_int(signed char)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="768" pragmaType="pipeline" parentfunction="input_to_img_buf" off="0" ii="3" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="760" pragmaType="array_partition" parentfunction="input_to_img_buf" dim="1" factor="0" mode="complete" dynamic="0" variable="chunks"/>
+<pragma file="code/zero_dce.cpp" line="793" pragmaType="pipeline" parentfunction="input_to_img_buf" off="0" ii="3" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="785" pragmaType="array_partition" parentfunction="input_to_img_buf" dim="1" factor="0" mode="complete" dynamic="0" variable="chunks"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::RType<16, 8, true>::div ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator/<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<16, 8, (ap_q_mode)0, (ap_o_mode)0, 0>::ap_fixed<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_concat_ref<16, ap_int_base<16, false>, 16, ap_int_base<16, false> > ap_int_base<16, false>::operator,<16, false>(ap_int_base<16, false>&)" off="0" region="0" recursive="0"/>
@@ -258,72 +248,84 @@
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed<25, 17, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="515" pragmaType="inline" parentfunction="_ZN8ssdm_intILi24ELb1EEC2EDq24_i" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="report" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="810" pragmaType="pipeline" parentfunction="output_from_buf" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="797" pragmaType="bind_storage" parentfunction="output_from_buf" op="666" impl="18" latency="-1" variable="line_buf"/>
+<pragma file="code/zero_dce.cpp" line="835" pragmaType="pipeline" parentfunction="output_from_buf" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="822" pragmaType="bind_storage" parentfunction="output_from_buf" op="666" impl="18" latency="-1" variable="line_buf"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>& ap_range_ref<32, false>::operator=<8, false>(ap_int_base<8, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<8, false>(ap_int_base<8, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>::RType<16, 8, true>::plus ap_fixed_base<32, 16, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator+<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&) const" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<8>::ap_uint(int)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<8, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="hls::stream<PixelFM_t<16>, 0>::stream()" off="0" region="0" recursive="0"/>
 <pragma file="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/ap_common.h" line="523" pragmaType="inline" parentfunction="ssdm_int<8, false>::ssdm_int(unsigned char)" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="834" pragmaType="inline" parentfunction="read_mem_to_stream" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="836" pragmaType="pipeline" parentfunction="read_mem_to_stream" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="604" pragmaType="inline" parentfunction="bits_to_fm" off="0" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="855" pragmaType="inline" parentfunction="write_stream_to_mem" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="857" pragmaType="pipeline" parentfunction="write_stream_to_mem" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="877" pragmaType="pipeline" parentfunction="concat_op" off="0" ii="1" rewind="0" style=""/>
-<pragma file="code/zero_dce.cpp" line="972" pragmaType="inline" parentfunction="upsample_and_enhance" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="996" pragmaType="interface" parentfunction="zero_dce_accel" mode="ap_ctrl_hs" port="return" name=""/>
-<pragma file="code/zero_dce.cpp" line="998" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="height" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="999" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="width" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1001" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="in_img" bundle="gmem0" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1002" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="in_img" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1004" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="out_img" bundle="gmem0" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1005" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="out_img" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1007" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="lowres_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1008" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="lowres_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1010" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x1_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1011" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x1_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1013" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x2_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1014" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x2_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1016" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x3_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1017" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x3_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1019" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x4_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1020" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x4_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1022" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x5_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1023" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x5_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1025" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x6_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1026" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x6_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1028" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="curve_buf_low_ddr" bundle="gmem1" offset="slave" name="" depth="28800" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1029" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="curve_buf_low_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1031" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="curve_buf_high_ddr" bundle="gmem2" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1032" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="curve_buf_high_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1034" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="img_buf_ddr" bundle="gmem2" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
-<pragma file="code/zero_dce.cpp" line="1035" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="img_buf_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="code/zero_dce.cpp" line="1038" pragmaType="allocation" parentfunction="zero_dce_accel" type="function" limit="1" instances="fused_conv_block"/>
-<pragma file="code/zero_dce.cpp" line="892" pragmaType="inline" parentfunction="run_layer_ddr_to_ddr" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="898" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="16" type="fifo" variable="s_in"/>
-<pragma file="code/zero_dce.cpp" line="899" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="16" type="fifo" variable="s_out"/>
-<pragma file="code/zero_dce.cpp" line="892" pragmaType="inline" parentfunction="run_layer_ddr_to_ddr" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="898" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="16" type="fifo" variable="s_in"/>
-<pragma file="code/zero_dce.cpp" line="899" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="16" type="fifo" variable="s_out"/>
-<pragma file="code/zero_dce.cpp" line="915" pragmaType="inline" parentfunction="run_concat_layer_ddr" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="923" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="16" type="fifo" variable="s_main"/>
-<pragma file="code/zero_dce.cpp" line="924" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="16" type="fifo" variable="s_skip"/>
-<pragma file="code/zero_dce.cpp" line="925" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="16" type="fifo" variable="s_sum"/>
-<pragma file="code/zero_dce.cpp" line="926" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="16" type="fifo" variable="s_out"/>
-<pragma file="code/zero_dce.cpp" line="945" pragmaType="inline" parentfunction="run_curve_layer_ddr" off="1" region="0" recursive="0"/>
-<pragma file="code/zero_dce.cpp" line="954" pragmaType="stream" parentfunction="run_curve_layer_ddr" depth="16" type="fifo" variable="s_main"/>
-<pragma file="code/zero_dce.cpp" line="955" pragmaType="stream" parentfunction="run_curve_layer_ddr" depth="16" type="fifo" variable="s_skip"/>
-<pragma file="code/zero_dce.cpp" line="956" pragmaType="stream" parentfunction="run_curve_layer_ddr" depth="16" type="fifo" variable="s_sum"/>
-<pragma file="code/zero_dce.cpp" line="957" pragmaType="stream" parentfunction="run_curve_layer_ddr" depth="16" type="fifo" variable="s_curve_pw"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="859" pragmaType="inline" parentfunction="read_mem_to_stream" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="861" pragmaType="pipeline" parentfunction="read_mem_to_stream" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="608" pragmaType="inline" parentfunction="bits_to_fm" off="0" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="880" pragmaType="inline" parentfunction="read_add_mems_to_stream" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="882" pragmaType="pipeline" parentfunction="read_add_mems_to_stream" off="0" ii="1" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="1013" pragmaType="inline" parentfunction="upsample_and_enhance" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="1037" pragmaType="interface" parentfunction="zero_dce_accel" mode="ap_ctrl_hs" port="return" name=""/>
+<pragma file="code/zero_dce.cpp" line="1039" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="height" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1040" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="width" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1042" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="in_img" bundle="gmem0" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1043" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="in_img" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1045" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="out_img" bundle="gmem0" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1046" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="out_img" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1048" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="lowres_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1049" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="lowres_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1051" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x1_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1052" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x1_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1054" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x2_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1055" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x2_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1057" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x3_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1058" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x3_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1060" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x4_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1061" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x4_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1063" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x5_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1064" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x5_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1066" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="x6_store_ddr" bundle="gmem1" offset="slave" name="" depth="153600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1067" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="x6_store_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1069" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="curve_buf_low_ddr" bundle="gmem2" offset="slave" name="" depth="28800" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1070" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="curve_buf_low_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1072" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="curve_buf_high_ddr" bundle="gmem2" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1073" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="curve_buf_high_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="1075" pragmaType="interface" parentfunction="zero_dce_accel" mode="m_axi" port="img_buf_ddr" bundle="gmem2" offset="slave" name="" depth="345600" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="code/zero_dce.cpp" line="1076" pragmaType="interface" parentfunction="zero_dce_accel" mode="s_axilite" port="img_buf_ddr" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="code/zero_dce.cpp" line="944" pragmaType="inline" parentfunction="run_layer_ddr_to_ddr" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="945" pragmaType="dataflow" parentfunction="run_layer_ddr_to_ddr" disable_start_propagation="0"/>
+<pragma file="code/zero_dce.cpp" line="951" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="4" type="fifo" variable="s_in"/>
+<pragma file="code/zero_dce.cpp" line="952" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="16" type="fifo" variable="s_comp"/>
+<pragma file="code/zero_dce.cpp" line="953" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="2" type="fifo" variable="s_dummy"/>
+<pragma file="code/zero_dce.cpp" line="944" pragmaType="inline" parentfunction="run_layer_ddr_to_ddr" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="945" pragmaType="dataflow" parentfunction="run_layer_ddr_to_ddr" disable_start_propagation="0"/>
+<pragma file="code/zero_dce.cpp" line="951" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="4" type="fifo" variable="s_in"/>
+<pragma file="code/zero_dce.cpp" line="952" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="16" type="fifo" variable="s_comp"/>
+<pragma file="code/zero_dce.cpp" line="953" pragmaType="stream" parentfunction="run_layer_ddr_to_ddr" depth="2" type="fifo" variable="s_dummy"/>
+<pragma file="code/zero_dce.cpp" line="969" pragmaType="inline" parentfunction="run_concat_layer_ddr" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="970" pragmaType="dataflow" parentfunction="run_concat_layer_ddr" disable_start_propagation="0"/>
+<pragma file="code/zero_dce.cpp" line="976" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="4" type="fifo" variable="s_sum"/>
+<pragma file="code/zero_dce.cpp" line="977" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="16" type="fifo" variable="s_comp"/>
+<pragma file="code/zero_dce.cpp" line="978" pragmaType="stream" parentfunction="run_concat_layer_ddr" depth="2" type="fifo" variable="s_dummy"/>
+<pragma file="code/zero_dce.cpp" line="994" pragmaType="inline" parentfunction="run_curve_layer_ddr" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="995" pragmaType="dataflow" parentfunction="run_curve_layer_ddr" disable_start_propagation="0"/>
+<pragma file="code/zero_dce.cpp" line="1000" pragmaType="stream" parentfunction="run_curve_layer_ddr" depth="16" type="fifo" variable="s_sum"/>
+<pragma file="code/zero_dce.cpp" line="1001" pragmaType="stream" parentfunction="run_curve_layer_ddr" depth="16" type="fifo" variable="s_curve_pw"/>
+<pragma file="code/zero_dce.cpp" line="717" pragmaType="inline" parentfunction="fused_conv_block" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="718" pragmaType="dataflow" parentfunction="fused_conv_block" disable_start_propagation="0"/>
+<pragma file="code/zero_dce.cpp" line="721" pragmaType="stream" parentfunction="fused_conv_block" depth="16" type="fifo" variable="temp_s1"/>
+<pragma file="code/zero_dce.cpp" line="724" pragmaType="stream" parentfunction="fused_conv_block" depth="16" type="fifo" variable="temp_s2"/>
+<pragma file="code/zero_dce.cpp" line="407" pragmaType="inline" parentfunction="depthwise_3x3_stream" off="1" region="0" recursive="0"/>
+<pragma file="code/zero_dce.cpp" line="422" pragmaType="pipeline" parentfunction="depthwise_3x3_stream" off="1" ii="0" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="442" pragmaType="pipeline" parentfunction="depthwise_3x3_stream" off="1" ii="0" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="452" pragmaType="pipeline" parentfunction="depthwise_3x3_stream" off="1" ii="0" rewind="0" style=""/>
+<pragma file="code/zero_dce.cpp" line="412" pragmaType="bind_storage" parentfunction="depthwise_3x3_stream" op="666" impl="18" latency="-1" variable="_ZZ20depthwise_3x3_streamILi320EEvRN3hls6streamI9PixelFM_tILi16EELi0EEES5_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESB_iiiE8line_buf"/>
+<pragma file="code/zero_dce.cpp" line="45" pragmaType="inline" parentfunction="relu" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<128, false>& ap_range_ref<128, false>::operator=<16, false>(ap_int_base<16, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<32, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>& ap_fixed_base<50, 26, true, (ap_q_mode)5, (ap_o_mode)3, 0>::operator=<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>(ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<25, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="report" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<33, 17, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<12, true>& ap_int_base<12, true>::operator=<13, true>(ap_int_base<13, true> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>& ap_fixed_base<16, 8, true, (ap_q_mode)0, (ap_o_mode)0, 0>::operator=<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0>(ap_fixed_base<17, 9, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
 </pragmas>

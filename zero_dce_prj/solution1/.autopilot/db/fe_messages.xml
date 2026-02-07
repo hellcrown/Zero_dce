@@ -1,5 +1,10 @@
 <xilinx:hls_fe_msgs>
-    <msg msg_groups="PRAGMA_DATAFLOW" msg_id="214-114" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:665:9" msg_body="Since the only kind of statements allowed in a canonical dataflow region are variable declarations and function calls, the compiler may not be able to correctly handle the region"/>
+    <msg msg_groups="" msg_id="207-4781" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1079:9" msg_body="'xlx_function_allocation' attribute cannot be applied to a statement">
+        <args ClangWarningOption="ignored-attributes"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5577" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1079:43" msg_body="Allocation pragma is ignored, because Instances value is not valid function pointer expression">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/utils/x_hls_utils.h:224:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="reg" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
@@ -603,525 +608,518 @@
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="/tools/Xilinx/Vitis/2024.2/common/technology/autopilot/etc/hls_hypot_apfixed.h:170:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="hypot_fixed" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:42:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:45:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="relu" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:142:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:145:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="tanh_lut" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:144:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:147:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="tanh_lut" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = tanh_table type = rom_2p impl = bram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:166:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:169:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="downsample_12x" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:191:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:194:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="downsample_12x" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:196:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:199:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="downsample_12x" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:209:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:212:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="downsample_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:215:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:218:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_curves" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:221:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:224:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_curves" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = line_buf type = ram_1p impl = bram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:222:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:225:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_curves" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = line_buf complete dim = 2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:240:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:243:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_curves" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:250:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:253:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_curves" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:259:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:262:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_curves" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:278:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:281:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:287:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:290:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = line_buf type = ram_1p impl = bram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:293:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:296:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 4" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:296:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:299:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:305:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:308:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:307:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:310:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:316:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:319:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 8" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:318:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:321:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:327:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:330:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:336:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:339:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:376:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:379:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="min = 1 max = 64" ARG_PragmaType="loop_tripcount" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:403:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:407:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:408:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:412:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = line_buf type = ram_1p impl = bram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:418:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:422:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:438:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:442:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:448:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:452:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="depthwise_3x3_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:494:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:498:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="pointwise_1x1_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:512:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:516:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="pointwise_1x1_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = local_out type = ram_1p impl = lutram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:516:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:520:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="pointwise_1x1_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor = 1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:522:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:526:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="pointwise_1x1_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:541:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:545:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="pointwise_1x1_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:551:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:555:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="enhance_image" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:566:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:570:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="enhance_image" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:582:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:586:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="enhance_image" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:599:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:603:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="fm_to_bits" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:604:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:608:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="bits_to_fm" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:611:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:615:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="enhance_to_bits" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:616:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:620:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="bits_to_enhance" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:623:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:627:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="write_mem_fm" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:633:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:637:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="read_mem_fm" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:642:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:646:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="write_mem_enhance" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:652:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:656:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="read_mem_enhance" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:664:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
-    </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:665:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:667:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="activation_and_pack" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:669:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = temp_stream depth = 4" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+        <args ARG_PragmaFunction="activation_and_pack" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:673:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = temp_stream2 depth = 4" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:690:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="write_and_store_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:704:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:692:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="write_and_store_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 2" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:725:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="curve_to_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = local_buf type = ram_1p impl = lutram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:717:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:736:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="curve_to_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:718:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:746:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="curve_to_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:721:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = temp_s1 depth = 16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:760:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:724:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="fused_conv_block" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = temp_s2 depth = 16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:741:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="curve_to_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=pack_buf complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:747:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="curve_to_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=2" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:785:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="input_to_img_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = chunks complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:768:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:793:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="input_to_img_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 3" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:797:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:822:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="output_from_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable = line_buf type = ram_1p impl = bram" ARG_PragmaType="bind_storage" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:810:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:835:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="output_from_buf" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:834:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:859:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="read_mem_to_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:836:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:861:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="read_mem_to_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:855:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:880:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="read_add_mems_to_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:882:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="read_add_mems_to_stream" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:907:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="write_stream_to_mem" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:857:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:909:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="write_stream_to_mem" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:877:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:929:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="concat_op" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:892:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:944:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:898:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_in depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:945:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:899:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_out depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:951:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_in depth=4" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:915:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:952:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_comp depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:953:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_layer_ddr_to_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_dummy depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:969:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:923:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_main depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:970:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:924:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_skip depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:976:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_sum depth=4" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:925:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_sum depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:977:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_comp depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:926:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_out depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:978:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_concat_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_dummy depth=2" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:945:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:994:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="run_curve_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:954:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_curve_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_main depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:995:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="run_curve_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaType="dataflow" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:955:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="run_curve_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_skip depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
-    </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:956:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1000:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="run_curve_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_sum depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:957:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1001:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="run_curve_layer_ddr" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=s_curve_pw depth=16" ARG_PragmaType="stream" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:972:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1013:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="upsample_and_enhance" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
     <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="/home/mingya/zero_dce/run_hls.tcl:67:9" msg_body="HLS pragma dump">
         <args ARG_PragmaContext="directive" ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=zero_dce_accel" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:996:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1037:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="ap_ctrl_hs port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:998:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1039:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=height bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:999:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1040:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=width bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1001:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1042:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=in_img offset=slave bundle=gmem0 depth=((720 * 1280 * 3 + 7) / 8)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1002:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1043:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=in_img bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1004:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1045:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=out_img offset=slave bundle=gmem0 depth=((720 * 1280 * 3 + 7) / 8)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1005:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1046:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=out_img bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1007:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1048:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=lowres_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1008:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1049:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=lowres_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1010:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1051:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x1_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1011:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1052:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x1_store_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1013:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1054:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x2_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1014:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1055:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x2_store_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1016:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1057:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x3_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1017:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1058:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x3_store_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1019:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1060:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x4_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1020:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1061:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x4_store_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1022:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1063:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x5_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1023:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1064:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x5_store_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1025:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1066:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=x6_store_ddr offset=slave bundle=gmem1 depth=(((720 + 2) / 3) * ((1280 + 3) / 4) * 2)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1026:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1067:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=x6_store_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1028:9" msg_body="HLS pragma dump">
-        <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=curve_buf_low_ddr offset=slave bundle=gmem1 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 3 + 7) / 8)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1069:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=curve_buf_low_ddr offset=slave bundle=gmem2 depth=((((720 + 2) / 3) * ((1280 + 3) / 4) * 3 + 7) / 8)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1029:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1070:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=curve_buf_low_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1031:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1072:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=curve_buf_high_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1032:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1073:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=curve_buf_high_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1034:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1075:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=img_buf_ddr offset=slave bundle=gmem2 depth=((720 * 1280 * 3 + 7) / 8)" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1035:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1076:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=img_buf_ddr bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1038:9" msg_body="HLS pragma dump">
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1079:9" msg_body="HLS pragma dump">
         <args ARG_PragmaFunction="zero_dce_accel" ARG_PragmaIsValid="1" ARG_PragmaOptions="function instances=fused_conv_block limit=1" ARG_PragmaType="allocation" ClangWarningOption="dump-hls-pragmas"/>
     </msg>
-    <msg msg_groups="PRAGMA_MISC" msg_id="214-275" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:258:31" msg_body="In 'VITIS_LOOP_258_5', Pragma conflict happens on 'PIPELINE' and 'UNROLL_OFF' pragmas: Pipeline requires unrolling all sub loops">
-        <args LoopName="VITIS_LOOP_258_5"/>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-275" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:261:31" msg_body="In 'VITIS_LOOP_261_5', Pragma conflict happens on 'PIPELINE' and 'UNROLL_OFF' pragmas: Pipeline requires unrolling all sub loops">
+        <args LoopName="VITIS_LOOP_261_5"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:474:38" msg_body="Inlining function 'relu(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'depthwise_3x3_stream(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, int, int, int)'">
-        <args Callee="relu(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 41 Column 0" Caller="depthwise_3x3_stream(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 402 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:200:34" msg_body="Inlining function 'fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'downsample_12x(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int&amp;, int&amp;, int, int)'">
+        <args Callee="fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 602 Column 0" Caller="downsample_12x(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int&amp;, int&amp;, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 168 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:627:21" msg_body="Inlining function 'fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'write_mem_fm(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)'">
-        <args Callee="fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 598 Column 0" Caller="write_mem_fm(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Caller-DebugLoc="File code/zero_dce.cpp Line 622 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:872:27" msg_body="Inlining function 'bits_to_fm(ap_uint&lt;16&gt;)' into 'read_mem_to_stream(ap_uint&lt;128&gt;*, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, int)'">
+        <args Callee="bits_to_fm(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 607 Column 0" Caller="read_mem_to_stream(ap_uint&lt;128&gt;*, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 858 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:699:17" msg_body="Inlining function 'write_mem_fm(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'fused_conv_block(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, int, int, int, int, ap_uint&lt;128&gt;*, bool, bool)'">
-        <args Callee="write_mem_fm(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 622 Column 0" Caller="fused_conv_block(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, int, int, int, int, ap_uint&lt;128&gt;*, bool, bool)" Caller-DebugLoc="File code/zero_dce.cpp Line 663 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:478:38" msg_body="Inlining function 'relu(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'void depthwise_3x3_stream&lt;320&gt;(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, int, int, int)'">
+        <args Callee="relu(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 44 Column 0" Caller="void depthwise_3x3_stream&lt;320&gt;(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, ap_fixed&lt;8, 1, (ap_q_mode)5, (ap_o_mode)3, 0&gt; const*, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 406 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:197:34" msg_body="Inlining function 'fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'downsample_12x(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int&amp;, int&amp;, int, int)'">
-        <args Callee="fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 598 Column 0" Caller="downsample_12x(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int&amp;, int&amp;, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 165 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:700:49" msg_body="Inlining function 'fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'write_and_store_ddr(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int, bool, bool)'">
+        <args Callee="fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 602 Column 0" Caller="write_and_store_ddr(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int, bool, bool)" Caller-DebugLoc="File code/zero_dce.cpp Line 689 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:847:27" msg_body="Inlining function 'bits_to_fm(ap_uint&lt;16&gt;)' into 'read_mem_to_stream(ap_uint&lt;128&gt;*, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, int)'">
-        <args Callee="bits_to_fm(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 603 Column 0" Caller="read_mem_to_stream(ap_uint&lt;128&gt;*, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 833 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:899:44" msg_body="Inlining function 'bits_to_fm(ap_uint&lt;16&gt;)' into 'read_add_mems_to_stream(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, int)'">
+        <args Callee="bits_to_fm(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 607 Column 0" Caller="read_add_mems_to_stream(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 879 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:866:45" msg_body="Inlining function 'fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'write_stream_to_mem(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)'">
-        <args Callee="fm_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 598 Column 0" Caller="write_stream_to_mem(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 854 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:758:36" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)'">
+        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 614 Column 0" Caller="curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 735 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:646:21" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)'">
-        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 610 Column 0" Caller="write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Caller-DebugLoc="File code/zero_dce.cpp Line 641 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:756:29" msg_body="Inlining function 'tanh_lut(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)'">
+        <args Callee="tanh_lut(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 144 Column 0" Caller="curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 735 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:748:17" msg_body="Inlining function 'write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)'">
-        <args Callee="write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 641 Column 0" Caller="curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 720 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:661:12" msg_body="Inlining function 'bits_to_enhance(ap_uint&lt;16&gt;)' into 'read_mem_enhance(ap_uint&lt;128&gt;*, int)'">
+        <args Callee="bits_to_enhance(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 619 Column 0" Caller="read_mem_enhance(ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 655 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:740:40" msg_body="Inlining function 'tanh_lut(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)'">
-        <args Callee="tanh_lut(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 141 Column 0" Caller="curve_to_buf(hls::stream&lt;PixelFM_t&lt;16&gt;, 0&gt;&amp;, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 720 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:650:21" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)'">
+        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 614 Column 0" Caller="write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Caller-DebugLoc="File code/zero_dce.cpp Line 645 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:657:12" msg_body="Inlining function 'bits_to_enhance(ap_uint&lt;16&gt;)' into 'read_mem_enhance(ap_uint&lt;128&gt;*, int)'">
-        <args Callee="bits_to_enhance(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 615 Column 0" Caller="read_mem_enhance(ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 651 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:246:39" msg_body="Inlining function 'read_mem_enhance(ap_uint&lt;128&gt;*, int)' into 'upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)'">
+        <args Callee="read_mem_enhance(ap_uint&lt;128&gt;*, int)" Callee-DebugLoc="File code/zero_dce.cpp Line 655 Column 0" Caller="upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 217 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:243:39" msg_body="Inlining function 'read_mem_enhance(ap_uint&lt;128&gt;*, int)' into 'upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)'">
-        <args Callee="read_mem_enhance(ap_uint&lt;128&gt;*, int)" Callee-DebugLoc="File code/zero_dce.cpp Line 651 Column 0" Caller="upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 214 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:264:17" msg_body="Inlining function 'write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)'">
+        <args Callee="write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 645 Column 0" Caller="upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 217 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:261:17" msg_body="Inlining function 'write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)'">
-        <args Callee="write_mem_enhance(ap_uint&lt;128&gt;*, int, ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 641 Column 0" Caller="upsample_curves(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 214 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:799:29" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'input_to_img_buf(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int)'">
+        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 614 Column 0" Caller="input_to_img_buf(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 779 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:774:29" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'input_to_img_buf(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int)'">
-        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 610 Column 0" Caller="input_to_img_buf(ap_uint&lt;32&gt;*, ap_uint&lt;128&gt;*, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 754 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:595:51" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)'">
+        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 614 Column 0" Caller="enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 554 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:591:51" msg_body="Inlining function 'enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)' into 'enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)'">
-        <args Callee="enhance_to_bits(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 610 Column 0" Caller="enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 550 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:579:27" msg_body="Inlining function 'bits_to_enhance(ap_uint&lt;16&gt;)' into 'enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)'">
+        <args Callee="bits_to_enhance(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 619 Column 0" Caller="enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 554 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:575:27" msg_body="Inlining function 'bits_to_enhance(ap_uint&lt;16&gt;)' into 'enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)'">
-        <args Callee="bits_to_enhance(ap_uint&lt;16&gt;)" Callee-DebugLoc="File code/zero_dce.cpp Line 615 Column 0" Caller="enhance_image(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 550 Column 0"/>
+    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:837:31" msg_body="Inlining function 'read_mem_enhance(ap_uint&lt;128&gt;*, int)' into 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)'">
+        <args Callee="read_mem_enhance(ap_uint&lt;128&gt;*, int)" Callee-DebugLoc="File code/zero_dce.cpp Line 655 Column 0" Caller="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 819 Column 0"/>
     </msg>
-    <msg msg_groups="CODE_UNSUPPORTED" msg_id="214-131" msg_severity="INFO" msg_loc="code/zero_dce.cpp:812:31" msg_body="Inlining function 'read_mem_enhance(ap_uint&lt;128&gt;*, int)' into 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)'">
-        <args Callee="read_mem_enhance(ap_uint&lt;128&gt;*, int)" Callee-DebugLoc="File code/zero_dce.cpp Line 651 Column 0" Caller="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 794 Column 0"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:795:27" msg_body="Loop 'VITIS_LOOP_795_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_795_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:770:27" msg_body="Loop 'VITIS_LOOP_770_2' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_770_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:244:20" msg_body="Loop 'VITIS_LOOP_244_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_244_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:241:20" msg_body="Loop 'VITIS_LOOP_241_3' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_241_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:261:31" msg_body="Loop 'VITIS_LOOP_261_5' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_261_5"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:258:31" msg_body="Loop 'VITIS_LOOP_258_5' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_258_5"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:750:27" msg_body="Loop 'VITIS_LOOP_750_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_750_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:747:20" msg_body="Loop 'VITIS_LOOP_747_5' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_747_5"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:763:35" msg_body="Loop 'VITIS_LOOP_763_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_763_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:881:27" msg_body="Loop 'VITIS_LOOP_881_2' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_881_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:891:27" msg_body="Loop 'VITIS_LOOP_891_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_891_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:862:27" msg_body="Loop 'VITIS_LOOP_862_2' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_862_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:896:27" msg_body="Loop 'VITIS_LOOP_896_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_896_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:865:27" msg_body="Loop 'VITIS_LOOP_865_3' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_865_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:698:31" msg_body="Loop 'VITIS_LOOP_698_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_698_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:690:31" msg_body="Loop 'VITIS_LOOP_690_2' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_690_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:673:31" msg_body="Loop 'VITIS_LOOP_673_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_673_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:698:31" msg_body="Loop 'VITIS_LOOP_698_3' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_698_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:679:27" msg_body="Loop 'VITIS_LOOP_679_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_679_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:705:20" msg_body="Loop 'VITIS_LOOP_705_4' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_705_4"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:866:27" msg_body="Loop 'VITIS_LOOP_866_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_866_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:841:27" msg_body="Loop 'VITIS_LOOP_841_2' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_841_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:870:27" msg_body="Loop 'VITIS_LOOP_870_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_870_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="code/zero_dce.cpp:845:27" msg_body="Loop 'VITIS_LOOP_845_3' is marked as complete unroll implied by the pipeline pragma">
-        <args LoopName="VITIS_LOOP_845_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:779:0" msg_body="Unrolling loop 'VITIS_LOOP_795_2' (code/zero_dce.cpp:795:27) in function 'input_to_img_buf' completely with a factor of 3">
+        <args Factor="3" LoopLoc="code/zero_dce.cpp:795:27" LoopName="VITIS_LOOP_795_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:754:0" msg_body="Unrolling loop 'VITIS_LOOP_770_2' (code/zero_dce.cpp:770:27) in function 'input_to_img_buf' completely with a factor of 3">
-        <args Factor="3" LoopLoc="code/zero_dce.cpp:770:27" LoopName="VITIS_LOOP_770_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:217:0" msg_body="Unrolling loop 'VITIS_LOOP_261_5' (code/zero_dce.cpp:261:31) in function 'upsample_curves' completely with a factor of 3">
+        <args Factor="3" LoopLoc="code/zero_dce.cpp:261:31" LoopName="VITIS_LOOP_261_5"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:214:0" msg_body="Unrolling loop 'VITIS_LOOP_258_5' (code/zero_dce.cpp:258:31) in function 'upsample_curves' completely with a factor of 3">
-        <args Factor="3" LoopLoc="code/zero_dce.cpp:258:31" LoopName="VITIS_LOOP_258_5"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:735:0" msg_body="Unrolling loop 'VITIS_LOOP_750_2' (code/zero_dce.cpp:750:27) in function 'curve_to_buf' completely with a factor of 3">
+        <args Factor="3" LoopLoc="code/zero_dce.cpp:750:27" LoopName="VITIS_LOOP_750_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:875:0" msg_body="Unrolling loop 'VITIS_LOOP_881_2' (code/zero_dce.cpp:881:27) in function 'concat_op' completely with a factor of 16">
-        <args Factor="16" LoopLoc="code/zero_dce.cpp:881:27" LoopName="VITIS_LOOP_881_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:735:0" msg_body="Unrolling loop 'VITIS_LOOP_763_3' (code/zero_dce.cpp:763:35) in function 'curve_to_buf' completely with a factor of 8">
+        <args Factor="8" LoopLoc="code/zero_dce.cpp:763:35" LoopName="VITIS_LOOP_763_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:854:0" msg_body="Unrolling loop 'VITIS_LOOP_862_2' (code/zero_dce.cpp:862:27) in function 'write_stream_to_mem' completely with a factor of 8">
-        <args Factor="8" LoopLoc="code/zero_dce.cpp:862:27" LoopName="VITIS_LOOP_862_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:879:0" msg_body="Unrolling loop 'VITIS_LOOP_891_2' (code/zero_dce.cpp:891:27) in function 'read_add_mems_to_stream' completely with a factor of 8">
+        <args Factor="8" LoopLoc="code/zero_dce.cpp:891:27" LoopName="VITIS_LOOP_891_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:854:0" msg_body="Unrolling loop 'VITIS_LOOP_865_3' (code/zero_dce.cpp:865:27) in function 'write_stream_to_mem' completely with a factor of 8">
-        <args Factor="8" LoopLoc="code/zero_dce.cpp:865:27" LoopName="VITIS_LOOP_865_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:879:0" msg_body="Unrolling loop 'VITIS_LOOP_896_3' (code/zero_dce.cpp:896:27) in function 'read_add_mems_to_stream' completely with a factor of 8">
+        <args Factor="8" LoopLoc="code/zero_dce.cpp:896:27" LoopName="VITIS_LOOP_896_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:663:0" msg_body="Unrolling loop 'VITIS_LOOP_705_4' (code/zero_dce.cpp:705:20) in function 'fused_conv_block' completely with a factor of 16">
-        <args Factor="16" LoopLoc="code/zero_dce.cpp:705:20" LoopName="VITIS_LOOP_705_4"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:689:0" msg_body="Unrolling loop 'VITIS_LOOP_698_2' (code/zero_dce.cpp:698:31) in function 'write_and_store_ddr' completely with a factor of 8">
+        <args Factor="8" LoopLoc="code/zero_dce.cpp:698:31" LoopName="VITIS_LOOP_698_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:833:0" msg_body="Unrolling loop 'VITIS_LOOP_841_2' (code/zero_dce.cpp:841:27) in function 'read_mem_to_stream' completely with a factor of 8">
-        <args Factor="8" LoopLoc="code/zero_dce.cpp:841:27" LoopName="VITIS_LOOP_841_2"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:666:0" msg_body="Unrolling loop 'VITIS_LOOP_679_3' (code/zero_dce.cpp:679:27) in function 'activation_and_pack' completely with a factor of 16">
+        <args Factor="16" LoopLoc="code/zero_dce.cpp:679:27" LoopName="VITIS_LOOP_679_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:833:0" msg_body="Unrolling loop 'VITIS_LOOP_845_3' (code/zero_dce.cpp:845:27) in function 'read_mem_to_stream' completely with a factor of 8">
-        <args Factor="8" LoopLoc="code/zero_dce.cpp:845:27" LoopName="VITIS_LOOP_845_3"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:858:0" msg_body="Unrolling loop 'VITIS_LOOP_866_2' (code/zero_dce.cpp:866:27) in function 'read_mem_to_stream' completely with a factor of 8">
+        <args Factor="8" LoopLoc="code/zero_dce.cpp:866:27" LoopName="VITIS_LOOP_866_2"/>
     </msg>
-    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="code/zero_dce.cpp:971:0" msg_body="Inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)' into 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
-        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)" Callee-DebugLoc="File code/zero_dce.cpp Line 794 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 971 Column 0"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:858:0" msg_body="Unrolling loop 'VITIS_LOOP_870_3' (code/zero_dce.cpp:870:27) in function 'read_mem_to_stream' completely with a factor of 8">
+        <args Factor="8" LoopLoc="code/zero_dce.cpp:870:27" LoopName="VITIS_LOOP_870_3"/>
     </msg>
-    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:220:15" msg_body="Applying array_partition to 'line_buf': Complete partitioning on dimension 2.">
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="code/zero_dce.cpp:1012:0" msg_body="Inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)' into 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
+        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)" Callee-DebugLoc="File code/zero_dce.cpp Line 819 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 1012 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:666:0" msg_body="Unrolling loop 'VITIS_LOOP_673_2' (code/zero_dce.cpp:673:31) in function 'activation_and_pack' completely with a factor of 16">
+        <args Factor="16" LoopLoc="code/zero_dce.cpp:673:31" LoopName="VITIS_LOOP_673_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:740:17" msg_body="Applying array_partition to 'pack_buf': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="pack_buf"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:223:15" msg_body="Applying array_partition to 'line_buf': Complete partitioning on dimension 2.">
         <args Dim="2" Mode="Complete" UOName="line_buf"/>
     </msg>
-    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:759:17" msg_body="Applying array_partition to 'chunks': Complete partitioning on dimension 1.">
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:784:17" msg_body="Applying array_partition to 'chunks': Complete partitioning on dimension 1.">
         <args Dim="1" Mode="Complete" UOName="chunks"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:895:25" msg_body="Aggregating fifo (hls::stream) variable 's_in' with compact=bit mode in 256-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:720:25" msg_body="Aggregating fifo (hls::stream) variable 'temp_s1' with compact=bit mode in 256-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="temp_s1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:723:25" msg_body="Aggregating fifo (hls::stream) variable 'temp_s2' with compact=bit mode in 256-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="temp_s2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:947:25" msg_body="Aggregating fifo (hls::stream) variable 's_in' with compact=bit mode in 256-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_in"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:896:28" msg_body="Aggregating fifo (hls::stream) variable 's_out' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_out"/>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:948:28" msg_body="Aggregating fifo (hls::stream) variable 's_comp' with compact=bit mode in 256-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_comp"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:918:25" msg_body="Aggregating fifo (hls::stream) variable 's_main' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_main"/>
-    </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:919:28" msg_body="Aggregating fifo (hls::stream) variable 's_skip' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_skip"/>
-    </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:920:28" msg_body="Aggregating fifo (hls::stream) variable 's_sum' with compact=bit mode in 256-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:972:25" msg_body="Aggregating fifo (hls::stream) variable 's_sum' with compact=bit mode in 256-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_sum"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:921:28" msg_body="Aggregating fifo (hls::stream) variable 's_out' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_out"/>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:973:28" msg_body="Aggregating fifo (hls::stream) variable 's_comp' with compact=bit mode in 256-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_comp"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:948:25" msg_body="Aggregating fifo (hls::stream) variable 's_main' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_main"/>
-    </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:949:28" msg_body="Aggregating fifo (hls::stream) variable 's_skip' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_skip"/>
-    </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:950:28" msg_body="Aggregating fifo (hls::stream) variable 's_sum' with compact=bit mode in 256-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:997:25" msg_body="Aggregating fifo (hls::stream) variable 's_sum' with compact=bit mode in 256-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_sum"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:951:28" msg_body="Aggregating fifo (hls::stream) variable 's_curve_pw' with compact=bit mode in 256-bits">
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:998:28" msg_body="Aggregating fifo (hls::stream) variable 's_curve_pw' with compact=bit mode in 256-bits">
         <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="s_curve_pw"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:668:25" msg_body="Aggregating fifo (hls::stream) variable 'temp_stream' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="temp_stream"/>
+    <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="code/zero_dce.cpp:841:29" msg_body="Automatically inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
+        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const" Callee-DebugLoc="File code/zero_dce.cpp Line 824 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 1012 Column 0"/>
     </msg>
-    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="code/zero_dce.cpp:672:25" msg_body="Aggregating fifo (hls::stream) variable 'temp_stream2' with compact=bit mode in 256-bits">
-        <args AggregateTypeName="compact=bit" Bitwidth="256" HwTyName="fifo (hls::stream)" Name="temp_stream2"/>
+    <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="code/zero_dce.cpp:842:29" msg_body="Automatically inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
+        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const" Callee-DebugLoc="File code/zero_dce.cpp Line 824 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 1012 Column 0"/>
     </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="code/zero_dce.cpp:663:0" msg_body="Unrolling loop 'VITIS_LOOP_690_2' (code/zero_dce.cpp:690:31) in function 'fused_conv_block' completely with a factor of 16">
-        <args Factor="16" LoopLoc="code/zero_dce.cpp:690:31" LoopName="VITIS_LOOP_690_2"/>
+    <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="code/zero_dce.cpp:843:29" msg_body="Automatically inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
+        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const" Callee-DebugLoc="File code/zero_dce.cpp Line 824 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 1012 Column 0"/>
     </msg>
-    <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="code/zero_dce.cpp:816:29" msg_body="Automatically inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
-        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const" Callee-DebugLoc="File code/zero_dce.cpp Line 799 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 971 Column 0"/>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-437" msg_severity="INFO" msg_loc="code/zero_dce.cpp:179:27" msg_body="Automatically disabling loop flattening for loop 'VITIS_LOOP_179_2'.">
+        <args LoopName="VITIS_LOOP_179_2"/>
     </msg>
-    <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="code/zero_dce.cpp:817:29" msg_body="Automatically inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
-        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const" Callee-DebugLoc="File code/zero_dce.cpp Line 799 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 971 Column 0"/>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="code/zero_dce.cpp:179:27" msg_body="loop_flatten 0 1 downsample_12x code/zero_dce.cpp:179:27VITIS_LOOP_179_2 code/zero_dce.cpp:179:27">
+        <args LoopLoc="code/zero_dce.cpp:179:27" LoopLoc-DebugLoc="File code/zero_dce.cpp Line 179 Column 27" LoopName="VITIS_LOOP_179_2" PragmaFunction="downsample_12x" PragmaIsAuto="1" PragmaOptions="0" PragmaSrcLoc="code/zero_dce.cpp:179:27" PragmaSrcLoc-DebugLoc="File code/zero_dce.cpp Line 179 Column 27" PragmaType="loop_flatten"/>
     </msg>
-    <msg msg_groups="AUTOMATION" msg_id="214-364" msg_severity="INFO" msg_loc="code/zero_dce.cpp:818:29" msg_body="Automatically inlining function 'output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const' to improve effectiveness of pipeline pragma in function 'upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)'">
-        <args Callee="output_from_buf(ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, int, int)::$_0::operator()(ap_fixed&lt;16, 8, (ap_q_mode)0, (ap_o_mode)0, 0&gt;) const" Callee-DebugLoc="File code/zero_dce.cpp Line 799 Column 0" Caller="upsample_and_enhance(ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;128&gt;*, ap_uint&lt;32&gt;*, ap_uint&lt;32&gt;*, int, int, int, int)" Caller-DebugLoc="File code/zero_dce.cpp Line 971 Column 0"/>
-    </msg>
-    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-437" msg_severity="INFO" msg_loc="code/zero_dce.cpp:176:27" msg_body="Automatically disabling loop flattening for loop 'VITIS_LOOP_176_2'.">
-        <args LoopName="VITIS_LOOP_176_2"/>
-    </msg>
-    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="code/zero_dce.cpp:176:27" msg_body="loop_flatten 0 1 downsample_12x code/zero_dce.cpp:176:27VITIS_LOOP_176_2 code/zero_dce.cpp:176:27">
-        <args LoopLoc="code/zero_dce.cpp:176:27" LoopLoc-DebugLoc="File code/zero_dce.cpp Line 176 Column 27" LoopName="VITIS_LOOP_176_2" PragmaFunction="downsample_12x" PragmaIsAuto="1" PragmaOptions="0" PragmaSrcLoc="code/zero_dce.cpp:176:27" PragmaSrcLoc-DebugLoc="File code/zero_dce.cpp Line 176 Column 27" PragmaType="loop_flatten"/>
-    </msg>
-    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="code/zero_dce.cpp:686:19" msg_body="Automatically partitioning array 'p' dimension 1 completely based on constant index.">
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-449" msg_severity="INFO" msg_loc="code/zero_dce.cpp:670:12" msg_body="Automatically partitioning array 'p' dimension 1 completely based on constant index.">
         <args Dim="1" Value="p"/>
     </msg>
-    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="code/zero_dce.cpp:686:19" msg_body="array_partition dim=1 type=complete  variable=p 1 fused_conv_block code/zero_dce.cpp:686:19 p">
-        <args PragmaFunction="fused_conv_block" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=p" PragmaType="array_partition" VarName="p" varLoc="code/zero_dce.cpp:686:19"/>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="code/zero_dce.cpp:670:12" msg_body="array_partition dim=1 type=complete  variable=p 1 activation_and_pack code/zero_dce.cpp:670:12 p">
+        <args PragmaFunction="activation_and_pack" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=p" PragmaType="array_partition" VarName="p" varLoc="code/zero_dce.cpp:670:12"/>
     </msg>
-    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="code/zero_dce.cpp:686:19" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'p' due to pipeline pragma">
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="code/zero_dce.cpp:670:12" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'p' due to pipeline pragma">
         <args Dim="1" Mode="complete" Name="p" PragmaType="array_partition"/>
     </msg>
-    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="code/zero_dce.cpp:734:23" msg_body="array_partition dim=1 type=complete  variable=p 1 curve_to_buf code/zero_dce.cpp:734:23 code/zero_dce.cpp:736:9p">
-        <args PragmaFunction="curve_to_buf" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=p" PragmaSrcLoc="code/zero_dce.cpp:736:9" PragmaSrcLoc-DebugLoc="File code/zero_dce.cpp Line 736 Column 9" PragmaType="array_partition" VarName="p" varLoc="code/zero_dce.cpp:734:23"/>
-    </msg>
-    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="code/zero_dce.cpp:736:9" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'p' due to pipeline pragma">
-        <args Dim="1" Mode="complete" Name="p" PragmaType="array_partition"/>
-    </msg>
-    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:686:19" msg_body="Applying array_partition to 'p': Complete partitioning on dimension 1.">
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:670:12" msg_body="Applying array_partition to 'p': Complete partitioning on dimension 1.">
         <args Dim="1" Mode="Complete" UOName="p"/>
     </msg>
-    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="code/zero_dce.cpp:734:23" msg_body="Applying array_partition to 'p': Complete partitioning on dimension 1.">
-        <args Dim="1" Mode="Complete" UOName="p"/>
-    </msg>
-    <msg msg_groups="PRAGMA_ALLOCATION" msg_id="214-209" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:1038:9" msg_body="Ignoring ALLOCATION pragma, because the corresponding call is removed"/>
-    <msg msg_groups="PRAGMA_MISC" msg_id="214-455" msg_severity="INFO" msg_loc="code/zero_dce.cpp:685:23" msg_body="Changing loop 'fused_conv_block_Loop_VITIS_LOOP_685_1_proc' (code/zero_dce.cpp:685:23) to a process function for dataflow in function 'fused_conv_block'">
-        <args LoopLoc="code/zero_dce.cpp:685:23" LoopName="fused_conv_block_Loop_VITIS_LOOP_685_1_proc" Name="fused_conv_block"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-187" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:241:20" msg_body="Cannot unroll loop 'VITIS_LOOP_241_3' (code/zero_dce.cpp:241:20) in function 'upsample_curves' as it has a variable trip count">
-        <args LoopLoc="code/zero_dce.cpp:241:20" LoopName="VITIS_LOOP_241_3"/>
-    </msg>
-    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-187" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:747:20" msg_body="Cannot unroll loop 'VITIS_LOOP_747_5' (code/zero_dce.cpp:747:20) in function 'curve_to_buf' as it has a variable trip count">
-        <args LoopLoc="code/zero_dce.cpp:747:20" LoopName="VITIS_LOOP_747_5"/>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-187" msg_severity="WARNING" msg_loc="code/zero_dce.cpp:244:20" msg_body="Cannot unroll loop 'VITIS_LOOP_244_3' (code/zero_dce.cpp:244:20) in function 'upsample_curves' as it has a variable trip count">
+        <args LoopLoc="code/zero_dce.cpp:244:20" LoopName="VITIS_LOOP_244_3"/>
     </msg>
 </xilinx:hls_fe_msgs>
 

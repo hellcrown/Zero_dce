@@ -3,79 +3,79 @@
 
 <trans_list>
 
-<trans id="53" from="1" to="2">
+<trans id="52" from="1" to="2">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="54" from="2" to="3">
+<trans id="53" from="2" to="3">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="55" from="3" to="4">
+<trans id="54" from="3" to="4">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="56" from="4" to="5">
+<trans id="55" from="4" to="5">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="57" from="5" to="6">
+<trans id="56" from="5" to="6">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="58" from="6" to="7">
+<trans id="57" from="6" to="7">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="59" from="7" to="8">
+<trans id="58" from="7" to="8">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="60" from="8" to="9">
+<trans id="59" from="8" to="9">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="61" from="9" to="10">
+<trans id="60" from="9" to="10">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="62" from="10" to="11">
+<trans id="61" from="10" to="11">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="63" from="11" to="12">
+<trans id="62" from="11" to="12">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="64" from="12" to="13">
+<trans id="63" from="12" to="13">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 </trans>
 
-<trans id="65" from="13" to="14">
+<trans id="64" from="13" to="14">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
@@ -95,7 +95,7 @@
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="13" bw="11" op_0_bw="11" op_1_bw="11">
+<Node id="12" bw="11" op_0_bw="11" op_1_bw="11">
 <![CDATA[
 entry:0 %high_w_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %high_w
 
@@ -110,7 +110,7 @@ entry:0 %high_w_read = read i11 @_ssdm_op_Read.ap_auto.i11, i11 %high_w
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="14" bw="10" op_0_bw="10" op_1_bw="10">
+<Node id="13" bw="10" op_0_bw="10" op_1_bw="10">
 <![CDATA[
 entry:1 %high_h_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %high_h
 
@@ -125,7 +125,7 @@ entry:1 %high_h_read = read i10 @_ssdm_op_Read.ap_auto.i10, i10 %high_h
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="15" bw="31" op_0_bw="31" op_1_bw="31">
+<Node id="14" bw="31" op_0_bw="31" op_1_bw="31">
 <![CDATA[
 entry:2 %low_w_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_w
 
@@ -140,7 +140,7 @@ entry:2 %low_w_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_w
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="16" bw="31" op_0_bw="31" op_1_bw="31">
+<Node id="15" bw="31" op_0_bw="31" op_1_bw="31">
 <![CDATA[
 entry:3 %low_h_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_h
 
@@ -155,7 +155,7 @@ entry:3 %low_h_read = read i31 @_ssdm_op_Read.ap_auto.i31, i31 %low_h
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="20" bw="64" op_0_bw="64" op_1_bw="64">
+<Node id="19" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
 entry:7 %curve_high_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_high
 
@@ -170,7 +170,7 @@ entry:7 %curve_high_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_high
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="21" bw="64" op_0_bw="64" op_1_bw="64">
+<Node id="20" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
 entry:8 %curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low
 
@@ -185,12 +185,12 @@ entry:8 %curve_low_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %curve_low
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="28" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="31" op_6_bw="31" op_7_bw="10" op_8_bw="11">
+<Node id="26" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="31" op_5_bw="31" op_6_bw="10" op_7_bw="11">
 <![CDATA[
-entry:15 %call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
+entry:14 %call_ln1016 = call void @upsample_curves, i128 %gmem2, i64 %curve_low_read, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln975"/></StgValue>
+<StgValue><ssdm name="call_ln1016"/></StgValue>
 </operation>
 </state>
 
@@ -203,12 +203,12 @@ entry:15 %call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_r
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="22" bw="20" op_0_bw="10">
+<Node id="21" bw="20" op_0_bw="10">
 <![CDATA[
-entry:9 %zext_ln973 = zext i10 %high_h_read
+entry:9 %zext_ln1014 = zext i10 %high_h_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln973"/></StgValue>
+<StgValue><ssdm name="zext_ln1014"/></StgValue>
 </operation>
 
 <operation id="23" st_id="2" stage="1" lat="1">
@@ -218,12 +218,12 @@ entry:9 %zext_ln973 = zext i10 %high_h_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="23" bw="20" op_0_bw="11">
+<Node id="22" bw="20" op_0_bw="11">
 <![CDATA[
-entry:10 %zext_ln973_1 = zext i11 %high_w_read
+entry:10 %zext_ln1014_1 = zext i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln973_1"/></StgValue>
+<StgValue><ssdm name="zext_ln1014_1"/></StgValue>
 </operation>
 
 <operation id="24" st_id="2" stage="1" lat="1">
@@ -233,12 +233,12 @@ entry:10 %zext_ln973_1 = zext i11 %high_w_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="27" bw="20" op_0_bw="20" op_1_bw="20">
+<Node id="25" bw="20" op_0_bw="20" op_1_bw="20">
 <![CDATA[
-entry:14 %mul_ln973 = mul i20 %zext_ln973_1, i20 %zext_ln973
+entry:13 %mul_ln1014 = mul i20 %zext_ln1014_1, i20 %zext_ln1014
 
 ]]></Node>
-<StgValue><ssdm name="mul_ln973"/></StgValue>
+<StgValue><ssdm name="mul_ln1014"/></StgValue>
 </operation>
 
 <operation id="25" st_id="2" stage="1" lat="2">
@@ -248,12 +248,12 @@ entry:14 %mul_ln973 = mul i20 %zext_ln973_1, i20 %zext_ln973
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="28" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="31" op_6_bw="31" op_7_bw="10" op_8_bw="11">
+<Node id="26" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="31" op_5_bw="31" op_6_bw="10" op_7_bw="11">
 <![CDATA[
-entry:15 %call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_read, i128 %gmem2, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
+entry:14 %call_ln1016 = call void @upsample_curves, i128 %gmem2, i64 %curve_low_read, i64 %curve_high_read, i31 %low_h_read, i31 %low_w_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln975"/></StgValue>
+<StgValue><ssdm name="call_ln1016"/></StgValue>
 </operation>
 </state>
 
@@ -266,7 +266,7 @@ entry:15 %call_ln975 = call void @upsample_curves, i128 %gmem1, i64 %curve_low_r
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="18" bw="64" op_0_bw="64" op_1_bw="64">
+<Node id="17" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
 entry:5 %in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img
 
@@ -281,7 +281,7 @@ entry:5 %in_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %in_img
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="19" bw="64" op_0_bw="64" op_1_bw="64">
+<Node id="18" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
 entry:6 %img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf
 
@@ -296,12 +296,12 @@ entry:6 %img_buf_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %img_buf
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="29" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="20" op_6_bw="0" op_7_bw="0">
+<Node id="27" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="20" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:16 %call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973
+entry:15 %call_ln1017 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln1014
 
 ]]></Node>
-<StgValue><ssdm name="call_ln976"/></StgValue>
+<StgValue><ssdm name="call_ln1017"/></StgValue>
 </operation>
 </state>
 
@@ -314,12 +314,12 @@ entry:16 %call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="29" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="20" op_6_bw="0" op_7_bw="0">
+<Node id="27" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="64" op_3_bw="128" op_4_bw="64" op_5_bw="20" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:16 %call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln973
+entry:15 %call_ln1017 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read, i128 %gmem2, i64 %img_buf_read, i20 %mul_ln1014
 
 ]]></Node>
-<StgValue><ssdm name="call_ln976"/></StgValue>
+<StgValue><ssdm name="call_ln1017"/></StgValue>
 </operation>
 </state>
 
@@ -332,12 +332,12 @@ entry:16 %call_ln976 = call void @input_to_img_buf, i32 %gmem0, i64 %in_img_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="30" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="10" op_5_bw="11" op_6_bw="0" op_7_bw="0">
+<Node id="28" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="10" op_5_bw="11" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:17 %call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
+entry:16 %call_ln1018 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln977"/></StgValue>
+<StgValue><ssdm name="call_ln1018"/></StgValue>
 </operation>
 </state>
 
@@ -350,12 +350,12 @@ entry:17 %call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read,
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="30" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="10" op_5_bw="11" op_6_bw="0" op_7_bw="0">
+<Node id="28" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="64" op_3_bw="64" op_4_bw="10" op_5_bw="11" op_6_bw="0" op_7_bw="0">
 <![CDATA[
-entry:17 %call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
+entry:16 %call_ln1018 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read, i64 %curve_high_read, i10 %high_h_read, i11 %high_w_read
 
 ]]></Node>
-<StgValue><ssdm name="call_ln977"/></StgValue>
+<StgValue><ssdm name="call_ln1018"/></StgValue>
 </operation>
 
 <operation id="32" st_id="6" stage="1" lat="1">
@@ -365,9 +365,9 @@ entry:17 %call_ln977 = call void @enhance_image, i128 %gmem2, i64 %img_buf_read,
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="31" bw="21" op_0_bw="11">
+<Node id="29" bw="21" op_0_bw="11">
 <![CDATA[
-entry:18 %high_w_cast1 = zext i11 %high_w_read
+entry:17 %high_w_cast1 = zext i11 %high_w_read
 
 ]]></Node>
 <StgValue><ssdm name="high_w_cast1"/></StgValue>
@@ -380,12 +380,12 @@ entry:18 %high_w_cast1 = zext i11 %high_w_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="32" bw="21" op_0_bw="10">
+<Node id="30" bw="21" op_0_bw="10">
 <![CDATA[
-entry:19 %zext_ln807 = zext i10 %high_h_read
+entry:18 %zext_ln832 = zext i10 %high_h_read
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln807"/></StgValue>
+<StgValue><ssdm name="zext_ln832"/></StgValue>
 </operation>
 
 <operation id="34" st_id="6" stage="1" lat="1">
@@ -395,12 +395,12 @@ entry:19 %zext_ln807 = zext i10 %high_h_read
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="33" bw="21" op_0_bw="21" op_1_bw="21">
+<Node id="31" bw="21" op_0_bw="21" op_1_bw="21">
 <![CDATA[
-entry:20 %mul_ln807 = mul i21 %high_w_cast1, i21 %zext_ln807
+entry:19 %mul_ln832 = mul i21 %high_w_cast1, i21 %zext_ln832
 
 ]]></Node>
-<StgValue><ssdm name="mul_ln807"/></StgValue>
+<StgValue><ssdm name="mul_ln832"/></StgValue>
 </operation>
 
 <operation id="35" st_id="6" stage="1" lat="1">
@@ -410,12 +410,12 @@ entry:20 %mul_ln807 = mul i21 %high_w_cast1, i21 %zext_ln807
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="34" bw="20" op_0_bw="21">
+<Node id="32" bw="20" op_0_bw="21">
 <![CDATA[
-entry:21 %trunc_ln807 = trunc i21 %mul_ln807
+entry:20 %trunc_ln832 = trunc i21 %mul_ln832
 
 ]]></Node>
-<StgValue><ssdm name="trunc_ln807"/></StgValue>
+<StgValue><ssdm name="trunc_ln832"/></StgValue>
 </operation>
 </state>
 
@@ -428,7 +428,7 @@ entry:21 %trunc_ln807 = trunc i21 %mul_ln807
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="17" bw="64" op_0_bw="64" op_1_bw="64">
+<Node id="16" bw="64" op_0_bw="64" op_1_bw="64">
 <![CDATA[
 entry:4 %out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img
 
@@ -443,12 +443,12 @@ entry:4 %out_img_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %out_img
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="35" bw="64" op_0_bw="21">
+<Node id="33" bw="64" op_0_bw="21">
 <![CDATA[
-entry:22 %zext_ln807_1 = zext i21 %mul_ln807
+entry:21 %zext_ln832_1 = zext i21 %mul_ln832
 
 ]]></Node>
-<StgValue><ssdm name="zext_ln807_1"/></StgValue>
+<StgValue><ssdm name="zext_ln832_1"/></StgValue>
 </operation>
 
 <operation id="38" st_id="7" stage="1" lat="1">
@@ -458,9 +458,9 @@ entry:22 %zext_ln807_1 = zext i21 %mul_ln807
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="36" bw="62" op_0_bw="62" op_1_bw="64" op_2_bw="32" op_3_bw="32">
+<Node id="34" bw="62" op_0_bw="62" op_1_bw="64" op_2_bw="32" op_3_bw="32">
 <![CDATA[
-entry:23 %trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %out_img_read, i32 2, i32 63
+entry:22 %trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %out_img_read, i32 2, i32 63
 
 ]]></Node>
 <StgValue><ssdm name="trunc_ln"/></StgValue>
@@ -473,12 +473,12 @@ entry:23 %trunc_ln = partselect i62 @_ssdm_op_PartSelect.i62.i64.i32.i32, i64 %o
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="37" bw="64" op_0_bw="62">
+<Node id="35" bw="64" op_0_bw="62">
 <![CDATA[
-entry:24 %sext_ln807 = sext i62 %trunc_ln
+entry:23 %sext_ln832 = sext i62 %trunc_ln
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln807"/></StgValue>
+<StgValue><ssdm name="sext_ln832"/></StgValue>
 </operation>
 
 <operation id="40" st_id="7" stage="1" lat="1">
@@ -488,9 +488,9 @@ entry:24 %sext_ln807 = sext i62 %trunc_ln
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="38" bw="32" op_0_bw="32" op_1_bw="64">
+<Node id="36" bw="32" op_0_bw="32" op_1_bw="64">
 <![CDATA[
-entry:25 %gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln807
+entry:24 %gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln832
 
 ]]></Node>
 <StgValue><ssdm name="gmem0_addr"/></StgValue>
@@ -503,12 +503,12 @@ entry:25 %gmem0_addr = getelementptr i32 %gmem0, i64 %sext_ln807
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="64" op_3_bw="0">
+<Node id="37" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="64" op_3_bw="0">
 <![CDATA[
-entry:26 %empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln807_1
+entry:25 %empty_100 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr, i64 %zext_ln832_1
 
 ]]></Node>
-<StgValue><ssdm name="empty_95"/></StgValue>
+<StgValue><ssdm name="empty_100"/></StgValue>
 </operation>
 </state>
 
@@ -521,12 +521,12 @@ entry:26 %empty_95 = writereq i1 @_ssdm_op_WriteReq.m_axi.p1i32, i32 %gmem0_addr
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="40" bw="0" op_0_bw="0" op_1_bw="20" op_2_bw="32" op_3_bw="62" op_4_bw="11" op_5_bw="11" op_6_bw="64" op_7_bw="128" op_8_bw="0" op_9_bw="0" op_10_bw="0">
+<Node id="38" bw="0" op_0_bw="0" op_1_bw="20" op_2_bw="32" op_3_bw="62" op_4_bw="11" op_5_bw="11" op_6_bw="64" op_7_bw="128" op_8_bw="0" op_9_bw="0" op_10_bw="0">
 <![CDATA[
-entry:27 %call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
+entry:26 %call_ln832 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2, i20 %trunc_ln832, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln807"/></StgValue>
+<StgValue><ssdm name="call_ln832"/></StgValue>
 </operation>
 </state>
 
@@ -539,12 +539,12 @@ entry:27 %call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="40" bw="0" op_0_bw="0" op_1_bw="20" op_2_bw="32" op_3_bw="62" op_4_bw="11" op_5_bw="11" op_6_bw="64" op_7_bw="128" op_8_bw="0" op_9_bw="0" op_10_bw="0">
+<Node id="38" bw="0" op_0_bw="0" op_1_bw="20" op_2_bw="32" op_3_bw="62" op_4_bw="11" op_5_bw="11" op_6_bw="64" op_7_bw="128" op_8_bw="0" op_9_bw="0" op_10_bw="0">
 <![CDATA[
-entry:27 %call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2, i20 %trunc_ln807, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
+entry:26 %call_ln832 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2, i20 %trunc_ln832, i32 %gmem0, i62 %trunc_ln, i11 %high_w_read, i11 %high_w_read, i64 %img_buf_read, i128 %gmem2
 
 ]]></Node>
-<StgValue><ssdm name="call_ln807"/></StgValue>
+<StgValue><ssdm name="call_ln832"/></StgValue>
 </operation>
 </state>
 
@@ -557,12 +557,12 @@ entry:27 %call_ln807 = call void @upsample_and_enhance_Pipeline_VITIS_LOOP_807_1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
+<Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
 <![CDATA[
-entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
+entry:27 %empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
 
 ]]></Node>
-<StgValue><ssdm name="empty_96"/></StgValue>
+<StgValue><ssdm name="empty_101"/></StgValue>
 </operation>
 </state>
 
@@ -575,12 +575,12 @@ entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_ad
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
+<Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
 <![CDATA[
-entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
+entry:27 %empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
 
 ]]></Node>
-<StgValue><ssdm name="empty_96"/></StgValue>
+<StgValue><ssdm name="empty_101"/></StgValue>
 </operation>
 </state>
 
@@ -593,12 +593,12 @@ entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_ad
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
+<Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
 <![CDATA[
-entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
+entry:27 %empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
 
 ]]></Node>
-<StgValue><ssdm name="empty_96"/></StgValue>
+<StgValue><ssdm name="empty_101"/></StgValue>
 </operation>
 </state>
 
@@ -611,12 +611,12 @@ entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_ad
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
+<Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
 <![CDATA[
-entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
+entry:27 %empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
 
 ]]></Node>
-<StgValue><ssdm name="empty_96"/></StgValue>
+<StgValue><ssdm name="empty_101"/></StgValue>
 </operation>
 </state>
 
@@ -629,9 +629,9 @@ entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_ad
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="24" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<Node id="23" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_35, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem2, void @empty_48, i32 0, i32 0, void @empty_7, i32 0, i32 28800, void @empty_19, void @empty_21, void @empty_7, i32 16, i32 16, i32 16, i32 16, void @empty_7, void @empty_7, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
@@ -644,57 +644,42 @@ entry:11 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="25" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
+<Node id="24" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
 <![CDATA[
-entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i128 %gmem1, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 153600, void @empty_26, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
+entry:12 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_48, i32 0, i32 0, void @empty_7, i32 0, i32 345600, void @empty_22, void @empty_21, void @empty_7, i32 16, i32 16, i32 16, i32 16, void @empty_7, void @empty_7, i32 4294967295, i32 0, i32 0
 
 ]]></Node>
 <StgValue><ssdm name="specinterface_ln0"/></StgValue>
 </operation>
 
-<operation id="50" st_id="14" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="26" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32">
-<![CDATA[
-entry:13 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %gmem0, void @empty_41, i32 0, i32 0, void @empty_11, i32 0, i32 345600, void @empty_12, void @empty_13, void @empty_11, i32 16, i32 16, i32 16, i32 16, void @empty_11, void @empty_11, i32 4294967295, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln0"/></StgValue>
-</operation>
-
-<operation id="51" st_id="14" stage="1" lat="5">
+<operation id="50" st_id="14" stage="1" lat="5">
 <core>m_axi</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
+<Node id="39" bw="1" op_0_bw="1" op_1_bw="32" op_2_bw="0">
 <![CDATA[
-entry:28 %empty_96 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
+entry:27 %empty_101 = writeresp i1 @_ssdm_op_WriteResp.m_axi.p1i32, i32 %gmem0_addr
 
 ]]></Node>
-<StgValue><ssdm name="empty_96"/></StgValue>
+<StgValue><ssdm name="empty_101"/></StgValue>
 </operation>
 
-<operation id="52" st_id="14" stage="1" lat="1">
+<operation id="51" st_id="14" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="42" bw="0">
+<Node id="40" bw="0">
 <![CDATA[
-entry:29 %ret_ln979 = ret
+entry:28 %ret_ln1020 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln979"/></StgValue>
+<StgValue><ssdm name="ret_ln1020"/></StgValue>
 </operation>
 </state>
 </state_list>

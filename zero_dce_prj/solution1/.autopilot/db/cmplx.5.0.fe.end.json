@@ -1,44 +1,8 @@
 {
     "1": {
-        "name": "read_mem_to_stream",
-        "file": "zero_dce.cpp",
-        "fileloc": "833",
-        "instructions": "14",
-        "total_instructions": "37",
-        "calls": "23",
-        "basicblocks": "1"
-    },
-    "2": {
-        "name": "fused_conv_block_Loop_VITIS_LOOP_685_1_proc.3",
+        "name": "pointwise_1x1_stream.6_Pipeline_VITIS_LOOP_544_4",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "685",
-        "instructions": "99",
-        "total_instructions": "99",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "3": {
-        "name": "write_stream_to_mem",
-        "file": "zero_dce.cpp",
-        "fileloc": "854",
-        "instructions": "15",
-        "total_instructions": "39",
-        "calls": "16",
-        "basicblocks": "1"
-    },
-    "4": {
-        "name": "pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_540_5",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "540",
+        "fileloc": "544",
         "instructions": "19",
         "total_instructions": "19",
         "calls": "",
@@ -53,134 +17,47 @@
             "L": "1"
         }
     },
-    "5": {
-        "name": "pointwise_1x1_stream",
-        "file": "zero_dce.cpp",
-        "fileloc": "492",
-        "instructions": "176",
-        "total_instructions": "216",
-        "calls": "32 50",
-        "basicblocks": "13",
+    "2": {
+        "name": "fused_conv_block<320>_Block_entry_proc.2",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "729",
+        "instructions": "6",
+        "total_instructions": "6",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "3": {
+        "name": "curve_to_buf_Pipeline_VITIS_LOOP_746_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "1008",
+        "instructions": "475",
+        "total_instructions": "475",
+        "calls": "",
+        "basicblocks": "10",
         "loads": {
-            "G": "1",
+            "G": "6",
             "L": "19"
         },
         "stores": {
-            "L": "21"
-        },
-        "loops": {
-            "L": "1",
-            "N": "1"
-        }
-    },
-    "6": {
-        "name": "pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_540_5",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "540",
-        "instructions": "19",
-        "total_instructions": "19",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "2"
-        },
-        "stores": {
-            "L": "3"
+            "L": "14"
         },
         "loops": {
             "L": "1"
         }
     },
-    "7": {
-        "name": "input_to_img_buf",
+    "4": {
+        "name": "run_layer_ddr_to_ddr<16, 16, 320>",
         "file": "zero_dce.cpp",
-        "fileloc": "754",
-        "instructions": "62",
-        "total_instructions": "365",
-        "calls": "18 14",
-        "basicblocks": "3",
-        "loads": {
-            "L": "18"
-        }
-    },
-    "8": {
-        "name": "downsample_to_ddr",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "207",
-        "instructions": "10",
-        "total_instructions": "169",
-        "calls": "9",
+        "fileloc": "940",
+        "instructions": "25",
+        "total_instructions": "760",
+        "calls": "52 31 68 12 49",
         "basicblocks": "1"
     },
-    "9": {
-        "name": "downsample_12x",
+    "5": {
+        "name": "pointwise_1x1_stream.12_Pipeline_VITIS_LOOP_519_2",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "165",
-        "instructions": "127",
-        "total_instructions": "159",
-        "calls": "39",
-        "basicblocks": "9",
-        "loads": {
-            "L": "4"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1",
-            "N": "1"
-        }
-    },
-    "10": {
-        "name": "fused_conv_block_Loop_VITIS_LOOP_685_1_proc.1",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "685",
-        "instructions": "99",
-        "total_instructions": "99",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "11": {
-        "name": "run_curve_layer_ddr<16, 3>",
-        "file": "zero_dce.cpp",
-        "fileloc": "941",
-        "instructions": "27",
-        "total_instructions": "1145",
-        "calls": "1 1 49 48 12",
-        "basicblocks": "1"
-    },
-    "12": {
-        "name": "curve_to_buf",
-        "file": "zero_dce.cpp",
-        "fileloc": "720",
-        "instructions": "88",
-        "total_instructions": "233",
-        "calls": "33",
-        "basicblocks": "13",
-        "loads": {
-            "L": "2"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1",
-            "N": "3"
-        }
-    },
-    "13": {
-        "name": "pointwise_1x1_stream.2_Pipeline_VITIS_LOOP_515_2",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "515",
+        "fileloc": "519",
         "instructions": "21",
         "total_instructions": "21",
         "calls": "",
@@ -196,46 +73,19 @@
             "L": "1"
         }
     },
-    "14": {
-        "name": "input_to_img_buf_Pipeline_VITIS_LOOP_788_3",
+    "6": {
+        "name": "downsample_to_ddr",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "788",
-        "instructions": "65",
-        "total_instructions": "65",
-        "calls": "",
-        "basicblocks": "12",
-        "loads": {
-            "L": "8"
-        },
-        "stores": {
-            "L": "16"
-        },
-        "loops": {
-            "L": "1"
-        }
+        "fileloc": "210",
+        "instructions": "10",
+        "total_instructions": "169",
+        "calls": "63",
+        "basicblocks": "1"
     },
-    "15": {
-        "name": "upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2",
+    "7": {
+        "name": "write_and_store_ddr.14_Pipeline_VITIS_LOOP_691_1",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "978",
-        "instructions": "155",
-        "total_instructions": "155",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "16": {
-        "name": "write_stream_to_mem_Pipeline_VITIS_LOOP_856_1",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "856",
+        "fileloc": "960",
         "instructions": "24",
         "total_instructions": "24",
         "calls": "",
@@ -250,170 +100,40 @@
             "L": "1"
         }
     },
-    "17": {
-        "name": "fused_conv_block_Block_entry_proc.6",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "683",
-        "instructions": "6",
-        "total_instructions": "6",
+    "8": {
+        "name": "entry_proc",
+        "file": "zero_dce.cpp",
+        "fileloc": "0",
+        "instructions": "4",
+        "total_instructions": "4",
         "calls": "",
         "basicblocks": "1"
     },
-    "18": {
-        "name": "input_to_img_buf_Pipeline_VITIS_LOOP_765_1",
+    "9": {
+        "name": "downsample_12x_Pipeline_VITIS_LOOP_193_3",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "759",
-        "instructions": "238",
-        "total_instructions": "238",
+        "fileloc": "191",
+        "instructions": "32",
+        "total_instructions": "32",
         "calls": "",
-        "basicblocks": "31",
+        "basicblocks": "8",
         "loads": {
-            "L": "18"
-        },
-        "stores": {
-            "L": "21"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "19": {
-        "name": "pointwise_1x1_stream_Pipeline_VITIS_LOOP_540_5",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "540",
-        "instructions": "21",
-        "total_instructions": "21",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "2"
-        },
-        "stores": {
             "L": "3"
         },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "20": {
-        "name": "upsample_curves_Pipeline_VITIS_LOOP_249_4",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "249",
-        "instructions": "97",
-        "total_instructions": "97",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
+        "stores": {
             "L": "4"
         },
-        "stores": {
-            "L": "2"
-        },
         "loops": {
             "L": "1"
         }
     },
-    "21": {
-        "name": "pointwise_1x1_stream.7_Pipeline_VITIS_LOOP_515_2",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "515",
-        "instructions": "21",
-        "total_instructions": "21",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "G": "1",
-            "L": "1"
-        },
-        "stores": {
-            "L": "3"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "22": {
-        "name": "upsample_curves",
-        "file": "zero_dce.cpp",
-        "fileloc": "214",
-        "instructions": "109",
-        "total_instructions": "206",
-        "calls": "20",
-        "basicblocks": "16",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "9"
-        },
-        "loops": {
-            "L": "1",
-            "N": "2"
-        }
-    },
-    "23": {
-        "name": "read_mem_to_stream_Pipeline_VITIS_LOOP_835_1",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "835",
-        "instructions": "23",
-        "total_instructions": "23",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "24": {
-        "name": "pointwise_1x1_stream.7",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "493",
-        "instructions": "180",
-        "total_instructions": "220",
-        "calls": "21 4",
-        "basicblocks": "13",
-        "loads": {
-            "G": "1",
-            "L": "19"
-        },
-        "stores": {
-            "L": "21"
-        },
-        "loops": {
-            "L": "1",
-            "N": "1"
-        }
-    },
-    "25": {
-        "name": "upsample_and_enhance",
-        "file": "zero_dce.cpp",
-        "fileloc": "971",
-        "instructions": "30",
-        "total_instructions": "883",
-        "calls": "22 7 44 15",
-        "basicblocks": "1"
-    },
-    "26": {
-        "name": "fused_conv_block_Block_entry_proc.4",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "683",
-        "instructions": "6",
-        "total_instructions": "6",
-        "calls": "",
-        "basicblocks": "1"
-    },
-    "27": {
+    "10": {
         "name": "pointwise_1x1_stream",
         "file": "zero_dce.cpp",
-        "fileloc": "492",
+        "fileloc": "496",
         "instructions": "176",
         "total_instructions": "216",
-        "calls": "13 6",
+        "calls": "55 36",
         "basicblocks": "13",
         "loads": {
             "G": "1",
@@ -427,31 +147,10 @@
             "N": "1"
         }
     },
-    "28": {
-        "name": "depthwise_3x3_stream.8",
+    "11": {
+        "name": "depthwise_3x3_stream<320>.8",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "402",
-        "instructions": "311",
-        "total_instructions": "311",
-        "calls": "",
-        "basicblocks": "23",
-        "loads": {
-            "G": "3",
-            "L": "20"
-        },
-        "stores": {
-            "G": "16",
-            "L": "9"
-        },
-        "loops": {
-            "L": "1",
-            "N": "4"
-        }
-    },
-    "29": {
-        "name": "depthwise_3x3_stream.86",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "401",
+        "fileloc": "405",
         "instructions": "305",
         "total_instructions": "305",
         "calls": "",
@@ -469,105 +168,28 @@
             "N": "4"
         }
     },
-    "30": {
-        "name": "fused_conv_block",
-        "file": "zero_dce.cpp",
-        "fileloc": "661",
-        "instructions": "23",
-        "total_instructions": "664",
-        "calls": "36 24 17 2",
+    "12": {
+        "name": "fused_conv_block<320>.7",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "714",
+        "instructions": "17",
+        "total_instructions": "643",
+        "calls": "11 10 2 47",
         "basicblocks": "1"
     },
-    "31": {
-        "name": "run_layer_ddr_to_ddr<16, 16>",
-        "file": "zero_dce.cpp",
-        "fileloc": "888",
-        "instructions": "18",
-        "total_instructions": "737",
-        "calls": "1 40 3",
+    "13": {
+        "name": "read_add_mems_to_stream.16",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "1004",
+        "instructions": "12",
+        "total_instructions": "266",
+        "calls": "69",
         "basicblocks": "1"
     },
-    "32": {
-        "name": "pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_515_2",
+    "14": {
+        "name": "depthwise_3x3_stream<320>.11",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "515",
-        "instructions": "21",
-        "total_instructions": "21",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "G": "1",
-            "L": "1"
-        },
-        "stores": {
-            "L": "3"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "33": {
-        "name": "curve_to_buf_Pipeline_VITIS_LOOP_735_3",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "734",
-        "instructions": "145",
-        "total_instructions": "145",
-        "calls": "",
-        "basicblocks": "6",
-        "loads": {
-            "G": "3",
-            "L": "4"
-        },
-        "stores": {
-            "L": "6"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "34": {
-        "name": "pointwise_1x1_stream",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "493",
-        "instructions": "178",
-        "total_instructions": "222",
-        "calls": "35 19",
-        "basicblocks": "13",
-        "loads": {
-            "G": "1",
-            "L": "19"
-        },
-        "stores": {
-            "L": "21"
-        },
-        "loops": {
-            "L": "1",
-            "N": "1"
-        }
-    },
-    "35": {
-        "name": "pointwise_1x1_stream_Pipeline_VITIS_LOOP_515_2",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "515",
-        "instructions": "23",
-        "total_instructions": "23",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "G": "1",
-            "L": "1"
-        },
-        "stores": {
-            "L": "3"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "36": {
-        "name": "depthwise_3x3_stream.6",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "402",
+        "fileloc": "406",
         "instructions": "316",
         "total_instructions": "316",
         "calls": "",
@@ -585,10 +207,137 @@
             "N": "4"
         }
     },
-    "37": {
-        "name": "fused_conv_block_Loop_VITIS_LOOP_685_1_proc.2",
+    "15": {
+        "name": "write_and_store_ddr",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "685",
+        "fileloc": "960",
+        "instructions": "18",
+        "total_instructions": "42",
+        "calls": "41",
+        "basicblocks": "1"
+    },
+    "16": {
+        "name": "write_and_store_ddr.15_Pipeline_VITIS_LOOP_691_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "985",
+        "instructions": "24",
+        "total_instructions": "24",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "17": {
+        "name": "read_mem_to_stream_Pipeline_VITIS_LOOP_860_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "956",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "18": {
+        "name": "fused_conv_block<320>_Block_entry_proc.1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "729",
+        "instructions": "6",
+        "total_instructions": "6",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "19": {
+        "name": "fused_conv_block<320>.4",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "714",
+        "instructions": "17",
+        "total_instructions": "643",
+        "calls": "46 43 18 24",
+        "basicblocks": "1"
+    },
+    "20": {
+        "name": "run_concat_layer_ddr<16, 16, 320>",
+        "file": "zero_dce.cpp",
+        "fileloc": "965",
+        "instructions": "26",
+        "total_instructions": "987",
+        "calls": "70 62 56 19 30",
+        "basicblocks": "1"
+    },
+    "21": {
+        "name": "read_mem_to_stream.13_Pipeline_VITIS_LOOP_860_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "956",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "22": {
+        "name": "pointwise_1x1_stream_Pipeline_VITIS_LOOP_519_2",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "519",
+        "instructions": "23",
+        "total_instructions": "23",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "23": {
+        "name": "input_to_img_buf_Pipeline_VITIS_LOOP_813_3",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "813",
+        "instructions": "65",
+        "total_instructions": "65",
+        "calls": "",
+        "basicblocks": "12",
+        "loads": {
+            "L": "8"
+        },
+        "stores": {
+            "L": "16"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "24": {
+        "name": "activation_and_pack.2",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "730",
         "instructions": "99",
         "total_instructions": "99",
         "calls": "",
@@ -603,82 +352,19 @@
             "L": "1"
         }
     },
-    "38": {
-        "name": "fused_conv_block_Block_entry_proc",
+    "25": {
+        "name": "run_curve_layer_ddr<16, 3, 320>_Block_entry_proc",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "683",
-        "instructions": "6",
-        "total_instructions": "6",
+        "fileloc": "1003",
+        "instructions": "10",
+        "total_instructions": "10",
         "calls": "",
         "basicblocks": "1"
     },
-    "39": {
-        "name": "downsample_12x_Pipeline_VITIS_LOOP_190_3",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "188",
-        "instructions": "32",
-        "total_instructions": "32",
-        "calls": "",
-        "basicblocks": "8",
-        "loads": {
-            "L": "3"
-        },
-        "stores": {
-            "L": "4"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "40": {
-        "name": "fused_conv_block",
-        "file": "zero_dce.cpp",
-        "fileloc": "661",
-        "instructions": "17",
-        "total_instructions": "643",
-        "calls": "47 5 43 37",
-        "basicblocks": "1"
-    },
-    "41": {
-        "name": "fused_conv_block_Loop_VITIS_LOOP_685_1_proc",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "685",
-        "instructions": "20",
-        "total_instructions": "20",
-        "calls": "",
-        "basicblocks": "4",
-        "loads": {
-            "L": "1"
-        },
-        "stores": {
-            "L": "2"
-        },
-        "loops": {
-            "L": "1"
-        }
-    },
-    "42": {
-        "name": "run_layer_ddr_to_ddr<3, 16>",
-        "file": "zero_dce.cpp",
-        "fileloc": "888",
-        "instructions": "18",
-        "total_instructions": "758",
-        "calls": "1 30 3",
-        "basicblocks": "1"
-    },
-    "43": {
-        "name": "fused_conv_block_Block_entry_proc.5",
-        "file": "code\/zero_dce.cpp",
-        "fileloc": "683",
-        "instructions": "6",
-        "total_instructions": "6",
-        "calls": "",
-        "basicblocks": "1"
-    },
-    "44": {
+    "26": {
         "name": "enhance_image",
         "file": "zero_dce.cpp",
-        "fileloc": "550",
+        "fileloc": "554",
         "instructions": "127",
         "total_instructions": "127",
         "calls": "",
@@ -694,37 +380,282 @@
             "N": "2"
         }
     },
-    "45": {
-        "name": "fused_conv_block",
-        "file": "zero_dce.cpp",
-        "fileloc": "661",
-        "instructions": "17",
-        "total_instructions": "643",
-        "calls": "29 27 26 10",
+    "27": {
+        "name": "run_layer_ddr_to_ddr<3, 16, 320>_Block_entry_proc",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "955",
+        "instructions": "10",
+        "total_instructions": "10",
+        "calls": "",
         "basicblocks": "1"
     },
-    "0": {
-        "name": "zero_dce_accel",
+    "28": {
+        "name": "pointwise_1x1_stream.12_Pipeline_VITIS_LOOP_544_4",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "544",
+        "instructions": "19",
+        "total_instructions": "19",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "2"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "29": {
+        "name": "depthwise_3x3_stream<320>",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "406",
+        "instructions": "311",
+        "total_instructions": "311",
+        "calls": "",
+        "basicblocks": "23",
+        "loads": {
+            "G": "3",
+            "L": "20"
+        },
+        "stores": {
+            "G": "16",
+            "L": "9"
+        },
+        "loops": {
+            "L": "1",
+            "N": "4"
+        }
+    },
+    "30": {
+        "name": "write_and_store_ddr.15",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "985",
+        "instructions": "18",
+        "total_instructions": "42",
+        "calls": "16",
+        "basicblocks": "1"
+    },
+    "31": {
+        "name": "run_layer_ddr_to_ddr<16, 16, 320>_Block_entry_proc",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "955",
+        "instructions": "6",
+        "total_instructions": "6",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "32": {
+        "name": "pointwise_1x1_stream",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "497",
+        "instructions": "178",
+        "total_instructions": "222",
+        "calls": "22 59",
+        "basicblocks": "13",
+        "loads": {
+            "G": "1",
+            "L": "19"
+        },
+        "stores": {
+            "L": "21"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "33": {
+        "name": "read_mem_to_stream",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "956",
+        "instructions": "17",
+        "total_instructions": "40",
+        "calls": "17",
+        "basicblocks": "1"
+    },
+    "34": {
+        "name": "curve_to_buf_Pipeline_VITIS_LOOP_774_4",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "1008",
+        "instructions": "31",
+        "total_instructions": "31",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "35": {
+        "name": "run_curve_layer_ddr<16, 3, 320>",
         "file": "zero_dce.cpp",
-        "fileloc": "982",
-        "instructions": "88",
-        "total_instructions": "7278",
-        "calls": "8 42 31 31 31 46 46 11 25",
-        "basicblocks": "5"
+        "fileloc": "990",
+        "instructions": "33",
+        "total_instructions": "1459",
+        "calls": "58 25 13 65 40",
+        "basicblocks": "1"
+    },
+    "36": {
+        "name": "pointwise_1x1_stream.9_Pipeline_VITIS_LOOP_544_4",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "544",
+        "instructions": "19",
+        "total_instructions": "19",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "2"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "37": {
+        "name": "fused_conv_block<320>.10",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "726",
+        "instructions": "28",
+        "total_instructions": "680",
+        "calls": "45 14 60 51 66",
+        "basicblocks": "1"
+    },
+    "38": {
+        "name": "pointwise_1x1_stream.6_Pipeline_VITIS_LOOP_519_2",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "519",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "39": {
+        "name": "input_to_img_buf_Pipeline_VITIS_LOOP_790_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "784",
+        "instructions": "238",
+        "total_instructions": "238",
+        "calls": "",
+        "basicblocks": "31",
+        "loads": {
+            "L": "18"
+        },
+        "stores": {
+            "L": "21"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "40": {
+        "name": "curve_to_buf",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "1008",
+        "instructions": "42",
+        "total_instructions": "548",
+        "calls": "3 34",
+        "basicblocks": "3",
+        "loads": {
+            "L": "10"
+        }
+    },
+    "41": {
+        "name": "write_and_store_ddr_Pipeline_VITIS_LOOP_691_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "960",
+        "instructions": "24",
+        "total_instructions": "24",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "42": {
+        "name": "upsample_curves_Pipeline_VITIS_LOOP_252_4",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "252",
+        "instructions": "97",
+        "total_instructions": "97",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "43": {
+        "name": "pointwise_1x1_stream",
+        "file": "zero_dce.cpp",
+        "fileloc": "496",
+        "instructions": "176",
+        "total_instructions": "216",
+        "calls": "38 1",
+        "basicblocks": "13",
+        "loads": {
+            "G": "1",
+            "L": "19"
+        },
+        "stores": {
+            "L": "21"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "44": {
+        "name": "entry_proc21",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "0",
+        "instructions": "11",
+        "total_instructions": "11",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "45": {
+        "name": "entry_proc18",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "0",
+        "instructions": "11",
+        "total_instructions": "11",
+        "calls": "",
+        "basicblocks": "1"
     },
     "46": {
-        "name": "run_concat_layer_ddr<16, 16>",
-        "file": "zero_dce.cpp",
-        "fileloc": "911",
-        "instructions": "27",
-        "total_instructions": "1012",
-        "calls": "1 1 49 45 3",
-        "basicblocks": "1"
-    },
-    "47": {
-        "name": "depthwise_3x3_stream",
+        "name": "depthwise_3x3_stream<320>.5",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "401",
+        "fileloc": "405",
         "instructions": "305",
         "total_instructions": "305",
         "calls": "",
@@ -742,21 +673,12 @@
             "N": "4"
         }
     },
-    "48": {
-        "name": "fused_conv_block",
-        "file": "zero_dce.cpp",
-        "fileloc": "661",
-        "instructions": "23",
-        "total_instructions": "582",
-        "calls": "28 34 38 41",
-        "basicblocks": "1"
-    },
-    "49": {
-        "name": "concat_op",
-        "file": "zero_dce.cpp",
-        "fileloc": "875",
-        "instructions": "229",
-        "total_instructions": "229",
+    "47": {
+        "name": "activation_and_pack.3",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "730",
+        "instructions": "99",
+        "total_instructions": "99",
         "calls": "",
         "basicblocks": "4",
         "loads": {
@@ -769,12 +691,152 @@
             "L": "1"
         }
     },
-    "50": {
-        "name": "pointwise_1x1_stream.4_Pipeline_VITIS_LOOP_540_5",
+    "48": {
+        "name": "activation_and_pack.1",
         "file": "code\/zero_dce.cpp",
-        "fileloc": "540",
-        "instructions": "19",
-        "total_instructions": "19",
+        "fileloc": "730",
+        "instructions": "20",
+        "total_instructions": "20",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "49": {
+        "name": "write_and_store_ddr.14",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "960",
+        "instructions": "18",
+        "total_instructions": "42",
+        "calls": "7",
+        "basicblocks": "1"
+    },
+    "50": {
+        "name": "run_layer_ddr_to_ddr<3, 16, 320>",
+        "file": "zero_dce.cpp",
+        "fileloc": "940",
+        "instructions": "31",
+        "total_instructions": "807",
+        "calls": "8 27 33 37 15",
+        "basicblocks": "1"
+    },
+    "51": {
+        "name": "fused_conv_block<320>_Block_entry_proc.3",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "729",
+        "instructions": "6",
+        "total_instructions": "6",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "52": {
+        "name": "entry_proc19",
+        "file": "zero_dce.cpp",
+        "fileloc": "0",
+        "instructions": "4",
+        "total_instructions": "4",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "53": {
+        "name": "fused_conv_block<320>_Block_entry_proc",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "729",
+        "instructions": "6",
+        "total_instructions": "6",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "0": {
+        "name": "zero_dce_accel",
+        "file": "zero_dce.cpp",
+        "fileloc": "1023",
+        "instructions": "88",
+        "total_instructions": "7658",
+        "calls": "6 50 4 4 4 20 20 35 67",
+        "basicblocks": "5"
+    },
+    "54": {
+        "name": "input_to_img_buf",
+        "file": "zero_dce.cpp",
+        "fileloc": "779",
+        "instructions": "62",
+        "total_instructions": "365",
+        "calls": "39 23",
+        "basicblocks": "3",
+        "loads": {
+            "L": "18"
+        }
+    },
+    "55": {
+        "name": "pointwise_1x1_stream.9_Pipeline_VITIS_LOOP_519_2",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "519",
+        "instructions": "21",
+        "total_instructions": "21",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "G": "1",
+            "L": "1"
+        },
+        "stores": {
+            "L": "3"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "56": {
+        "name": "read_add_mems_to_stream",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "981",
+        "instructions": "12",
+        "total_instructions": "266",
+        "calls": "61",
+        "basicblocks": "1"
+    },
+    "57": {
+        "name": "upsample_curves",
+        "file": "zero_dce.cpp",
+        "fileloc": "217",
+        "instructions": "108",
+        "total_instructions": "205",
+        "calls": "42",
+        "basicblocks": "16",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "9"
+        },
+        "loops": {
+            "L": "1",
+            "N": "2"
+        }
+    },
+    "58": {
+        "name": "entry_proc20",
+        "file": "zero_dce.cpp",
+        "fileloc": "0",
+        "instructions": "4",
+        "total_instructions": "4",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "59": {
+        "name": "pointwise_1x1_stream_Pipeline_VITIS_LOOP_544_4",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "544",
+        "instructions": "21",
+        "total_instructions": "21",
         "calls": "",
         "basicblocks": "4",
         "loads": {
@@ -786,5 +848,161 @@
         "loops": {
             "L": "1"
         }
+    },
+    "60": {
+        "name": "pointwise_1x1_stream.12",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "497",
+        "instructions": "180",
+        "total_instructions": "220",
+        "calls": "5 28",
+        "basicblocks": "13",
+        "loads": {
+            "G": "1",
+            "L": "19"
+        },
+        "stores": {
+            "L": "21"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "61": {
+        "name": "read_add_mems_to_stream_Pipeline_VITIS_LOOP_881_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "981",
+        "instructions": "254",
+        "total_instructions": "254",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "62": {
+        "name": "run_concat_layer_ddr<16, 16, 320>_Block_entry_proc",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "980",
+        "instructions": "6",
+        "total_instructions": "6",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "63": {
+        "name": "downsample_12x",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "168",
+        "instructions": "127",
+        "total_instructions": "159",
+        "calls": "9",
+        "basicblocks": "9",
+        "loads": {
+            "L": "4"
+        },
+        "stores": {
+            "L": "4"
+        },
+        "loops": {
+            "L": "1",
+            "N": "1"
+        }
+    },
+    "64": {
+        "name": "upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "1019",
+        "instructions": "155",
+        "total_instructions": "155",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "3"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "65": {
+        "name": "fused_conv_block<320>",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "718",
+        "instructions": "28",
+        "total_instructions": "598",
+        "calls": "44 29 32 53 48",
+        "basicblocks": "1"
+    },
+    "66": {
+        "name": "activation_and_pack",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "730",
+        "instructions": "99",
+        "total_instructions": "99",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "67": {
+        "name": "upsample_and_enhance",
+        "file": "zero_dce.cpp",
+        "fileloc": "1012",
+        "instructions": "29",
+        "total_instructions": "881",
+        "calls": "57 54 26 64",
+        "basicblocks": "1"
+    },
+    "68": {
+        "name": "read_mem_to_stream.13",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "956",
+        "instructions": "17",
+        "total_instructions": "40",
+        "calls": "21",
+        "basicblocks": "1"
+    },
+    "69": {
+        "name": "read_add_mems_to_stream.16_Pipeline_VITIS_LOOP_881_1",
+        "file": "code\/zero_dce.cpp",
+        "fileloc": "1004",
+        "instructions": "254",
+        "total_instructions": "254",
+        "calls": "",
+        "basicblocks": "4",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "70": {
+        "name": "entry_proc22",
+        "file": "zero_dce.cpp",
+        "fileloc": "0",
+        "instructions": "4",
+        "total_instructions": "4",
+        "calls": "",
+        "basicblocks": "1"
     }
 }

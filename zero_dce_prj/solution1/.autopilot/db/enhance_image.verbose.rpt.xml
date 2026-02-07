@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'enhance_image'" level="0">
-<item name = "Date">Fri Feb  6 09:29:59 2026
+<item name = "Date">Sat Feb  7 16:00:56 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -35,9 +35,9 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_557_1">19, 56332800, 19 ~ 163, -, -, 1 ~ 345600, no</column>
-<column name=" + VITIS_LOOP_562_2">0, 144, 18, -, -, 0 ~ 8, no</column>
-<column name="  ++ VITIS_LOOP_577_3">16, 16, 2, -, -, 8, no</column>
+<column name="- VITIS_LOOP_561_1">19, 56332800, 19 ~ 163, -, -, 1 ~ 345600, no</column>
+<column name=" + VITIS_LOOP_566_2">0, 144, 18, -, -, 0 ~ 8, no</column>
+<column name="  ++ VITIS_LOOP_581_3">16, 16, 2, -, -, 8, no</column>
 </table>
 </item>
 </section>
@@ -64,12 +64,12 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="mul_12ns_11ns_23_1_1_U350">mul_12ns_11ns_23_1_1, 0, 1, 0, 6, 0</column>
-<column name="mul_16s_16s_32_1_1_U353">mul_16s_16s_32_1_1, 0, 1, 0, 6, 0</column>
-<column name="mul_32s_17s_49_1_1_U349">mul_32s_17s_49_1_1, 0, 2, 0, 20, 0</column>
-<column name="partselect_16ns_128ns_32ns_16_1_1_U351">partselect_16ns_128ns_32ns_16_1_1, 0, 0, 0, 34, 0</column>
-<column name="partselect_16ns_128ns_32ns_16_1_1_U352">partselect_16ns_128ns_32ns_16_1_1, 0, 0, 0, 34, 0</column>
-<column name="partset_128ns_128ns_16ns_32ns_128_1_1_U354">partset_128ns_128ns_16ns_32ns_128_1_1, 0, 0, 0, 143, 0</column>
+<column name="mul_12ns_11ns_23_1_1_U465">mul_12ns_11ns_23_1_1, 0, 1, 0, 6, 0</column>
+<column name="mul_16s_16s_32_1_1_U468">mul_16s_16s_32_1_1, 0, 1, 0, 6, 0</column>
+<column name="mul_32s_17s_49_1_1_U464">mul_32s_17s_49_1_1, 0, 2, 0, 20, 0</column>
+<column name="partselect_16ns_128ns_32ns_16_1_1_U466">partselect_16ns_128ns_32ns_16_1_1, 0, 0, 0, 34, 0</column>
+<column name="partselect_16ns_128ns_32ns_16_1_1_U467">partselect_16ns_128ns_32ns_16_1_1, 0, 0, 0, 34, 0</column>
+<column name="partset_128ns_128ns_16ns_32ns_128_1_1_U469">partset_128ns_128ns_16ns_32ns_128_1_1, 0, 0, 0, 143, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -86,46 +86,46 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln555_fu_305_p2">+, 0, 0, 29, 22, 3</column>
-<column name="add_ln558_fu_366_p2">+, 0, 0, 71, 64, 64</column>
-<column name="add_ln559_fu_394_p2">+, 0, 0, 68, 61, 61</column>
-<column name="add_ln568_fu_432_p2">+, 0, 0, 29, 22, 22</column>
-<column name="add_ln583_1_fu_602_p2">+, 0, 0, 54, 47, 47</column>
-<column name="add_ln583_2_fu_636_p2">+, 0, 0, 23, 16, 16</column>
-<column name="add_ln583_fu_509_p2">+, 0, 0, 24, 17, 10</column>
+<column name="add_ln559_fu_305_p2">+, 0, 0, 29, 22, 3</column>
+<column name="add_ln562_fu_366_p2">+, 0, 0, 71, 64, 64</column>
+<column name="add_ln563_fu_394_p2">+, 0, 0, 68, 61, 61</column>
+<column name="add_ln572_fu_432_p2">+, 0, 0, 29, 22, 22</column>
+<column name="add_ln587_1_fu_602_p2">+, 0, 0, 54, 47, 47</column>
+<column name="add_ln587_2_fu_636_p2">+, 0, 0, 23, 16, 16</column>
+<column name="add_ln587_fu_509_p2">+, 0, 0, 24, 17, 10</column>
 <column name="iter_1_fu_490_p2">+, 0, 0, 13, 4, 1</column>
 <column name="k_2_fu_422_p2">+, 0, 0, 13, 4, 1</column>
 <column name="w_9_fu_348_p2">+, 0, 0, 26, 19, 1</column>
 <column name="npix_fu_285_p2">-, 0, 0, 12, 12, 12</column>
-<column name="and_ln583_1_fu_722_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln583_2_fu_736_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln583_3_fu_760_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln583_4_fu_766_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln583_5_fu_784_p2">and, 0, 0, 2, 1, 1</column>
-<column name="and_ln583_fu_656_p2">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln557_fu_343_p2">icmp, 0, 0, 26, 19, 19</column>
-<column name="icmp_ln562_fu_416_p2">icmp, 0, 0, 13, 4, 5</column>
-<column name="icmp_ln568_fu_441_p2">icmp, 0, 0, 30, 23, 23</column>
-<column name="icmp_ln577_fu_484_p2">icmp, 0, 0, 13, 4, 5</column>
-<column name="icmp_ln583_1_fu_696_p2">icmp, 0, 0, 20, 15, 2</column>
-<column name="icmp_ln583_2_fu_702_p2">icmp, 0, 0, 20, 15, 1</column>
-<column name="icmp_ln583_fu_680_p2">icmp, 0, 0, 17, 14, 2</column>
-<column name="icmp_ln588_fu_549_p2">icmp, 0, 0, 23, 16, 9</column>
-<column name="or_ln583_1_fu_798_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln583_2_fu_772_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln583_fu_748_p2">or, 0, 0, 2, 1, 1</column>
-<column name="or_ln586_fu_563_p2">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln583_1_fu_728_p3">select, 0, 0, 2, 1, 1</column>
-<column name="select_ln583_2_fu_790_p3">select, 0, 0, 17, 1, 15</column>
-<column name="select_ln583_fu_708_p3">select, 0, 0, 2, 1, 1</column>
-<column name="select_ln586_fu_555_p3">select, 0, 0, 10, 1, 1</column>
+<column name="and_ln587_1_fu_722_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln587_2_fu_736_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln587_3_fu_760_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln587_4_fu_766_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln587_5_fu_784_p2">and, 0, 0, 2, 1, 1</column>
+<column name="and_ln587_fu_656_p2">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln561_fu_343_p2">icmp, 0, 0, 26, 19, 19</column>
+<column name="icmp_ln566_fu_416_p2">icmp, 0, 0, 13, 4, 5</column>
+<column name="icmp_ln572_fu_441_p2">icmp, 0, 0, 30, 23, 23</column>
+<column name="icmp_ln581_fu_484_p2">icmp, 0, 0, 13, 4, 5</column>
+<column name="icmp_ln587_1_fu_696_p2">icmp, 0, 0, 20, 15, 2</column>
+<column name="icmp_ln587_2_fu_702_p2">icmp, 0, 0, 20, 15, 1</column>
+<column name="icmp_ln587_fu_680_p2">icmp, 0, 0, 17, 14, 2</column>
+<column name="icmp_ln592_fu_549_p2">icmp, 0, 0, 23, 16, 9</column>
+<column name="or_ln587_1_fu_798_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln587_2_fu_772_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln587_fu_748_p2">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln590_fu_563_p2">or, 0, 0, 2, 1, 1</column>
+<column name="select_ln587_1_fu_728_p3">select, 0, 0, 2, 1, 1</column>
+<column name="select_ln587_2_fu_790_p3">select, 0, 0, 17, 1, 15</column>
+<column name="select_ln587_fu_708_p3">select, 0, 0, 2, 1, 1</column>
+<column name="select_ln590_fu_555_p3">select, 0, 0, 10, 1, 1</column>
 <column name="x_1_fu_569_p3">select, 0, 0, 9, 1, 9</column>
 <column name="x_2_fu_804_p3">select, 0, 0, 16, 1, 16</column>
-<column name="xor_ln583_1_fu_716_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln583_2_fu_742_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln583_3_fu_754_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln583_4_fu_778_p2">xor, 0, 0, 2, 1, 2</column>
-<column name="xor_ln583_fu_650_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln587_1_fu_716_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln587_2_fu_742_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln587_3_fu_754_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln587_4_fu_778_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="xor_ln587_fu_650_p2">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -146,7 +146,7 @@
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="add_ln559_reg_862">61, 0, 61, 0</column>
+<column name="add_ln563_reg_862">61, 0, 61, 0</column>
 <column name="ap_CS_fsm">22, 0, 22, 0</column>
 <column name="conv_i429_reg_909">32, 0, 32, 0</column>
 <column name="data_crv_reg_878">128, 0, 128, 0</column>
@@ -158,16 +158,16 @@
 <column name="k_2_reg_891">4, 0, 4, 0</column>
 <column name="k_reg_220">4, 0, 4, 0</column>
 <column name="mul8_reg_883">19, 0, 22, 3</column>
-<column name="tmp_38_reg_927">1, 0, 1, 0</column>
+<column name="tmp_100_reg_927">1, 0, 1, 0</column>
 <column name="total_elements_reg_824">23, 0, 23, 0</column>
 <column name="trunc_ln2_reg_850">60, 0, 60, 0</column>
-<column name="trunc_ln555_1_reg_829">19, 0, 19, 0</column>
-<column name="trunc_ln557_cast_reg_834">61, 0, 61, 0</column>
-<column name="trunc_ln583_reg_922">47, 0, 47, 0</column>
+<column name="trunc_ln559_1_reg_829">19, 0, 19, 0</column>
+<column name="trunc_ln561_cast_reg_834">61, 0, 61, 0</column>
+<column name="trunc_ln587_reg_922">47, 0, 47, 0</column>
 <column name="w_9_reg_845">19, 0, 19, 0</column>
 <column name="w_fu_158">19, 0, 19, 0</column>
 <column name="x_05_reg_255">16, 0, 16, 0</column>
-<column name="zext_ln571_reg_899">3, 0, 32, 29</column>
+<column name="zext_ln575_reg_899">3, 0, 32, 29</column>
 </table>
 </item>
 </section>

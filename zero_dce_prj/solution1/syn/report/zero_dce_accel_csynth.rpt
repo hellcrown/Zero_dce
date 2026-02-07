@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'zero_dce_accel'
 ================================================================
-* Date:           Fri Feb  6 09:30:00 2026
+* Date:           Sat Feb  7 16:00:57 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -20,7 +20,7 @@
     +--------+----------+-----------+------------+
     |  Clock |  Target  | Estimated | Uncertainty|
     +--------+----------+-----------+------------+
-    |ap_clk  |  20.00 ns|  14.600 ns|     5.40 ns|
+    |ap_clk  |  20.00 ns|  22.844 ns|     5.40 ns|
     +--------+----------+-----------+------------+
 
 + Latency: 
@@ -34,17 +34,17 @@
 
     + Detail: 
         * Instance: 
-        +-----------------------------------------+------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |                                         |                              |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
-        |                 Instance                |            Module            |   min   |   max   |    min   |    max   | min | max |   Type  |
-        +-----------------------------------------+------------------------------+---------+---------+----------+----------+-----+-----+---------+
-        |grp_downsample_to_ddr_fu_290             |downsample_to_ddr             |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        |grp_run_layer_ddr_to_ddr_3_16_s_fu_304   |run_layer_ddr_to_ddr_3_16_s   |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        |grp_run_layer_ddr_to_ddr_16_16_s_fu_324  |run_layer_ddr_to_ddr_16_16_s  |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        |grp_run_concat_layer_ddr_16_16_s_fu_352  |run_concat_layer_ddr_16_16_s  |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        |grp_run_curve_layer_ddr_16_3_s_fu_377    |run_curve_layer_ddr_16_3_s    |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        |grp_upsample_and_enhance_fu_402          |upsample_and_enhance          |        ?|        ?|         ?|         ?|    ?|    ?|       no|
-        +-----------------------------------------+------------------------------+---------+---------+----------+----------+-----+-----+---------+
+        +---------------------------------------------+----------------------------------+---------+---------+----------+----------+-----+-----+----------+
+        |                                             |                                  |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+        |                   Instance                  |              Module              |   min   |   max   |    min   |    max   | min | max |   Type   |
+        +---------------------------------------------+----------------------------------+---------+---------+----------+----------+-----+-----+----------+
+        |grp_downsample_to_ddr_fu_290                 |downsample_to_ddr                 |        ?|        ?|         ?|         ?|    ?|    ?|        no|
+        |grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304   |run_layer_ddr_to_ddr_3_16_320_s   |        ?|        ?|         ?|         ?|    ?|    ?|  dataflow|
+        |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324  |run_layer_ddr_to_ddr_16_16_320_s  |        ?|        ?|         ?|         ?|    ?|    ?|  dataflow|
+        |grp_run_concat_layer_ddr_16_16_320_s_fu_352  |run_concat_layer_ddr_16_16_320_s  |        ?|        ?|         ?|         ?|    ?|    ?|  dataflow|
+        |grp_run_curve_layer_ddr_16_3_320_s_fu_377    |run_curve_layer_ddr_16_3_320_s    |        ?|        ?|         ?|         ?|    ?|    ?|  dataflow|
+        |grp_upsample_and_enhance_fu_402              |upsample_and_enhance              |        ?|        ?|         ?|         ?|    ?|    ?|        no|
+        +---------------------------------------------+----------------------------------+---------+---------+----------+----------+-----+-----+----------+
 
         * Loop: 
         N/A
@@ -59,39 +59,39 @@
 |       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
 +-----------------+---------+-----+--------+-------+-----+
 |DSP              |        -|    -|       -|      -|    -|
-|Expression       |        -|    -|       0|    331|    -|
+|Expression       |        -|    -|       0|    339|    -|
 |FIFO             |        -|    -|       -|      -|    -|
-|Instance         |      222|   62|   29215|  39430|    0|
+|Instance         |      237|   65|   34609|  43225|    0|
 |Memory           |       26|    -|      68|     44|    -|
-|Multiplexer      |        -|    -|       0|   1067|    -|
-|Register         |        -|    -|     895|      -|    -|
+|Multiplexer      |        -|    -|       0|   1072|    -|
+|Register         |        -|    -|     903|      -|    -|
 +-----------------+---------+-----+--------+-------+-----+
-|Total            |      248|   62|   30178|  40872|    0|
+|Total            |      263|   65|   35580|  44680|    0|
 +-----------------+---------+-----+--------+-------+-----+
 |Available        |      280|  220|  106400|  53200|    0|
 +-----------------+---------+-----+--------+-------+-----+
-|Utilization (%)  |       88|   28|      28|     76|    0|
+|Utilization (%)  |       93|   29|      33|     83|    0|
 +-----------------+---------+-----+--------+-------+-----+
 
 + Detail: 
     * Instance: 
-    +-----------------------------------------+------------------------------+---------+----+------+-------+-----+
-    |                 Instance                |            Module            | BRAM_18K| DSP|  FF  |  LUT  | URAM|
-    +-----------------------------------------+------------------------------+---------+----+------+-------+-----+
-    |control_s_axi_U                          |control_s_axi                 |        0|   0|   946|   1704|    0|
-    |grp_downsample_to_ddr_fu_290             |downsample_to_ddr             |        0|   2|   567|    959|    0|
-    |gmem0_m_axi_U                            |gmem0_m_axi                   |        4|   0|   824|    723|    0|
-    |gmem1_m_axi_U                            |gmem1_m_axi                   |       16|   0|   925|    930|    0|
-    |gmem2_m_axi_U                            |gmem2_m_axi                   |       16|   0|   925|    930|    0|
-    |mul_10ns_12ns_21_1_1_U390                |mul_10ns_12ns_21_1_1          |        0|   1|     0|      6|    0|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352  |run_concat_layer_ddr_16_16_s  |       60|  11|  3902|   6535|    0|
-    |grp_run_curve_layer_ddr_16_3_s_fu_377    |run_curve_layer_ddr_16_3_s    |       63|  13|  4310|   7123|    0|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324  |run_layer_ddr_to_ddr_16_16_s  |       30|  11|  3547|   4771|    0|
-    |grp_run_layer_ddr_to_ddr_3_16_s_fu_304   |run_layer_ddr_to_ddr_3_16_s   |       30|  11|  3758|   4998|    0|
-    |grp_upsample_and_enhance_fu_402          |upsample_and_enhance          |        3|  13|  9511|  10751|    0|
-    +-----------------------------------------+------------------------------+---------+----+------+-------+-----+
-    |Total                                    |                              |      222|  62| 29215|  39430|    0|
-    +-----------------------------------------+------------------------------+---------+----+------+-------+-----+
+    +---------------------------------------------+----------------------------------+---------+----+------+-------+-----+
+    |                   Instance                  |              Module              | BRAM_18K| DSP|  FF  |  LUT  | URAM|
+    +---------------------------------------------+----------------------------------+---------+----+------+-------+-----+
+    |control_s_axi_U                              |control_s_axi                     |        0|   0|   946|   1704|    0|
+    |grp_downsample_to_ddr_fu_290                 |downsample_to_ddr                 |        0|   2|   567|    959|    0|
+    |gmem0_m_axi_U                                |gmem0_m_axi                       |        4|   0|   824|    723|    0|
+    |gmem1_m_axi_U                                |gmem1_m_axi                       |       16|   0|   925|    930|    0|
+    |gmem2_m_axi_U                                |gmem2_m_axi                       |       16|   0|   925|    930|    0|
+    |mul_10ns_12ns_21_1_1_U504                    |mul_10ns_12ns_21_1_1              |        0|   1|     0|      6|    0|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352  |run_concat_layer_ddr_16_16_320_s  |       45|  11|  4872|   6522|    0|
+    |grp_run_curve_layer_ddr_16_3_320_s_fu_377    |run_curve_layer_ddr_16_3_320_s    |       63|  16|  7174|   9752|    0|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324  |run_layer_ddr_to_ddr_16_16_320_s  |       45|  11|  3966|   5019|    0|
+    |grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304   |run_layer_ddr_to_ddr_3_16_320_s   |       45|  11|  4899|   5765|    0|
+    |grp_upsample_and_enhance_fu_402              |upsample_and_enhance              |        3|  13|  9511|  10915|    0|
+    +---------------------------------------------+----------------------------------+---------+----+------+-------+-----+
+    |Total                                        |                                  |      237|  65| 34609|  43225|    0|
+    +---------------------------------------------+----------------------------------+---------+----+------+-------+-----+
 
     * DSP: 
     N/A
@@ -129,130 +129,146 @@
     N/A
 
     * Expression: 
-    +----------------------------------+----------+----+---+----+------------+------------+
-    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
-    +----------------------------------+----------+----+---+----+------------+------------+
-    |add_ln1044_fu_475_p2              |         +|   0|  0|  13|          10|           2|
-    |add_ln1045_fu_501_p2              |         +|   0|  0|  12|          11|           2|
-    |and_ln1050_fu_545_p2              |       and|   0|  0|   2|           1|           1|
-    |ap_block_state19_on_subcall_done  |       and|   0|  0|   2|           1|           1|
-    |ap_predicate_op113_call_state19   |       and|   0|  0|   2|           1|           1|
-    |icmp_ln1040_fu_421_p2             |      icmp|   0|  0|  39|          32|          10|
-    |icmp_ln1041_fu_439_p2             |      icmp|   0|  0|  39|          32|          11|
-    |icmp_ln1042_1_fu_463_p2           |      icmp|   0|  0|  39|          32|           1|
-    |icmp_ln1042_fu_457_p2             |      icmp|   0|  0|  39|          32|           1|
-    |icmp_ln1050_1_fu_539_p2           |      icmp|   0|  0|  39|          32|           1|
-    |icmp_ln1050_fu_533_p2             |      icmp|   0|  0|  39|          32|           1|
-    |or_ln1042_fu_469_p2               |        or|   0|  0|   2|           1|           1|
-    |select_ln1040_fu_427_p3           |    select|   0|  0|  32|           1|          10|
-    |select_ln1041_fu_445_p3           |    select|   0|  0|  32|           1|          11|
-    +----------------------------------+----------+----+---+----+------------+------------+
-    |Total                             |          |   0|  0| 331|         219|          54|
-    +----------------------------------+----------+----+---+----+------------+------------+
+    +--------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                         Variable Name                        | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |add_ln1085_fu_473_p2                                          |         +|   0|  0|  13|          10|           2|
+    |add_ln1086_fu_499_p2                                          |         +|   0|  0|  12|          11|           2|
+    |and_ln1091_fu_543_p2                                          |       and|   0|  0|   2|           1|           1|
+    |ap_block_state19_on_subcall_done                              |       and|   0|  0|   2|           1|           1|
+    |ap_predicate_op113_call_state19                               |       and|   0|  0|   2|           1|           1|
+    |icmp_ln1081_fu_419_p2                                         |      icmp|   0|  0|  39|          32|          10|
+    |icmp_ln1082_fu_437_p2                                         |      icmp|   0|  0|  39|          32|          11|
+    |icmp_ln1083_1_fu_461_p2                                       |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln1083_fu_455_p2                                         |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln1091_1_fu_537_p2                                       |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln1091_fu_531_p2                                         |      icmp|   0|  0|  39|          32|           1|
+    |ap_sync_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready    |        or|   0|  0|   2|           1|           1|
+    |ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready  |        or|   0|  0|   2|           1|           1|
+    |ap_sync_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready   |        or|   0|  0|   2|           1|           1|
+    |or_ln1083_fu_467_p2                                           |        or|   0|  0|   2|           1|           1|
+    |select_ln1081_fu_425_p3                                       |    select|   0|  0|  32|           1|          10|
+    |select_ln1082_fu_443_p3                                       |    select|   0|  0|  32|           1|          11|
+    +--------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                         |          |   0|  0| 339|         223|          58|
+    +--------------------------------------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +--------------------------------------------------+-----+-----------+-----+-----------+
-    |                       Name                       | LUT | Input Size| Bits| Total Bits|
-    +--------------------------------------------------+-----+-----------+-----+-----------+
-    |ap_NS_fsm                                         |  100|         20|    1|         20|
-    |e_conv2_depth_b_ce0                               |    9|          2|    1|          2|
-    |e_conv2_depth_w_ce0                               |    9|          2|    1|          2|
-    |e_conv2_point_b_ce0                               |    9|          2|    1|          2|
-    |e_conv2_point_w_ce0                               |    9|          2|    1|          2|
-    |e_conv3_depth_b_ce0                               |    9|          2|    1|          2|
-    |e_conv3_depth_w_ce0                               |    9|          2|    1|          2|
-    |e_conv3_point_b_ce0                               |    9|          2|    1|          2|
-    |e_conv3_point_w_ce0                               |    9|          2|    1|          2|
-    |e_conv4_depth_b_ce0                               |    9|          2|    1|          2|
-    |e_conv4_depth_w_ce0                               |    9|          2|    1|          2|
-    |e_conv4_point_b_ce0                               |    9|          2|    1|          2|
-    |e_conv4_point_w_ce0                               |    9|          2|    1|          2|
-    |e_conv5_depth_b_ce0                               |    9|          2|    1|          2|
-    |e_conv5_depth_w_ce0                               |    9|          2|    1|          2|
-    |e_conv5_point_b_ce0                               |    9|          2|    1|          2|
-    |e_conv5_point_w_ce0                               |    9|          2|    1|          2|
-    |e_conv6_depth_b_ce0                               |    9|          2|    1|          2|
-    |e_conv6_depth_w_ce0                               |    9|          2|    1|          2|
-    |e_conv6_point_b_ce0                               |    9|          2|    1|          2|
-    |e_conv6_point_w_ce0                               |    9|          2|    1|          2|
-    |gmem0_0_ARADDR                                    |   14|          3|   64|        192|
-    |gmem0_0_ARLEN                                     |   14|          3|   32|         96|
-    |gmem0_0_ARVALID                                   |   14|          3|    1|          3|
-    |gmem0_0_AWVALID                                   |    9|          2|    1|          2|
-    |gmem0_0_BREADY                                    |    9|          2|    1|          2|
-    |gmem0_0_RREADY                                    |   14|          3|    1|          3|
-    |gmem0_0_WVALID                                    |    9|          2|    1|          2|
-    |gmem1_0_ARADDR                                    |   31|          6|   64|        384|
-    |gmem1_0_ARLEN                                     |   31|          6|   32|        192|
-    |gmem1_0_ARVALID                                   |   31|          6|    1|          6|
-    |gmem1_0_AWADDR                                    |   31|          6|   64|        384|
-    |gmem1_0_AWLEN                                     |   31|          6|   32|        192|
-    |gmem1_0_AWVALID                                   |   31|          6|    1|          6|
-    |gmem1_0_BREADY                                    |   31|          6|    1|          6|
-    |gmem1_0_RREADY                                    |   31|          6|    1|          6|
-    |gmem1_0_WDATA                                     |   31|          6|  128|        768|
-    |gmem1_0_WSTRB                                     |   31|          6|   16|         96|
-    |gmem1_0_WVALID                                    |   31|          6|    1|          6|
-    |gmem2_0_ARVALID                                   |    9|          2|    1|          2|
-    |gmem2_0_AWVALID                                   |    9|          2|    1|          2|
-    |gmem2_0_BREADY                                    |    9|          2|    1|          2|
-    |gmem2_0_RREADY                                    |    9|          2|    1|          2|
-    |gmem2_0_WVALID                                    |    9|          2|    1|          2|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0   |   14|          3|    7|         21|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0   |   14|          3|    8|         24|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr  |   14|          3|   64|        192|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr   |   14|          3|   64|        192|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0   |   14|          3|    6|         18|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0   |   14|          3|    8|         24|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr  |   14|          3|   64|        192|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0   |   20|          4|    7|         28|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0   |   20|          4|    8|         32|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr    |   20|          4|   64|        256|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr   |   20|          4|   64|        256|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0   |   20|          4|    7|         28|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0   |   20|          4|    8|         32|
-    |line_buf_address0                                 |   25|          5|   14|         70|
-    |line_buf_ce0                                      |   25|          5|    1|          5|
-    |line_buf_d0                                       |   25|          5|   16|         80|
-    |line_buf_we0                                      |   25|          5|    1|          5|
-    +--------------------------------------------------+-----+-----------+-----+-----------+
-    |Total                                             | 1067|        219|  879|       3871|
-    +--------------------------------------------------+-----+-----------+-----+-----------+
+    +------------------------------------------------------+-----+-----------+-----+-----------+
+    |                         Name                         | LUT | Input Size| Bits| Total Bits|
+    +------------------------------------------------------+-----+-----------+-----+-----------+
+    |ap_NS_fsm                                             |  100|         20|    1|         20|
+    |e_conv2_depth_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv2_depth_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv2_point_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv2_point_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv3_depth_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv3_depth_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv3_point_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv3_point_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv4_depth_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv4_depth_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv4_point_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv4_point_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv5_depth_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv5_depth_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv5_point_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv5_point_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv6_depth_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv6_depth_w_ce0                                   |    9|          2|    1|          2|
+    |e_conv6_point_b_ce0                                   |    9|          2|    1|          2|
+    |e_conv6_point_w_ce0                                   |    9|          2|    1|          2|
+    |gmem0_0_ARADDR                                        |   14|          3|   64|        192|
+    |gmem0_0_ARLEN                                         |   14|          3|   32|         96|
+    |gmem0_0_ARVALID                                       |   14|          3|    1|          3|
+    |gmem0_0_AWVALID                                       |    9|          2|    1|          2|
+    |gmem0_0_BREADY                                        |    9|          2|    1|          2|
+    |gmem0_0_RREADY                                        |   14|          3|    1|          3|
+    |gmem0_0_WVALID                                        |    9|          2|    1|          2|
+    |gmem1_0_ARADDR                                        |   25|          5|   64|        320|
+    |gmem1_0_ARLEN                                         |   25|          5|   32|        160|
+    |gmem1_0_ARVALID                                       |   25|          5|    1|          5|
+    |gmem1_0_AWADDR                                        |   25|          5|   64|        320|
+    |gmem1_0_AWLEN                                         |   25|          5|   32|        160|
+    |gmem1_0_AWVALID                                       |   25|          5|    1|          5|
+    |gmem1_0_BREADY                                        |   25|          5|    1|          5|
+    |gmem1_0_RREADY                                        |   25|          5|    1|          5|
+    |gmem1_0_WDATA                                         |   25|          5|  128|        640|
+    |gmem1_0_WSTRB                                         |   25|          5|   16|         80|
+    |gmem1_0_WVALID                                        |   25|          5|    1|          5|
+    |gmem2_0_ARVALID                                       |    9|          2|    1|          2|
+    |gmem2_0_AWADDR                                        |   14|          3|   64|        192|
+    |gmem2_0_AWLEN                                         |   14|          3|   32|         96|
+    |gmem2_0_AWVALID                                       |   14|          3|    1|          3|
+    |gmem2_0_BREADY                                        |   14|          3|    1|          3|
+    |gmem2_0_RREADY                                        |    9|          2|    1|          2|
+    |gmem2_0_WDATA                                         |   14|          3|  128|        384|
+    |gmem2_0_WSTRB                                         |   14|          3|   16|         48|
+    |gmem2_0_WVALID                                        |   14|          3|    1|          3|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0   |   14|          3|    7|         21|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0   |   14|          3|    8|         24|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr  |   14|          3|   64|        192|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr   |   14|          3|   64|        192|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0   |   14|          3|    6|         18|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0   |   14|          3|    8|         24|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr  |   14|          3|   64|        192|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0   |   20|          4|    7|         28|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0   |   20|          4|    8|         32|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr    |   20|          4|   64|        256|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr   |   20|          4|   64|        256|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0   |   20|          4|    7|         28|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0   |   20|          4|    8|         32|
+    |line_buf_address0                                     |   25|          5|   14|         70|
+    |line_buf_ce0                                          |   25|          5|    1|          5|
+    |line_buf_d0                                           |   25|          5|   16|         80|
+    |line_buf_we0                                          |   25|          5|    1|          5|
+    +------------------------------------------------------+-----+-----------+-----+-----------+
+    |Total                                                 | 1072|        223| 1119|       4253|
+    +------------------------------------------------------+-----+-----------+-----+-----------+
 
     * Register: 
-    +------------------------------------------------------+----+----+-----+-----------+
-    |                         Name                         | FF | LUT| Bits| Const Bits|
-    +------------------------------------------------------+----+----+-----+-----------+
-    |and_ln1050_reg_668                                    |   1|   0|    1|          0|
-    |ap_CS_fsm                                             |  19|   0|   19|          0|
-    |curve_buf_high_ddr_read_reg_556                       |  64|   0|   64|          0|
-    |curve_buf_low_ddr_read_reg_561                        |  64|   0|   64|          0|
-    |grp_downsample_to_ddr_fu_290_ap_start_reg             |   1|   0|    1|          0|
-    |grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg  |   1|   0|    1|          0|
-    |grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg    |   1|   0|    1|          0|
-    |grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg  |   1|   0|    1|          0|
-    |grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg   |   1|   0|    1|          0|
-    |grp_upsample_and_enhance_fu_402_ap_start_reg          |   1|   0|    1|          0|
-    |img_buf_ddr_read_reg_551                              |  64|   0|   64|          0|
-    |in_img_read_reg_617                                   |  64|   0|   64|          0|
-    |low_width_reg_645                                     |   9|   0|    9|          0|
-    |lowres_ddr_read_reg_606                               |  64|   0|   64|          0|
-    |or_ln1042_reg_636                                     |   1|   0|    1|          0|
-    |out_img_read_reg_612                                  |  64|   0|   64|          0|
-    |trunc_ln1048_1_reg_659                                |  31|   0|   31|          0|
-    |trunc_ln1048_reg_650                                  |  31|   0|   31|          0|
-    |trunc_ln1_reg_640                                     |   8|   0|    8|          0|
-    |trunc_ln995_1_reg_629                                 |  11|   0|   11|          0|
-    |trunc_ln995_reg_623                                   |  10|   0|   10|          0|
-    |x1_store_ddr_read_reg_599                             |  64|   0|   64|          0|
-    |x2_store_ddr_read_reg_592                             |  64|   0|   64|          0|
-    |x3_store_ddr_read_reg_585                             |  64|   0|   64|          0|
-    |x4_store_ddr_read_reg_579                             |  64|   0|   64|          0|
-    |x5_store_ddr_read_reg_573                             |  64|   0|   64|          0|
-    |x6_store_ddr_read_reg_567                             |  64|   0|   64|          0|
-    +------------------------------------------------------+----+----+-----+-----------+
-    |Total                                                 | 895|   0|  895|          0|
-    +------------------------------------------------------+----+----+-----+-----------+
+    +------------------------------------------------------------------+----+----+-----+-----------+
+    |                               Name                               | FF | LUT| Bits| Const Bits|
+    +------------------------------------------------------------------+----+----+-----+-----------+
+    |and_ln1091_reg_666                                                |   1|   0|    1|          0|
+    |ap_CS_fsm                                                         |  19|   0|   19|          0|
+    |ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done   |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready  |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done     |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready    |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done   |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready  |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done    |   1|   0|    1|          0|
+    |ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready   |   1|   0|    1|          0|
+    |curve_buf_high_ddr_read_reg_554                                   |  64|   0|   64|          0|
+    |curve_buf_low_ddr_read_reg_559                                    |  64|   0|   64|          0|
+    |grp_downsample_to_ddr_fu_290_ap_start_reg                         |   1|   0|    1|          0|
+    |grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg          |   1|   0|    1|          0|
+    |grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg            |   1|   0|    1|          0|
+    |grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg          |   1|   0|    1|          0|
+    |grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg           |   1|   0|    1|          0|
+    |grp_upsample_and_enhance_fu_402_ap_start_reg                      |   1|   0|    1|          0|
+    |img_buf_ddr_read_reg_549                                          |  64|   0|   64|          0|
+    |in_img_read_reg_615                                               |  64|   0|   64|          0|
+    |low_width_reg_643                                                 |   9|   0|    9|          0|
+    |lowres_ddr_read_reg_604                                           |  64|   0|   64|          0|
+    |or_ln1083_reg_634                                                 |   1|   0|    1|          0|
+    |out_img_read_reg_610                                              |  64|   0|   64|          0|
+    |trunc_ln1036_1_reg_627                                            |  11|   0|   11|          0|
+    |trunc_ln1036_reg_621                                              |  10|   0|   10|          0|
+    |trunc_ln1089_1_reg_657                                            |  31|   0|   31|          0|
+    |trunc_ln1089_reg_648                                              |  31|   0|   31|          0|
+    |trunc_ln1_reg_638                                                 |   8|   0|    8|          0|
+    |x1_store_ddr_read_reg_597                                         |  64|   0|   64|          0|
+    |x2_store_ddr_read_reg_590                                         |  64|   0|   64|          0|
+    |x3_store_ddr_read_reg_583                                         |  64|   0|   64|          0|
+    |x4_store_ddr_read_reg_577                                         |  64|   0|   64|          0|
+    |x5_store_ddr_read_reg_571                                         |  64|   0|   64|          0|
+    |x6_store_ddr_read_reg_565                                         |  64|   0|   64|          0|
+    +------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                             | 903|   0|  903|          0|
+    +------------------------------------------------------------------+----+----+-----+-----------+
 
 
 

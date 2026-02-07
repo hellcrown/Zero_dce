@@ -569,7 +569,7 @@
               <name>call_ret</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>210</lineNumber>
+              <lineNumber>213</lineNumber>
               <contextFuncName>downsample_to_ddr</contextFuncName>
               <contextNormFuncName>downsample_to_ddr</contextNormFuncName>
               <inlineStackInfo>
@@ -585,7 +585,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>downsample_to_ddr</second>
                       </first>
-                      <second>210</second>
+                      <second>213</second>
                     </item>
                   </second>
                 </item>
@@ -630,10 +630,10 @@
             <Obj>
               <type>0</type>
               <id>18</id>
-              <name>_ln211</name>
+              <name>_ln214</name>
               <fileName>code/zero_dce.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>211</lineNumber>
+              <lineNumber>214</lineNumber>
               <contextFuncName>downsample_to_ddr</contextFuncName>
               <contextNormFuncName>downsample_to_ddr</contextNormFuncName>
               <inlineStackInfo>
@@ -649,7 +649,7 @@
                         <first>code/zero_dce.cpp</first>
                         <second>downsample_to_ddr</second>
                       </first>
-                      <second>211</second>
+                      <second>214</second>
                     </item>
                   </second>
                 </item>

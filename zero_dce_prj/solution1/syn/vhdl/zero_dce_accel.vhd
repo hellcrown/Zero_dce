@@ -210,7 +210,7 @@ end;
 architecture behav of zero_dce_accel is 
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "zero_dce_accel_zero_dce_accel,hls_ip_2024_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-1,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=14.600000,HLS_SYN_LAT=-1,HLS_SYN_TPT=none,HLS_SYN_MEM=248,HLS_SYN_DSP=0,HLS_SYN_FF=30178,HLS_SYN_LUT=40872,HLS_VERSION=2024_2}";
+    "zero_dce_accel_zero_dce_accel,hls_ip_2024_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xc7z020-clg400-1,HLS_INPUT_CLOCK=20.000000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=22.844334,HLS_SYN_LAT=-1,HLS_SYN_TPT=none,HLS_SYN_MEM=263,HLS_SYN_DSP=0,HLS_SYN_FF=35580,HLS_SYN_LUT=44680,HLS_VERSION=2024_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_fsm_state1 : STD_LOGIC_VECTOR (18 downto 0) := "0000000000000000001";
@@ -240,16 +240,17 @@ architecture behav of zero_dce_accel is
     constant C_M_AXI_DATA_WIDTH : INTEGER := 32;
     constant ap_const_lv32_3 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000011";
     constant ap_const_lv32_4 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000100";
+    constant ap_const_boolean_0 : BOOLEAN := false;
     constant ap_const_lv32_5 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000101";
-    constant ap_const_lv32_7 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000111";
-    constant ap_const_lv32_9 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001001";
     constant ap_const_lv32_6 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000110";
+    constant ap_const_lv32_7 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000111";
     constant ap_const_lv32_8 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001000";
+    constant ap_const_lv32_9 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001001";
     constant ap_const_lv32_A : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001010";
     constant ap_const_lv9_0 : STD_LOGIC_VECTOR (8 downto 0) := "000000000";
     constant ap_const_lv32_B : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001011";
-    constant ap_const_lv32_D : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001101";
     constant ap_const_lv32_C : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001100";
+    constant ap_const_lv32_D : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001101";
     constant ap_const_lv32_E : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001110";
     constant ap_const_lv32_F : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001111";
     constant ap_const_lv32_10 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000010000";
@@ -263,7 +264,6 @@ architecture behav of zero_dce_accel is
     constant ap_const_lv21_556 : STD_LOGIC_VECTOR (20 downto 0) := "000000000010101010110";
     constant ap_const_lv32_13 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000010011";
     constant ap_const_lv11_3 : STD_LOGIC_VECTOR (10 downto 0) := "00000000011";
-    constant ap_const_boolean_0 : BOOLEAN := false;
     constant ap_const_lv2_0 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     constant ap_const_lv128_lc_1 : STD_LOGIC_VECTOR (127 downto 0) := "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000";
 
@@ -332,36 +332,36 @@ architecture behav of zero_dce_accel is
     signal e_conv6_point_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
     signal e_conv6_point_b_ce0 : STD_LOGIC;
     signal e_conv6_point_b_q0 : STD_LOGIC_VECTOR (5 downto 0);
-    signal img_buf_ddr_read_reg_551 : STD_LOGIC_VECTOR (63 downto 0);
-    signal curve_buf_high_ddr_read_reg_556 : STD_LOGIC_VECTOR (63 downto 0);
-    signal curve_buf_low_ddr_read_reg_561 : STD_LOGIC_VECTOR (63 downto 0);
-    signal x6_store_ddr_read_reg_567 : STD_LOGIC_VECTOR (63 downto 0);
-    signal x5_store_ddr_read_reg_573 : STD_LOGIC_VECTOR (63 downto 0);
-    signal x4_store_ddr_read_reg_579 : STD_LOGIC_VECTOR (63 downto 0);
-    signal x3_store_ddr_read_reg_585 : STD_LOGIC_VECTOR (63 downto 0);
-    signal x2_store_ddr_read_reg_592 : STD_LOGIC_VECTOR (63 downto 0);
-    signal x1_store_ddr_read_reg_599 : STD_LOGIC_VECTOR (63 downto 0);
-    signal lowres_ddr_read_reg_606 : STD_LOGIC_VECTOR (63 downto 0);
-    signal out_img_read_reg_612 : STD_LOGIC_VECTOR (63 downto 0);
-    signal in_img_read_reg_617 : STD_LOGIC_VECTOR (63 downto 0);
-    signal trunc_ln995_fu_435_p1 : STD_LOGIC_VECTOR (9 downto 0);
-    signal trunc_ln995_reg_623 : STD_LOGIC_VECTOR (9 downto 0);
-    signal trunc_ln995_1_fu_453_p1 : STD_LOGIC_VECTOR (10 downto 0);
-    signal trunc_ln995_1_reg_629 : STD_LOGIC_VECTOR (10 downto 0);
-    signal or_ln1042_fu_469_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal or_ln1042_reg_636 : STD_LOGIC_VECTOR (0 downto 0);
-    signal trunc_ln1_reg_640 : STD_LOGIC_VECTOR (7 downto 0);
-    signal low_width_reg_645 : STD_LOGIC_VECTOR (8 downto 0);
+    signal img_buf_ddr_read_reg_549 : STD_LOGIC_VECTOR (63 downto 0);
+    signal curve_buf_high_ddr_read_reg_554 : STD_LOGIC_VECTOR (63 downto 0);
+    signal curve_buf_low_ddr_read_reg_559 : STD_LOGIC_VECTOR (63 downto 0);
+    signal x6_store_ddr_read_reg_565 : STD_LOGIC_VECTOR (63 downto 0);
+    signal x5_store_ddr_read_reg_571 : STD_LOGIC_VECTOR (63 downto 0);
+    signal x4_store_ddr_read_reg_577 : STD_LOGIC_VECTOR (63 downto 0);
+    signal x3_store_ddr_read_reg_583 : STD_LOGIC_VECTOR (63 downto 0);
+    signal x2_store_ddr_read_reg_590 : STD_LOGIC_VECTOR (63 downto 0);
+    signal x1_store_ddr_read_reg_597 : STD_LOGIC_VECTOR (63 downto 0);
+    signal lowres_ddr_read_reg_604 : STD_LOGIC_VECTOR (63 downto 0);
+    signal out_img_read_reg_610 : STD_LOGIC_VECTOR (63 downto 0);
+    signal in_img_read_reg_615 : STD_LOGIC_VECTOR (63 downto 0);
+    signal trunc_ln1036_fu_433_p1 : STD_LOGIC_VECTOR (9 downto 0);
+    signal trunc_ln1036_reg_621 : STD_LOGIC_VECTOR (9 downto 0);
+    signal trunc_ln1036_1_fu_451_p1 : STD_LOGIC_VECTOR (10 downto 0);
+    signal trunc_ln1036_1_reg_627 : STD_LOGIC_VECTOR (10 downto 0);
+    signal or_ln1083_fu_467_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal or_ln1083_reg_634 : STD_LOGIC_VECTOR (0 downto 0);
+    signal trunc_ln1_reg_638 : STD_LOGIC_VECTOR (7 downto 0);
+    signal low_width_reg_643 : STD_LOGIC_VECTOR (8 downto 0);
     signal ap_CS_fsm_state2 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state2 : signal is "none";
-    signal trunc_ln1048_fu_521_p1 : STD_LOGIC_VECTOR (30 downto 0);
-    signal trunc_ln1048_reg_650 : STD_LOGIC_VECTOR (30 downto 0);
+    signal trunc_ln1089_fu_519_p1 : STD_LOGIC_VECTOR (30 downto 0);
+    signal trunc_ln1089_reg_648 : STD_LOGIC_VECTOR (30 downto 0);
     signal ap_CS_fsm_state3 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state3 : signal is "none";
-    signal trunc_ln1048_1_fu_529_p1 : STD_LOGIC_VECTOR (30 downto 0);
-    signal trunc_ln1048_1_reg_659 : STD_LOGIC_VECTOR (30 downto 0);
-    signal and_ln1050_fu_545_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal and_ln1050_reg_668 : STD_LOGIC_VECTOR (0 downto 0);
+    signal trunc_ln1089_1_fu_527_p1 : STD_LOGIC_VECTOR (30 downto 0);
+    signal trunc_ln1089_1_reg_657 : STD_LOGIC_VECTOR (30 downto 0);
+    signal and_ln1091_fu_543_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal and_ln1091_reg_666 : STD_LOGIC_VECTOR (0 downto 0);
     signal grp_downsample_to_ddr_fu_290_ap_start : STD_LOGIC;
     signal grp_downsample_to_ddr_fu_290_ap_done : STD_LOGIC;
     signal grp_downsample_to_ddr_fu_290_ap_idle : STD_LOGIC;
@@ -432,231 +432,251 @@ architecture behav of zero_dce_accel is
     signal grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_BREADY : STD_LOGIC;
     signal grp_downsample_to_ddr_fu_290_ap_return_0 : STD_LOGIC_VECTOR (31 downto 0);
     signal grp_downsample_to_ddr_fu_290_ap_return_1 : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_idle : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_ready : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWVALID : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WVALID : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WLAST : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARVALID : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_RREADY : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_BREADY : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_ce0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_we0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_idle : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_ready : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWVALID : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WVALID : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WLAST : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARVALID : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_RREADY : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_BREADY : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_address0 : STD_LOGIC_VECTOR (8 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_address0 : STD_LOGIC_VECTOR (4 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0 : STD_LOGIC_VECTOR (6 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_address0 : STD_LOGIC_VECTOR (9 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_address0 : STD_LOGIC_VECTOR (4 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0 : STD_LOGIC_VECTOR (6 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_ce0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_we0 : STD_LOGIC;
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_ap_idle : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_ap_ready : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWVALID : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WVALID : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WLAST : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARVALID : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_RREADY : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_BREADY : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_address0 : STD_LOGIC_VECTOR (9 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_ce0 : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_address0 : STD_LOGIC_VECTOR (5 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_ce0 : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0 : STD_LOGIC_VECTOR (6 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_address0 : STD_LOGIC_VECTOR (10 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_ce0 : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_address0 : STD_LOGIC_VECTOR (4 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0 : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0 : STD_LOGIC_VECTOR (5 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_ce0 : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_we0 : STD_LOGIC;
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_ap_idle : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_ap_ready : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWVALID : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WVALID : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WLAST : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARVALID : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_RREADY : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_BREADY : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_ce0 : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_we0 : STD_LOGIC;
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWVALID : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WVALID : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WLAST : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARVALID : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_RREADY : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_BREADY : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_ce0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_we0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_idle : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_continue : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWVALID : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WVALID : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WLAST : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARVALID : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_RREADY : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_BREADY : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_address0 : STD_LOGIC_VECTOR (8 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_d0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_we0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_address0 : STD_LOGIC_VECTOR (4 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_d0 : STD_LOGIC_VECTOR (6 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0 : STD_LOGIC_VECTOR (6 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_we0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_address0 : STD_LOGIC_VECTOR (9 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_d0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_we0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_address0 : STD_LOGIC_VECTOR (4 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_d0 : STD_LOGIC_VECTOR (6 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0 : STD_LOGIC_VECTOR (6 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_we0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_ce0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_we0 : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_idle : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_continue : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWVALID : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WVALID : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WLAST : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARVALID : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_RREADY : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_BREADY : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_address0 : STD_LOGIC_VECTOR (9 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_ce0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_d0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_we0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_address0 : STD_LOGIC_VECTOR (5 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_ce0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_d0 : STD_LOGIC_VECTOR (6 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0 : STD_LOGIC_VECTOR (6 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_we0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_address0 : STD_LOGIC_VECTOR (10 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_ce0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_d0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0 : STD_LOGIC_VECTOR (7 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_we0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_address0 : STD_LOGIC_VECTOR (4 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_ce0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_d0 : STD_LOGIC_VECTOR (5 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0 : STD_LOGIC_VECTOR (5 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_we0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_ce0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_we0 : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_idle : STD_LOGIC;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_continue : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWVALID : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WVALID : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WLAST : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARVALID : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_RREADY : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_BREADY : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWVALID : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WVALID : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WLAST : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARVALID : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_RREADY : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_BREADY : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_address0 : STD_LOGIC_VECTOR (13 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_ce0 : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_d0 : STD_LOGIC_VECTOR (15 downto 0);
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_we0 : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_idle : STD_LOGIC;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_continue : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_ap_start : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_ap_done : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_ap_idle : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_ap_ready : STD_LOGIC;
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWVALID : STD_LOGIC;
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WVALID : STD_LOGIC;
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WLAST : STD_LOGIC;
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARVALID : STD_LOGIC;
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARADDR : STD_LOGIC_VECTOR (63 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARID : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARLEN : STD_LOGIC_VECTOR (31 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARSIZE : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARBURST : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARLOCK : STD_LOGIC_VECTOR (1 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARCACHE : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARPROT : STD_LOGIC_VECTOR (2 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARQOS : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARREGION : STD_LOGIC_VECTOR (3 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARUSER : STD_LOGIC_VECTOR (0 downto 0);
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_RREADY : STD_LOGIC;
-    signal grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_BREADY : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWVALID : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
     signal grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWID : STD_LOGIC_VECTOR (0 downto 0);
@@ -755,8 +775,12 @@ architecture behav of zero_dce_accel is
     signal gmem1_0_BREADY : STD_LOGIC;
     signal gmem2_0_AWVALID : STD_LOGIC;
     signal gmem2_0_AWREADY : STD_LOGIC;
+    signal gmem2_0_AWADDR : STD_LOGIC_VECTOR (63 downto 0);
+    signal gmem2_0_AWLEN : STD_LOGIC_VECTOR (31 downto 0);
     signal gmem2_0_WVALID : STD_LOGIC;
     signal gmem2_0_WREADY : STD_LOGIC;
+    signal gmem2_0_WDATA : STD_LOGIC_VECTOR (127 downto 0);
+    signal gmem2_0_WSTRB : STD_LOGIC_VECTOR (15 downto 0);
     signal gmem2_0_ARVALID : STD_LOGIC;
     signal gmem2_0_ARREADY : STD_LOGIC;
     signal gmem2_0_RVALID : STD_LOGIC;
@@ -766,56 +790,75 @@ architecture behav of zero_dce_accel is
     signal gmem2_0_BVALID : STD_LOGIC;
     signal gmem2_0_BREADY : STD_LOGIC;
     signal grp_downsample_to_ddr_fu_290_ap_start_reg : STD_LOGIC := '0';
-    signal grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg : STD_LOGIC := '0';
+    signal grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg : STD_LOGIC := '0';
     signal ap_CS_fsm_state4 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state4 : signal is "none";
     signal ap_CS_fsm_state5 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state5 : signal is "none";
-    signal grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg : STD_LOGIC := '0';
+    signal ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready : STD_LOGIC := '0';
+    signal ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done : STD_LOGIC := '0';
+    signal ap_block_state5_on_subcall_done : BOOLEAN;
+    signal ap_sync_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready : STD_LOGIC;
+    signal grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg : STD_LOGIC := '0';
     signal ap_CS_fsm_state6 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state6 : signal is "none";
-    signal ap_CS_fsm_state8 : STD_LOGIC;
-    attribute fsm_encoding of ap_CS_fsm_state8 : signal is "none";
-    signal ap_CS_fsm_state10 : STD_LOGIC;
-    attribute fsm_encoding of ap_CS_fsm_state10 : signal is "none";
     signal ap_CS_fsm_state7 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state7 : signal is "none";
+    signal ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready : STD_LOGIC := '0';
+    signal ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done : STD_LOGIC := '0';
+    signal ap_block_state7_on_subcall_done : BOOLEAN;
+    signal ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready : STD_LOGIC;
+    signal ap_CS_fsm_state8 : STD_LOGIC;
+    attribute fsm_encoding of ap_CS_fsm_state8 : signal is "none";
     signal ap_CS_fsm_state9 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state9 : signal is "none";
+    signal ap_block_state9_on_subcall_done : BOOLEAN;
+    signal ap_CS_fsm_state10 : STD_LOGIC;
+    attribute fsm_encoding of ap_CS_fsm_state10 : signal is "none";
     signal ap_CS_fsm_state11 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state11 : signal is "none";
-    signal grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg : STD_LOGIC := '0';
+    signal ap_block_state11_on_subcall_done : BOOLEAN;
+    signal grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg : STD_LOGIC := '0';
     signal ap_CS_fsm_state12 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state12 : signal is "none";
-    signal ap_CS_fsm_state14 : STD_LOGIC;
-    attribute fsm_encoding of ap_CS_fsm_state14 : signal is "none";
     signal ap_CS_fsm_state13 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state13 : signal is "none";
+    signal ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready : STD_LOGIC := '0';
+    signal ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done : STD_LOGIC := '0';
+    signal ap_block_state13_on_subcall_done : BOOLEAN;
+    signal ap_sync_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready : STD_LOGIC;
+    signal ap_CS_fsm_state14 : STD_LOGIC;
+    attribute fsm_encoding of ap_CS_fsm_state14 : signal is "none";
     signal ap_CS_fsm_state15 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state15 : signal is "none";
-    signal grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg : STD_LOGIC := '0';
+    signal ap_block_state15_on_subcall_done : BOOLEAN;
+    signal grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg : STD_LOGIC := '0';
     signal ap_CS_fsm_state16 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state16 : signal is "none";
     signal ap_CS_fsm_state17 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state17 : signal is "none";
+    signal ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready : STD_LOGIC := '0';
+    signal ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done : STD_LOGIC := '0';
+    signal ap_block_state17_on_subcall_done : BOOLEAN;
+    signal ap_sync_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready : STD_LOGIC;
     signal grp_upsample_and_enhance_fu_402_ap_start_reg : STD_LOGIC := '0';
     signal ap_CS_fsm_state18 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state18 : signal is "none";
     signal ap_CS_fsm_state19 : STD_LOGIC;
     attribute fsm_encoding of ap_CS_fsm_state19 : signal is "none";
-    signal icmp_ln1040_fu_421_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal select_ln1040_fu_427_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal icmp_ln1041_fu_439_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal select_ln1041_fu_445_p3 : STD_LOGIC_VECTOR (31 downto 0);
-    signal icmp_ln1042_fu_457_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal icmp_ln1042_1_fu_463_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal add_ln1044_fu_475_p2 : STD_LOGIC_VECTOR (9 downto 0);
-    signal mul_ln1044_fu_485_p0 : STD_LOGIC_VECTOR (9 downto 0);
-    signal mul_ln1044_fu_485_p1 : STD_LOGIC_VECTOR (11 downto 0);
-    signal mul_ln1044_fu_485_p2 : STD_LOGIC_VECTOR (20 downto 0);
-    signal add_ln1045_fu_501_p2 : STD_LOGIC_VECTOR (10 downto 0);
-    signal icmp_ln1050_fu_533_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal icmp_ln1050_1_fu_539_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal icmp_ln1081_fu_419_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal select_ln1081_fu_425_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal icmp_ln1082_fu_437_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal select_ln1082_fu_443_p3 : STD_LOGIC_VECTOR (31 downto 0);
+    signal icmp_ln1083_fu_455_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal icmp_ln1083_1_fu_461_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal add_ln1085_fu_473_p2 : STD_LOGIC_VECTOR (9 downto 0);
+    signal mul_ln1085_fu_483_p0 : STD_LOGIC_VECTOR (9 downto 0);
+    signal mul_ln1085_fu_483_p1 : STD_LOGIC_VECTOR (11 downto 0);
+    signal mul_ln1085_fu_483_p2 : STD_LOGIC_VECTOR (20 downto 0);
+    signal add_ln1086_fu_499_p2 : STD_LOGIC_VECTOR (10 downto 0);
+    signal icmp_ln1091_fu_531_p2 : STD_LOGIC_VECTOR (0 downto 0);
+    signal icmp_ln1091_1_fu_537_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_predicate_op113_call_state19 : BOOLEAN;
     signal ap_block_state19_on_subcall_done : BOOLEAN;
     signal ap_NS_fsm : STD_LOGIC_VECTOR (18 downto 0);
@@ -838,7 +881,7 @@ architecture behav of zero_dce_accel is
     signal ap_ST_fsm_state17_blk : STD_LOGIC;
     signal ap_ST_fsm_state18_blk : STD_LOGIC;
     signal ap_ST_fsm_state19_blk : STD_LOGIC;
-    signal mul_ln1044_fu_485_p00 : STD_LOGIC_VECTOR (20 downto 0);
+    signal mul_ln1085_fu_483_p00 : STD_LOGIC_VECTOR (20 downto 0);
     signal ap_ce_reg : STD_LOGIC;
 
     component zero_dce_accel_downsample_to_ddr IS
@@ -952,14 +995,8 @@ architecture behav of zero_dce_accel is
     end component;
 
 
-    component zero_dce_accel_run_layer_ddr_to_ddr_3_16_s IS
+    component zero_dce_accel_run_layer_ddr_to_ddr_3_16_320_s IS
     port (
-        ap_clk : IN STD_LOGIC;
-        ap_rst : IN STD_LOGIC;
-        ap_start : IN STD_LOGIC;
-        ap_done : OUT STD_LOGIC;
-        ap_idle : OUT STD_LOGIC;
-        ap_ready : OUT STD_LOGIC;
         m_axi_gmem1_0_AWVALID : OUT STD_LOGIC;
         m_axi_gmem1_0_AWREADY : IN STD_LOGIC;
         m_axi_gmem1_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -1012,20 +1049,25 @@ architecture behav of zero_dce_accel is
         width : IN STD_LOGIC_VECTOR (30 downto 0);
         line_buf_address0 : OUT STD_LOGIC_VECTOR (13 downto 0);
         line_buf_ce0 : OUT STD_LOGIC;
-        line_buf_we0 : OUT STD_LOGIC;
         line_buf_d0 : OUT STD_LOGIC_VECTOR (15 downto 0);
-        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0) );
+        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0);
+        line_buf_we0 : OUT STD_LOGIC;
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        out_ddr_ap_vld : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        height_ap_vld : IN STD_LOGIC;
+        width_ap_vld : IN STD_LOGIC;
+        in_ddr_ap_vld : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC );
     end component;
 
 
-    component zero_dce_accel_run_layer_ddr_to_ddr_16_16_s IS
+    component zero_dce_accel_run_layer_ddr_to_ddr_16_16_320_s IS
     port (
-        ap_clk : IN STD_LOGIC;
-        ap_rst : IN STD_LOGIC;
-        ap_start : IN STD_LOGIC;
-        ap_done : OUT STD_LOGIC;
-        ap_idle : OUT STD_LOGIC;
-        ap_ready : OUT STD_LOGIC;
         m_axi_gmem1_0_AWVALID : OUT STD_LOGIC;
         m_axi_gmem1_0_AWREADY : IN STD_LOGIC;
         m_axi_gmem1_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -1076,34 +1118,47 @@ architecture behav of zero_dce_accel is
         out_ddr : IN STD_LOGIC_VECTOR (63 downto 0);
         dw_w_address0 : OUT STD_LOGIC_VECTOR (8 downto 0);
         dw_w_ce0 : OUT STD_LOGIC;
+        dw_w_d0 : OUT STD_LOGIC_VECTOR (7 downto 0);
         dw_w_q0 : IN STD_LOGIC_VECTOR (7 downto 0);
+        dw_w_we0 : OUT STD_LOGIC;
         dw_b_address0 : OUT STD_LOGIC_VECTOR (4 downto 0);
         dw_b_ce0 : OUT STD_LOGIC;
+        dw_b_d0 : OUT STD_LOGIC_VECTOR (6 downto 0);
         dw_b_q0 : IN STD_LOGIC_VECTOR (6 downto 0);
+        dw_b_we0 : OUT STD_LOGIC;
         pw_w_address0 : OUT STD_LOGIC_VECTOR (9 downto 0);
         pw_w_ce0 : OUT STD_LOGIC;
+        pw_w_d0 : OUT STD_LOGIC_VECTOR (7 downto 0);
         pw_w_q0 : IN STD_LOGIC_VECTOR (7 downto 0);
+        pw_w_we0 : OUT STD_LOGIC;
         pw_b_address0 : OUT STD_LOGIC_VECTOR (4 downto 0);
         pw_b_ce0 : OUT STD_LOGIC;
+        pw_b_d0 : OUT STD_LOGIC_VECTOR (6 downto 0);
         pw_b_q0 : IN STD_LOGIC_VECTOR (6 downto 0);
+        pw_b_we0 : OUT STD_LOGIC;
         height : IN STD_LOGIC_VECTOR (30 downto 0);
         width : IN STD_LOGIC_VECTOR (30 downto 0);
         line_buf_address0 : OUT STD_LOGIC_VECTOR (13 downto 0);
         line_buf_ce0 : OUT STD_LOGIC;
-        line_buf_we0 : OUT STD_LOGIC;
         line_buf_d0 : OUT STD_LOGIC_VECTOR (15 downto 0);
-        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0) );
+        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0);
+        line_buf_we0 : OUT STD_LOGIC;
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        out_ddr_ap_vld : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        height_ap_vld : IN STD_LOGIC;
+        width_ap_vld : IN STD_LOGIC;
+        in_ddr_ap_vld : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC );
     end component;
 
 
-    component zero_dce_accel_run_concat_layer_ddr_16_16_s IS
+    component zero_dce_accel_run_concat_layer_ddr_16_16_320_s IS
     port (
-        ap_clk : IN STD_LOGIC;
-        ap_rst : IN STD_LOGIC;
-        ap_start : IN STD_LOGIC;
-        ap_done : OUT STD_LOGIC;
-        ap_idle : OUT STD_LOGIC;
-        ap_ready : OUT STD_LOGIC;
         m_axi_gmem1_0_AWVALID : OUT STD_LOGIC;
         m_axi_gmem1_0_AWREADY : IN STD_LOGIC;
         m_axi_gmem1_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -1155,34 +1210,48 @@ architecture behav of zero_dce_accel is
         out_ddr : IN STD_LOGIC_VECTOR (63 downto 0);
         dw_w_address0 : OUT STD_LOGIC_VECTOR (9 downto 0);
         dw_w_ce0 : OUT STD_LOGIC;
+        dw_w_d0 : OUT STD_LOGIC_VECTOR (7 downto 0);
         dw_w_q0 : IN STD_LOGIC_VECTOR (7 downto 0);
+        dw_w_we0 : OUT STD_LOGIC;
         dw_b_address0 : OUT STD_LOGIC_VECTOR (5 downto 0);
         dw_b_ce0 : OUT STD_LOGIC;
+        dw_b_d0 : OUT STD_LOGIC_VECTOR (6 downto 0);
         dw_b_q0 : IN STD_LOGIC_VECTOR (6 downto 0);
+        dw_b_we0 : OUT STD_LOGIC;
         pw_w_address0 : OUT STD_LOGIC_VECTOR (10 downto 0);
         pw_w_ce0 : OUT STD_LOGIC;
+        pw_w_d0 : OUT STD_LOGIC_VECTOR (7 downto 0);
         pw_w_q0 : IN STD_LOGIC_VECTOR (7 downto 0);
+        pw_w_we0 : OUT STD_LOGIC;
         pw_b_address0 : OUT STD_LOGIC_VECTOR (4 downto 0);
         pw_b_ce0 : OUT STD_LOGIC;
+        pw_b_d0 : OUT STD_LOGIC_VECTOR (5 downto 0);
         pw_b_q0 : IN STD_LOGIC_VECTOR (5 downto 0);
+        pw_b_we0 : OUT STD_LOGIC;
         height : IN STD_LOGIC_VECTOR (30 downto 0);
         width : IN STD_LOGIC_VECTOR (30 downto 0);
         line_buf_address0 : OUT STD_LOGIC_VECTOR (13 downto 0);
         line_buf_ce0 : OUT STD_LOGIC;
-        line_buf_we0 : OUT STD_LOGIC;
         line_buf_d0 : OUT STD_LOGIC_VECTOR (15 downto 0);
-        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0) );
+        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0);
+        line_buf_we0 : OUT STD_LOGIC;
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        out_ddr_ap_vld : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        height_ap_vld : IN STD_LOGIC;
+        width_ap_vld : IN STD_LOGIC;
+        main_ddr_ap_vld : IN STD_LOGIC;
+        skip_ddr_ap_vld : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC );
     end component;
 
 
-    component zero_dce_accel_run_curve_layer_ddr_16_3_s IS
+    component zero_dce_accel_run_curve_layer_ddr_16_3_320_s IS
     port (
-        ap_clk : IN STD_LOGIC;
-        ap_rst : IN STD_LOGIC;
-        ap_start : IN STD_LOGIC;
-        ap_done : OUT STD_LOGIC;
-        ap_idle : OUT STD_LOGIC;
-        ap_ready : OUT STD_LOGIC;
         m_axi_gmem1_0_AWVALID : OUT STD_LOGIC;
         m_axi_gmem1_0_AWREADY : IN STD_LOGIC;
         m_axi_gmem1_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -1231,72 +1300,6 @@ architecture behav of zero_dce_accel is
         m_axi_gmem1_0_BUSER : IN STD_LOGIC_VECTOR (0 downto 0);
         main_ddr : IN STD_LOGIC_VECTOR (63 downto 0);
         skip_ddr : IN STD_LOGIC_VECTOR (63 downto 0);
-        out_ddr : IN STD_LOGIC_VECTOR (63 downto 0);
-        height : IN STD_LOGIC_VECTOR (30 downto 0);
-        width : IN STD_LOGIC_VECTOR (30 downto 0);
-        line_buf_address0 : OUT STD_LOGIC_VECTOR (13 downto 0);
-        line_buf_ce0 : OUT STD_LOGIC;
-        line_buf_we0 : OUT STD_LOGIC;
-        line_buf_d0 : OUT STD_LOGIC_VECTOR (15 downto 0);
-        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0) );
-    end component;
-
-
-    component zero_dce_accel_upsample_and_enhance IS
-    port (
-        ap_clk : IN STD_LOGIC;
-        ap_rst : IN STD_LOGIC;
-        ap_start : IN STD_LOGIC;
-        ap_done : OUT STD_LOGIC;
-        ap_idle : OUT STD_LOGIC;
-        ap_ready : OUT STD_LOGIC;
-        m_axi_gmem1_0_AWVALID : OUT STD_LOGIC;
-        m_axi_gmem1_0_AWREADY : IN STD_LOGIC;
-        m_axi_gmem1_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
-        m_axi_gmem1_0_AWID : OUT STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_AWLEN : OUT STD_LOGIC_VECTOR (31 downto 0);
-        m_axi_gmem1_0_AWSIZE : OUT STD_LOGIC_VECTOR (2 downto 0);
-        m_axi_gmem1_0_AWBURST : OUT STD_LOGIC_VECTOR (1 downto 0);
-        m_axi_gmem1_0_AWLOCK : OUT STD_LOGIC_VECTOR (1 downto 0);
-        m_axi_gmem1_0_AWCACHE : OUT STD_LOGIC_VECTOR (3 downto 0);
-        m_axi_gmem1_0_AWPROT : OUT STD_LOGIC_VECTOR (2 downto 0);
-        m_axi_gmem1_0_AWQOS : OUT STD_LOGIC_VECTOR (3 downto 0);
-        m_axi_gmem1_0_AWREGION : OUT STD_LOGIC_VECTOR (3 downto 0);
-        m_axi_gmem1_0_AWUSER : OUT STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_WVALID : OUT STD_LOGIC;
-        m_axi_gmem1_0_WREADY : IN STD_LOGIC;
-        m_axi_gmem1_0_WDATA : OUT STD_LOGIC_VECTOR (127 downto 0);
-        m_axi_gmem1_0_WSTRB : OUT STD_LOGIC_VECTOR (15 downto 0);
-        m_axi_gmem1_0_WLAST : OUT STD_LOGIC;
-        m_axi_gmem1_0_WID : OUT STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_WUSER : OUT STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_ARVALID : OUT STD_LOGIC;
-        m_axi_gmem1_0_ARREADY : IN STD_LOGIC;
-        m_axi_gmem1_0_ARADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
-        m_axi_gmem1_0_ARID : OUT STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_ARLEN : OUT STD_LOGIC_VECTOR (31 downto 0);
-        m_axi_gmem1_0_ARSIZE : OUT STD_LOGIC_VECTOR (2 downto 0);
-        m_axi_gmem1_0_ARBURST : OUT STD_LOGIC_VECTOR (1 downto 0);
-        m_axi_gmem1_0_ARLOCK : OUT STD_LOGIC_VECTOR (1 downto 0);
-        m_axi_gmem1_0_ARCACHE : OUT STD_LOGIC_VECTOR (3 downto 0);
-        m_axi_gmem1_0_ARPROT : OUT STD_LOGIC_VECTOR (2 downto 0);
-        m_axi_gmem1_0_ARQOS : OUT STD_LOGIC_VECTOR (3 downto 0);
-        m_axi_gmem1_0_ARREGION : OUT STD_LOGIC_VECTOR (3 downto 0);
-        m_axi_gmem1_0_ARUSER : OUT STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_RVALID : IN STD_LOGIC;
-        m_axi_gmem1_0_RREADY : OUT STD_LOGIC;
-        m_axi_gmem1_0_RDATA : IN STD_LOGIC_VECTOR (127 downto 0);
-        m_axi_gmem1_0_RLAST : IN STD_LOGIC;
-        m_axi_gmem1_0_RID : IN STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_RFIFONUM : IN STD_LOGIC_VECTOR (8 downto 0);
-        m_axi_gmem1_0_RUSER : IN STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_RRESP : IN STD_LOGIC_VECTOR (1 downto 0);
-        m_axi_gmem1_0_BVALID : IN STD_LOGIC;
-        m_axi_gmem1_0_BREADY : OUT STD_LOGIC;
-        m_axi_gmem1_0_BRESP : IN STD_LOGIC_VECTOR (1 downto 0);
-        m_axi_gmem1_0_BID : IN STD_LOGIC_VECTOR (0 downto 0);
-        m_axi_gmem1_0_BUSER : IN STD_LOGIC_VECTOR (0 downto 0);
-        curve_low : IN STD_LOGIC_VECTOR (63 downto 0);
         m_axi_gmem2_0_AWVALID : OUT STD_LOGIC;
         m_axi_gmem2_0_AWREADY : IN STD_LOGIC;
         m_axi_gmem2_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
@@ -1343,6 +1346,84 @@ architecture behav of zero_dce_accel is
         m_axi_gmem2_0_BRESP : IN STD_LOGIC_VECTOR (1 downto 0);
         m_axi_gmem2_0_BID : IN STD_LOGIC_VECTOR (0 downto 0);
         m_axi_gmem2_0_BUSER : IN STD_LOGIC_VECTOR (0 downto 0);
+        out_ddr : IN STD_LOGIC_VECTOR (63 downto 0);
+        height : IN STD_LOGIC_VECTOR (30 downto 0);
+        width : IN STD_LOGIC_VECTOR (30 downto 0);
+        line_buf_address0 : OUT STD_LOGIC_VECTOR (13 downto 0);
+        line_buf_ce0 : OUT STD_LOGIC;
+        line_buf_d0 : OUT STD_LOGIC_VECTOR (15 downto 0);
+        line_buf_q0 : IN STD_LOGIC_VECTOR (15 downto 0);
+        line_buf_we0 : OUT STD_LOGIC;
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        out_ddr_ap_vld : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        height_ap_vld : IN STD_LOGIC;
+        width_ap_vld : IN STD_LOGIC;
+        main_ddr_ap_vld : IN STD_LOGIC;
+        skip_ddr_ap_vld : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_continue : IN STD_LOGIC );
+    end component;
+
+
+    component zero_dce_accel_upsample_and_enhance IS
+    port (
+        ap_clk : IN STD_LOGIC;
+        ap_rst : IN STD_LOGIC;
+        ap_start : IN STD_LOGIC;
+        ap_done : OUT STD_LOGIC;
+        ap_idle : OUT STD_LOGIC;
+        ap_ready : OUT STD_LOGIC;
+        m_axi_gmem2_0_AWVALID : OUT STD_LOGIC;
+        m_axi_gmem2_0_AWREADY : IN STD_LOGIC;
+        m_axi_gmem2_0_AWADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
+        m_axi_gmem2_0_AWID : OUT STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_AWLEN : OUT STD_LOGIC_VECTOR (31 downto 0);
+        m_axi_gmem2_0_AWSIZE : OUT STD_LOGIC_VECTOR (2 downto 0);
+        m_axi_gmem2_0_AWBURST : OUT STD_LOGIC_VECTOR (1 downto 0);
+        m_axi_gmem2_0_AWLOCK : OUT STD_LOGIC_VECTOR (1 downto 0);
+        m_axi_gmem2_0_AWCACHE : OUT STD_LOGIC_VECTOR (3 downto 0);
+        m_axi_gmem2_0_AWPROT : OUT STD_LOGIC_VECTOR (2 downto 0);
+        m_axi_gmem2_0_AWQOS : OUT STD_LOGIC_VECTOR (3 downto 0);
+        m_axi_gmem2_0_AWREGION : OUT STD_LOGIC_VECTOR (3 downto 0);
+        m_axi_gmem2_0_AWUSER : OUT STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_WVALID : OUT STD_LOGIC;
+        m_axi_gmem2_0_WREADY : IN STD_LOGIC;
+        m_axi_gmem2_0_WDATA : OUT STD_LOGIC_VECTOR (127 downto 0);
+        m_axi_gmem2_0_WSTRB : OUT STD_LOGIC_VECTOR (15 downto 0);
+        m_axi_gmem2_0_WLAST : OUT STD_LOGIC;
+        m_axi_gmem2_0_WID : OUT STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_WUSER : OUT STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_ARVALID : OUT STD_LOGIC;
+        m_axi_gmem2_0_ARREADY : IN STD_LOGIC;
+        m_axi_gmem2_0_ARADDR : OUT STD_LOGIC_VECTOR (63 downto 0);
+        m_axi_gmem2_0_ARID : OUT STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_ARLEN : OUT STD_LOGIC_VECTOR (31 downto 0);
+        m_axi_gmem2_0_ARSIZE : OUT STD_LOGIC_VECTOR (2 downto 0);
+        m_axi_gmem2_0_ARBURST : OUT STD_LOGIC_VECTOR (1 downto 0);
+        m_axi_gmem2_0_ARLOCK : OUT STD_LOGIC_VECTOR (1 downto 0);
+        m_axi_gmem2_0_ARCACHE : OUT STD_LOGIC_VECTOR (3 downto 0);
+        m_axi_gmem2_0_ARPROT : OUT STD_LOGIC_VECTOR (2 downto 0);
+        m_axi_gmem2_0_ARQOS : OUT STD_LOGIC_VECTOR (3 downto 0);
+        m_axi_gmem2_0_ARREGION : OUT STD_LOGIC_VECTOR (3 downto 0);
+        m_axi_gmem2_0_ARUSER : OUT STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_RVALID : IN STD_LOGIC;
+        m_axi_gmem2_0_RREADY : OUT STD_LOGIC;
+        m_axi_gmem2_0_RDATA : IN STD_LOGIC_VECTOR (127 downto 0);
+        m_axi_gmem2_0_RLAST : IN STD_LOGIC;
+        m_axi_gmem2_0_RID : IN STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_RFIFONUM : IN STD_LOGIC_VECTOR (8 downto 0);
+        m_axi_gmem2_0_RUSER : IN STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_RRESP : IN STD_LOGIC_VECTOR (1 downto 0);
+        m_axi_gmem2_0_BVALID : IN STD_LOGIC;
+        m_axi_gmem2_0_BREADY : OUT STD_LOGIC;
+        m_axi_gmem2_0_BRESP : IN STD_LOGIC_VECTOR (1 downto 0);
+        m_axi_gmem2_0_BID : IN STD_LOGIC_VECTOR (0 downto 0);
+        m_axi_gmem2_0_BUSER : IN STD_LOGIC_VECTOR (0 downto 0);
+        curve_low : IN STD_LOGIC_VECTOR (63 downto 0);
         curve_high : IN STD_LOGIC_VECTOR (63 downto 0);
         img_buf : IN STD_LOGIC_VECTOR (63 downto 0);
         m_axi_gmem0_0_AWVALID : OUT STD_LOGIC;
@@ -2052,7 +2133,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_address0,
         ce0 => e_conv2_depth_w_ce0,
         q0 => e_conv2_depth_w_q0);
 
@@ -2064,7 +2145,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_address0,
         ce0 => e_conv2_depth_b_ce0,
         q0 => e_conv2_depth_b_q0);
 
@@ -2076,7 +2157,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_address0,
         ce0 => e_conv2_point_w_ce0,
         q0 => e_conv2_point_w_q0);
 
@@ -2088,7 +2169,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_address0,
         ce0 => e_conv2_point_b_ce0,
         q0 => e_conv2_point_b_q0);
 
@@ -2100,7 +2181,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_address0,
         ce0 => e_conv3_depth_w_ce0,
         q0 => e_conv3_depth_w_q0);
 
@@ -2112,7 +2193,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_address0,
         ce0 => e_conv3_depth_b_ce0,
         q0 => e_conv3_depth_b_q0);
 
@@ -2124,7 +2205,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_address0,
         ce0 => e_conv3_point_w_ce0,
         q0 => e_conv3_point_w_q0);
 
@@ -2136,7 +2217,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_address0,
         ce0 => e_conv3_point_b_ce0,
         q0 => e_conv3_point_b_q0);
 
@@ -2148,7 +2229,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_address0,
         ce0 => e_conv4_depth_w_ce0,
         q0 => e_conv4_depth_w_q0);
 
@@ -2160,7 +2241,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_address0,
         ce0 => e_conv4_depth_b_ce0,
         q0 => e_conv4_depth_b_q0);
 
@@ -2172,7 +2253,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_address0,
         ce0 => e_conv4_point_w_ce0,
         q0 => e_conv4_point_w_q0);
 
@@ -2184,7 +2265,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_address0,
+        address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_address0,
         ce0 => e_conv4_point_b_ce0,
         q0 => e_conv4_point_b_q0);
 
@@ -2196,7 +2277,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_address0,
         ce0 => e_conv5_depth_w_ce0,
         q0 => e_conv5_depth_w_q0);
 
@@ -2208,7 +2289,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_address0,
         ce0 => e_conv5_depth_b_ce0,
         q0 => e_conv5_depth_b_q0);
 
@@ -2220,7 +2301,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_address0,
         ce0 => e_conv5_point_w_ce0,
         q0 => e_conv5_point_w_q0);
 
@@ -2232,7 +2313,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_address0,
         ce0 => e_conv5_point_b_ce0,
         q0 => e_conv5_point_b_q0);
 
@@ -2244,7 +2325,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_address0,
         ce0 => e_conv6_depth_w_ce0,
         q0 => e_conv6_depth_w_q0);
 
@@ -2256,7 +2337,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_address0,
         ce0 => e_conv6_depth_b_ce0,
         q0 => e_conv6_depth_b_q0);
 
@@ -2268,7 +2349,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_address0,
         ce0 => e_conv6_point_w_ce0,
         q0 => e_conv6_point_w_q0);
 
@@ -2280,7 +2361,7 @@ begin
     port map (
         clk => ap_clk,
         reset => ap_rst_n_inv,
-        address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_address0,
+        address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_address0,
         ce0 => e_conv6_point_b_ce0,
         q0 => e_conv6_point_b_q0);
 
@@ -2338,7 +2419,7 @@ begin
         m_axi_gmem0_0_BRESP => ap_const_lv2_0,
         m_axi_gmem0_0_BID => ap_const_lv1_0,
         m_axi_gmem0_0_BUSER => ap_const_lv1_0,
-        in_img => in_img_read_reg_617,
+        in_img => in_img_read_reg_615,
         m_axi_gmem1_0_AWVALID => grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWVALID,
         m_axi_gmem1_0_AWREADY => gmem1_0_AWREADY,
         m_axi_gmem1_0_AWADDR => grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWADDR,
@@ -2385,57 +2466,51 @@ begin
         m_axi_gmem1_0_BRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BID => ap_const_lv1_0,
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
-        lowres_ddr => lowres_ddr_read_reg_606,
-        height => trunc_ln995_reg_623,
-        width => trunc_ln995_1_reg_629,
-        out_height_read => trunc_ln1_reg_640,
-        out_width_read => low_width_reg_645,
+        lowres_ddr => lowres_ddr_read_reg_604,
+        height => trunc_ln1036_reg_621,
+        width => trunc_ln1036_1_reg_627,
+        out_height_read => trunc_ln1_reg_638,
+        out_width_read => low_width_reg_643,
         ap_return_0 => grp_downsample_to_ddr_fu_290_ap_return_0,
         ap_return_1 => grp_downsample_to_ddr_fu_290_ap_return_1);
 
-    grp_run_layer_ddr_to_ddr_3_16_s_fu_304 : component zero_dce_accel_run_layer_ddr_to_ddr_3_16_s
+    grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304 : component zero_dce_accel_run_layer_ddr_to_ddr_3_16_320_s
     port map (
-        ap_clk => ap_clk,
-        ap_rst => ap_rst_n_inv,
-        ap_start => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start,
-        ap_done => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done,
-        ap_idle => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_idle,
-        ap_ready => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_ready,
-        m_axi_gmem1_0_AWVALID => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWVALID,
+        m_axi_gmem1_0_AWVALID => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWVALID,
         m_axi_gmem1_0_AWREADY => gmem1_0_AWREADY,
-        m_axi_gmem1_0_AWADDR => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWADDR,
-        m_axi_gmem1_0_AWID => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWID,
-        m_axi_gmem1_0_AWLEN => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWLEN,
-        m_axi_gmem1_0_AWSIZE => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWSIZE,
-        m_axi_gmem1_0_AWBURST => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWBURST,
-        m_axi_gmem1_0_AWLOCK => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWLOCK,
-        m_axi_gmem1_0_AWCACHE => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWCACHE,
-        m_axi_gmem1_0_AWPROT => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWPROT,
-        m_axi_gmem1_0_AWQOS => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWQOS,
-        m_axi_gmem1_0_AWREGION => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWREGION,
-        m_axi_gmem1_0_AWUSER => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWUSER,
-        m_axi_gmem1_0_WVALID => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WVALID,
+        m_axi_gmem1_0_AWADDR => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWADDR,
+        m_axi_gmem1_0_AWID => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWID,
+        m_axi_gmem1_0_AWLEN => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWLEN,
+        m_axi_gmem1_0_AWSIZE => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWSIZE,
+        m_axi_gmem1_0_AWBURST => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWBURST,
+        m_axi_gmem1_0_AWLOCK => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWLOCK,
+        m_axi_gmem1_0_AWCACHE => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWCACHE,
+        m_axi_gmem1_0_AWPROT => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWPROT,
+        m_axi_gmem1_0_AWQOS => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWQOS,
+        m_axi_gmem1_0_AWREGION => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWREGION,
+        m_axi_gmem1_0_AWUSER => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWUSER,
+        m_axi_gmem1_0_WVALID => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WVALID,
         m_axi_gmem1_0_WREADY => gmem1_0_WREADY,
-        m_axi_gmem1_0_WDATA => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WDATA,
-        m_axi_gmem1_0_WSTRB => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WSTRB,
-        m_axi_gmem1_0_WLAST => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WLAST,
-        m_axi_gmem1_0_WID => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WID,
-        m_axi_gmem1_0_WUSER => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WUSER,
-        m_axi_gmem1_0_ARVALID => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARVALID,
+        m_axi_gmem1_0_WDATA => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WDATA,
+        m_axi_gmem1_0_WSTRB => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WSTRB,
+        m_axi_gmem1_0_WLAST => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WLAST,
+        m_axi_gmem1_0_WID => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WID,
+        m_axi_gmem1_0_WUSER => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WUSER,
+        m_axi_gmem1_0_ARVALID => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARVALID,
         m_axi_gmem1_0_ARREADY => gmem1_0_ARREADY,
-        m_axi_gmem1_0_ARADDR => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARADDR,
-        m_axi_gmem1_0_ARID => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARID,
-        m_axi_gmem1_0_ARLEN => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARLEN,
-        m_axi_gmem1_0_ARSIZE => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARSIZE,
-        m_axi_gmem1_0_ARBURST => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARBURST,
-        m_axi_gmem1_0_ARLOCK => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARLOCK,
-        m_axi_gmem1_0_ARCACHE => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARCACHE,
-        m_axi_gmem1_0_ARPROT => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARPROT,
-        m_axi_gmem1_0_ARQOS => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARQOS,
-        m_axi_gmem1_0_ARREGION => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARREGION,
-        m_axi_gmem1_0_ARUSER => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARUSER,
+        m_axi_gmem1_0_ARADDR => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARADDR,
+        m_axi_gmem1_0_ARID => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARID,
+        m_axi_gmem1_0_ARLEN => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARLEN,
+        m_axi_gmem1_0_ARSIZE => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARSIZE,
+        m_axi_gmem1_0_ARBURST => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARBURST,
+        m_axi_gmem1_0_ARLOCK => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARLOCK,
+        m_axi_gmem1_0_ARCACHE => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARCACHE,
+        m_axi_gmem1_0_ARPROT => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARPROT,
+        m_axi_gmem1_0_ARQOS => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARQOS,
+        m_axi_gmem1_0_ARREGION => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARREGION,
+        m_axi_gmem1_0_ARUSER => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARUSER,
         m_axi_gmem1_0_RVALID => gmem1_0_RVALID,
-        m_axi_gmem1_0_RREADY => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_RREADY,
+        m_axi_gmem1_0_RREADY => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_RREADY,
         m_axi_gmem1_0_RDATA => gmem1_0_RDATA,
         m_axi_gmem1_0_RLAST => ap_const_logic_0,
         m_axi_gmem1_0_RID => ap_const_lv1_0,
@@ -2443,63 +2518,68 @@ begin
         m_axi_gmem1_0_RUSER => ap_const_lv1_0,
         m_axi_gmem1_0_RRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BVALID => gmem1_0_BVALID,
-        m_axi_gmem1_0_BREADY => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_BREADY,
+        m_axi_gmem1_0_BREADY => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_BREADY,
         m_axi_gmem1_0_BRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BID => ap_const_lv1_0,
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
-        in_ddr => lowres_ddr_read_reg_606,
-        out_ddr => x1_store_ddr_read_reg_599,
-        height => trunc_ln1048_reg_650,
-        width => trunc_ln1048_1_reg_659,
-        line_buf_address0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_address0,
-        line_buf_ce0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_ce0,
-        line_buf_we0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_we0,
-        line_buf_d0 => grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_d0,
-        line_buf_q0 => line_buf_q0);
+        in_ddr => lowres_ddr_read_reg_604,
+        out_ddr => x1_store_ddr_read_reg_597,
+        height => trunc_ln1089_reg_648,
+        width => trunc_ln1089_1_reg_657,
+        line_buf_address0 => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_address0,
+        line_buf_ce0 => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_ce0,
+        line_buf_d0 => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_d0,
+        line_buf_q0 => line_buf_q0,
+        line_buf_we0 => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_we0,
+        ap_clk => ap_clk,
+        ap_rst => ap_rst_n_inv,
+        out_ddr_ap_vld => ap_const_logic_1,
+        ap_start => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start,
+        height_ap_vld => ap_const_logic_1,
+        width_ap_vld => ap_const_logic_1,
+        in_ddr_ap_vld => ap_const_logic_1,
+        ap_done => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done,
+        ap_ready => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready,
+        ap_idle => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_idle,
+        ap_continue => grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_continue);
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324 : component zero_dce_accel_run_layer_ddr_to_ddr_16_16_s
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324 : component zero_dce_accel_run_layer_ddr_to_ddr_16_16_320_s
     port map (
-        ap_clk => ap_clk,
-        ap_rst => ap_rst_n_inv,
-        ap_start => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start,
-        ap_done => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done,
-        ap_idle => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_idle,
-        ap_ready => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_ready,
-        m_axi_gmem1_0_AWVALID => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWVALID,
+        m_axi_gmem1_0_AWVALID => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWVALID,
         m_axi_gmem1_0_AWREADY => gmem1_0_AWREADY,
-        m_axi_gmem1_0_AWADDR => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWADDR,
-        m_axi_gmem1_0_AWID => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWID,
-        m_axi_gmem1_0_AWLEN => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWLEN,
-        m_axi_gmem1_0_AWSIZE => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWSIZE,
-        m_axi_gmem1_0_AWBURST => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWBURST,
-        m_axi_gmem1_0_AWLOCK => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWLOCK,
-        m_axi_gmem1_0_AWCACHE => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWCACHE,
-        m_axi_gmem1_0_AWPROT => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWPROT,
-        m_axi_gmem1_0_AWQOS => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWQOS,
-        m_axi_gmem1_0_AWREGION => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWREGION,
-        m_axi_gmem1_0_AWUSER => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWUSER,
-        m_axi_gmem1_0_WVALID => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WVALID,
+        m_axi_gmem1_0_AWADDR => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWADDR,
+        m_axi_gmem1_0_AWID => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWID,
+        m_axi_gmem1_0_AWLEN => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWLEN,
+        m_axi_gmem1_0_AWSIZE => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWSIZE,
+        m_axi_gmem1_0_AWBURST => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWBURST,
+        m_axi_gmem1_0_AWLOCK => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWLOCK,
+        m_axi_gmem1_0_AWCACHE => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWCACHE,
+        m_axi_gmem1_0_AWPROT => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWPROT,
+        m_axi_gmem1_0_AWQOS => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWQOS,
+        m_axi_gmem1_0_AWREGION => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWREGION,
+        m_axi_gmem1_0_AWUSER => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWUSER,
+        m_axi_gmem1_0_WVALID => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WVALID,
         m_axi_gmem1_0_WREADY => gmem1_0_WREADY,
-        m_axi_gmem1_0_WDATA => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WDATA,
-        m_axi_gmem1_0_WSTRB => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WSTRB,
-        m_axi_gmem1_0_WLAST => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WLAST,
-        m_axi_gmem1_0_WID => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WID,
-        m_axi_gmem1_0_WUSER => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WUSER,
-        m_axi_gmem1_0_ARVALID => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARVALID,
+        m_axi_gmem1_0_WDATA => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WDATA,
+        m_axi_gmem1_0_WSTRB => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WSTRB,
+        m_axi_gmem1_0_WLAST => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WLAST,
+        m_axi_gmem1_0_WID => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WID,
+        m_axi_gmem1_0_WUSER => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WUSER,
+        m_axi_gmem1_0_ARVALID => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARVALID,
         m_axi_gmem1_0_ARREADY => gmem1_0_ARREADY,
-        m_axi_gmem1_0_ARADDR => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARADDR,
-        m_axi_gmem1_0_ARID => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARID,
-        m_axi_gmem1_0_ARLEN => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARLEN,
-        m_axi_gmem1_0_ARSIZE => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARSIZE,
-        m_axi_gmem1_0_ARBURST => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARBURST,
-        m_axi_gmem1_0_ARLOCK => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARLOCK,
-        m_axi_gmem1_0_ARCACHE => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARCACHE,
-        m_axi_gmem1_0_ARPROT => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARPROT,
-        m_axi_gmem1_0_ARQOS => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARQOS,
-        m_axi_gmem1_0_ARREGION => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARREGION,
-        m_axi_gmem1_0_ARUSER => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARUSER,
+        m_axi_gmem1_0_ARADDR => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARADDR,
+        m_axi_gmem1_0_ARID => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARID,
+        m_axi_gmem1_0_ARLEN => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARLEN,
+        m_axi_gmem1_0_ARSIZE => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARSIZE,
+        m_axi_gmem1_0_ARBURST => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARBURST,
+        m_axi_gmem1_0_ARLOCK => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARLOCK,
+        m_axi_gmem1_0_ARCACHE => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARCACHE,
+        m_axi_gmem1_0_ARPROT => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARPROT,
+        m_axi_gmem1_0_ARQOS => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARQOS,
+        m_axi_gmem1_0_ARREGION => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARREGION,
+        m_axi_gmem1_0_ARUSER => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARUSER,
         m_axi_gmem1_0_RVALID => gmem1_0_RVALID,
-        m_axi_gmem1_0_RREADY => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_RREADY,
+        m_axi_gmem1_0_RREADY => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_RREADY,
         m_axi_gmem1_0_RDATA => gmem1_0_RDATA,
         m_axi_gmem1_0_RLAST => ap_const_logic_0,
         m_axi_gmem1_0_RID => ap_const_lv1_0,
@@ -2507,75 +2587,88 @@ begin
         m_axi_gmem1_0_RUSER => ap_const_lv1_0,
         m_axi_gmem1_0_RRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BVALID => gmem1_0_BVALID,
-        m_axi_gmem1_0_BREADY => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_BREADY,
+        m_axi_gmem1_0_BREADY => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_BREADY,
         m_axi_gmem1_0_BRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BID => ap_const_lv1_0,
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
-        in_ddr => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr,
-        out_ddr => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr,
-        dw_w_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_address0,
-        dw_w_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0,
-        dw_w_q0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0,
-        dw_b_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_address0,
-        dw_b_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0,
-        dw_b_q0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0,
-        pw_w_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_address0,
-        pw_w_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0,
-        pw_w_q0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0,
-        pw_b_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_address0,
-        pw_b_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0,
-        pw_b_q0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0,
-        height => trunc_ln1048_reg_650,
-        width => trunc_ln1048_1_reg_659,
-        line_buf_address0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_address0,
-        line_buf_ce0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_ce0,
-        line_buf_we0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_we0,
-        line_buf_d0 => grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_d0,
-        line_buf_q0 => line_buf_q0);
+        in_ddr => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr,
+        out_ddr => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr,
+        dw_w_address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_address0,
+        dw_w_ce0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0,
+        dw_w_d0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_d0,
+        dw_w_q0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0,
+        dw_w_we0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_we0,
+        dw_b_address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_address0,
+        dw_b_ce0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0,
+        dw_b_d0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_d0,
+        dw_b_q0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0,
+        dw_b_we0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_we0,
+        pw_w_address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_address0,
+        pw_w_ce0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0,
+        pw_w_d0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_d0,
+        pw_w_q0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0,
+        pw_w_we0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_we0,
+        pw_b_address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_address0,
+        pw_b_ce0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0,
+        pw_b_d0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_d0,
+        pw_b_q0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0,
+        pw_b_we0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_we0,
+        height => trunc_ln1089_reg_648,
+        width => trunc_ln1089_1_reg_657,
+        line_buf_address0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_address0,
+        line_buf_ce0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_ce0,
+        line_buf_d0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_d0,
+        line_buf_q0 => line_buf_q0,
+        line_buf_we0 => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_we0,
+        ap_clk => ap_clk,
+        ap_rst => ap_rst_n_inv,
+        out_ddr_ap_vld => ap_const_logic_1,
+        ap_start => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start,
+        height_ap_vld => ap_const_logic_1,
+        width_ap_vld => ap_const_logic_1,
+        in_ddr_ap_vld => ap_const_logic_1,
+        ap_done => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done,
+        ap_ready => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready,
+        ap_idle => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_idle,
+        ap_continue => grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_continue);
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352 : component zero_dce_accel_run_concat_layer_ddr_16_16_s
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352 : component zero_dce_accel_run_concat_layer_ddr_16_16_320_s
     port map (
-        ap_clk => ap_clk,
-        ap_rst => ap_rst_n_inv,
-        ap_start => grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start,
-        ap_done => grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done,
-        ap_idle => grp_run_concat_layer_ddr_16_16_s_fu_352_ap_idle,
-        ap_ready => grp_run_concat_layer_ddr_16_16_s_fu_352_ap_ready,
-        m_axi_gmem1_0_AWVALID => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWVALID,
+        m_axi_gmem1_0_AWVALID => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWVALID,
         m_axi_gmem1_0_AWREADY => gmem1_0_AWREADY,
-        m_axi_gmem1_0_AWADDR => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWADDR,
-        m_axi_gmem1_0_AWID => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWID,
-        m_axi_gmem1_0_AWLEN => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWLEN,
-        m_axi_gmem1_0_AWSIZE => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWSIZE,
-        m_axi_gmem1_0_AWBURST => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWBURST,
-        m_axi_gmem1_0_AWLOCK => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWLOCK,
-        m_axi_gmem1_0_AWCACHE => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWCACHE,
-        m_axi_gmem1_0_AWPROT => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWPROT,
-        m_axi_gmem1_0_AWQOS => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWQOS,
-        m_axi_gmem1_0_AWREGION => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWREGION,
-        m_axi_gmem1_0_AWUSER => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWUSER,
-        m_axi_gmem1_0_WVALID => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WVALID,
+        m_axi_gmem1_0_AWADDR => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWADDR,
+        m_axi_gmem1_0_AWID => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWID,
+        m_axi_gmem1_0_AWLEN => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWLEN,
+        m_axi_gmem1_0_AWSIZE => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWSIZE,
+        m_axi_gmem1_0_AWBURST => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWBURST,
+        m_axi_gmem1_0_AWLOCK => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWLOCK,
+        m_axi_gmem1_0_AWCACHE => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWCACHE,
+        m_axi_gmem1_0_AWPROT => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWPROT,
+        m_axi_gmem1_0_AWQOS => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWQOS,
+        m_axi_gmem1_0_AWREGION => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWREGION,
+        m_axi_gmem1_0_AWUSER => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWUSER,
+        m_axi_gmem1_0_WVALID => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WVALID,
         m_axi_gmem1_0_WREADY => gmem1_0_WREADY,
-        m_axi_gmem1_0_WDATA => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WDATA,
-        m_axi_gmem1_0_WSTRB => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WSTRB,
-        m_axi_gmem1_0_WLAST => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WLAST,
-        m_axi_gmem1_0_WID => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WID,
-        m_axi_gmem1_0_WUSER => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WUSER,
-        m_axi_gmem1_0_ARVALID => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARVALID,
+        m_axi_gmem1_0_WDATA => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WDATA,
+        m_axi_gmem1_0_WSTRB => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WSTRB,
+        m_axi_gmem1_0_WLAST => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WLAST,
+        m_axi_gmem1_0_WID => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WID,
+        m_axi_gmem1_0_WUSER => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WUSER,
+        m_axi_gmem1_0_ARVALID => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARVALID,
         m_axi_gmem1_0_ARREADY => gmem1_0_ARREADY,
-        m_axi_gmem1_0_ARADDR => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARADDR,
-        m_axi_gmem1_0_ARID => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARID,
-        m_axi_gmem1_0_ARLEN => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARLEN,
-        m_axi_gmem1_0_ARSIZE => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARSIZE,
-        m_axi_gmem1_0_ARBURST => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARBURST,
-        m_axi_gmem1_0_ARLOCK => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARLOCK,
-        m_axi_gmem1_0_ARCACHE => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARCACHE,
-        m_axi_gmem1_0_ARPROT => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARPROT,
-        m_axi_gmem1_0_ARQOS => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARQOS,
-        m_axi_gmem1_0_ARREGION => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARREGION,
-        m_axi_gmem1_0_ARUSER => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARUSER,
+        m_axi_gmem1_0_ARADDR => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARADDR,
+        m_axi_gmem1_0_ARID => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARID,
+        m_axi_gmem1_0_ARLEN => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARLEN,
+        m_axi_gmem1_0_ARSIZE => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARSIZE,
+        m_axi_gmem1_0_ARBURST => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARBURST,
+        m_axi_gmem1_0_ARLOCK => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARLOCK,
+        m_axi_gmem1_0_ARCACHE => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARCACHE,
+        m_axi_gmem1_0_ARPROT => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARPROT,
+        m_axi_gmem1_0_ARQOS => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARQOS,
+        m_axi_gmem1_0_ARREGION => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARREGION,
+        m_axi_gmem1_0_ARUSER => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARUSER,
         m_axi_gmem1_0_RVALID => gmem1_0_RVALID,
-        m_axi_gmem1_0_RREADY => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_RREADY,
+        m_axi_gmem1_0_RREADY => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_RREADY,
         m_axi_gmem1_0_RDATA => gmem1_0_RDATA,
         m_axi_gmem1_0_RLAST => ap_const_logic_0,
         m_axi_gmem1_0_RID => ap_const_lv1_0,
@@ -2583,97 +2676,169 @@ begin
         m_axi_gmem1_0_RUSER => ap_const_lv1_0,
         m_axi_gmem1_0_RRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BVALID => gmem1_0_BVALID,
-        m_axi_gmem1_0_BREADY => grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_BREADY,
+        m_axi_gmem1_0_BREADY => grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_BREADY,
         m_axi_gmem1_0_BRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BID => ap_const_lv1_0,
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
-        main_ddr => grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr,
-        skip_ddr => grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr,
-        out_ddr => grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr,
-        dw_w_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_address0,
-        dw_w_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_ce0,
-        dw_w_q0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0,
-        dw_b_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_address0,
-        dw_b_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_ce0,
-        dw_b_q0 => grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0,
-        pw_w_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_address0,
-        pw_w_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_ce0,
-        pw_w_q0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0,
-        pw_b_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_address0,
-        pw_b_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0,
-        pw_b_q0 => grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0,
-        height => trunc_ln1048_reg_650,
-        width => trunc_ln1048_1_reg_659,
-        line_buf_address0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_address0,
-        line_buf_ce0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_ce0,
-        line_buf_we0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_we0,
-        line_buf_d0 => grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_d0,
-        line_buf_q0 => line_buf_q0);
+        main_ddr => grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr,
+        skip_ddr => grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr,
+        out_ddr => grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr,
+        dw_w_address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_address0,
+        dw_w_ce0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_ce0,
+        dw_w_d0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_d0,
+        dw_w_q0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0,
+        dw_w_we0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_we0,
+        dw_b_address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_address0,
+        dw_b_ce0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_ce0,
+        dw_b_d0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_d0,
+        dw_b_q0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0,
+        dw_b_we0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_we0,
+        pw_w_address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_address0,
+        pw_w_ce0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_ce0,
+        pw_w_d0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_d0,
+        pw_w_q0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0,
+        pw_w_we0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_we0,
+        pw_b_address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_address0,
+        pw_b_ce0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_ce0,
+        pw_b_d0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_d0,
+        pw_b_q0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0,
+        pw_b_we0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_we0,
+        height => trunc_ln1089_reg_648,
+        width => trunc_ln1089_1_reg_657,
+        line_buf_address0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_address0,
+        line_buf_ce0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_ce0,
+        line_buf_d0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_d0,
+        line_buf_q0 => line_buf_q0,
+        line_buf_we0 => grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_we0,
+        ap_clk => ap_clk,
+        ap_rst => ap_rst_n_inv,
+        out_ddr_ap_vld => ap_const_logic_1,
+        ap_start => grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start,
+        height_ap_vld => ap_const_logic_1,
+        width_ap_vld => ap_const_logic_1,
+        main_ddr_ap_vld => ap_const_logic_1,
+        skip_ddr_ap_vld => ap_const_logic_1,
+        ap_done => grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done,
+        ap_ready => grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready,
+        ap_idle => grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_idle,
+        ap_continue => grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_continue);
 
-    grp_run_curve_layer_ddr_16_3_s_fu_377 : component zero_dce_accel_run_curve_layer_ddr_16_3_s
+    grp_run_curve_layer_ddr_16_3_320_s_fu_377 : component zero_dce_accel_run_curve_layer_ddr_16_3_320_s
     port map (
-        ap_clk => ap_clk,
-        ap_rst => ap_rst_n_inv,
-        ap_start => grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start,
-        ap_done => grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done,
-        ap_idle => grp_run_curve_layer_ddr_16_3_s_fu_377_ap_idle,
-        ap_ready => grp_run_curve_layer_ddr_16_3_s_fu_377_ap_ready,
-        m_axi_gmem1_0_AWVALID => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWVALID,
-        m_axi_gmem1_0_AWREADY => gmem1_0_AWREADY,
-        m_axi_gmem1_0_AWADDR => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWADDR,
-        m_axi_gmem1_0_AWID => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWID,
-        m_axi_gmem1_0_AWLEN => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWLEN,
-        m_axi_gmem1_0_AWSIZE => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWSIZE,
-        m_axi_gmem1_0_AWBURST => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWBURST,
-        m_axi_gmem1_0_AWLOCK => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWLOCK,
-        m_axi_gmem1_0_AWCACHE => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWCACHE,
-        m_axi_gmem1_0_AWPROT => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWPROT,
-        m_axi_gmem1_0_AWQOS => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWQOS,
-        m_axi_gmem1_0_AWREGION => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWREGION,
-        m_axi_gmem1_0_AWUSER => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWUSER,
-        m_axi_gmem1_0_WVALID => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WVALID,
-        m_axi_gmem1_0_WREADY => gmem1_0_WREADY,
-        m_axi_gmem1_0_WDATA => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WDATA,
-        m_axi_gmem1_0_WSTRB => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WSTRB,
-        m_axi_gmem1_0_WLAST => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WLAST,
-        m_axi_gmem1_0_WID => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WID,
-        m_axi_gmem1_0_WUSER => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WUSER,
-        m_axi_gmem1_0_ARVALID => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARVALID,
+        m_axi_gmem1_0_AWVALID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWVALID,
+        m_axi_gmem1_0_AWREADY => ap_const_logic_0,
+        m_axi_gmem1_0_AWADDR => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWADDR,
+        m_axi_gmem1_0_AWID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWID,
+        m_axi_gmem1_0_AWLEN => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWLEN,
+        m_axi_gmem1_0_AWSIZE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWSIZE,
+        m_axi_gmem1_0_AWBURST => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWBURST,
+        m_axi_gmem1_0_AWLOCK => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWLOCK,
+        m_axi_gmem1_0_AWCACHE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWCACHE,
+        m_axi_gmem1_0_AWPROT => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWPROT,
+        m_axi_gmem1_0_AWQOS => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWQOS,
+        m_axi_gmem1_0_AWREGION => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWREGION,
+        m_axi_gmem1_0_AWUSER => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_AWUSER,
+        m_axi_gmem1_0_WVALID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WVALID,
+        m_axi_gmem1_0_WREADY => ap_const_logic_0,
+        m_axi_gmem1_0_WDATA => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WDATA,
+        m_axi_gmem1_0_WSTRB => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WSTRB,
+        m_axi_gmem1_0_WLAST => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WLAST,
+        m_axi_gmem1_0_WID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WID,
+        m_axi_gmem1_0_WUSER => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_WUSER,
+        m_axi_gmem1_0_ARVALID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARVALID,
         m_axi_gmem1_0_ARREADY => gmem1_0_ARREADY,
-        m_axi_gmem1_0_ARADDR => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARADDR,
-        m_axi_gmem1_0_ARID => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARID,
-        m_axi_gmem1_0_ARLEN => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARLEN,
-        m_axi_gmem1_0_ARSIZE => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARSIZE,
-        m_axi_gmem1_0_ARBURST => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARBURST,
-        m_axi_gmem1_0_ARLOCK => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARLOCK,
-        m_axi_gmem1_0_ARCACHE => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARCACHE,
-        m_axi_gmem1_0_ARPROT => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARPROT,
-        m_axi_gmem1_0_ARQOS => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARQOS,
-        m_axi_gmem1_0_ARREGION => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARREGION,
-        m_axi_gmem1_0_ARUSER => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARUSER,
+        m_axi_gmem1_0_ARADDR => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARADDR,
+        m_axi_gmem1_0_ARID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARID,
+        m_axi_gmem1_0_ARLEN => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARLEN,
+        m_axi_gmem1_0_ARSIZE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARSIZE,
+        m_axi_gmem1_0_ARBURST => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARBURST,
+        m_axi_gmem1_0_ARLOCK => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARLOCK,
+        m_axi_gmem1_0_ARCACHE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARCACHE,
+        m_axi_gmem1_0_ARPROT => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARPROT,
+        m_axi_gmem1_0_ARQOS => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARQOS,
+        m_axi_gmem1_0_ARREGION => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARREGION,
+        m_axi_gmem1_0_ARUSER => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARUSER,
         m_axi_gmem1_0_RVALID => gmem1_0_RVALID,
-        m_axi_gmem1_0_RREADY => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_RREADY,
+        m_axi_gmem1_0_RREADY => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_RREADY,
         m_axi_gmem1_0_RDATA => gmem1_0_RDATA,
         m_axi_gmem1_0_RLAST => ap_const_logic_0,
         m_axi_gmem1_0_RID => ap_const_lv1_0,
         m_axi_gmem1_0_RFIFONUM => gmem1_0_RFIFONUM,
         m_axi_gmem1_0_RUSER => ap_const_lv1_0,
         m_axi_gmem1_0_RRESP => ap_const_lv2_0,
-        m_axi_gmem1_0_BVALID => gmem1_0_BVALID,
-        m_axi_gmem1_0_BREADY => grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_BREADY,
+        m_axi_gmem1_0_BVALID => ap_const_logic_0,
+        m_axi_gmem1_0_BREADY => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_BREADY,
         m_axi_gmem1_0_BRESP => ap_const_lv2_0,
         m_axi_gmem1_0_BID => ap_const_lv1_0,
         m_axi_gmem1_0_BUSER => ap_const_lv1_0,
-        main_ddr => x6_store_ddr_read_reg_567,
-        skip_ddr => x1_store_ddr_read_reg_599,
-        out_ddr => curve_buf_low_ddr_read_reg_561,
-        height => trunc_ln1048_reg_650,
-        width => trunc_ln1048_1_reg_659,
-        line_buf_address0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_address0,
-        line_buf_ce0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_ce0,
-        line_buf_we0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_we0,
-        line_buf_d0 => grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_d0,
-        line_buf_q0 => line_buf_q0);
+        main_ddr => x6_store_ddr_read_reg_565,
+        skip_ddr => x1_store_ddr_read_reg_597,
+        m_axi_gmem2_0_AWVALID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWVALID,
+        m_axi_gmem2_0_AWREADY => gmem2_0_AWREADY,
+        m_axi_gmem2_0_AWADDR => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWADDR,
+        m_axi_gmem2_0_AWID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWID,
+        m_axi_gmem2_0_AWLEN => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWLEN,
+        m_axi_gmem2_0_AWSIZE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWSIZE,
+        m_axi_gmem2_0_AWBURST => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWBURST,
+        m_axi_gmem2_0_AWLOCK => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWLOCK,
+        m_axi_gmem2_0_AWCACHE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWCACHE,
+        m_axi_gmem2_0_AWPROT => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWPROT,
+        m_axi_gmem2_0_AWQOS => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWQOS,
+        m_axi_gmem2_0_AWREGION => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWREGION,
+        m_axi_gmem2_0_AWUSER => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWUSER,
+        m_axi_gmem2_0_WVALID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WVALID,
+        m_axi_gmem2_0_WREADY => gmem2_0_WREADY,
+        m_axi_gmem2_0_WDATA => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WDATA,
+        m_axi_gmem2_0_WSTRB => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WSTRB,
+        m_axi_gmem2_0_WLAST => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WLAST,
+        m_axi_gmem2_0_WID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WID,
+        m_axi_gmem2_0_WUSER => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WUSER,
+        m_axi_gmem2_0_ARVALID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARVALID,
+        m_axi_gmem2_0_ARREADY => ap_const_logic_0,
+        m_axi_gmem2_0_ARADDR => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARADDR,
+        m_axi_gmem2_0_ARID => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARID,
+        m_axi_gmem2_0_ARLEN => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARLEN,
+        m_axi_gmem2_0_ARSIZE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARSIZE,
+        m_axi_gmem2_0_ARBURST => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARBURST,
+        m_axi_gmem2_0_ARLOCK => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARLOCK,
+        m_axi_gmem2_0_ARCACHE => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARCACHE,
+        m_axi_gmem2_0_ARPROT => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARPROT,
+        m_axi_gmem2_0_ARQOS => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARQOS,
+        m_axi_gmem2_0_ARREGION => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARREGION,
+        m_axi_gmem2_0_ARUSER => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_ARUSER,
+        m_axi_gmem2_0_RVALID => ap_const_logic_0,
+        m_axi_gmem2_0_RREADY => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_RREADY,
+        m_axi_gmem2_0_RDATA => ap_const_lv128_lc_1,
+        m_axi_gmem2_0_RLAST => ap_const_logic_0,
+        m_axi_gmem2_0_RID => ap_const_lv1_0,
+        m_axi_gmem2_0_RFIFONUM => ap_const_lv9_0,
+        m_axi_gmem2_0_RUSER => ap_const_lv1_0,
+        m_axi_gmem2_0_RRESP => ap_const_lv2_0,
+        m_axi_gmem2_0_BVALID => gmem2_0_BVALID,
+        m_axi_gmem2_0_BREADY => grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_BREADY,
+        m_axi_gmem2_0_BRESP => ap_const_lv2_0,
+        m_axi_gmem2_0_BID => ap_const_lv1_0,
+        m_axi_gmem2_0_BUSER => ap_const_lv1_0,
+        out_ddr => curve_buf_low_ddr_read_reg_559,
+        height => trunc_ln1089_reg_648,
+        width => trunc_ln1089_1_reg_657,
+        line_buf_address0 => grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_address0,
+        line_buf_ce0 => grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_ce0,
+        line_buf_d0 => grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_d0,
+        line_buf_q0 => line_buf_q0,
+        line_buf_we0 => grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_we0,
+        ap_clk => ap_clk,
+        ap_rst => ap_rst_n_inv,
+        out_ddr_ap_vld => ap_const_logic_1,
+        ap_start => grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start,
+        height_ap_vld => ap_const_logic_1,
+        width_ap_vld => ap_const_logic_1,
+        main_ddr_ap_vld => ap_const_logic_1,
+        skip_ddr_ap_vld => ap_const_logic_1,
+        ap_done => grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done,
+        ap_ready => grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready,
+        ap_idle => grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_idle,
+        ap_continue => grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_continue);
 
     grp_upsample_and_enhance_fu_402 : component zero_dce_accel_upsample_and_enhance
     port map (
@@ -2683,53 +2848,6 @@ begin
         ap_done => grp_upsample_and_enhance_fu_402_ap_done,
         ap_idle => grp_upsample_and_enhance_fu_402_ap_idle,
         ap_ready => grp_upsample_and_enhance_fu_402_ap_ready,
-        m_axi_gmem1_0_AWVALID => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWVALID,
-        m_axi_gmem1_0_AWREADY => ap_const_logic_0,
-        m_axi_gmem1_0_AWADDR => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWADDR,
-        m_axi_gmem1_0_AWID => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWID,
-        m_axi_gmem1_0_AWLEN => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWLEN,
-        m_axi_gmem1_0_AWSIZE => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWSIZE,
-        m_axi_gmem1_0_AWBURST => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWBURST,
-        m_axi_gmem1_0_AWLOCK => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWLOCK,
-        m_axi_gmem1_0_AWCACHE => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWCACHE,
-        m_axi_gmem1_0_AWPROT => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWPROT,
-        m_axi_gmem1_0_AWQOS => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWQOS,
-        m_axi_gmem1_0_AWREGION => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWREGION,
-        m_axi_gmem1_0_AWUSER => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_AWUSER,
-        m_axi_gmem1_0_WVALID => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WVALID,
-        m_axi_gmem1_0_WREADY => ap_const_logic_0,
-        m_axi_gmem1_0_WDATA => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WDATA,
-        m_axi_gmem1_0_WSTRB => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WSTRB,
-        m_axi_gmem1_0_WLAST => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WLAST,
-        m_axi_gmem1_0_WID => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WID,
-        m_axi_gmem1_0_WUSER => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_WUSER,
-        m_axi_gmem1_0_ARVALID => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARVALID,
-        m_axi_gmem1_0_ARREADY => gmem1_0_ARREADY,
-        m_axi_gmem1_0_ARADDR => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARADDR,
-        m_axi_gmem1_0_ARID => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARID,
-        m_axi_gmem1_0_ARLEN => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARLEN,
-        m_axi_gmem1_0_ARSIZE => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARSIZE,
-        m_axi_gmem1_0_ARBURST => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARBURST,
-        m_axi_gmem1_0_ARLOCK => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARLOCK,
-        m_axi_gmem1_0_ARCACHE => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARCACHE,
-        m_axi_gmem1_0_ARPROT => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARPROT,
-        m_axi_gmem1_0_ARQOS => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARQOS,
-        m_axi_gmem1_0_ARREGION => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARREGION,
-        m_axi_gmem1_0_ARUSER => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARUSER,
-        m_axi_gmem1_0_RVALID => gmem1_0_RVALID,
-        m_axi_gmem1_0_RREADY => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_RREADY,
-        m_axi_gmem1_0_RDATA => gmem1_0_RDATA,
-        m_axi_gmem1_0_RLAST => ap_const_logic_0,
-        m_axi_gmem1_0_RID => ap_const_lv1_0,
-        m_axi_gmem1_0_RFIFONUM => gmem1_0_RFIFONUM,
-        m_axi_gmem1_0_RUSER => ap_const_lv1_0,
-        m_axi_gmem1_0_RRESP => ap_const_lv2_0,
-        m_axi_gmem1_0_BVALID => ap_const_logic_0,
-        m_axi_gmem1_0_BREADY => grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_BREADY,
-        m_axi_gmem1_0_BRESP => ap_const_lv2_0,
-        m_axi_gmem1_0_BID => ap_const_lv1_0,
-        m_axi_gmem1_0_BUSER => ap_const_lv1_0,
-        curve_low => curve_buf_low_ddr_read_reg_561,
         m_axi_gmem2_0_AWVALID => grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWVALID,
         m_axi_gmem2_0_AWREADY => gmem2_0_AWREADY,
         m_axi_gmem2_0_AWADDR => grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWADDR,
@@ -2776,8 +2894,9 @@ begin
         m_axi_gmem2_0_BRESP => ap_const_lv2_0,
         m_axi_gmem2_0_BID => ap_const_lv1_0,
         m_axi_gmem2_0_BUSER => ap_const_lv1_0,
-        curve_high => curve_buf_high_ddr_read_reg_556,
-        img_buf => img_buf_ddr_read_reg_551,
+        curve_low => curve_buf_low_ddr_read_reg_559,
+        curve_high => curve_buf_high_ddr_read_reg_554,
+        img_buf => img_buf_ddr_read_reg_549,
         m_axi_gmem0_0_AWVALID => grp_upsample_and_enhance_fu_402_m_axi_gmem0_0_AWVALID,
         m_axi_gmem0_0_AWREADY => gmem0_0_AWREADY,
         m_axi_gmem0_0_AWADDR => grp_upsample_and_enhance_fu_402_m_axi_gmem0_0_AWADDR,
@@ -2824,12 +2943,12 @@ begin
         m_axi_gmem0_0_BRESP => ap_const_lv2_0,
         m_axi_gmem0_0_BID => ap_const_lv1_0,
         m_axi_gmem0_0_BUSER => ap_const_lv1_0,
-        in_img => in_img_read_reg_617,
-        out_img => out_img_read_reg_612,
-        low_h => trunc_ln1048_reg_650,
-        low_w => trunc_ln1048_1_reg_659,
-        high_h => trunc_ln995_reg_623,
-        high_w => trunc_ln995_1_reg_629);
+        in_img => in_img_read_reg_615,
+        out_img => out_img_read_reg_610,
+        low_h => trunc_ln1089_reg_648,
+        low_w => trunc_ln1089_1_reg_657,
+        high_h => trunc_ln1036_reg_621,
+        high_w => trunc_ln1036_1_reg_627);
 
     control_s_axi_U : component zero_dce_accel_control_s_axi
     generic map (
@@ -3132,16 +3251,16 @@ begin
         I_CH0_RFIFONUM => gmem2_0_RFIFONUM,
         I_CH0_AWVALID => gmem2_0_AWVALID,
         I_CH0_AWREADY => gmem2_0_AWREADY,
-        I_CH0_AWADDR => grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWADDR,
-        I_CH0_AWLEN => grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWLEN,
+        I_CH0_AWADDR => gmem2_0_AWADDR,
+        I_CH0_AWLEN => gmem2_0_AWLEN,
         I_CH0_WVALID => gmem2_0_WVALID,
         I_CH0_WREADY => gmem2_0_WREADY,
-        I_CH0_WDATA => grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WDATA,
-        I_CH0_WSTRB => grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WSTRB,
+        I_CH0_WDATA => gmem2_0_WDATA,
+        I_CH0_WSTRB => gmem2_0_WSTRB,
         I_CH0_BVALID => gmem2_0_BVALID,
         I_CH0_BREADY => gmem2_0_BREADY);
 
-    mul_10ns_12ns_21_1_1_U390 : component zero_dce_accel_mul_10ns_12ns_21_1_1
+    mul_10ns_12ns_21_1_1_U504 : component zero_dce_accel_mul_10ns_12ns_21_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -3149,9 +3268,9 @@ begin
         din1_WIDTH => 12,
         dout_WIDTH => 21)
     port map (
-        din0 => mul_ln1044_fu_485_p0,
-        din1 => mul_ln1044_fu_485_p1,
-        dout => mul_ln1044_fu_485_p2);
+        din0 => mul_ln1085_fu_483_p0,
+        din1 => mul_ln1085_fu_483_p1,
+        dout => mul_ln1085_fu_483_p2);
 
 
 
@@ -3164,6 +3283,134 @@ begin
                 ap_CS_fsm <= ap_ST_fsm_state1;
             else
                 ap_CS_fsm <= ap_NS_fsm;
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done <= ap_const_logic_0;
+            else
+                if ((((ap_const_logic_1 = ap_CS_fsm_state15) and (ap_const_boolean_0 = ap_block_state15_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state13) and (ap_const_boolean_0 = ap_block_state13_on_subcall_done)))) then 
+                    ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done <= ap_const_logic_0;
+                elsif ((grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready <= ap_const_logic_0;
+            else
+                if ((((ap_const_logic_1 = ap_CS_fsm_state15) and (ap_const_boolean_0 = ap_block_state15_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state13) and (ap_const_boolean_0 = ap_block_state13_on_subcall_done)))) then 
+                    ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready <= ap_const_logic_0;
+                elsif ((grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done <= ap_const_logic_0;
+            else
+                if (((ap_const_logic_1 = ap_CS_fsm_state17) and (ap_const_boolean_0 = ap_block_state17_on_subcall_done))) then 
+                    ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done <= ap_const_logic_0;
+                elsif ((grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready <= ap_const_logic_0;
+            else
+                if (((ap_const_logic_1 = ap_CS_fsm_state17) and (ap_const_boolean_0 = ap_block_state17_on_subcall_done))) then 
+                    ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready <= ap_const_logic_0;
+                elsif ((grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done <= ap_const_logic_0;
+            else
+                if ((((ap_const_logic_1 = ap_CS_fsm_state11) and (ap_const_boolean_0 = ap_block_state11_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state9) and (ap_const_boolean_0 = ap_block_state9_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state7) and (ap_const_boolean_0 = ap_block_state7_on_subcall_done)))) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done <= ap_const_logic_0;
+                elsif ((grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready <= ap_const_logic_0;
+            else
+                if ((((ap_const_logic_1 = ap_CS_fsm_state11) and (ap_const_boolean_0 = ap_block_state11_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state9) and (ap_const_boolean_0 = ap_block_state9_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state7) and (ap_const_boolean_0 = ap_block_state7_on_subcall_done)))) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready <= ap_const_logic_0;
+                elsif ((grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done <= ap_const_logic_0;
+            else
+                if (((ap_const_logic_1 = ap_CS_fsm_state5) and (ap_const_boolean_0 = ap_block_state5_on_subcall_done))) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done <= ap_const_logic_0;
+                elsif ((grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done <= ap_const_logic_1;
+                end if; 
+            end if;
+        end if;
+    end process;
+
+
+    ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready_assign_proc : process(ap_clk)
+    begin
+        if (ap_clk'event and ap_clk =  '1') then
+            if (ap_rst_n_inv = '1') then
+                ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready <= ap_const_logic_0;
+            else
+                if (((ap_const_logic_1 = ap_CS_fsm_state5) and (ap_const_boolean_0 = ap_block_state5_on_subcall_done))) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready <= ap_const_logic_0;
+                elsif ((grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready = ap_const_logic_1)) then 
+                    ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready <= ap_const_logic_1;
+                end if; 
             end if;
         end if;
     end process;
@@ -3185,64 +3432,64 @@ begin
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg_assign_proc : process(ap_clk)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg_assign_proc : process(ap_clk)
     begin
         if (ap_clk'event and ap_clk =  '1') then
             if (ap_rst_n_inv = '1') then
-                grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg <= ap_const_logic_0;
+                grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg <= ap_const_logic_0;
             else
-                if (((ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-                    grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg <= ap_const_logic_1;
-                elsif ((grp_run_concat_layer_ddr_16_16_s_fu_352_ap_ready = ap_const_logic_1)) then 
-                    grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg <= ap_const_logic_0;
+                if (((ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12) or ((ap_const_logic_1 = ap_CS_fsm_state15) and (ap_sync_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready = ap_const_logic_0)) or ((ap_const_logic_1 = ap_CS_fsm_state13) and (ap_sync_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready = ap_const_logic_0)))) then 
+                    grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg <= ap_const_logic_1;
+                elsif ((grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready = ap_const_logic_1)) then 
+                    grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg <= ap_const_logic_0;
                 end if; 
             end if;
         end if;
     end process;
 
 
-    grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg_assign_proc : process(ap_clk)
+    grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg_assign_proc : process(ap_clk)
     begin
         if (ap_clk'event and ap_clk =  '1') then
             if (ap_rst_n_inv = '1') then
-                grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg <= ap_const_logic_0;
+                grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg <= ap_const_logic_0;
             else
-                if ((ap_const_logic_1 = ap_CS_fsm_state16)) then 
-                    grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg <= ap_const_logic_1;
-                elsif ((grp_run_curve_layer_ddr_16_3_s_fu_377_ap_ready = ap_const_logic_1)) then 
-                    grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg <= ap_const_logic_0;
+                if (((ap_const_logic_1 = ap_CS_fsm_state16) or ((ap_const_logic_1 = ap_CS_fsm_state17) and (ap_sync_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready = ap_const_logic_0)))) then 
+                    grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg <= ap_const_logic_1;
+                elsif ((grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready = ap_const_logic_1)) then 
+                    grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg <= ap_const_logic_0;
                 end if; 
             end if;
         end if;
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg_assign_proc : process(ap_clk)
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg_assign_proc : process(ap_clk)
     begin
         if (ap_clk'event and ap_clk =  '1') then
             if (ap_rst_n_inv = '1') then
-                grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg <= ap_const_logic_0;
+                grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg <= ap_const_logic_0;
             else
-                if (((ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-                    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg <= ap_const_logic_1;
-                elsif ((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_ready = ap_const_logic_1)) then 
-                    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg <= ap_const_logic_0;
+                if (((ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6) or ((ap_const_logic_1 = ap_CS_fsm_state11) and (ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready = ap_const_logic_0)) or ((ap_const_logic_1 = ap_CS_fsm_state9) and (ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready = ap_const_logic_0)) or ((ap_const_logic_1 = ap_CS_fsm_state7) and (ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready = ap_const_logic_0)))) then 
+                    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg <= ap_const_logic_1;
+                elsif ((grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready = ap_const_logic_1)) then 
+                    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg <= ap_const_logic_0;
                 end if; 
             end if;
         end if;
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg_assign_proc : process(ap_clk)
+    grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg_assign_proc : process(ap_clk)
     begin
         if (ap_clk'event and ap_clk =  '1') then
             if (ap_rst_n_inv = '1') then
-                grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg <= ap_const_logic_0;
+                grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg <= ap_const_logic_0;
             else
-                if ((ap_const_logic_1 = ap_CS_fsm_state4)) then 
-                    grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg <= ap_const_logic_1;
-                elsif ((grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_ready = ap_const_logic_1)) then 
-                    grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg <= ap_const_logic_0;
+                if (((ap_const_logic_1 = ap_CS_fsm_state4) or ((ap_const_logic_1 = ap_CS_fsm_state5) and (ap_sync_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready = ap_const_logic_0)))) then 
+                    grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg <= ap_const_logic_1;
+                elsif ((grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready = ap_const_logic_1)) then 
+                    grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg <= ap_const_logic_0;
                 end if; 
             end if;
         end if;
@@ -3268,9 +3515,9 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state3)) then
-                and_ln1050_reg_668 <= and_ln1050_fu_545_p2;
-                trunc_ln1048_1_reg_659 <= trunc_ln1048_1_fu_529_p1;
-                trunc_ln1048_reg_650 <= trunc_ln1048_fu_521_p1;
+                and_ln1091_reg_666 <= and_ln1091_fu_543_p2;
+                trunc_ln1089_1_reg_657 <= trunc_ln1089_1_fu_527_p1;
+                trunc_ln1089_reg_648 <= trunc_ln1089_fu_519_p1;
             end if;
         end if;
     end process;
@@ -3278,22 +3525,22 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state1)) then
-                curve_buf_high_ddr_read_reg_556 <= curve_buf_high_ddr;
-                curve_buf_low_ddr_read_reg_561 <= curve_buf_low_ddr;
-                img_buf_ddr_read_reg_551 <= img_buf_ddr;
-                in_img_read_reg_617 <= in_img;
-                lowres_ddr_read_reg_606 <= lowres_ddr;
-                or_ln1042_reg_636 <= or_ln1042_fu_469_p2;
-                out_img_read_reg_612 <= out_img;
-                trunc_ln1_reg_640 <= mul_ln1044_fu_485_p2(19 downto 12);
-                trunc_ln995_1_reg_629 <= trunc_ln995_1_fu_453_p1;
-                trunc_ln995_reg_623 <= trunc_ln995_fu_435_p1;
-                x1_store_ddr_read_reg_599 <= x1_store_ddr;
-                x2_store_ddr_read_reg_592 <= x2_store_ddr;
-                x3_store_ddr_read_reg_585 <= x3_store_ddr;
-                x4_store_ddr_read_reg_579 <= x4_store_ddr;
-                x5_store_ddr_read_reg_573 <= x5_store_ddr;
-                x6_store_ddr_read_reg_567 <= x6_store_ddr;
+                curve_buf_high_ddr_read_reg_554 <= curve_buf_high_ddr;
+                curve_buf_low_ddr_read_reg_559 <= curve_buf_low_ddr;
+                img_buf_ddr_read_reg_549 <= img_buf_ddr;
+                in_img_read_reg_615 <= in_img;
+                lowres_ddr_read_reg_604 <= lowres_ddr;
+                or_ln1083_reg_634 <= or_ln1083_fu_467_p2;
+                out_img_read_reg_610 <= out_img;
+                trunc_ln1036_1_reg_627 <= trunc_ln1036_1_fu_451_p1;
+                trunc_ln1036_reg_621 <= trunc_ln1036_fu_433_p1;
+                trunc_ln1_reg_638 <= mul_ln1085_fu_483_p2(19 downto 12);
+                x1_store_ddr_read_reg_597 <= x1_store_ddr;
+                x2_store_ddr_read_reg_590 <= x2_store_ddr;
+                x3_store_ddr_read_reg_583 <= x3_store_ddr;
+                x4_store_ddr_read_reg_577 <= x4_store_ddr;
+                x5_store_ddr_read_reg_571 <= x5_store_ddr;
+                x6_store_ddr_read_reg_565 <= x6_store_ddr;
             end if;
         end if;
     end process;
@@ -3301,18 +3548,18 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((ap_const_logic_1 = ap_CS_fsm_state2)) then
-                low_width_reg_645 <= add_ln1045_fu_501_p2(10 downto 2);
+                low_width_reg_643 <= add_ln1086_fu_499_p2(10 downto 2);
             end if;
         end if;
     end process;
 
-    ap_NS_fsm_assign_proc : process (ap_start, ap_CS_fsm, ap_CS_fsm_state1, or_ln1042_fu_469_p2, ap_CS_fsm_state3, and_ln1050_fu_545_p2, grp_downsample_to_ddr_fu_290_ap_done, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done, grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done, grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17, ap_CS_fsm_state19, ap_block_state19_on_subcall_done)
+    ap_NS_fsm_assign_proc : process (ap_start, ap_CS_fsm, ap_CS_fsm_state1, or_ln1083_fu_467_p2, ap_CS_fsm_state3, and_ln1091_fu_543_p2, grp_downsample_to_ddr_fu_290_ap_done, ap_CS_fsm_state5, ap_block_state5_on_subcall_done, ap_CS_fsm_state7, ap_block_state7_on_subcall_done, ap_CS_fsm_state9, ap_block_state9_on_subcall_done, ap_CS_fsm_state11, ap_block_state11_on_subcall_done, ap_CS_fsm_state13, ap_block_state13_on_subcall_done, ap_CS_fsm_state15, ap_block_state15_on_subcall_done, ap_CS_fsm_state17, ap_block_state17_on_subcall_done, ap_CS_fsm_state19, ap_block_state19_on_subcall_done)
     begin
         case ap_CS_fsm is
             when ap_ST_fsm_state1 => 
-                if (((or_ln1042_fu_469_p2 = ap_const_lv1_1) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
+                if (((or_ln1083_fu_467_p2 = ap_const_lv1_1) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
                     ap_NS_fsm <= ap_ST_fsm_state19;
-                elsif (((or_ln1042_fu_469_p2 = ap_const_lv1_0) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
+                elsif (((or_ln1083_fu_467_p2 = ap_const_lv1_0) and (ap_start = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state1))) then
                     ap_NS_fsm <= ap_ST_fsm_state2;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state1;
@@ -3320,9 +3567,9 @@ begin
             when ap_ST_fsm_state2 => 
                 ap_NS_fsm <= ap_ST_fsm_state3;
             when ap_ST_fsm_state3 => 
-                if (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_0 = and_ln1050_fu_545_p2))) then
+                if (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_0 = and_ln1091_fu_543_p2))) then
                     ap_NS_fsm <= ap_ST_fsm_state19;
-                elsif (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_1 = and_ln1050_fu_545_p2))) then
+                elsif (((grp_downsample_to_ddr_fu_290_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state3) and (ap_const_lv1_1 = and_ln1091_fu_543_p2))) then
                     ap_NS_fsm <= ap_ST_fsm_state4;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state3;
@@ -3330,7 +3577,7 @@ begin
             when ap_ST_fsm_state4 => 
                 ap_NS_fsm <= ap_ST_fsm_state5;
             when ap_ST_fsm_state5 => 
-                if (((grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state5))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state5) and (ap_const_boolean_0 = ap_block_state5_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state6;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state5;
@@ -3338,7 +3585,7 @@ begin
             when ap_ST_fsm_state6 => 
                 ap_NS_fsm <= ap_ST_fsm_state7;
             when ap_ST_fsm_state7 => 
-                if (((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state7))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state7) and (ap_const_boolean_0 = ap_block_state7_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state8;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state7;
@@ -3346,7 +3593,7 @@ begin
             when ap_ST_fsm_state8 => 
                 ap_NS_fsm <= ap_ST_fsm_state9;
             when ap_ST_fsm_state9 => 
-                if (((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state9))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state9) and (ap_const_boolean_0 = ap_block_state9_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state10;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state9;
@@ -3354,7 +3601,7 @@ begin
             when ap_ST_fsm_state10 => 
                 ap_NS_fsm <= ap_ST_fsm_state11;
             when ap_ST_fsm_state11 => 
-                if (((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state11))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state11) and (ap_const_boolean_0 = ap_block_state11_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state12;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state11;
@@ -3362,7 +3609,7 @@ begin
             when ap_ST_fsm_state12 => 
                 ap_NS_fsm <= ap_ST_fsm_state13;
             when ap_ST_fsm_state13 => 
-                if (((grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state13))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state13) and (ap_const_boolean_0 = ap_block_state13_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state14;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state13;
@@ -3370,7 +3617,7 @@ begin
             when ap_ST_fsm_state14 => 
                 ap_NS_fsm <= ap_ST_fsm_state15;
             when ap_ST_fsm_state15 => 
-                if (((grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state15))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state15) and (ap_const_boolean_0 = ap_block_state15_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state16;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state15;
@@ -3378,7 +3625,7 @@ begin
             when ap_ST_fsm_state16 => 
                 ap_NS_fsm <= ap_ST_fsm_state17;
             when ap_ST_fsm_state17 => 
-                if (((grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done = ap_const_logic_1) and (ap_const_logic_1 = ap_CS_fsm_state17))) then
+                if (((ap_const_logic_1 = ap_CS_fsm_state17) and (ap_const_boolean_0 = ap_block_state17_on_subcall_done))) then
                     ap_NS_fsm <= ap_ST_fsm_state18;
                 else
                     ap_NS_fsm <= ap_ST_fsm_state17;
@@ -3395,9 +3642,9 @@ begin
                 ap_NS_fsm <= "XXXXXXXXXXXXXXXXXXX";
         end case;
     end process;
-    add_ln1044_fu_475_p2 <= std_logic_vector(unsigned(trunc_ln995_fu_435_p1) + unsigned(ap_const_lv10_2));
-    add_ln1045_fu_501_p2 <= std_logic_vector(unsigned(trunc_ln995_1_reg_629) + unsigned(ap_const_lv11_3));
-    and_ln1050_fu_545_p2 <= (icmp_ln1050_fu_533_p2 and icmp_ln1050_1_fu_539_p2);
+    add_ln1085_fu_473_p2 <= std_logic_vector(unsigned(trunc_ln1036_fu_433_p1) + unsigned(ap_const_lv10_2));
+    add_ln1086_fu_499_p2 <= std_logic_vector(unsigned(trunc_ln1036_1_reg_627) + unsigned(ap_const_lv11_3));
+    and_ln1091_fu_543_p2 <= (icmp_ln1091_fu_531_p2 and icmp_ln1091_1_fu_537_p2);
     ap_CS_fsm_state1 <= ap_CS_fsm(0);
     ap_CS_fsm_state10 <= ap_CS_fsm(9);
     ap_CS_fsm_state11 <= ap_CS_fsm(10);
@@ -3419,9 +3666,9 @@ begin
     ap_CS_fsm_state9 <= ap_CS_fsm(8);
     ap_ST_fsm_state10_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state11_blk_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done)
+    ap_ST_fsm_state11_blk_assign_proc : process(ap_block_state11_on_subcall_done)
     begin
-        if ((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state11_on_subcall_done)) then 
             ap_ST_fsm_state11_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state11_blk <= ap_const_logic_0;
@@ -3430,9 +3677,9 @@ begin
 
     ap_ST_fsm_state12_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state13_blk_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done)
+    ap_ST_fsm_state13_blk_assign_proc : process(ap_block_state13_on_subcall_done)
     begin
-        if ((grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state13_on_subcall_done)) then 
             ap_ST_fsm_state13_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state13_blk <= ap_const_logic_0;
@@ -3441,9 +3688,9 @@ begin
 
     ap_ST_fsm_state14_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state15_blk_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done)
+    ap_ST_fsm_state15_blk_assign_proc : process(ap_block_state15_on_subcall_done)
     begin
-        if ((grp_run_concat_layer_ddr_16_16_s_fu_352_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state15_on_subcall_done)) then 
             ap_ST_fsm_state15_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state15_blk <= ap_const_logic_0;
@@ -3452,9 +3699,9 @@ begin
 
     ap_ST_fsm_state16_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state17_blk_assign_proc : process(grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done)
+    ap_ST_fsm_state17_blk_assign_proc : process(ap_block_state17_on_subcall_done)
     begin
-        if ((grp_run_curve_layer_ddr_16_3_s_fu_377_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state17_on_subcall_done)) then 
             ap_ST_fsm_state17_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state17_blk <= ap_const_logic_0;
@@ -3495,9 +3742,9 @@ begin
 
     ap_ST_fsm_state4_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state5_blk_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done)
+    ap_ST_fsm_state5_blk_assign_proc : process(ap_block_state5_on_subcall_done)
     begin
-        if ((grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state5_on_subcall_done)) then 
             ap_ST_fsm_state5_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state5_blk <= ap_const_logic_0;
@@ -3506,9 +3753,9 @@ begin
 
     ap_ST_fsm_state6_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state7_blk_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done)
+    ap_ST_fsm_state7_blk_assign_proc : process(ap_block_state7_on_subcall_done)
     begin
-        if ((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state7_on_subcall_done)) then 
             ap_ST_fsm_state7_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state7_blk <= ap_const_logic_0;
@@ -3517,9 +3764,9 @@ begin
 
     ap_ST_fsm_state8_blk <= ap_const_logic_0;
 
-    ap_ST_fsm_state9_blk_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done)
+    ap_ST_fsm_state9_blk_assign_proc : process(ap_block_state9_on_subcall_done)
     begin
-        if ((grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_done = ap_const_logic_0)) then 
+        if ((ap_const_boolean_1 = ap_block_state9_on_subcall_done)) then 
             ap_ST_fsm_state9_blk <= ap_const_logic_1;
         else 
             ap_ST_fsm_state9_blk <= ap_const_logic_0;
@@ -3527,9 +3774,51 @@ begin
     end process;
 
 
+    ap_block_state11_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready, ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done)
+    begin
+                ap_block_state11_on_subcall_done <= ((ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready and ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done) = ap_const_logic_0);
+    end process;
+
+
+    ap_block_state13_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready, ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done)
+    begin
+                ap_block_state13_on_subcall_done <= ((ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready and ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done) = ap_const_logic_0);
+    end process;
+
+
+    ap_block_state15_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready, ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done)
+    begin
+                ap_block_state15_on_subcall_done <= ((ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready and ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done) = ap_const_logic_0);
+    end process;
+
+
+    ap_block_state17_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready, ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done)
+    begin
+                ap_block_state17_on_subcall_done <= ((ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready and ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done) = ap_const_logic_0);
+    end process;
+
+
     ap_block_state19_on_subcall_done_assign_proc : process(grp_upsample_and_enhance_fu_402_ap_done, ap_predicate_op113_call_state19)
     begin
                 ap_block_state19_on_subcall_done <= ((grp_upsample_and_enhance_fu_402_ap_done = ap_const_logic_0) and (ap_predicate_op113_call_state19 = ap_const_boolean_1));
+    end process;
+
+
+    ap_block_state5_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready, ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done)
+    begin
+                ap_block_state5_on_subcall_done <= ((ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready and ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done) = ap_const_logic_0);
+    end process;
+
+
+    ap_block_state7_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready, ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done)
+    begin
+                ap_block_state7_on_subcall_done <= ((ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready and ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done) = ap_const_logic_0);
+    end process;
+
+
+    ap_block_state9_on_subcall_done_assign_proc : process(ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready, ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done)
+    begin
+                ap_block_state9_on_subcall_done <= ((ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready and ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done) = ap_const_logic_0);
     end process;
 
 
@@ -3553,9 +3842,9 @@ begin
     end process;
 
 
-    ap_predicate_op113_call_state19_assign_proc : process(or_ln1042_reg_636, and_ln1050_reg_668)
+    ap_predicate_op113_call_state19_assign_proc : process(or_ln1083_reg_634, and_ln1091_reg_666)
     begin
-                ap_predicate_op113_call_state19 <= ((or_ln1042_reg_636 = ap_const_lv1_0) and (ap_const_lv1_1 = and_ln1050_reg_668));
+                ap_predicate_op113_call_state19 <= ((or_ln1083_reg_634 = ap_const_lv1_0) and (ap_const_lv1_1 = and_ln1091_reg_666));
     end process;
 
 
@@ -3574,201 +3863,205 @@ begin
                 ap_rst_n_inv <= not(ap_rst_n);
     end process;
 
+    ap_sync_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready <= (grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready or ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready);
+    ap_sync_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready <= (grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready or ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready);
+    ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready <= (grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready or ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready);
+    ap_sync_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready <= (grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready or ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready);
 
-    e_conv2_depth_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0, ap_CS_fsm_state7)
+    e_conv2_depth_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0, ap_CS_fsm_state7)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            e_conv2_depth_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0;
+            e_conv2_depth_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0;
         else 
             e_conv2_depth_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv2_depth_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0, ap_CS_fsm_state7)
+    e_conv2_depth_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0, ap_CS_fsm_state7)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            e_conv2_depth_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0;
+            e_conv2_depth_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0;
         else 
             e_conv2_depth_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv2_point_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0, ap_CS_fsm_state7)
+    e_conv2_point_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0, ap_CS_fsm_state7)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            e_conv2_point_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0;
+            e_conv2_point_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0;
         else 
             e_conv2_point_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv2_point_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0, ap_CS_fsm_state7)
+    e_conv2_point_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0, ap_CS_fsm_state7)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            e_conv2_point_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0;
+            e_conv2_point_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0;
         else 
             e_conv2_point_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv3_depth_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0, ap_CS_fsm_state9)
+    e_conv3_depth_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0, ap_CS_fsm_state9)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            e_conv3_depth_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0;
+            e_conv3_depth_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0;
         else 
             e_conv3_depth_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv3_depth_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0, ap_CS_fsm_state9)
+    e_conv3_depth_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0, ap_CS_fsm_state9)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            e_conv3_depth_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0;
+            e_conv3_depth_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0;
         else 
             e_conv3_depth_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv3_point_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0, ap_CS_fsm_state9)
+    e_conv3_point_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0, ap_CS_fsm_state9)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            e_conv3_point_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0;
+            e_conv3_point_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0;
         else 
             e_conv3_point_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv3_point_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0, ap_CS_fsm_state9)
+    e_conv3_point_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0, ap_CS_fsm_state9)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            e_conv3_point_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0;
+            e_conv3_point_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0;
         else 
             e_conv3_point_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv4_depth_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0, ap_CS_fsm_state11)
+    e_conv4_depth_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            e_conv4_depth_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_ce0;
+            e_conv4_depth_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_ce0;
         else 
             e_conv4_depth_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv4_depth_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0, ap_CS_fsm_state11)
+    e_conv4_depth_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            e_conv4_depth_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_ce0;
+            e_conv4_depth_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_ce0;
         else 
             e_conv4_depth_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv4_point_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0, ap_CS_fsm_state11)
+    e_conv4_point_b_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            e_conv4_point_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_ce0;
+            e_conv4_point_b_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_ce0;
         else 
             e_conv4_point_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv4_point_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0, ap_CS_fsm_state11)
+    e_conv4_point_w_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            e_conv4_point_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_ce0;
+            e_conv4_point_w_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_ce0;
         else 
             e_conv4_point_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv5_depth_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_ce0, ap_CS_fsm_state13)
+    e_conv5_depth_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_ce0, ap_CS_fsm_state13)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            e_conv5_depth_b_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_ce0;
+            e_conv5_depth_b_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_ce0;
         else 
             e_conv5_depth_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv5_depth_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_ce0, ap_CS_fsm_state13)
+    e_conv5_depth_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_ce0, ap_CS_fsm_state13)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            e_conv5_depth_w_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_ce0;
+            e_conv5_depth_w_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_ce0;
         else 
             e_conv5_depth_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv5_point_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0, ap_CS_fsm_state13)
+    e_conv5_point_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_ce0, ap_CS_fsm_state13)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            e_conv5_point_b_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0;
+            e_conv5_point_b_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_ce0;
         else 
             e_conv5_point_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv5_point_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_ce0, ap_CS_fsm_state13)
+    e_conv5_point_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_ce0, ap_CS_fsm_state13)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            e_conv5_point_w_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_ce0;
+            e_conv5_point_w_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_ce0;
         else 
             e_conv5_point_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv6_depth_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_ce0, ap_CS_fsm_state15)
+    e_conv6_depth_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_ce0, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            e_conv6_depth_b_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_ce0;
+            e_conv6_depth_b_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_ce0;
         else 
             e_conv6_depth_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv6_depth_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_ce0, ap_CS_fsm_state15)
+    e_conv6_depth_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_ce0, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            e_conv6_depth_w_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_ce0;
+            e_conv6_depth_w_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_ce0;
         else 
             e_conv6_depth_w_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv6_point_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0, ap_CS_fsm_state15)
+    e_conv6_point_b_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_ce0, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            e_conv6_point_b_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_ce0;
+            e_conv6_point_b_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_ce0;
         else 
             e_conv6_point_b_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    e_conv6_point_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_ce0, ap_CS_fsm_state15)
+    e_conv6_point_w_ce0_assign_proc : process(grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_ce0, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            e_conv6_point_w_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_ce0;
+            e_conv6_point_w_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_ce0;
         else 
             e_conv6_point_w_ce0 <= ap_const_logic_0;
         end if; 
@@ -3853,70 +4146,62 @@ begin
     end process;
 
 
-    gmem1_0_ARADDR_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARADDR, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARADDR, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARADDR, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARADDR, grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARADDR, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem1_0_ARADDR_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARADDR, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARADDR, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARADDR, grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARADDR, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
-            gmem1_0_ARADDR <= grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARADDR;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_ARADDR <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARADDR;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_ARADDR <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARADDR;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_ARADDR <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARADDR;
+        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem1_0_ARADDR <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARADDR;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_ARADDR <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARADDR;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_ARADDR <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARADDR;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_ARADDR <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARADDR;
+            gmem1_0_ARADDR <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARADDR;
         else 
             gmem1_0_ARADDR <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    gmem1_0_ARLEN_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARLEN, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARLEN, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARLEN, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARLEN, grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARLEN, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem1_0_ARLEN_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARLEN, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARLEN, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARLEN, grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARLEN, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
-            gmem1_0_ARLEN <= grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARLEN;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_ARLEN <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARLEN;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_ARLEN <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARLEN;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_ARLEN <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARLEN;
+        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem1_0_ARLEN <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARLEN;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_ARLEN <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARLEN;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_ARLEN <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARLEN;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_ARLEN <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARLEN;
+            gmem1_0_ARLEN <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARLEN;
         else 
             gmem1_0_ARLEN <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    gmem1_0_ARVALID_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARVALID, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARVALID, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARVALID, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARVALID, grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARVALID, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem1_0_ARVALID_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARVALID, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARVALID, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARVALID, grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARVALID, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
-            gmem1_0_ARVALID <= grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_ARVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_ARVALID <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_ARVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_ARVALID <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_ARVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_ARVALID <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_ARVALID;
+        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem1_0_ARVALID <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_ARVALID;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_ARVALID <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_ARVALID;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_ARVALID <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_ARVALID;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_ARVALID <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_ARVALID;
+            gmem1_0_ARVALID <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_ARVALID;
         else 
             gmem1_0_ARVALID <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    gmem1_0_AWADDR_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWADDR, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWADDR, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWADDR, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWADDR, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWADDR, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_AWADDR_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWADDR, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWADDR, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWADDR, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWADDR, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_AWADDR <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWADDR;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_AWADDR <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWADDR;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_AWADDR <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWADDR;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_AWADDR <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWADDR;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_AWADDR <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWADDR;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_AWADDR <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWADDR;
+            gmem1_0_AWADDR <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWADDR;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_AWADDR <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWADDR;
         else 
@@ -3925,16 +4210,14 @@ begin
     end process;
 
 
-    gmem1_0_AWLEN_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWLEN, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWLEN, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWLEN, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWLEN, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWLEN, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_AWLEN_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWLEN, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWLEN, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWLEN, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWLEN, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_AWLEN <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWLEN;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_AWLEN <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWLEN;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_AWLEN <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWLEN;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_AWLEN <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWLEN;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_AWLEN <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWLEN;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_AWLEN <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWLEN;
+            gmem1_0_AWLEN <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWLEN;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_AWLEN <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWLEN;
         else 
@@ -3943,16 +4226,14 @@ begin
     end process;
 
 
-    gmem1_0_AWVALID_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWVALID, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWVALID, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWVALID, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWVALID, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWVALID, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_AWVALID_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWVALID, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWVALID, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWVALID, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWVALID, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_AWVALID <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_AWVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_AWVALID <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_AWVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_AWVALID <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_AWVALID;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_AWVALID <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_AWVALID;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_AWVALID <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_AWVALID;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_AWVALID <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_AWVALID;
+            gmem1_0_AWVALID <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_AWVALID;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_AWVALID <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_AWVALID;
         else 
@@ -3961,16 +4242,14 @@ begin
     end process;
 
 
-    gmem1_0_BREADY_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_BREADY, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_BREADY, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_BREADY, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_BREADY, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_BREADY, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_BREADY_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_BREADY, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_BREADY, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_BREADY, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_BREADY, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_BREADY <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_BREADY;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_BREADY <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_BREADY;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_BREADY <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_BREADY;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_BREADY <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_BREADY;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_BREADY <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_BREADY;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_BREADY <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_BREADY;
+            gmem1_0_BREADY <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_BREADY;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_BREADY <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_BREADY;
         else 
@@ -3979,34 +4258,30 @@ begin
     end process;
 
 
-    gmem1_0_RREADY_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_RREADY, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_RREADY, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_RREADY, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_RREADY, grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_RREADY, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem1_0_RREADY_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_RREADY, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_RREADY, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_RREADY, grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_RREADY, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
-            gmem1_0_RREADY <= grp_upsample_and_enhance_fu_402_m_axi_gmem1_0_RREADY;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_RREADY <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_RREADY;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_RREADY <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_RREADY;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_RREADY <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_RREADY;
+        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem1_0_RREADY <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem1_0_RREADY;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_RREADY <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_RREADY;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_RREADY <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_RREADY;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_RREADY <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_RREADY;
+            gmem1_0_RREADY <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_RREADY;
         else 
             gmem1_0_RREADY <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    gmem1_0_WDATA_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WDATA, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WDATA, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WDATA, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WDATA, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WDATA, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_WDATA_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WDATA, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WDATA, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WDATA, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WDATA, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_WDATA <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WDATA;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_WDATA <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WDATA;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_WDATA <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WDATA;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_WDATA <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WDATA;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_WDATA <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WDATA;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_WDATA <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WDATA;
+            gmem1_0_WDATA <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WDATA;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_WDATA <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WDATA;
         else 
@@ -4015,16 +4290,14 @@ begin
     end process;
 
 
-    gmem1_0_WSTRB_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WSTRB, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WSTRB, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WSTRB, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WSTRB, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WSTRB, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_WSTRB_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WSTRB, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WSTRB, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WSTRB, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WSTRB, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_WSTRB <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WSTRB;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_WSTRB <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WSTRB;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_WSTRB <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WSTRB;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_WSTRB <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WSTRB;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_WSTRB <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WSTRB;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_WSTRB <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WSTRB;
+            gmem1_0_WSTRB <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WSTRB;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_WSTRB <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WSTRB;
         else 
@@ -4033,16 +4306,14 @@ begin
     end process;
 
 
-    gmem1_0_WVALID_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WVALID, grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WVALID, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WVALID, grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WVALID, grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WVALID, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state8, ap_CS_fsm_state10, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state14, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state16, ap_CS_fsm_state17)
+    gmem1_0_WVALID_assign_proc : process(ap_CS_fsm_state2, ap_CS_fsm_state3, grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WVALID, grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WVALID, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WVALID, grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WVALID, ap_CS_fsm_state4, ap_CS_fsm_state5, ap_CS_fsm_state6, ap_CS_fsm_state7, ap_CS_fsm_state8, ap_CS_fsm_state9, ap_CS_fsm_state10, ap_CS_fsm_state11, ap_CS_fsm_state12, ap_CS_fsm_state13, ap_CS_fsm_state14, ap_CS_fsm_state15)
     begin
-        if (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
-            gmem1_0_WVALID <= grp_run_curve_layer_ddr_16_3_s_fu_377_m_axi_gmem1_0_WVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
-            gmem1_0_WVALID <= grp_run_concat_layer_ddr_16_16_s_fu_352_m_axi_gmem1_0_WVALID;
-        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
-            gmem1_0_WVALID <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_m_axi_gmem1_0_WVALID;
+        if (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state14) or (ap_const_logic_1 = ap_CS_fsm_state13) or (ap_const_logic_1 = ap_CS_fsm_state12))) then 
+            gmem1_0_WVALID <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_m_axi_gmem1_0_WVALID;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state10) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state8) or (ap_const_logic_1 = ap_CS_fsm_state7) or (ap_const_logic_1 = ap_CS_fsm_state6))) then 
+            gmem1_0_WVALID <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_m_axi_gmem1_0_WVALID;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state5) or (ap_const_logic_1 = ap_CS_fsm_state4))) then 
-            gmem1_0_WVALID <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_m_axi_gmem1_0_WVALID;
+            gmem1_0_WVALID <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_m_axi_gmem1_0_WVALID;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state3) or (ap_const_logic_1 = ap_CS_fsm_state2))) then 
             gmem1_0_WVALID <= grp_downsample_to_ddr_fu_290_m_axi_gmem1_0_WVALID;
         else 
@@ -4061,20 +4332,48 @@ begin
     end process;
 
 
-    gmem2_0_AWVALID_assign_proc : process(grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWVALID, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem2_0_AWADDR_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWADDR, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWADDR, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    begin
+        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
+            gmem2_0_AWADDR <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWADDR;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_AWADDR <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWADDR;
+        else 
+            gmem2_0_AWADDR <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+        end if; 
+    end process;
+
+
+    gmem2_0_AWLEN_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWLEN, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWLEN, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    begin
+        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
+            gmem2_0_AWLEN <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWLEN;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_AWLEN <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWLEN;
+        else 
+            gmem2_0_AWLEN <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+        end if; 
+    end process;
+
+
+    gmem2_0_AWVALID_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWVALID, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWVALID, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
     begin
         if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
             gmem2_0_AWVALID <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_AWVALID;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_AWVALID <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_AWVALID;
         else 
             gmem2_0_AWVALID <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    gmem2_0_BREADY_assign_proc : process(grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_BREADY, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem2_0_BREADY_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_BREADY, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_BREADY, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
     begin
         if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
             gmem2_0_BREADY <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_BREADY;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_BREADY <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_BREADY;
         else 
             gmem2_0_BREADY <= ap_const_logic_0;
         end if; 
@@ -4091,271 +4390,337 @@ begin
     end process;
 
 
-    gmem2_0_WVALID_assign_proc : process(grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WVALID, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    gmem2_0_WDATA_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WDATA, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WDATA, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    begin
+        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
+            gmem2_0_WDATA <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WDATA;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_WDATA <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WDATA;
+        else 
+            gmem2_0_WDATA <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+        end if; 
+    end process;
+
+
+    gmem2_0_WSTRB_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WSTRB, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WSTRB, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
+    begin
+        if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
+            gmem2_0_WSTRB <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WSTRB;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_WSTRB <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WSTRB;
+        else 
+            gmem2_0_WSTRB <= "XXXXXXXXXXXXXXXX";
+        end if; 
+    end process;
+
+
+    gmem2_0_WVALID_assign_proc : process(grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WVALID, grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WVALID, ap_CS_fsm_state16, ap_CS_fsm_state17, ap_CS_fsm_state18, ap_CS_fsm_state19)
     begin
         if (((ap_const_logic_1 = ap_CS_fsm_state19) or (ap_const_logic_1 = ap_CS_fsm_state18))) then 
             gmem2_0_WVALID <= grp_upsample_and_enhance_fu_402_m_axi_gmem2_0_WVALID;
+        elsif (((ap_const_logic_1 = ap_CS_fsm_state17) or (ap_const_logic_1 = ap_CS_fsm_state16))) then 
+            gmem2_0_WVALID <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_m_axi_gmem2_0_WVALID;
         else 
             gmem2_0_WVALID <= ap_const_logic_0;
         end if; 
     end process;
 
     grp_downsample_to_ddr_fu_290_ap_start <= grp_downsample_to_ddr_fu_290_ap_start_reg;
-    grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start <= grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg;
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0_assign_proc : process(e_conv5_depth_b_q0, e_conv6_depth_b_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_continue_assign_proc : process(ap_CS_fsm_state13, ap_block_state13_on_subcall_done, ap_CS_fsm_state15, ap_block_state15_on_subcall_done)
+    begin
+        if ((((ap_const_logic_1 = ap_CS_fsm_state15) and (ap_const_boolean_0 = ap_block_state15_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state13) and (ap_const_boolean_0 = ap_block_state13_on_subcall_done)))) then 
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_continue <= ap_const_logic_1;
+        else 
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_continue <= ap_const_logic_0;
+        end if; 
+    end process;
+
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg;
+
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0_assign_proc : process(e_conv5_depth_b_q0, e_conv6_depth_b_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0 <= e_conv6_depth_b_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0 <= e_conv6_depth_b_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0 <= e_conv5_depth_b_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0 <= e_conv5_depth_b_q0;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0 <= "XXXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0 <= "XXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0_assign_proc : process(e_conv5_depth_w_q0, e_conv6_depth_w_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0_assign_proc : process(e_conv5_depth_w_q0, e_conv6_depth_w_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0 <= e_conv6_depth_w_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0 <= e_conv6_depth_w_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0 <= e_conv5_depth_w_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0 <= e_conv5_depth_w_q0;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0 <= "XXXXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0 <= "XXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr_assign_proc : process(x5_store_ddr_read_reg_573, x4_store_ddr_read_reg_579, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr_assign_proc : process(x5_store_ddr_read_reg_571, x4_store_ddr_read_reg_577, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr <= x5_store_ddr_read_reg_573;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr <= x5_store_ddr_read_reg_571;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr <= x4_store_ddr_read_reg_579;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr <= x4_store_ddr_read_reg_577;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr_assign_proc : process(x6_store_ddr_read_reg_567, x5_store_ddr_read_reg_573, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr_assign_proc : process(x6_store_ddr_read_reg_565, x5_store_ddr_read_reg_571, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr <= x6_store_ddr_read_reg_567;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr <= x6_store_ddr_read_reg_565;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr <= x5_store_ddr_read_reg_573;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr <= x5_store_ddr_read_reg_571;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0_assign_proc : process(e_conv5_point_b_q0, e_conv6_point_b_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0_assign_proc : process(e_conv5_point_b_q0, e_conv6_point_b_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0 <= e_conv6_point_b_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0 <= e_conv6_point_b_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0 <= e_conv5_point_b_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0 <= e_conv5_point_b_q0;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0 <= "XXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0 <= "XXXXXX";
         end if; 
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0_assign_proc : process(e_conv5_point_w_q0, e_conv6_point_w_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0_assign_proc : process(e_conv5_point_w_q0, e_conv6_point_w_q0, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0 <= e_conv6_point_w_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0 <= e_conv6_point_w_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0 <= e_conv5_point_w_q0;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0 <= e_conv5_point_w_q0;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0 <= "XXXXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0 <= "XXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr_assign_proc : process(x3_store_ddr_read_reg_585, x2_store_ddr_read_reg_592, ap_CS_fsm_state13, ap_CS_fsm_state15)
+    grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr_assign_proc : process(x3_store_ddr_read_reg_583, x2_store_ddr_read_reg_590, ap_CS_fsm_state13, ap_CS_fsm_state15)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state15)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr <= x2_store_ddr_read_reg_592;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr <= x2_store_ddr_read_reg_590;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state13)) then 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr <= x3_store_ddr_read_reg_585;
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr <= x3_store_ddr_read_reg_583;
         else 
-            grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+            grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
-    grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start <= grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg;
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg;
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0_assign_proc : process(e_conv2_depth_b_q0, e_conv3_depth_b_q0, e_conv4_depth_b_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
+    grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_continue_assign_proc : process(ap_CS_fsm_state17, ap_block_state17_on_subcall_done)
+    begin
+        if (((ap_const_logic_1 = ap_CS_fsm_state17) and (ap_const_boolean_0 = ap_block_state17_on_subcall_done))) then 
+            grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_continue <= ap_const_logic_1;
+        else 
+            grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_continue <= ap_const_logic_0;
+        end if; 
+    end process;
+
+    grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg;
+
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_continue_assign_proc : process(ap_CS_fsm_state7, ap_block_state7_on_subcall_done, ap_CS_fsm_state9, ap_block_state9_on_subcall_done, ap_CS_fsm_state11, ap_block_state11_on_subcall_done)
+    begin
+        if ((((ap_const_logic_1 = ap_CS_fsm_state11) and (ap_const_boolean_0 = ap_block_state11_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state9) and (ap_const_boolean_0 = ap_block_state9_on_subcall_done)) or ((ap_const_logic_1 = ap_CS_fsm_state7) and (ap_const_boolean_0 = ap_block_state7_on_subcall_done)))) then 
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_continue <= ap_const_logic_1;
+        else 
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_continue <= ap_const_logic_0;
+        end if; 
+    end process;
+
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg;
+
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0_assign_proc : process(e_conv2_depth_b_q0, e_conv3_depth_b_q0, e_conv4_depth_b_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0 <= e_conv4_depth_b_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0 <= e_conv4_depth_b_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0 <= e_conv3_depth_b_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0 <= e_conv3_depth_b_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0 <= e_conv2_depth_b_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0 <= e_conv2_depth_b_q0;
         else 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0 <= "XXXXXXX";
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0 <= "XXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0_assign_proc : process(e_conv2_depth_w_q0, e_conv3_depth_w_q0, e_conv4_depth_w_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0_assign_proc : process(e_conv2_depth_w_q0, e_conv3_depth_w_q0, e_conv4_depth_w_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0 <= e_conv4_depth_w_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0 <= e_conv4_depth_w_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0 <= e_conv3_depth_w_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0 <= e_conv3_depth_w_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0 <= e_conv2_depth_w_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0 <= e_conv2_depth_w_q0;
         else 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0 <= "XXXXXXXX";
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0 <= "XXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr_assign_proc : process(x3_store_ddr_read_reg_585, x2_store_ddr_read_reg_592, x1_store_ddr_read_reg_599, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr_assign_proc : process(x3_store_ddr_read_reg_583, x2_store_ddr_read_reg_590, x1_store_ddr_read_reg_597, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr <= x3_store_ddr_read_reg_585;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr <= x3_store_ddr_read_reg_583;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr <= x2_store_ddr_read_reg_592;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr <= x2_store_ddr_read_reg_590;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr <= x1_store_ddr_read_reg_599;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr <= x1_store_ddr_read_reg_597;
         else 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr_assign_proc : process(x4_store_ddr_read_reg_579, x3_store_ddr_read_reg_585, x2_store_ddr_read_reg_592, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr_assign_proc : process(x4_store_ddr_read_reg_577, x3_store_ddr_read_reg_583, x2_store_ddr_read_reg_590, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr <= x4_store_ddr_read_reg_579;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr <= x4_store_ddr_read_reg_577;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr <= x3_store_ddr_read_reg_585;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr <= x3_store_ddr_read_reg_583;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr <= x2_store_ddr_read_reg_592;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr <= x2_store_ddr_read_reg_590;
         else 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr <= "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0_assign_proc : process(e_conv2_point_b_q0, e_conv3_point_b_q0, e_conv4_point_b_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0_assign_proc : process(e_conv2_point_b_q0, e_conv3_point_b_q0, e_conv4_point_b_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0 <= e_conv4_point_b_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0 <= e_conv4_point_b_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0 <= e_conv3_point_b_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0 <= e_conv3_point_b_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0 <= e_conv2_point_b_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0 <= e_conv2_point_b_q0;
         else 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0 <= "XXXXXXX";
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0 <= "XXXXXXX";
         end if; 
     end process;
 
 
-    grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0_assign_proc : process(e_conv2_point_w_q0, e_conv3_point_w_q0, e_conv4_point_w_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
+    grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0_assign_proc : process(e_conv2_point_w_q0, e_conv3_point_w_q0, e_conv4_point_w_q0, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state11)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0 <= e_conv4_point_w_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0 <= e_conv4_point_w_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state9)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0 <= e_conv3_point_w_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0 <= e_conv3_point_w_q0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state7)) then 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0 <= e_conv2_point_w_q0;
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0 <= e_conv2_point_w_q0;
         else 
-            grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0 <= "XXXXXXXX";
+            grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0 <= "XXXXXXXX";
         end if; 
     end process;
 
-    grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg;
+
+    grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_continue_assign_proc : process(ap_CS_fsm_state5, ap_block_state5_on_subcall_done)
+    begin
+        if (((ap_const_logic_1 = ap_CS_fsm_state5) and (ap_const_boolean_0 = ap_block_state5_on_subcall_done))) then 
+            grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_continue <= ap_const_logic_1;
+        else 
+            grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_continue <= ap_const_logic_0;
+        end if; 
+    end process;
+
+    grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg;
     grp_upsample_and_enhance_fu_402_ap_start <= grp_upsample_and_enhance_fu_402_ap_start_reg;
-    icmp_ln1040_fu_421_p2 <= "1" when (signed(height) > signed(ap_const_lv32_2D0)) else "0";
-    icmp_ln1041_fu_439_p2 <= "1" when (signed(width) > signed(ap_const_lv32_500)) else "0";
-    icmp_ln1042_1_fu_463_p2 <= "1" when (signed(select_ln1041_fu_445_p3) < signed(ap_const_lv32_1)) else "0";
-    icmp_ln1042_fu_457_p2 <= "1" when (signed(select_ln1040_fu_427_p3) < signed(ap_const_lv32_1)) else "0";
-    icmp_ln1050_1_fu_539_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_1) > signed(ap_const_lv32_0)) else "0";
-    icmp_ln1050_fu_533_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_0) > signed(ap_const_lv32_0)) else "0";
+    icmp_ln1081_fu_419_p2 <= "1" when (signed(height) > signed(ap_const_lv32_2D0)) else "0";
+    icmp_ln1082_fu_437_p2 <= "1" when (signed(width) > signed(ap_const_lv32_500)) else "0";
+    icmp_ln1083_1_fu_461_p2 <= "1" when (signed(select_ln1082_fu_443_p3) < signed(ap_const_lv32_1)) else "0";
+    icmp_ln1083_fu_455_p2 <= "1" when (signed(select_ln1081_fu_425_p3) < signed(ap_const_lv32_1)) else "0";
+    icmp_ln1091_1_fu_537_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_1) > signed(ap_const_lv32_0)) else "0";
+    icmp_ln1091_fu_531_p2 <= "1" when (signed(grp_downsample_to_ddr_fu_290_ap_return_0) > signed(ap_const_lv32_0)) else "0";
 
-    line_buf_address0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_address0, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_address0, grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_address0, grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_address0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
+    line_buf_address0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_address0, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_address0, grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_address0, grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_address0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state17)) then 
-            line_buf_address0 <= grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_address0;
+            line_buf_address0 <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_address0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13))) then 
-            line_buf_address0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_address0;
+            line_buf_address0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_address0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7))) then 
-            line_buf_address0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_address0;
+            line_buf_address0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_address0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state5)) then 
-            line_buf_address0 <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_address0;
+            line_buf_address0 <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_address0;
         else 
             line_buf_address0 <= "XXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    line_buf_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_ce0, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_ce0, grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_ce0, grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_ce0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
+    line_buf_ce0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_ce0, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_ce0, grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_ce0, grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_ce0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state17)) then 
-            line_buf_ce0 <= grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_ce0;
+            line_buf_ce0 <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_ce0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13))) then 
-            line_buf_ce0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_ce0;
+            line_buf_ce0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_ce0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7))) then 
-            line_buf_ce0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_ce0;
+            line_buf_ce0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_ce0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state5)) then 
-            line_buf_ce0 <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_ce0;
+            line_buf_ce0 <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_ce0;
         else 
             line_buf_ce0 <= ap_const_logic_0;
         end if; 
     end process;
 
 
-    line_buf_d0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_d0, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_d0, grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_d0, grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_d0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
+    line_buf_d0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_d0, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_d0, grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_d0, grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_d0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state17)) then 
-            line_buf_d0 <= grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_d0;
+            line_buf_d0 <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_d0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13))) then 
-            line_buf_d0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_d0;
+            line_buf_d0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_d0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7))) then 
-            line_buf_d0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_d0;
+            line_buf_d0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_d0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state5)) then 
-            line_buf_d0 <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_d0;
+            line_buf_d0 <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_d0;
         else 
             line_buf_d0 <= "XXXXXXXXXXXXXXXX";
         end if; 
     end process;
 
 
-    line_buf_we0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_we0, grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_we0, grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_we0, grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_we0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
+    line_buf_we0_assign_proc : process(grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_we0, grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_we0, grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_we0, grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_we0, ap_CS_fsm_state5, ap_CS_fsm_state7, ap_CS_fsm_state9, ap_CS_fsm_state11, ap_CS_fsm_state13, ap_CS_fsm_state15, ap_CS_fsm_state17)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state17)) then 
-            line_buf_we0 <= grp_run_curve_layer_ddr_16_3_s_fu_377_line_buf_we0;
+            line_buf_we0 <= grp_run_curve_layer_ddr_16_3_320_s_fu_377_line_buf_we0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state15) or (ap_const_logic_1 = ap_CS_fsm_state13))) then 
-            line_buf_we0 <= grp_run_concat_layer_ddr_16_16_s_fu_352_line_buf_we0;
+            line_buf_we0 <= grp_run_concat_layer_ddr_16_16_320_s_fu_352_line_buf_we0;
         elsif (((ap_const_logic_1 = ap_CS_fsm_state11) or (ap_const_logic_1 = ap_CS_fsm_state9) or (ap_const_logic_1 = ap_CS_fsm_state7))) then 
-            line_buf_we0 <= grp_run_layer_ddr_to_ddr_16_16_s_fu_324_line_buf_we0;
+            line_buf_we0 <= grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_line_buf_we0;
         elsif ((ap_const_logic_1 = ap_CS_fsm_state5)) then 
-            line_buf_we0 <= grp_run_layer_ddr_to_ddr_3_16_s_fu_304_line_buf_we0;
+            line_buf_we0 <= grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_line_buf_we0;
         else 
             line_buf_we0 <= ap_const_logic_0;
         end if; 
     end process;
 
-    mul_ln1044_fu_485_p0 <= mul_ln1044_fu_485_p00(10 - 1 downto 0);
-    mul_ln1044_fu_485_p00 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(add_ln1044_fu_475_p2),21));
-    mul_ln1044_fu_485_p1 <= ap_const_lv21_556(12 - 1 downto 0);
-    or_ln1042_fu_469_p2 <= (icmp_ln1042_fu_457_p2 or icmp_ln1042_1_fu_463_p2);
-    select_ln1040_fu_427_p3 <= 
-        ap_const_lv32_2D0 when (icmp_ln1040_fu_421_p2(0) = '1') else 
+    mul_ln1085_fu_483_p0 <= mul_ln1085_fu_483_p00(10 - 1 downto 0);
+    mul_ln1085_fu_483_p00 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(add_ln1085_fu_473_p2),21));
+    mul_ln1085_fu_483_p1 <= ap_const_lv21_556(12 - 1 downto 0);
+    or_ln1083_fu_467_p2 <= (icmp_ln1083_fu_455_p2 or icmp_ln1083_1_fu_461_p2);
+    select_ln1081_fu_425_p3 <= 
+        ap_const_lv32_2D0 when (icmp_ln1081_fu_419_p2(0) = '1') else 
         height;
-    select_ln1041_fu_445_p3 <= 
-        ap_const_lv32_500 when (icmp_ln1041_fu_439_p2(0) = '1') else 
+    select_ln1082_fu_443_p3 <= 
+        ap_const_lv32_500 when (icmp_ln1082_fu_437_p2(0) = '1') else 
         width;
-    trunc_ln1048_1_fu_529_p1 <= grp_downsample_to_ddr_fu_290_ap_return_1(31 - 1 downto 0);
-    trunc_ln1048_fu_521_p1 <= grp_downsample_to_ddr_fu_290_ap_return_0(31 - 1 downto 0);
-    trunc_ln995_1_fu_453_p1 <= select_ln1041_fu_445_p3(11 - 1 downto 0);
-    trunc_ln995_fu_435_p1 <= select_ln1040_fu_427_p3(10 - 1 downto 0);
+    trunc_ln1036_1_fu_451_p1 <= select_ln1082_fu_443_p3(11 - 1 downto 0);
+    trunc_ln1036_fu_433_p1 <= select_ln1081_fu_425_p3(10 - 1 downto 0);
+    trunc_ln1089_1_fu_527_p1 <= grp_downsample_to_ddr_fu_290_ap_return_1(31 - 1 downto 0);
+    trunc_ln1089_fu_519_p1 <= grp_downsample_to_ddr_fu_290_ap_return_0(31 - 1 downto 0);
 end behav;

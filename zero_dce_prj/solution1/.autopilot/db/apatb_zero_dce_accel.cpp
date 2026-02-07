@@ -1490,11 +1490,11 @@ void apatb_zero_dce_accel_hw(void* __xlx_apatb_param_in_img, void* __xlx_apatb_p
     .iwriter = new hls::sim::Writer(AUTOTB_TVIN_gmem1),
 #endif
 #endif
-    .hasWrite = { true, true, true, true, true, true, true, true },
+    .hasWrite = { true, true, true, true, true, true, true },
   };
-  port15.param = { __xlx_apatb_param_lowres_ddr, __xlx_apatb_param_x1_store_ddr, __xlx_apatb_param_x2_store_ddr, __xlx_apatb_param_x3_store_ddr, __xlx_apatb_param_x4_store_ddr, __xlx_apatb_param_x5_store_ddr, __xlx_apatb_param_x6_store_ddr, __xlx_apatb_param_curve_buf_low_ddr };
-  port15.mname = { "lowres_ddr", "x1_store_ddr", "x2_store_ddr", "x3_store_ddr", "x4_store_ddr", "x5_store_ddr", "x6_store_ddr", "curve_buf_low_ddr" };
-  port15.nbytes = { 2457600, 2457600, 2457600, 2457600, 2457600, 2457600, 2457600, 460800 };
+  port15.param = { __xlx_apatb_param_lowres_ddr, __xlx_apatb_param_x1_store_ddr, __xlx_apatb_param_x2_store_ddr, __xlx_apatb_param_x3_store_ddr, __xlx_apatb_param_x4_store_ddr, __xlx_apatb_param_x5_store_ddr, __xlx_apatb_param_x6_store_ddr };
+  port15.mname = { "lowres_ddr", "x1_store_ddr", "x2_store_ddr", "x3_store_ddr", "x4_store_ddr", "x5_store_ddr", "x6_store_ddr" };
+  port15.nbytes = { 2457600, 2457600, 2457600, 2457600, 2457600, 2457600, 2457600 };
   for (size_t off = 0, i = 0; i < port15.nbytes.size(); ++i) {
     port15.offset.push_back(off);
     off += hls::sim::divide_ceil(port15.nbytes[i], port15.asize);
@@ -1506,7 +1506,6 @@ void apatb_zero_dce_accel_hw(void* __xlx_apatb_param_in_img, void* __xlx_apatb_p
   __xlx_offset_byte_param_x4_store_ddr = port15.offset[4]*16;
   __xlx_offset_byte_param_x5_store_ddr = port15.offset[5]*16;
   __xlx_offset_byte_param_x6_store_ddr = port15.offset[6]*16;
-  __xlx_offset_byte_param_curve_buf_low_ddr = port15.offset[7]*16;
 
 #ifdef USE_BINARY_TV_FILE
   static hls::sim::Memory<hls::sim::Input, hls::sim::Output> port16 {
@@ -1535,17 +1534,18 @@ void apatb_zero_dce_accel_hw(void* __xlx_apatb_param_in_img, void* __xlx_apatb_p
     .iwriter = new hls::sim::Writer(AUTOTB_TVIN_gmem2),
 #endif
 #endif
-    .hasWrite = { true, true },
+    .hasWrite = { true, true, true },
   };
-  port16.param = { __xlx_apatb_param_curve_buf_high_ddr, __xlx_apatb_param_img_buf_ddr };
-  port16.mname = { "curve_buf_high_ddr", "img_buf_ddr" };
-  port16.nbytes = { 5529600, 5529600 };
+  port16.param = { __xlx_apatb_param_curve_buf_low_ddr, __xlx_apatb_param_curve_buf_high_ddr, __xlx_apatb_param_img_buf_ddr };
+  port16.mname = { "curve_buf_low_ddr", "curve_buf_high_ddr", "img_buf_ddr" };
+  port16.nbytes = { 460800, 5529600, 5529600 };
   for (size_t off = 0, i = 0; i < port16.nbytes.size(); ++i) {
     port16.offset.push_back(off);
     off += hls::sim::divide_ceil(port16.nbytes[i], port16.asize);
   }
-  __xlx_offset_byte_param_curve_buf_high_ddr = port16.offset[0]*16;
-  __xlx_offset_byte_param_img_buf_ddr = port16.offset[1]*16;
+  __xlx_offset_byte_param_curve_buf_low_ddr = port16.offset[0]*16;
+  __xlx_offset_byte_param_curve_buf_high_ddr = port16.offset[1]*16;
+  __xlx_offset_byte_param_img_buf_ddr = port16.offset[2]*16;
 
   try {
 #ifdef POST_CHECK

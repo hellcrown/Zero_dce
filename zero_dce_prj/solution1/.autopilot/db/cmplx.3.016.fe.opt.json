@@ -1,9 +1,9 @@
 {
   "0": {
     "basicblocks": 5,
-    "calls": "32 31 3 3 3 22 22 23 15",
+    "calls": "9 19 23 23 23 31 31 35 30",
     "file": "zero_dce.cpp",
-    "fileloc": 982,
+    "fileloc": 1023,
     "instructions": 72,
     "loads": {
       "L": 2
@@ -12,13 +12,255 @@
     "stores": {
       "L": 2
     },
-    "total_instructions": 13185
+    "total_instructions": 12347
   },
   "1": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 879,
+    "instructions": 506,
+    "loads": {
+      "L": 4
+    },
+    "name": "read_add_mems_to_stream",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 506
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "7 26 3 39",
+    "file": "zero_dce.cpp",
+    "fileloc": 714,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "fused_conv_block<320>",
+    "total_instructions": 1098
+  },
+  "11": {
+    "basicblocks": 26,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 405,
+    "instructions": 436,
+    "loads": {
+      "G": 1,
+      "L": 19
+    },
+    "name": "depthwise_3x3_stream<320>",
+    "stores": {
+      "G": 32,
+      "L": 2
+    },
+    "total_instructions": 436
+  },
+  "12": {
+    "basicblocks": 57,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 735,
+    "instructions": 851,
+    "loads": {
+      "G": 6,
+      "L": 1
+    },
+    "name": "curve_to_buf",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 851
+  },
+  "13": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z16fused_conv_blockILi320EEvRN3hls6streamI9PixelFM_tILi16EELi0EEES5_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESB_SB_SB_iiiib.69.303_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "14": {
+    "basicblocks": 26,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 405,
+    "instructions": 436,
+    "loads": {
+      "G": 1,
+      "L": 19
+    },
+    "name": "depthwise_3x3_stream<320>",
+    "stores": {
+      "G": 32,
+      "L": 2
+    },
+    "total_instructions": 436
+  },
+  "15": {
+    "basicblocks": 1,
+    "calls": "11 8 13 17",
+    "file": "zero_dce.cpp",
+    "fileloc": 714,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "fused_conv_block<320>",
+    "total_instructions": 1092
+  },
+  "16": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 688,
+    "instructions": 103,
+    "loads": {
+      "L": 1
+    },
+    "name": "write_and_store_ddr",
+    "total_instructions": 103
+  },
+  "17": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 665,
+    "instructions": 246,
+    "loads": {
+      "L": 1
+    },
+    "name": "activation_and_pack",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 246
+  },
+  "18": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z20run_concat_layer_ddrILi16ELi16ELi320EEvP7ap_uintILi128EES2_S2_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EES8_S8_S8_iib.1_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "19": {
+    "basicblocks": 1,
+    "calls": "5 20 10 16",
+    "file": "zero_dce.cpp",
+    "fileloc": 940,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "run_layer_ddr_to_ddr<3, 16, 320>",
+    "total_instructions": 1365
+  },
+  "2": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 858,
+    "instructions": 145,
+    "name": "read_mem_to_stream",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 145
+  },
+  "20": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 858,
+    "instructions": 145,
+    "name": "read_mem_to_stream",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 145
+  },
+  "21": {
+    "basicblocks": 19,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 217,
+    "instructions": 138,
+    "loads": {
+      "L": 7
+    },
+    "name": "upsample_curves",
+    "stores": {
+      "L": 6
+    },
+    "total_instructions": 138
+  },
+  "22": {
     "basicblocks": 24,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 492,
+    "fileloc": 496,
+    "instructions": 391,
+    "loads": {
+      "L": 22
+    },
+    "name": "pointwise_1x1_stream",
+    "stores": {
+      "L": 23
+    },
+    "total_instructions": 391
+  },
+  "23": {
+    "basicblocks": 1,
+    "calls": "4 2 38 40",
+    "file": "zero_dce.cpp",
+    "fileloc": 940,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "run_layer_ddr_to_ddr<16, 16, 320>",
+    "total_instructions": 1359
+  },
+  "24": {
+    "basicblocks": 1,
+    "calls": "6 33 37 34",
+    "file": "zero_dce.cpp",
+    "fileloc": 714,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "fused_conv_block<320>",
+    "total_instructions": 1022
+  },
+  "25": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z19run_curve_layer_ddrILi16ELi3ELi320EEvP7ap_uintILi128EES2_S2_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EES8_S8_S8_ii.1_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "26": {
+    "basicblocks": 24,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 496,
     "instructions": 391,
     "loads": {
       "G": 2,
@@ -30,68 +272,101 @@
     },
     "total_instructions": 391
   },
-  "10": {
-    "basicblocks": 26,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 401,
-    "instructions": 436,
-    "loads": {
-      "G": 1,
-      "L": 19
-    },
-    "name": "depthwise_3x3_stream",
-    "stores": {
-      "G": 32,
-      "L": 2
-    },
-    "total_instructions": 436
-  },
-  "11": {
+  "27": {
     "basicblocks": 4,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 854,
-    "instructions": 103,
+    "fileloc": 879,
+    "instructions": 506,
     "loads": {
+      "L": 4
+    },
+    "name": "read_add_mems_to_stream",
+    "stores": {
       "L": 1
     },
-    "name": "write_stream_to_mem",
-    "total_instructions": 103
+    "total_instructions": 506
   },
-  "12": {
+  "28": {
     "basicblocks": 1,
     "calls": "",
     "file": "zero_dce.cpp",
     "fileloc": 0,
     "instructions": 4,
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53.clone_",
+    "name": "_Z16fused_conv_blockILi320EEvRN3hls6streamI9PixelFM_tILi16EELi0EEES5_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESB_SB_SB_iiiib.69.306_",
     "stores": {
       "L": 1
     },
     "total_instructions": 4
   },
-  "13": {
-    "basicblocks": 22,
+  "29": {
+    "basicblocks": 44,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 720,
-    "instructions": 423,
+    "fileloc": 779,
+    "instructions": 313,
+    "name": "input_to_img_buf",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 313
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z16fused_conv_blockILi320EEvRN3hls6streamI9PixelFM_tILi16EELi0EEES5_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESB_SB_SB_iiiib.69_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "30": {
+    "basicblocks": 13,
+    "calls": "21 29 32",
+    "file": "zero_dce.cpp",
+    "fileloc": 1012,
+    "instructions": 236,
     "loads": {
-      "G": 3,
       "L": 3
     },
-    "name": "curve_to_buf",
-    "stores": {
-      "L": 5
-    },
-    "total_instructions": 423
+    "name": "upsample_and_enhance",
+    "total_instructions": 795
   },
-  "14": {
+  "31": {
+    "basicblocks": 1,
+    "calls": "18 27 15 36",
+    "file": "zero_dce.cpp",
+    "fileloc": 965,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "run_concat_layer_ddr<16, 16, 320>",
+    "total_instructions": 1720
+  },
+  "32": {
+    "basicblocks": 11,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 554,
+    "instructions": 108,
+    "loads": {
+      "L": 2
+    },
+    "name": "enhance_image",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 108
+  },
+  "33": {
     "basicblocks": 28,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 492,
+    "fileloc": 496,
     "instructions": 399,
     "loads": {
       "G": 2,
@@ -103,173 +378,128 @@
     },
     "total_instructions": 399
   },
-  "15": {
-    "basicblocks": 13,
-    "calls": "25 8 17",
-    "file": "zero_dce.cpp",
-    "fileloc": 971,
-    "instructions": 236,
-    "loads": {
-      "L": 3
-    },
-    "name": "upsample_and_enhance",
-    "total_instructions": 795
-  },
-  "16": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 0,
-    "instructions": 4,
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53_",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 4
-  },
-  "17": {
-    "basicblocks": 11,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 550,
-    "instructions": 108,
-    "loads": {
-      "L": 2
-    },
-    "name": "enhance_image",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 108
-  },
-  "18": {
-    "basicblocks": 1,
-    "calls": "28 21 19 33",
-    "file": "zero_dce.cpp",
-    "fileloc": 661,
-    "instructions": 16,
-    "loads": {
-      "L": 1
-    },
-    "name": "fused_conv_block",
-    "total_instructions": 1093
-  },
-  "19": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 0,
-    "instructions": 4,
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53.clone.clone_",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 4
-  },
-  "2": {
-    "basicblocks": 1,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 0,
-    "instructions": 4,
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53.clone.clone.clone_",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 4
-  },
-  "20": {
-    "basicblocks": 1,
-    "calls": "10 9 12 26",
-    "file": "zero_dce.cpp",
-    "fileloc": 661,
-    "instructions": 16,
-    "loads": {
-      "L": 1
-    },
-    "name": "fused_conv_block",
-    "total_instructions": 1093
-  },
-  "21": {
-    "basicblocks": 24,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 492,
-    "instructions": 391,
-    "loads": {
-      "L": 22
-    },
-    "name": "pointwise_1x1_stream",
-    "stores": {
-      "L": 23
-    },
-    "total_instructions": 391
-  },
-  "22": {
-    "basicblocks": 1,
-    "calls": "7 7 29 20 11",
-    "file": "zero_dce.cpp",
-    "fileloc": 911,
-    "instructions": 20,
-    "name": "run_concat_layer_ddr<16, 16>",
-    "total_instructions": 2150
-  },
-  "23": {
-    "basicblocks": 1,
-    "calls": "7 7 29 24 13",
-    "file": "zero_dce.cpp",
-    "fileloc": 941,
-    "instructions": 20,
-    "name": "run_curve_layer_ddr<16, 3>",
-    "total_instructions": 2400
-  },
-  "24": {
-    "basicblocks": 1,
-    "calls": "10 14 16 30",
-    "file": "zero_dce.cpp",
-    "fileloc": 661,
-    "instructions": 16,
-    "loads": {
-      "L": 1
-    },
-    "name": "fused_conv_block",
-    "total_instructions": 1023
-  },
-  "25": {
-    "basicblocks": 19,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 214,
-    "instructions": 138,
-    "loads": {
-      "L": 7
-    },
-    "name": "upsample_curves",
-    "stores": {
-      "L": 6
-    },
-    "total_instructions": 138
-  },
-  "26": {
+  "34": {
     "basicblocks": 4,
     "calls": "",
     "file": "zero_dce.cpp",
+    "fileloc": 665,
+    "instructions": 168,
+    "loads": {
+      "L": 1
+    },
+    "name": "activation_and_pack",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 168
+  },
+  "35": {
+    "basicblocks": 1,
+    "calls": "25 1 24 12",
+    "file": "zero_dce.cpp",
+    "fileloc": 990,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "run_curve_layer_ddr<16, 3, 320>",
+    "total_instructions": 2398
+  },
+  "36": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 688,
+    "instructions": 103,
+    "loads": {
+      "L": 1
+    },
+    "name": "write_and_store_ddr",
+    "total_instructions": 103
+  },
+  "37": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
     "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z16fused_conv_blockILi320EEvRN3hls6streamI9PixelFM_tILi16EELi0EEES5_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESB_SB_SB_iiiib.69.302_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "38": {
+    "basicblocks": 1,
+    "calls": "14 22 28 41",
+    "file": "zero_dce.cpp",
+    "fileloc": 714,
+    "instructions": 15,
+    "loads": {
+      "L": 1
+    },
+    "name": "fused_conv_block<320>",
+    "total_instructions": 1092
+  },
+  "39": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 665,
     "instructions": 246,
     "loads": {
       "L": 1
     },
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53.clone_for.cond",
+    "name": "activation_and_pack",
     "stores": {
       "L": 1
     },
     "total_instructions": 246
   },
-  "27": {
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z20run_layer_ddr_to_ddrILi16ELi16ELi320EEvP7ap_uintILi128EES2_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EES8_S8_S8_iib.1_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "40": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 688,
+    "instructions": 103,
+    "loads": {
+      "L": 1
+    },
+    "name": "write_and_store_ddr",
+    "total_instructions": 103
+  },
+  "41": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 665,
+    "instructions": 246,
+    "loads": {
+      "L": 1
+    },
+    "name": "activation_and_pack",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 246
+  },
+  "42": {
     "basicblocks": 16,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 165,
+    "fileloc": 168,
     "instructions": 197,
     "loads": {
       "L": 1
@@ -280,168 +510,57 @@
     },
     "total_instructions": 197
   },
-  "28": {
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "zero_dce.cpp",
+    "fileloc": 0,
+    "instructions": 4,
+    "name": "_Z20run_layer_ddr_to_ddrILi3ELi16ELi320EEvP7ap_uintILi128EES2_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EES8_S8_S8_iib.1_",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 4
+  },
+  "6": {
     "basicblocks": 26,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 401,
+    "fileloc": 405,
     "instructions": 436,
     "loads": {
-      "G": 1,
-      "L": 19
+      "G": 3,
+      "L": 17
     },
-    "name": "depthwise_3x3_stream",
+    "name": "depthwise_3x3_stream<320>",
     "stores": {
       "G": 32,
       "L": 2
     },
     "total_instructions": 436
   },
-  "29": {
-    "basicblocks": 4,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 875,
-    "instructions": 644,
-    "loads": {
-      "L": 2
-    },
-    "name": "concat_op",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 644
-  },
-  "3": {
-    "basicblocks": 1,
-    "calls": "7 18 11",
-    "file": "zero_dce.cpp",
-    "fileloc": 888,
-    "instructions": 12,
-    "name": "run_layer_ddr_to_ddr<16, 16>",
-    "total_instructions": 1353
-  },
-  "30": {
-    "basicblocks": 4,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 0,
-    "instructions": 168,
-    "loads": {
-      "L": 1
-    },
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53_for.cond",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 168
-  },
-  "31": {
-    "basicblocks": 1,
-    "calls": "7 6 11",
-    "file": "zero_dce.cpp",
-    "fileloc": 888,
-    "instructions": 12,
-    "name": "run_layer_ddr_to_ddr<3, 16>",
-    "total_instructions": 1359
-  },
-  "32": {
-    "basicblocks": 1,
-    "calls": "27",
-    "file": "zero_dce.cpp",
-    "fileloc": 207,
-    "instructions": 3,
-    "name": "downsample_to_ddr",
-    "total_instructions": 200
-  },
-  "33": {
-    "basicblocks": 4,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 0,
-    "instructions": 246,
-    "loads": {
-      "L": 1
-    },
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53.clone.clone_for.cond",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 246
-  },
-  "4": {
-    "basicblocks": 4,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 0,
-    "instructions": 246,
-    "loads": {
-      "L": 1
-    },
-    "name": "_Z16fused_conv_blockRN3hls6streamI9PixelFM_tILi16EELi0EEES4_PK8ap_fixedILi8ELi1EL9ap_q_mode5EL9ap_o_mode3ELi0EESA_SA_SA_iiiiP7ap_uintILi128EEbb.53.clone.clone.clone_for.cond",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 246
-  },
-  "5": {
+  "7": {
     "basicblocks": 29,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 401,
+    "fileloc": 405,
     "instructions": 442,
     "loads": {
       "G": 3,
       "L": 17
     },
-    "name": "depthwise_3x3_stream",
+    "name": "depthwise_3x3_stream<320>",
     "stores": {
       "G": 32,
       "L": 3
     },
     "total_instructions": 442
   },
-  "6": {
-    "basicblocks": 1,
-    "calls": "5 1 2 4",
-    "file": "zero_dce.cpp",
-    "fileloc": 661,
-    "instructions": 16,
-    "loads": {
-      "L": 1
-    },
-    "name": "fused_conv_block",
-    "total_instructions": 1099
-  },
-  "7": {
-    "basicblocks": 4,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 833,
-    "instructions": 145,
-    "name": "read_mem_to_stream",
-    "stores": {
-      "L": 1
-    },
-    "total_instructions": 145
-  },
   "8": {
-    "basicblocks": 44,
-    "calls": "",
-    "file": "zero_dce.cpp",
-    "fileloc": 754,
-    "instructions": 313,
-    "name": "input_to_img_buf",
-    "stores": {
-      "L": 4
-    },
-    "total_instructions": 313
-  },
-  "9": {
     "basicblocks": 24,
     "calls": "",
     "file": "zero_dce.cpp",
-    "fileloc": 492,
+    "fileloc": 496,
     "instructions": 391,
     "loads": {
       "L": 22
@@ -451,5 +570,14 @@
       "L": 23
     },
     "total_instructions": 391
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "42",
+    "file": "zero_dce.cpp",
+    "fileloc": 210,
+    "instructions": 3,
+    "name": "downsample_to_ddr",
+    "total_instructions": 200
   }
 }

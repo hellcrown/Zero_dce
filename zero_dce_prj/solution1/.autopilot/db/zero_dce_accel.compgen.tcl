@@ -249,7 +249,7 @@ dict set axilite_register_dict control $port_control
 if {${::AESL::PGuard_simmodel_gen}} {
 	if {[info proc ::AESL_LIB_XILADAPTER::s_axilite_gen] == "::AESL_LIB_XILADAPTER::s_axilite_gen"} {
 		eval "::AESL_LIB_XILADAPTER::s_axilite_gen { \
-			id 412 \
+			id 526 \
 			corename zero_dce_accel_control_axilite \
 			name zero_dce_accel_control_s_axi \
 			ports {$port_control} \

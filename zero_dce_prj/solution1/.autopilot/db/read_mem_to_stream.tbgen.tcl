@@ -13,31 +13,34 @@ set hasInterrupt 0
 set DLRegFirstOffset 0
 set DLRegItemOffset 0
 set svuvm_can_support 1
-set cdfgNum 53
+set cdfgNum 73
 set C_modelName {read_mem_to_stream}
 set C_modelType { void 0 }
 set ap_memory_interface_dict [dict create]
 set C_modelArgList {
 	{ gmem1 int 128 regular {axi_master 0}  }
 	{ in_ddr int 64 regular  }
-	{ s_main int 256 regular {fifo 1 volatile }  }
-	{ npix int 32 regular  }
+	{ s_in int 256 regular {fifo 1 volatile }  }
+	{ p_read int 32 regular  }
+	{ mul_loc_c int 32 regular {fifo 1}  }
 }
 set hasAXIMCache 0
 set l_AXIML2Cache [list]
 set AXIMCacheInstDict [dict create]
 set C_modelArgMapList {[ 
-	{ "Name" : "gmem1", "interface" : "axi_master", "bitwidth" : 128, "direction" : "READONLY", "bitSlice":[ {"cElement": [{"cName": "lowres_ddr","offset": { "type": "dynamic","port_name": "lowres_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x1_store_ddr","offset": { "type": "dynamic","port_name": "x1_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x2_store_ddr","offset": { "type": "dynamic","port_name": "x2_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x3_store_ddr","offset": { "type": "dynamic","port_name": "x3_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x4_store_ddr","offset": { "type": "dynamic","port_name": "x4_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x5_store_ddr","offset": { "type": "dynamic","port_name": "x5_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x6_store_ddr","offset": { "type": "dynamic","port_name": "x6_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "curve_buf_low_ddr","offset": { "type": "dynamic","port_name": "curve_buf_low_ddr","bundle": "control"},"direction": "READWRITE"}]}]} , 
+	{ "Name" : "gmem1", "interface" : "axi_master", "bitwidth" : 128, "direction" : "READONLY", "bitSlice":[ {"cElement": [{"cName": "lowres_ddr","offset": { "type": "dynamic","port_name": "lowres_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x1_store_ddr","offset": { "type": "dynamic","port_name": "x1_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x2_store_ddr","offset": { "type": "dynamic","port_name": "x2_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x3_store_ddr","offset": { "type": "dynamic","port_name": "x3_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x4_store_ddr","offset": { "type": "dynamic","port_name": "x4_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x5_store_ddr","offset": { "type": "dynamic","port_name": "x5_store_ddr","bundle": "control"},"direction": "READWRITE"},{"cName": "x6_store_ddr","offset": { "type": "dynamic","port_name": "x6_store_ddr","bundle": "control"},"direction": "READWRITE"}]}]} , 
  	{ "Name" : "in_ddr", "interface" : "wire", "bitwidth" : 64, "direction" : "READONLY"} , 
- 	{ "Name" : "s_main", "interface" : "fifo", "bitwidth" : 256, "direction" : "WRITEONLY"} , 
- 	{ "Name" : "npix", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} ]}
+ 	{ "Name" : "s_in", "interface" : "fifo", "bitwidth" : 256, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "p_read", "interface" : "wire", "bitwidth" : 32, "direction" : "READONLY"} , 
+ 	{ "Name" : "mul_loc_c", "interface" : "fifo", "bitwidth" : 32, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
-set portNum 57
+set portNum 65
 set portList { 
 	{ ap_clk sc_in sc_logic 1 clock -1 } 
 	{ ap_rst sc_in sc_logic 1 reset -1 active_high_sync } 
 	{ ap_start sc_in sc_logic 1 start -1 } 
 	{ ap_done sc_out sc_logic 1 predone -1 } 
+	{ ap_continue sc_in sc_logic 1 continue -1 } 
 	{ ap_idle sc_out sc_logic 1 done -1 } 
 	{ ap_ready sc_out sc_logic 1 ready -1 } 
 	{ m_axi_gmem1_0_AWVALID sc_out sc_logic 1 signal 0 } 
@@ -87,16 +90,24 @@ set portList {
 	{ m_axi_gmem1_0_BID sc_in sc_lv 1 signal 0 } 
 	{ m_axi_gmem1_0_BUSER sc_in sc_lv 1 signal 0 } 
 	{ in_ddr sc_in sc_lv 64 signal 1 } 
-	{ s_main_din sc_out sc_lv 256 signal 2 } 
-	{ s_main_full_n sc_in sc_logic 1 signal 2 } 
-	{ s_main_write sc_out sc_logic 1 signal 2 } 
-	{ npix sc_in sc_lv 32 signal 3 } 
+	{ s_in_din sc_out sc_lv 256 signal 2 } 
+	{ s_in_full_n sc_in sc_logic 1 signal 2 } 
+	{ s_in_write sc_out sc_logic 1 signal 2 } 
+	{ s_in_num_data_valid sc_in sc_lv 3 signal 2 } 
+	{ s_in_fifo_cap sc_in sc_lv 3 signal 2 } 
+	{ p_read sc_in sc_lv 32 signal 3 } 
+	{ mul_loc_c_din sc_out sc_lv 32 signal 4 } 
+	{ mul_loc_c_full_n sc_in sc_logic 1 signal 4 } 
+	{ mul_loc_c_write sc_out sc_logic 1 signal 4 } 
+	{ mul_loc_c_num_data_valid sc_in sc_lv 3 signal 4 } 
+	{ mul_loc_c_fifo_cap sc_in sc_lv 3 signal 4 } 
 }
 set NewPortList {[ 
 	{ "name": "ap_clk", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "clock", "bundle":{"name": "ap_clk", "role": "default" }} , 
  	{ "name": "ap_rst", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "reset", "bundle":{"name": "ap_rst", "role": "default" }} , 
  	{ "name": "ap_start", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "start", "bundle":{"name": "ap_start", "role": "default" }} , 
  	{ "name": "ap_done", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "predone", "bundle":{"name": "ap_done", "role": "default" }} , 
+ 	{ "name": "ap_continue", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "continue", "bundle":{"name": "ap_continue", "role": "default" }} , 
  	{ "name": "ap_idle", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "done", "bundle":{"name": "ap_idle", "role": "default" }} , 
  	{ "name": "ap_ready", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "ready", "bundle":{"name": "ap_ready", "role": "default" }} , 
  	{ "name": "m_axi_gmem1_0_AWVALID", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "gmem1", "role": "0_AWVALID" }} , 
@@ -146,16 +157,23 @@ set NewPortList {[
  	{ "name": "m_axi_gmem1_0_BID", "direction": "in", "datatype": "sc_lv", "bitwidth":1, "type": "signal", "bundle":{"name": "gmem1", "role": "0_BID" }} , 
  	{ "name": "m_axi_gmem1_0_BUSER", "direction": "in", "datatype": "sc_lv", "bitwidth":1, "type": "signal", "bundle":{"name": "gmem1", "role": "0_BUSER" }} , 
  	{ "name": "in_ddr", "direction": "in", "datatype": "sc_lv", "bitwidth":64, "type": "signal", "bundle":{"name": "in_ddr", "role": "default" }} , 
- 	{ "name": "s_main_din", "direction": "out", "datatype": "sc_lv", "bitwidth":256, "type": "signal", "bundle":{"name": "s_main", "role": "din" }} , 
- 	{ "name": "s_main_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "s_main", "role": "full_n" }} , 
- 	{ "name": "s_main_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "s_main", "role": "write" }} , 
- 	{ "name": "npix", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "npix", "role": "default" }}  ]}
+ 	{ "name": "s_in_din", "direction": "out", "datatype": "sc_lv", "bitwidth":256, "type": "signal", "bundle":{"name": "s_in", "role": "din" }} , 
+ 	{ "name": "s_in_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "s_in", "role": "full_n" }} , 
+ 	{ "name": "s_in_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "s_in", "role": "write" }} , 
+ 	{ "name": "s_in_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "s_in", "role": "num_data_valid" }} , 
+ 	{ "name": "s_in_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "s_in", "role": "fifo_cap" }} , 
+ 	{ "name": "p_read", "direction": "in", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "p_read", "role": "default" }} , 
+ 	{ "name": "mul_loc_c_din", "direction": "out", "datatype": "sc_lv", "bitwidth":32, "type": "signal", "bundle":{"name": "mul_loc_c", "role": "din" }} , 
+ 	{ "name": "mul_loc_c_full_n", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "mul_loc_c", "role": "full_n" }} , 
+ 	{ "name": "mul_loc_c_write", "direction": "out", "datatype": "sc_logic", "bitwidth":1, "type": "signal", "bundle":{"name": "mul_loc_c", "role": "write" }} , 
+ 	{ "name": "mul_loc_c_num_data_valid", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "mul_loc_c", "role": "num_data_valid" }} , 
+ 	{ "name": "mul_loc_c_fifo_cap", "direction": "in", "datatype": "sc_lv", "bitwidth":3, "type": "signal", "bundle":{"name": "mul_loc_c", "role": "fifo_cap" }}  ]}
 
 set RtlHierarchyInfo {[
 	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1"],
 		"CDFG" : "read_mem_to_stream",
 		"Protocol" : "ap_ctrl_hs",
-		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
+		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "1", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
 		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "-1", "EstimateLatencyMax" : "-1",
@@ -163,7 +181,7 @@ set RtlHierarchyInfo {[
 		"Datapath" : "0",
 		"ClockEnable" : "0",
 		"HasSubDataflow" : "0",
-		"InDataflowNetwork" : "0",
+		"InDataflowNetwork" : "1",
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
@@ -171,14 +189,17 @@ set RtlHierarchyInfo {[
 				"BlockSignal" : [
 					{"Name" : "gmem1_blk_n_AR", "Type" : "RtlSignal"}],
 				"SubConnect" : [
-					{"ID" : "1", "SubInstance" : "grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62", "Port" : "gmem1", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
+					{"ID" : "1", "SubInstance" : "grp_read_mem_to_stream_Pipeline_VITIS_LOOP_860_1_fu_84", "Port" : "gmem1", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
 			{"Name" : "in_ddr", "Type" : "None", "Direction" : "I"},
-			{"Name" : "s_main", "Type" : "Fifo", "Direction" : "O",
+			{"Name" : "s_in", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0","0"], "DependentChan" : "0", "DependentChanDepth" : "4", "DependentChanType" : "0",
 				"SubConnect" : [
-					{"ID" : "1", "SubInstance" : "grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62", "Port" : "s_main", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
-			{"Name" : "npix", "Type" : "None", "Direction" : "I"}]},
-	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62", "Parent" : "0", "Child" : ["2"],
-		"CDFG" : "read_mem_to_stream_Pipeline_VITIS_LOOP_835_1",
+					{"ID" : "1", "SubInstance" : "grp_read_mem_to_stream_Pipeline_VITIS_LOOP_860_1_fu_84", "Port" : "s_in", "Inst_start_state" : "10", "Inst_end_state" : "11"}]},
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "2", "DependentChanType" : "1"},
+			{"Name" : "mul_loc_c", "Type" : "Fifo", "Direction" : "O", "DependentProc" : ["0"], "DependentChan" : "0", "DependentChanDepth" : "3", "DependentChanType" : "2",
+				"BlockSignal" : [
+					{"Name" : "mul_loc_c_blk_n", "Type" : "RtlSignal"}]}]},
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_read_mem_to_stream_Pipeline_VITIS_LOOP_860_1_fu_84", "Parent" : "0", "Child" : ["2"],
+		"CDFG" : "read_mem_to_stream_Pipeline_VITIS_LOOP_860_1",
 		"Protocol" : "ap_ctrl_hs",
 		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
@@ -192,31 +213,32 @@ set RtlHierarchyInfo {[
 		"HasNonBlockingOperation" : "0",
 		"IsBlackBox" : "0",
 		"Port" : [
-			{"Name" : "npix", "Type" : "None", "Direction" : "I"},
+			{"Name" : "p_read", "Type" : "None", "Direction" : "I"},
 			{"Name" : "gmem1", "Type" : "MAXI", "Direction" : "I",
 				"BlockSignal" : [
 					{"Name" : "gmem1_blk_n_R", "Type" : "RtlSignal"}]},
-			{"Name" : "sext_ln835", "Type" : "None", "Direction" : "I"},
-			{"Name" : "s_main", "Type" : "Fifo", "Direction" : "O",
+			{"Name" : "sext_ln860", "Type" : "None", "Direction" : "I"},
+			{"Name" : "s_in", "Type" : "Fifo", "Direction" : "O",
 				"BlockSignal" : [
-					{"Name" : "s_main_blk_n", "Type" : "RtlSignal"}]}],
+					{"Name" : "s_in_blk_n", "Type" : "RtlSignal"}]}],
 		"Loop" : [
-			{"Name" : "VITIS_LOOP_835_1", "PipelineType" : "UPC",
+			{"Name" : "VITIS_LOOP_860_1", "PipelineType" : "UPC",
 				"LoopDec" : {"FSMBitwidth" : "2", "FirstState" : "ap_ST_fsm_pp0_stage0", "FirstStateIter" : "ap_enable_reg_pp0_iter0", "FirstStateBlock" : "ap_block_pp0_stage0_subdone", "LastState" : "ap_ST_fsm_pp0_stage1", "LastStateIter" : "ap_enable_reg_pp0_iter1", "LastStateBlock" : "ap_block_pp0_stage1_subdone", "QuitState" : "ap_ST_fsm_pp0_stage1", "QuitStateIter" : "ap_enable_reg_pp0_iter1", "QuitStateBlock" : "ap_block_pp0_stage1_subdone", "OneDepthLoop" : "0", "has_ap_ctrl" : "1", "has_continue" : "0"}}]},
-	{"ID" : "2", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_read_mem_to_stream_Pipeline_VITIS_LOOP_835_1_fu_62.flow_control_loop_pipe_sequential_init_U", "Parent" : "1"}]}
+	{"ID" : "2", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_read_mem_to_stream_Pipeline_VITIS_LOOP_860_1_fu_84.flow_control_loop_pipe_sequential_init_U", "Parent" : "1"}]}
 
 
 set ArgLastReadFirstWriteLatency {
 	read_mem_to_stream {
 		gmem1 {Type I LastRead 2 FirstWrite -1}
 		in_ddr {Type I LastRead 1 FirstWrite -1}
-		s_main {Type O LastRead -1 FirstWrite 3}
-		npix {Type I LastRead 0 FirstWrite -1}}
-	read_mem_to_stream_Pipeline_VITIS_LOOP_835_1 {
-		npix {Type I LastRead 0 FirstWrite -1}
+		s_in {Type O LastRead -1 FirstWrite 3}
+		p_read {Type I LastRead 0 FirstWrite -1}
+		mul_loc_c {Type O LastRead -1 FirstWrite 0}}
+	read_mem_to_stream_Pipeline_VITIS_LOOP_860_1 {
+		p_read {Type I LastRead 0 FirstWrite -1}
 		gmem1 {Type I LastRead 2 FirstWrite -1}
-		sext_ln835 {Type I LastRead 0 FirstWrite -1}
-		s_main {Type O LastRead -1 FirstWrite 3}}}
+		sext_ln860 {Type I LastRead 0 FirstWrite -1}
+		s_in {Type O LastRead -1 FirstWrite 3}}}
 
 set hasDtUnsupportedChannel 0
 
@@ -231,6 +253,7 @@ set PipelineEnableSignalInfo {[
 set Spec2ImplPortList { 
 	 { m_axi {  { m_axi_gmem1_0_AWVALID VALID 1 1 }  { m_axi_gmem1_0_AWREADY READY 0 1 }  { m_axi_gmem1_0_AWADDR ADDR 1 64 }  { m_axi_gmem1_0_AWID ID 1 1 }  { m_axi_gmem1_0_AWLEN SIZE 1 32 }  { m_axi_gmem1_0_AWSIZE BURST 1 3 }  { m_axi_gmem1_0_AWBURST LOCK 1 2 }  { m_axi_gmem1_0_AWLOCK CACHE 1 2 }  { m_axi_gmem1_0_AWCACHE PROT 1 4 }  { m_axi_gmem1_0_AWPROT QOS 1 3 }  { m_axi_gmem1_0_AWQOS REGION 1 4 }  { m_axi_gmem1_0_AWREGION USER 1 4 }  { m_axi_gmem1_0_AWUSER DATA 1 1 }  { m_axi_gmem1_0_WVALID VALID 1 1 }  { m_axi_gmem1_0_WREADY READY 0 1 }  { m_axi_gmem1_0_WDATA FIFONUM 1 128 }  { m_axi_gmem1_0_WSTRB STRB 1 16 }  { m_axi_gmem1_0_WLAST LAST 1 1 }  { m_axi_gmem1_0_WID ID 1 1 }  { m_axi_gmem1_0_WUSER DATA 1 1 }  { m_axi_gmem1_0_ARVALID VALID 1 1 }  { m_axi_gmem1_0_ARREADY READY 0 1 }  { m_axi_gmem1_0_ARADDR ADDR 1 64 }  { m_axi_gmem1_0_ARID ID 1 1 }  { m_axi_gmem1_0_ARLEN SIZE 1 32 }  { m_axi_gmem1_0_ARSIZE BURST 1 3 }  { m_axi_gmem1_0_ARBURST LOCK 1 2 }  { m_axi_gmem1_0_ARLOCK CACHE 1 2 }  { m_axi_gmem1_0_ARCACHE PROT 1 4 }  { m_axi_gmem1_0_ARPROT QOS 1 3 }  { m_axi_gmem1_0_ARQOS REGION 1 4 }  { m_axi_gmem1_0_ARREGION USER 1 4 }  { m_axi_gmem1_0_ARUSER DATA 1 1 }  { m_axi_gmem1_0_RVALID VALID 0 1 }  { m_axi_gmem1_0_RREADY READY 1 1 }  { m_axi_gmem1_0_RDATA FIFONUM 0 128 }  { m_axi_gmem1_0_RLAST LAST 0 1 }  { m_axi_gmem1_0_RID ID 0 1 }  { m_axi_gmem1_0_RFIFONUM LEN 0 9 }  { m_axi_gmem1_0_RUSER DATA 0 1 }  { m_axi_gmem1_0_RRESP RESP 0 2 }  { m_axi_gmem1_0_BVALID VALID 0 1 }  { m_axi_gmem1_0_BREADY READY 1 1 }  { m_axi_gmem1_0_BRESP RESP 0 2 }  { m_axi_gmem1_0_BID ID 0 1 }  { m_axi_gmem1_0_BUSER DATA 0 1 } } }
 	in_ddr { ap_none {  { in_ddr in_data 0 64 } } }
-	s_main { ap_fifo {  { s_main_din fifo_data_in 1 256 }  { s_main_full_n fifo_status 0 1 }  { s_main_write fifo_port_we 1 1 } } }
-	npix { ap_none {  { npix in_data 0 32 } } }
+	s_in { ap_fifo {  { s_in_din fifo_data_in 1 256 }  { s_in_full_n fifo_status 0 1 }  { s_in_write fifo_port_we 1 1 }  { s_in_num_data_valid fifo_status_num_data_valid 0 3 }  { s_in_fifo_cap fifo_update 0 3 } } }
+	p_read { ap_none {  { p_read in_data 0 32 } } }
+	mul_loc_c { ap_fifo {  { mul_loc_c_din fifo_data_in 1 32 }  { mul_loc_c_full_n fifo_status 0 1 }  { mul_loc_c_write fifo_port_we 1 1 }  { mul_loc_c_num_data_valid fifo_status_num_data_valid 0 3 }  { mul_loc_c_fifo_cap fifo_update 0 3 } } }
 }

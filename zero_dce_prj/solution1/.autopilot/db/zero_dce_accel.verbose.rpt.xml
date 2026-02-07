@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'zero_dce_accel'" level="0">
-<item name = "Date">Fri Feb  6 09:30:00 2026
+<item name = "Date">Sat Feb  7 16:00:57 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 14.600 ns, 5.40 ns</column>
+<column name="ap_clk">20.00 ns, 22.844 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -32,10 +32,10 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="grp_downsample_to_ddr_fu_290">downsample_to_ddr, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_layer_ddr_to_ddr_3_16_s_fu_304">run_layer_ddr_to_ddr_3_16_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324">run_layer_ddr_to_ddr_16_16_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352">run_concat_layer_ddr_16_16_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_curve_layer_ddr_16_3_s_fu_377">run_curve_layer_ddr_16_3_s, ?, ?, ?, ?, ?, ?, no</column>
+<column name="grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304">run_layer_ddr_to_ddr_3_16_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324">run_layer_ddr_to_ddr_16_16_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352">run_concat_layer_ddr_16_16_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
+<column name="grp_run_curve_layer_ddr_16_3_320_s_fu_377">run_curve_layer_ddr_16_3_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
 <column name="grp_upsample_and_enhance_fu_402">upsample_and_enhance, ?, ?, ?, ?, ?, ?, no</column>
 </table>
 </item>
@@ -53,14 +53,14 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 331, -</column>
+<column name="Expression">-, -, 0, 339, -</column>
 <column name="FIFO">-, -, -, -, -</column>
-<column name="Instance">222, 62, 29215, 39430, 0</column>
+<column name="Instance">237, 65, 34609, 43225, 0</column>
 <column name="Memory">26, -, 68, 44, -</column>
-<column name="Multiplexer">-, -, 0, 1067, -</column>
-<column name="Register">-, -, 895, -, -</column>
+<column name="Multiplexer">-, -, 0, 1072, -</column>
+<column name="Register">-, -, 903, -, -</column>
 <specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
-<specialColumn name="Utilization (%)">88, 28, 28, 76, 0</specialColumn>
+<specialColumn name="Utilization (%)">93, 29, 33, 83, 0</specialColumn>
 </table>
 </item>
 <item name = "Detail">
@@ -72,12 +72,12 @@
 <column name="gmem0_m_axi_U">gmem0_m_axi, 4, 0, 824, 723, 0</column>
 <column name="gmem1_m_axi_U">gmem1_m_axi, 16, 0, 925, 930, 0</column>
 <column name="gmem2_m_axi_U">gmem2_m_axi, 16, 0, 925, 930, 0</column>
-<column name="mul_10ns_12ns_21_1_1_U390">mul_10ns_12ns_21_1_1, 0, 1, 0, 6, 0</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352">run_concat_layer_ddr_16_16_s, 60, 11, 3902, 6535, 0</column>
-<column name="grp_run_curve_layer_ddr_16_3_s_fu_377">run_curve_layer_ddr_16_3_s, 63, 13, 4310, 7123, 0</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324">run_layer_ddr_to_ddr_16_16_s, 30, 11, 3547, 4771, 0</column>
-<column name="grp_run_layer_ddr_to_ddr_3_16_s_fu_304">run_layer_ddr_to_ddr_3_16_s, 30, 11, 3758, 4998, 0</column>
-<column name="grp_upsample_and_enhance_fu_402">upsample_and_enhance, 3, 13, 9511, 10751, 0</column>
+<column name="mul_10ns_12ns_21_1_1_U504">mul_10ns_12ns_21_1_1, 0, 1, 0, 6, 0</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352">run_concat_layer_ddr_16_16_320_s, 45, 11, 4872, 6522, 0</column>
+<column name="grp_run_curve_layer_ddr_16_3_320_s_fu_377">run_curve_layer_ddr_16_3_320_s, 63, 16, 7174, 9752, 0</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324">run_layer_ddr_to_ddr_16_16_320_s, 45, 11, 3966, 5019, 0</column>
+<column name="grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304">run_layer_ddr_to_ddr_3_16_320_s, 45, 11, 4899, 5765, 0</column>
+<column name="grp_upsample_and_enhance_fu_402">upsample_and_enhance, 3, 13, 9511, 10915, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -115,20 +115,24 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln1044_fu_475_p2">+, 0, 0, 13, 10, 2</column>
-<column name="add_ln1045_fu_501_p2">+, 0, 0, 12, 11, 2</column>
-<column name="and_ln1050_fu_545_p2">and, 0, 0, 2, 1, 1</column>
+<column name="add_ln1085_fu_473_p2">+, 0, 0, 13, 10, 2</column>
+<column name="add_ln1086_fu_499_p2">+, 0, 0, 12, 11, 2</column>
+<column name="and_ln1091_fu_543_p2">and, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state19_on_subcall_done">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op113_call_state19">and, 0, 0, 2, 1, 1</column>
-<column name="icmp_ln1040_fu_421_p2">icmp, 0, 0, 39, 32, 10</column>
-<column name="icmp_ln1041_fu_439_p2">icmp, 0, 0, 39, 32, 11</column>
-<column name="icmp_ln1042_1_fu_463_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln1042_fu_457_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln1050_1_fu_539_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="icmp_ln1050_fu_533_p2">icmp, 0, 0, 39, 32, 1</column>
-<column name="or_ln1042_fu_469_p2">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln1040_fu_427_p3">select, 0, 0, 32, 1, 10</column>
-<column name="select_ln1041_fu_445_p3">select, 0, 0, 32, 1, 11</column>
+<column name="icmp_ln1081_fu_419_p2">icmp, 0, 0, 39, 32, 10</column>
+<column name="icmp_ln1082_fu_437_p2">icmp, 0, 0, 39, 32, 11</column>
+<column name="icmp_ln1083_1_fu_461_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln1083_fu_455_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln1091_1_fu_537_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="icmp_ln1091_fu_531_p2">icmp, 0, 0, 39, 32, 1</column>
+<column name="ap_sync_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="ap_sync_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready">or, 0, 0, 2, 1, 1</column>
+<column name="or_ln1083_fu_467_p2">or, 0, 0, 2, 1, 1</column>
+<column name="select_ln1081_fu_425_p3">select, 0, 0, 32, 1, 10</column>
+<column name="select_ln1082_fu_443_p3">select, 0, 0, 32, 1, 11</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -161,35 +165,39 @@
 <column name="gmem0_0_BREADY">9, 2, 1, 2</column>
 <column name="gmem0_0_RREADY">14, 3, 1, 3</column>
 <column name="gmem0_0_WVALID">9, 2, 1, 2</column>
-<column name="gmem1_0_ARADDR">31, 6, 64, 384</column>
-<column name="gmem1_0_ARLEN">31, 6, 32, 192</column>
-<column name="gmem1_0_ARVALID">31, 6, 1, 6</column>
-<column name="gmem1_0_AWADDR">31, 6, 64, 384</column>
-<column name="gmem1_0_AWLEN">31, 6, 32, 192</column>
-<column name="gmem1_0_AWVALID">31, 6, 1, 6</column>
-<column name="gmem1_0_BREADY">31, 6, 1, 6</column>
-<column name="gmem1_0_RREADY">31, 6, 1, 6</column>
-<column name="gmem1_0_WDATA">31, 6, 128, 768</column>
-<column name="gmem1_0_WSTRB">31, 6, 16, 96</column>
-<column name="gmem1_0_WVALID">31, 6, 1, 6</column>
+<column name="gmem1_0_ARADDR">25, 5, 64, 320</column>
+<column name="gmem1_0_ARLEN">25, 5, 32, 160</column>
+<column name="gmem1_0_ARVALID">25, 5, 1, 5</column>
+<column name="gmem1_0_AWADDR">25, 5, 64, 320</column>
+<column name="gmem1_0_AWLEN">25, 5, 32, 160</column>
+<column name="gmem1_0_AWVALID">25, 5, 1, 5</column>
+<column name="gmem1_0_BREADY">25, 5, 1, 5</column>
+<column name="gmem1_0_RREADY">25, 5, 1, 5</column>
+<column name="gmem1_0_WDATA">25, 5, 128, 640</column>
+<column name="gmem1_0_WSTRB">25, 5, 16, 80</column>
+<column name="gmem1_0_WVALID">25, 5, 1, 5</column>
 <column name="gmem2_0_ARVALID">9, 2, 1, 2</column>
-<column name="gmem2_0_AWVALID">9, 2, 1, 2</column>
-<column name="gmem2_0_BREADY">9, 2, 1, 2</column>
+<column name="gmem2_0_AWADDR">14, 3, 64, 192</column>
+<column name="gmem2_0_AWLEN">14, 3, 32, 96</column>
+<column name="gmem2_0_AWVALID">14, 3, 1, 3</column>
+<column name="gmem2_0_BREADY">14, 3, 1, 3</column>
 <column name="gmem2_0_RREADY">9, 2, 1, 2</column>
-<column name="gmem2_0_WVALID">9, 2, 1, 2</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_dw_b_q0">14, 3, 7, 21</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_dw_w_q0">14, 3, 8, 24</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_main_ddr">14, 3, 64, 192</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_out_ddr">14, 3, 64, 192</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_pw_b_q0">14, 3, 6, 18</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_pw_w_q0">14, 3, 8, 24</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_skip_ddr">14, 3, 64, 192</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_b_q0">20, 4, 7, 28</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_dw_w_q0">20, 4, 8, 32</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_in_ddr">20, 4, 64, 256</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_out_ddr">20, 4, 64, 256</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_b_q0">20, 4, 7, 28</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_pw_w_q0">20, 4, 8, 32</column>
+<column name="gmem2_0_WDATA">14, 3, 128, 384</column>
+<column name="gmem2_0_WSTRB">14, 3, 16, 48</column>
+<column name="gmem2_0_WVALID">14, 3, 1, 3</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_b_q0">14, 3, 7, 21</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_dw_w_q0">14, 3, 8, 24</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_main_ddr">14, 3, 64, 192</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_out_ddr">14, 3, 64, 192</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_b_q0">14, 3, 6, 18</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_pw_w_q0">14, 3, 8, 24</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_skip_ddr">14, 3, 64, 192</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_b_q0">20, 4, 7, 28</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_dw_w_q0">20, 4, 8, 32</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_in_ddr">20, 4, 64, 256</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_out_ddr">20, 4, 64, 256</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_b_q0">20, 4, 7, 28</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_pw_w_q0">20, 4, 8, 32</column>
 <column name="line_buf_address0">25, 5, 14, 70</column>
 <column name="line_buf_ce0">25, 5, 1, 5</column>
 <column name="line_buf_d0">25, 5, 16, 80</column>
@@ -198,33 +206,41 @@
 </item>
 <item name = "Register"><table name="" hasTotal="1">
 <keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
-<column name="and_ln1050_reg_668">1, 0, 1, 0</column>
+<column name="and_ln1091_reg_666">1, 0, 1, 0</column>
 <column name="ap_CS_fsm">19, 0, 19, 0</column>
-<column name="curve_buf_high_ddr_read_reg_556">64, 0, 64, 0</column>
-<column name="curve_buf_low_ddr_read_reg_561">64, 0, 64, 0</column>
+<column name="ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_done">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_ready">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_done">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_ready">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_done">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_ready">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_done">1, 0, 1, 0</column>
+<column name="ap_sync_reg_grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_ready">1, 0, 1, 0</column>
+<column name="curve_buf_high_ddr_read_reg_554">64, 0, 64, 0</column>
+<column name="curve_buf_low_ddr_read_reg_559">64, 0, 64, 0</column>
 <column name="grp_downsample_to_ddr_fu_290_ap_start_reg">1, 0, 1, 0</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352_ap_start_reg">1, 0, 1, 0</column>
-<column name="grp_run_curve_layer_ddr_16_3_s_fu_377_ap_start_reg">1, 0, 1, 0</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324_ap_start_reg">1, 0, 1, 0</column>
-<column name="grp_run_layer_ddr_to_ddr_3_16_s_fu_304_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_run_curve_layer_ddr_16_3_320_s_fu_377_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304_ap_start_reg">1, 0, 1, 0</column>
 <column name="grp_upsample_and_enhance_fu_402_ap_start_reg">1, 0, 1, 0</column>
-<column name="img_buf_ddr_read_reg_551">64, 0, 64, 0</column>
-<column name="in_img_read_reg_617">64, 0, 64, 0</column>
-<column name="low_width_reg_645">9, 0, 9, 0</column>
-<column name="lowres_ddr_read_reg_606">64, 0, 64, 0</column>
-<column name="or_ln1042_reg_636">1, 0, 1, 0</column>
-<column name="out_img_read_reg_612">64, 0, 64, 0</column>
-<column name="trunc_ln1048_1_reg_659">31, 0, 31, 0</column>
-<column name="trunc_ln1048_reg_650">31, 0, 31, 0</column>
-<column name="trunc_ln1_reg_640">8, 0, 8, 0</column>
-<column name="trunc_ln995_1_reg_629">11, 0, 11, 0</column>
-<column name="trunc_ln995_reg_623">10, 0, 10, 0</column>
-<column name="x1_store_ddr_read_reg_599">64, 0, 64, 0</column>
-<column name="x2_store_ddr_read_reg_592">64, 0, 64, 0</column>
-<column name="x3_store_ddr_read_reg_585">64, 0, 64, 0</column>
-<column name="x4_store_ddr_read_reg_579">64, 0, 64, 0</column>
-<column name="x5_store_ddr_read_reg_573">64, 0, 64, 0</column>
-<column name="x6_store_ddr_read_reg_567">64, 0, 64, 0</column>
+<column name="img_buf_ddr_read_reg_549">64, 0, 64, 0</column>
+<column name="in_img_read_reg_615">64, 0, 64, 0</column>
+<column name="low_width_reg_643">9, 0, 9, 0</column>
+<column name="lowres_ddr_read_reg_604">64, 0, 64, 0</column>
+<column name="or_ln1083_reg_634">1, 0, 1, 0</column>
+<column name="out_img_read_reg_610">64, 0, 64, 0</column>
+<column name="trunc_ln1036_1_reg_627">11, 0, 11, 0</column>
+<column name="trunc_ln1036_reg_621">10, 0, 10, 0</column>
+<column name="trunc_ln1089_1_reg_657">31, 0, 31, 0</column>
+<column name="trunc_ln1089_reg_648">31, 0, 31, 0</column>
+<column name="trunc_ln1_reg_638">8, 0, 8, 0</column>
+<column name="x1_store_ddr_read_reg_597">64, 0, 64, 0</column>
+<column name="x2_store_ddr_read_reg_590">64, 0, 64, 0</column>
+<column name="x3_store_ddr_read_reg_583">64, 0, 64, 0</column>
+<column name="x4_store_ddr_read_reg_577">64, 0, 64, 0</column>
+<column name="x5_store_ddr_read_reg_571">64, 0, 64, 0</column>
+<column name="x6_store_ddr_read_reg_565">64, 0, 64, 0</column>
 </table>
 </item>
 </section>

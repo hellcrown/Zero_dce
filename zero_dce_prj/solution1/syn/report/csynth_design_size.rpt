@@ -6,105 +6,98 @@
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                        | Instructions | Description                                                                            |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                             | 85,882       | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                             | 85,808       | After all functions are compiled and linked into a single design                       |
 |               |                             |              |                                                                                        |
 | Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                  | 17,592       | user unroll pragmas are applied                                                        |
-|               | (2) simplification          |  8,450       | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                  |  8,221       | user inline pragmas are applied                                                        |
-|               | (4) simplification          |  8,135       | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                  | 15,063       | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |  8,490       | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |  8,196       | user inline pragmas are applied                                                        |
+|               | (4) simplification          |  8,100       | simplification of applied user inline pragmas                                          |
 |               |                             |              |                                                                                        |
 | Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition         |  7,580       | user array partition pragmas are applied                                               |
-|               | (2) simplification          |  7,504       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate  |  7,572       | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape           | 14,610       | apply array reshape pragmas                                                            |
-|               | (5) access patterns         | 15,085       | array access pattern optmizations                                                      |
+|               | (1) array partition         |  7,494       | user array partition pragmas are applied                                               |
+|               | (2) simplification          |  7,434       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |  7,490       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           | 13,286       | apply array reshape pragmas                                                            |
+|               | (5) access patterns         | 13,489       | array access pattern optmizations                                                      |
 |               |                             |              |                                                                                        |
 | Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification     | 14,808       | loop and instruction simplification                                                    |
-|               | (2) parallelization         | 14,477       | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition         | 14,862       | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification          | 14,478       | simplification of design after performance transformations                             |
+|               | (1) loop simplification     | 13,454       | loop and instruction simplification                                                    |
+|               | (2) parallelization         | 13,352       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         | 13,364       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          | 13,294       | simplification of design after performance transformations                             |
 |               |                             |              |                                                                                        |
 | HW Transforms |                             |              | After hardware transfomations                                                          |
-|               | (1) lowering                | 12,851       | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations           | 13,185       | high level synthesis optimizations                                                     |
+|               | (1) lowering                | 11,985       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           | 12,347       | high level synthesis optimizations                                                     |
 +---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
-+------------------------------------+------------------+------------------+-----------------+-----------------+-----------------+-----------------+
-| Function                           | Location         | Compile/Link     | Unroll/Inline   | Array/Struct    | Performance     | HW Transforms   |
-+------------------------------------+------------------+------------------+-----------------+-----------------+-----------------+-----------------+
-| + zero_dce_accel                   | zero_dce.cpp:982 | 85,882           | 8,135           | 15,085          | 14,478          | 13,185          |
-|  + downsample_to_ddr               | zero_dce.cpp:207 | 5,225            |  186            |   190           |   189           |   200           |
-|   + downsample_12x                 | zero_dce.cpp:165 | 5,223            |  184            |   188           |   187           |   197           |
-|      fm_to_bits                    | zero_dce.cpp:598 |     8 (2 calls)  |                 |                 |                 |                 |
-|  + run_layer_ddr_to_ddr<3, 16>     | zero_dce.cpp:888 | 6,643            |  791            | 1,611           | 1,506           | 1,359           |
-|   + read_mem_to_stream             | zero_dce.cpp:833 |   818            |   50            |   166           |   167           |   145           |
-|      bits_to_fm                    | zero_dce.cpp:603 |   616 (2 calls)  |                 |                 |                 |                 |
-|   + fused_conv_block               | zero_dce.cpp:661 | 5,556            |  694            | 1,298           | 1,191           | 1,099           |
-|    + depthwise_3x3_stream          | zero_dce.cpp:401 | 2,863            |  269            |   477           |   473           |   442           |
-|       relu                         | zero_dce.cpp:41  |   632            |                 |                 |                 |                 |
-|      pointwise_1x1_stream          | zero_dce.cpp:492 | 1,543            |  233            |   426           |   425           |   391           |
-|    + write_mem_fm                  | zero_dce.cpp:622 |    88            |                 |                 |                 |                 |
-|       fm_to_bits                   | zero_dce.cpp:598 |     4            |                 |                 |                 |                 |
-|   + write_stream_to_mem            | zero_dce.cpp:854 |   248            |   36            |   136           |   137           |   103           |
-|      fm_to_bits                    | zero_dce.cpp:598 |     8 (2 calls)  |                 |                 |                 |                 |
-|  + run_layer_ddr_to_ddr<16, 16>... | zero_dce.cpp:888 | 19,929 (3 calls) | 2,373 (3 calls) | 4,815 (3 calls) | 4,500 (3 calls) | 4,059 (3 calls) |
-|   + read_mem_to_stream             | zero_dce.cpp:833 | 2,454 (3 calls)  |  150 (3 calls)  |   498 (3 calls) |   501 (3 calls) |   435 (3 calls) |
-|      bits_to_fm                    | zero_dce.cpp:603 | 1,848 (6 calls)  |                 |                 |                 |                 |
-|   + fused_conv_block               | zero_dce.cpp:661 | 16,668 (3 calls) | 2,082 (3 calls) | 3,876 (3 calls) | 3,555 (3 calls) | 3,279 (3 calls) |
-|    + depthwise_3x3_stream          | zero_dce.cpp:401 | 8,589 (3 calls)  |  807 (3 calls)  | 1,413 (3 calls) | 1,401 (3 calls) | 1,308 (3 calls) |
-|       relu                         | zero_dce.cpp:41  | 1,896 (3 calls)  |                 |                 |                 |                 |
-|      pointwise_1x1_stream          | zero_dce.cpp:492 | 4,629 (3 calls)  |  699 (3 calls)  | 1,278 (3 calls) | 1,275 (3 calls) | 1,173 (3 calls) |
-|    + write_mem_fm                  | zero_dce.cpp:622 |   264 (3 calls)  |                 |                 |                 |                 |
-|       fm_to_bits                   | zero_dce.cpp:598 |    12 (3 calls)  |                 |                 |                 |                 |
-|   + write_stream_to_mem            | zero_dce.cpp:854 |   744 (3 calls)  |  108 (3 calls)  |   408 (3 calls) |   411 (3 calls) |   309 (3 calls) |
-|      fm_to_bits                    | zero_dce.cpp:598 |    24 (6 calls)  |                 |                 |                 |                 |
-|  + run_concat_layer_ddr<16, 16>... | zero_dce.cpp:911 | 15,742 (2 calls) | 2,496 (2 calls) | 4,964 (2 calls) | 4,754 (2 calls) | 4,300 (2 calls) |
-|   + read_mem_to_stream             | zero_dce.cpp:833 | 3,272 (4 calls)  |  200 (4 calls)  |   664 (4 calls) |   668 (4 calls) |   580 (4 calls) |
-|      bits_to_fm                    | zero_dce.cpp:603 | 2,464 (8 calls)  |                 |                 |                 |                 |
-|     concat_op                      | zero_dce.cpp:875 |   784 (2 calls)  |  798 (2 calls)  | 1,406 (2 calls) | 1,404 (2 calls) | 1,288 (2 calls) |
-|   + fused_conv_block               | zero_dce.cpp:661 | 11,112 (2 calls) | 1,388 (2 calls) | 2,584 (2 calls) | 2,370 (2 calls) | 2,186 (2 calls) |
-|    + depthwise_3x3_stream          | zero_dce.cpp:401 | 5,726 (2 calls)  |  538 (2 calls)  |   942 (2 calls) |   934 (2 calls) |   872 (2 calls) |
-|       relu                         | zero_dce.cpp:41  | 1,264 (2 calls)  |                 |                 |                 |                 |
-|      pointwise_1x1_stream          | zero_dce.cpp:492 | 3,086 (2 calls)  |  466 (2 calls)  |   852 (2 calls) |   850 (2 calls) |   782 (2 calls) |
-|    + write_mem_fm                  | zero_dce.cpp:622 |   176 (2 calls)  |                 |                 |                 |                 |
-|       fm_to_bits                   | zero_dce.cpp:598 |     8 (2 calls)  |                 |                 |                 |                 |
-|   + write_stream_to_mem            | zero_dce.cpp:854 |   496 (2 calls)  |   72 (2 calls)  |   272 (2 calls) |   274 (2 calls) |   206 (2 calls) |
-|      fm_to_bits                    | zero_dce.cpp:598 |    16 (4 calls)  |                 |                 |                 |                 |
-|  + run_curve_layer_ddr<16, 3>      | zero_dce.cpp:941 | 18,851           | 1,548           | 2,636           | 2,705           | 2,400           |
-|   + read_mem_to_stream             | zero_dce.cpp:833 | 1,636 (2 calls)  |  100 (2 calls)  |   332 (2 calls) |   334 (2 calls) |   290 (2 calls) |
-|      bits_to_fm                    | zero_dce.cpp:603 | 1,232 (4 calls)  |                 |                 |                 |                 |
-|     concat_op                      | zero_dce.cpp:875 |   392            |  399            |   703           |   702           |   644           |
-|   + fused_conv_block               | zero_dce.cpp:661 | 5,556            |  694            | 1,148           | 1,143           | 1,023           |
-|    + depthwise_3x3_stream          | zero_dce.cpp:401 | 2,863            |  269            |   471           |   467           |   436           |
-|       relu                         | zero_dce.cpp:41  |   632            |                 |                 |                 |                 |
-|      pointwise_1x1_stream          | zero_dce.cpp:492 | 1,543            |  233            |   434           |   433           |   399           |
-|    + write_mem_fm                  | zero_dce.cpp:622 |    88            |                 |                 |                 |                 |
-|       fm_to_bits                   | zero_dce.cpp:598 |     4            |                 |                 |                 |                 |
-|   + curve_to_buf                   | zero_dce.cpp:720 | 11,228           |  336            |   434           |   507           |   423           |
-|      tanh_lut                      | zero_dce.cpp:141 | 5,478            |                 |                 |                 |                 |
-|    + write_mem_enhance             | zero_dce.cpp:641 |    88            |                 |                 |                 |                 |
-|       enhance_to_bits              | zero_dce.cpp:610 |     4            |                 |                 |                 |                 |
-|  + upsample_and_enhance            | zero_dce.cpp:971 | 19,400           |  673            |   789           |   744           |   795           |
-|   + upsample_curves                | zero_dce.cpp:214 |   573            |  104            |   123           |   119           |   138           |
-|    + read_mem_enhance              | zero_dce.cpp:651 |   381            |                 |                 |                 |                 |
-|       bits_to_enhance              | zero_dce.cpp:615 |   308            |                 |                 |                 |                 |
-|    + write_mem_enhance             | zero_dce.cpp:641 |    88            |                 |                 |                 |                 |
-|       enhance_to_bits              | zero_dce.cpp:610 |     4            |                 |                 |                 |                 |
-|   + input_to_img_buf               | zero_dce.cpp:754 | 3,088            |  235            |   320           |   302           |   313           |
-|      enhance_to_bits               | zero_dce.cpp:610 |     4            |                 |                 |                 |                 |
-|   + enhance_image                  | zero_dce.cpp:550 | 3,511            |   95            |    98           |    97           |   108           |
-|      bits_to_enhance               | zero_dce.cpp:615 |   616 (2 calls)  |                 |                 |                 |                 |
-|      enhance_to_bits               | zero_dce.cpp:610 |     4            |                 |                 |                 |                 |
-|   + output_from_buf                | zero_dce.cpp:794 | 12,222           |                 |                 |                 |                 |
-|    + read_mem_enhance              | zero_dce.cpp:651 | 1,143 (3 calls)  |                 |                 |                 |                 |
-|       bits_to_enhance              | zero_dce.cpp:615 |   924 (3 calls)  |                 |                 |                 |                 |
-|      operator()                    | zero_dce.cpp:799 | 10,803 (3 calls) |                 |                 |                 |                 |
-|     operator()                     | zero_dce.cpp:799 |                  |  168 (3 calls)  |   168 (3 calls) |                 |                 |
-+------------------------------------+------------------+------------------+-----------------+-----------------+-----------------+-----------------+
++------------------------------------+-------------------+------------------+-----------------+-----------------+-----------------+-----------------+
+| Function                           | Location          | Compile/Link     | Unroll/Inline   | Array/Struct    | Performance     | HW Transforms   |
++------------------------------------+-------------------+------------------+-----------------+-----------------+-----------------+-----------------+
+| + zero_dce_accel                   | zero_dce.cpp:1023 | 85,808           | 8,100           | 13,489          | 13,294          | 12,347          |
+|  + downsample_to_ddr               | zero_dce.cpp:210  | 5,225            |  186            |   190           |   189           |   200           |
+|   + downsample_12x                 | zero_dce.cpp:168  | 5,223            |  184            |   188           |   187           |   197           |
+|      fm_to_bits                    | zero_dce.cpp:602  |     8 (2 calls)  |                 |                 |                 |                 |
+|  + run_layer_ddr_to_ddr<3, 16, ... | zero_dce.cpp:940  | 6,543            |  771            | 1,616           | 1,509           | 1,365           |
+|   + read_mem_to_stream             | zero_dce.cpp:858  |   818            |   50            |   166           |   167           |   145           |
+|      bits_to_fm                    | zero_dce.cpp:607  |   616 (2 calls)  |                 |                 |                 |                 |
+|   + fused_conv_block<320>          | zero_dce.cpp:714  | 5,448            |  672            | 1,301           | 1,193           | 1,098           |
+|    + depthwise_3x3_stream<320>     | zero_dce.cpp:405  | 2,863            |  269            |   477           |   473           |   442           |
+|       relu                         | zero_dce.cpp:44   |   632            |                 |                 |                 |                 |
+|      pointwise_1x1_stream          | zero_dce.cpp:496  | 1,543            |  233            |   426           |   425           |   391           |
+|      activation_and_pack           | zero_dce.cpp:665  | 1,021            |  159            |   387           |   284           |   246           |
+|   + write_and_store_ddr            | zero_dce.cpp:688  |   248            |   36            |   136           |   137           |   103           |
+|      fm_to_bits                    | zero_dce.cpp:602  |     8 (2 calls)  |                 |                 |                 |                 |
+|  + run_layer_ddr_to_ddr<16, 16,... | zero_dce.cpp:940  | 19,629 (3 calls) | 2,313 (3 calls) | 4,524 (3 calls) | 4,509 (3 calls) | 4,077 (3 calls) |
+|   + read_mem_to_stream             | zero_dce.cpp:858  | 2,454 (3 calls)  |  150 (3 calls)  |   498 (3 calls) |   501 (3 calls) |   435 (3 calls) |
+|      bits_to_fm                    | zero_dce.cpp:607  | 1,848 (6 calls)  |                 |                 |                 |                 |
+|   + fused_conv_block<320>          | zero_dce.cpp:714  | 16,344 (3 calls) | 2,016 (3 calls) | 3,579 (3 calls) | 3,561 (3 calls) | 3,276 (3 calls) |
+|    + depthwise_3x3_stream<320>     | zero_dce.cpp:405  | 8,589 (3 calls)  |  807 (3 calls)  | 1,413 (3 calls) | 1,401 (3 calls) | 1,308 (3 calls) |
+|       relu                         | zero_dce.cpp:44   | 1,896 (3 calls)  |                 |                 |                 |                 |
+|      pointwise_1x1_stream          | zero_dce.cpp:496  | 4,629 (3 calls)  |  699 (3 calls)  | 1,278 (3 calls) | 1,275 (3 calls) | 1,173 (3 calls) |
+|      activation_and_pack           | zero_dce.cpp:665  | 3,063 (3 calls)  |  477 (3 calls)  |   855 (3 calls) |   852 (3 calls) |   738 (3 calls) |
+|   + write_and_store_ddr            | zero_dce.cpp:688  |   744 (3 calls)  |  108 (3 calls)  |   408 (3 calls) |   411 (3 calls) |   309 (3 calls) |
+|      fm_to_bits                    | zero_dce.cpp:602  |    24 (6 calls)  |                 |                 |                 |                 |
+|  + run_concat_layer_ddr<16, 16,... | zero_dce.cpp:965  | 15,920 (2 calls) | 2,254 (2 calls) | 3,730 (2 calls) | 3,720 (2 calls) | 3,440 (2 calls) |
+|   + read_add_mems_to_stream        | zero_dce.cpp:879  | 4,470 (2 calls)  |  812 (2 calls)  | 1,046 (2 calls) | 1,048 (2 calls) | 1,012 (2 calls) |
+|      bits_to_fm                    | zero_dce.cpp:607  | 2,464 (8 calls)  |                 |                 |                 |                 |
+|   + fused_conv_block<320>          | zero_dce.cpp:714  | 10,896 (2 calls) | 1,344 (2 calls) | 2,386 (2 calls) | 2,374 (2 calls) | 2,184 (2 calls) |
+|    + depthwise_3x3_stream<320>     | zero_dce.cpp:405  | 5,726 (2 calls)  |  538 (2 calls)  |   942 (2 calls) |   934 (2 calls) |   872 (2 calls) |
+|       relu                         | zero_dce.cpp:44   | 1,264 (2 calls)  |                 |                 |                 |                 |
+|      pointwise_1x1_stream          | zero_dce.cpp:496  | 3,086 (2 calls)  |  466 (2 calls)  |   852 (2 calls) |   850 (2 calls) |   782 (2 calls) |
+|      activation_and_pack           | zero_dce.cpp:665  | 2,042 (2 calls)  |  318 (2 calls)  |   570 (2 calls) |   568 (2 calls) |   492 (2 calls) |
+|   + write_and_store_ddr            | zero_dce.cpp:688  |   496 (2 calls)  |   72 (2 calls)  |   272 (2 calls) |   274 (2 calls) |   206 (2 calls) |
+|      fm_to_bits                    | zero_dce.cpp:602  |    16 (4 calls)  |                 |                 |                 |                 |
+|  + run_curve_layer_ddr<16, 3, 3... | zero_dce.cpp:990  | 19,000           | 1,836           | 2,561           | 2,544           | 2,398           |
+|   + read_add_mems_to_stream        | zero_dce.cpp:879  | 2,235            |  406            |   523           |   524           |   506           |
+|      bits_to_fm                    | zero_dce.cpp:607  | 1,232 (4 calls)  |                 |                 |                 |                 |
+|   + fused_conv_block<320>          | zero_dce.cpp:714  | 5,448            |  672            | 1,151           | 1,145           | 1,022           |
+|    + depthwise_3x3_stream<320>     | zero_dce.cpp:405  | 2,863            |  269            |   471           |   467           |   436           |
+|       relu                         | zero_dce.cpp:44   |   632            |                 |                 |                 |                 |
+|      pointwise_1x1_stream          | zero_dce.cpp:496  | 1,543            |  233            |   434           |   433           |   399           |
+|      activation_and_pack           | zero_dce.cpp:665  | 1,021            |  159            |   235           |   234           |   168           |
+|   + curve_to_buf                   | zero_dce.cpp:735  | 11,296           |  747            |   876           |   864           |   851           |
+|      tanh_lut                      | zero_dce.cpp:144  | 5,478            |                 |                 |                 |                 |
+|      enhance_to_bits               | zero_dce.cpp:614  |     4            |                 |                 |                 |                 |
+|  + upsample_and_enhance            | zero_dce.cpp:1012 | 19,400           |  673            |   789           |   744           |   795           |
+|   + upsample_curves                | zero_dce.cpp:217  |   573            |  104            |   123           |   119           |   138           |
+|    + read_mem_enhance              | zero_dce.cpp:655  |   381            |                 |                 |                 |                 |
+|       bits_to_enhance              | zero_dce.cpp:619  |   308            |                 |                 |                 |                 |
+|    + write_mem_enhance             | zero_dce.cpp:645  |    88            |                 |                 |                 |                 |
+|       enhance_to_bits              | zero_dce.cpp:614  |     4            |                 |                 |                 |                 |
+|   + input_to_img_buf               | zero_dce.cpp:779  | 3,088            |  235            |   320           |   302           |   313           |
+|      enhance_to_bits               | zero_dce.cpp:614  |     4            |                 |                 |                 |                 |
+|   + enhance_image                  | zero_dce.cpp:554  | 3,511            |   95            |    98           |    97           |   108           |
+|      bits_to_enhance               | zero_dce.cpp:619  |   616 (2 calls)  |                 |                 |                 |                 |
+|      enhance_to_bits               | zero_dce.cpp:614  |     4            |                 |                 |                 |                 |
+|   + output_from_buf                | zero_dce.cpp:819  | 12,222           |                 |                 |                 |                 |
+|    + read_mem_enhance              | zero_dce.cpp:655  | 1,143 (3 calls)  |                 |                 |                 |                 |
+|       bits_to_enhance              | zero_dce.cpp:619  |   924 (3 calls)  |                 |                 |                 |                 |
+|      operator()                    | zero_dce.cpp:824  | 10,803 (3 calls) |                 |                 |                 |                 |
+|     operator()                     | zero_dce.cpp:824  |                  |  168 (3 calls)  |   168 (3 calls) |                 |                 |
++------------------------------------+-------------------+------------------+-----------------+-----------------+-----------------+-----------------+
 
 * Design Size Message Settings
 +---------------------------------------------+--------+------------------------------------------------------------------+

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'downsample_12x'" level="0">
-<item name = "Date">Fri Feb  6 09:29:50 2026
+<item name = "Date">Sat Feb  7 16:00:42 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -31,13 +31,13 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
-<column name="grp_downsample_12x_Pipeline_VITIS_LOOP_190_3_fu_284">downsample_12x_Pipeline_VITIS_LOOP_190_3, 10, 10, 0.200 us, 0.200 us, 9, 9, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+<column name="grp_downsample_12x_Pipeline_VITIS_LOOP_193_3_fu_284">downsample_12x_Pipeline_VITIS_LOOP_193_3, 10, 10, 0.200 us, 0.200 us, 9, 9, loop auto-rewind stp (delay=0 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_172_1">?, ?, 23 ~ 7688, -, -, ?, no</column>
-<column name=" + VITIS_LOOP_176_2">15, 7680, 15 ~ 24, -, -, 1 ~ 320, no</column>
+<column name="- VITIS_LOOP_175_1">?, ?, 23 ~ 7688, -, -, ?, no</column>
+<column name=" + VITIS_LOOP_179_2">15, 7680, 15 ~ 24, -, -, 1 ~ 320, no</column>
 </table>
 </item>
 </section>

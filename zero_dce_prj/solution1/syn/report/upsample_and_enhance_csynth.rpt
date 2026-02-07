@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'upsample_and_enhance'
 ================================================================
-* Date:           Fri Feb  6 09:30:00 2026
+* Date:           Sat Feb  7 16:00:57 2026
 
 * Version:        2024.2 (Build 5238294 on Nov  8 2024)
 * Project:        zero_dce_prj
@@ -38,10 +38,10 @@
         |                                                                            |                                                                 |  Latency (cycles)  |  Latency (absolute)  |    Interval    |                    Pipeline                    |
         |                                  Instance                                  |                              Module                             |   min   |    max   |    min   |    max    | min |    max   |                      Type                      |
         +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----------+----------+-----------+-----+----------+------------------------------------------------+
-        |grp_upsample_curves_fu_135                                                  |upsample_curves                                                  |       80|         ?|  1.600 us|          ?|   80|         ?|                                              no|
-        |grp_input_to_img_buf_fu_155                                                 |input_to_img_buf                                                 |        ?|         ?|         ?|          ?|    ?|         ?|                                              no|
-        |grp_enhance_image_fu_168                                                    |enhance_image                                                    |       20|  56332801|  0.400 us|  1.127 sec|   20|  56332801|                                              no|
-        |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178  |upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2  |       18|   2764815|  0.360 us|  55.296 ms|    6|   2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
+        |grp_upsample_curves_fu_131                                                  |upsample_curves                                                  |       80|         ?|  1.600 us|          ?|   80|         ?|                                              no|
+        |grp_input_to_img_buf_fu_149                                                 |input_to_img_buf                                                 |        ?|         ?|         ?|          ?|    ?|         ?|                                              no|
+        |grp_enhance_image_fu_162                                                    |enhance_image                                                    |       20|  56332801|  0.400 us|  1.127 sec|   20|  56332801|                                              no|
+        |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2_fu_172  |upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2  |       18|   2764815|  0.360 us|  55.296 ms|    6|   2764803|  loop auto-rewind stp (delay=0 clock cycles(s))|
         +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----------+----------+-----------+-----+----------+------------------------------------------------+
 
         * Loop: 
@@ -59,12 +59,12 @@
 |DSP              |        -|    -|       -|      -|    -|
 |Expression       |        -|    -|       -|      -|    -|
 |FIFO             |        -|    -|       -|      -|    -|
-|Instance         |        3|   13|    9370|   9864|    -|
+|Instance         |        3|   13|    9370|  10028|    -|
 |Memory           |        -|    -|       -|      -|    -|
 |Multiplexer      |        -|    -|       0|    887|    -|
 |Register         |        -|    -|     141|      -|    -|
 +-----------------+---------+-----+--------+-------+-----+
-|Total            |        3|   13|    9511|  10751|    0|
+|Total            |        3|   13|    9511|  10915|    0|
 +-----------------+---------+-----+--------+-------+-----+
 |Available        |      280|  220|  106400|  53200|    0|
 +-----------------+---------+-----+--------+-------+-----+
@@ -76,14 +76,14 @@
     +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----+------+------+-----+
     |                                  Instance                                  |                              Module                             | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----+------+------+-----+
-    |grp_enhance_image_fu_168                                                    |enhance_image                                                    |        0|   4|   866|  1070|    0|
-    |grp_input_to_img_buf_fu_155                                                 |input_to_img_buf                                                 |        0|   4|  2439|  2945|    0|
-    |mul_11ns_10ns_20_1_1_U375                                                   |mul_11ns_10ns_20_1_1                                             |        0|   1|     0|     6|    0|
-    |mul_11ns_10ns_21_1_1_U376                                                   |mul_11ns_10ns_21_1_1                                             |        0|   1|     0|     6|    0|
-    |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178  |upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2  |        0|   1|   970|  1183|    0|
-    |grp_upsample_curves_fu_135                                                  |upsample_curves                                                  |        3|   2|  5095|  4654|    0|
+    |grp_enhance_image_fu_162                                                    |enhance_image                                                    |        0|   4|   866|  1070|    0|
+    |grp_input_to_img_buf_fu_149                                                 |input_to_img_buf                                                 |        0|   4|  2439|  2945|    0|
+    |mul_11ns_10ns_20_1_1_U490                                                   |mul_11ns_10ns_20_1_1                                             |        0|   1|     0|     6|    0|
+    |mul_11ns_10ns_21_1_1_U491                                                   |mul_11ns_10ns_21_1_1                                             |        0|   1|     0|     6|    0|
+    |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2_fu_172  |upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2  |        0|   1|   970|  1183|    0|
+    |grp_upsample_curves_fu_131                                                  |upsample_curves                                                  |        3|   2|  5095|  4818|    0|
     +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----+------+------+-----+
-    |Total                                                                       |                                                                 |        3|  13|  9370|  9864|    0|
+    |Total                                                                       |                                                                 |        3|  13|  9370| 10028|    0|
     +----------------------------------------------------------------------------+-----------------------------------------------------------------+---------+----+------+------+-----+
 
     * DSP: 
@@ -162,14 +162,14 @@
     |                                           Name                                          | FF | LUT| Bits| Const Bits|
     +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
     |ap_CS_fsm                                                                                |  14|   0|   14|          0|
-    |grp_enhance_image_fu_168_ap_start_reg                                                    |   1|   0|    1|          0|
-    |grp_input_to_img_buf_fu_155_ap_start_reg                                                 |   1|   0|    1|          0|
-    |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_807_1_VITIS_LOOP_809_2_fu_178_ap_start_reg  |   1|   0|    1|          0|
-    |grp_upsample_curves_fu_135_ap_start_reg                                                  |   1|   0|    1|          0|
-    |mul_ln807_reg_300                                                                        |  21|   0|   21|          0|
-    |mul_ln973_reg_283                                                                        |  20|   0|   20|          0|
-    |trunc_ln807_reg_305                                                                      |  20|   0|   20|          0|
-    |trunc_ln_reg_310                                                                         |  62|   0|   62|          0|
+    |grp_enhance_image_fu_162_ap_start_reg                                                    |   1|   0|    1|          0|
+    |grp_input_to_img_buf_fu_149_ap_start_reg                                                 |   1|   0|    1|          0|
+    |grp_upsample_and_enhance_Pipeline_VITIS_LOOP_832_1_VITIS_LOOP_834_2_fu_172_ap_start_reg  |   1|   0|    1|          0|
+    |grp_upsample_curves_fu_131_ap_start_reg                                                  |   1|   0|    1|          0|
+    |mul_ln1014_reg_277                                                                       |  20|   0|   20|          0|
+    |mul_ln832_reg_294                                                                        |  21|   0|   21|          0|
+    |trunc_ln832_reg_299                                                                      |  20|   0|   20|          0|
+    |trunc_ln_reg_304                                                                         |  62|   0|   62|          0|
     +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
     |Total                                                                                    | 141|   0|  141|          0|
     +-----------------------------------------------------------------------------------------+----+----+-----+-----------+
@@ -189,53 +189,6 @@
 |ap_done                 |  out|    1|  ap_ctrl_hs|  upsample_and_enhance|  return value|
 |ap_idle                 |  out|    1|  ap_ctrl_hs|  upsample_and_enhance|  return value|
 |ap_ready                |  out|    1|  ap_ctrl_hs|  upsample_and_enhance|  return value|
-|m_axi_gmem1_0_AWVALID   |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWREADY   |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWADDR    |  out|   64|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWID      |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWLEN     |  out|   32|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWSIZE    |  out|    3|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWBURST   |  out|    2|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWLOCK    |  out|    2|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWCACHE   |  out|    4|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWPROT    |  out|    3|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWQOS     |  out|    4|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWREGION  |  out|    4|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_AWUSER    |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WVALID    |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WREADY    |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WDATA     |  out|  128|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WSTRB     |  out|   16|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WLAST     |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WID       |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_WUSER     |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARVALID   |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARREADY   |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARADDR    |  out|   64|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARID      |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARLEN     |  out|   32|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARSIZE    |  out|    3|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARBURST   |  out|    2|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARLOCK    |  out|    2|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARCACHE   |  out|    4|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARPROT    |  out|    3|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARQOS     |  out|    4|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARREGION  |  out|    4|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_ARUSER    |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RVALID    |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RREADY    |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RDATA     |   in|  128|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RLAST     |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RID       |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RFIFONUM  |   in|    9|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RUSER     |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_RRESP     |   in|    2|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_BVALID    |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_BREADY    |  out|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_BRESP     |   in|    2|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_BID       |   in|    1|       m_axi|                 gmem1|       pointer|
-|m_axi_gmem1_0_BUSER     |   in|    1|       m_axi|                 gmem1|       pointer|
-|curve_low               |   in|   64|     ap_none|             curve_low|        scalar|
 |m_axi_gmem2_0_AWVALID   |  out|    1|       m_axi|                 gmem2|       pointer|
 |m_axi_gmem2_0_AWREADY   |   in|    1|       m_axi|                 gmem2|       pointer|
 |m_axi_gmem2_0_AWADDR    |  out|   64|       m_axi|                 gmem2|       pointer|
@@ -282,6 +235,7 @@
 |m_axi_gmem2_0_BRESP     |   in|    2|       m_axi|                 gmem2|       pointer|
 |m_axi_gmem2_0_BID       |   in|    1|       m_axi|                 gmem2|       pointer|
 |m_axi_gmem2_0_BUSER     |   in|    1|       m_axi|                 gmem2|       pointer|
+|curve_low               |   in|   64|     ap_none|             curve_low|        scalar|
 |curve_high              |   in|   64|     ap_none|            curve_high|        scalar|
 |img_buf                 |   in|   64|     ap_none|               img_buf|        scalar|
 |m_axi_gmem0_0_AWVALID   |  out|    1|       m_axi|                 gmem0|       pointer|

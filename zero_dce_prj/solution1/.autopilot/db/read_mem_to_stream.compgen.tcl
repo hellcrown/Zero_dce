@@ -10,7 +10,7 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 31 \
+    id 39 \
     name gmem1 \
     type other \
     dir I \
@@ -25,7 +25,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 32 \
+    id 40 \
     name in_ddr \
     type other \
     dir I \
@@ -40,30 +40,45 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 33 \
-    name s_main \
+    id 41 \
+    name s_in \
     type fifo \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_s_main \
+    corename dc_s_in \
     op interface \
-    ports { s_main_din { O 256 vector } s_main_full_n { I 1 bit } s_main_write { O 1 bit } } \
+    ports { s_in_din { O 256 vector } s_in_full_n { I 1 bit } s_in_write { O 1 bit } s_in_num_data_valid { I 3 vector } s_in_fifo_cap { I 3 vector } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 34 \
-    name npix \
+    id 42 \
+    name p_read \
     type other \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_npix \
+    corename dc_p_read \
     op interface \
-    ports { npix { I 32 vector } } \
+    ports { p_read { I 32 vector } } \
+} "
+}
+
+# Direct connection:
+if {${::AESL::PGuard_autoexp_gen}} {
+eval "cg_default_interface_gen_dc { \
+    id 43 \
+    name mul_loc_c \
+    type fifo \
+    dir O \
+    reset_level 1 \
+    sync_rst true \
+    corename dc_mul_loc_c \
+    op interface \
+    ports { mul_loc_c_din { O 32 vector } mul_loc_c_full_n { I 1 bit } mul_loc_c_write { O 1 bit } mul_loc_c_num_data_valid { I 3 vector } mul_loc_c_fifo_cap { I 3 vector } } \
 } "
 }
 
@@ -77,7 +92,7 @@ eval "cg_default_interface_gen_dc { \
     sync_rst true \
     corename ap_ctrl \
     op interface \
-    ports { ap_start { I 1 bit } ap_ready { O 1 bit } ap_done { O 1 bit } ap_idle { O 1 bit } } \
+    ports { ap_start { I 1 bit } ap_ready { O 1 bit } ap_done { O 1 bit } ap_idle { O 1 bit } ap_continue { I 1 bit } } \
 } "
 }
 

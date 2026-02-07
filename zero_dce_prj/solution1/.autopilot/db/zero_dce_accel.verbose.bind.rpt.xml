@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'zero_dce_accel'" level="0">
-<item name = "Date">Fri Feb  6 09:29:54 2026
+<item name = "Date">Sat Feb  7 16:00:49 2026
 </item>
 <item name = "Version">2024.2 (Build 5238294 on Nov  8 2024)</item>
 <item name = "Project">zero_dce_prj</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">20.00 ns, 14.600 ns, 5.40 ns</column>
+<column name="ap_clk">20.00 ns, 22.844 ns, 5.40 ns</column>
 </table>
 </item>
 </section>
@@ -32,10 +32,10 @@
 <item name = "Instance"><table name="" hasTotal="0">
 <keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
 <column name="grp_downsample_to_ddr_fu_290">downsample_to_ddr, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_layer_ddr_to_ddr_3_16_s_fu_304">run_layer_ddr_to_ddr_3_16_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_layer_ddr_to_ddr_16_16_s_fu_324">run_layer_ddr_to_ddr_16_16_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_concat_layer_ddr_16_16_s_fu_352">run_concat_layer_ddr_16_16_s, ?, ?, ?, ?, ?, ?, no</column>
-<column name="grp_run_curve_layer_ddr_16_3_s_fu_377">run_curve_layer_ddr_16_3_s, ?, ?, ?, ?, ?, ?, no</column>
+<column name="grp_run_layer_ddr_to_ddr_3_16_320_s_fu_304">run_layer_ddr_to_ddr_3_16_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
+<column name="grp_run_layer_ddr_to_ddr_16_16_320_s_fu_324">run_layer_ddr_to_ddr_16_16_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
+<column name="grp_run_concat_layer_ddr_16_16_320_s_fu_352">run_concat_layer_ddr_16_16_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
+<column name="grp_run_curve_layer_ddr_16_3_320_s_fu_377">run_curve_layer_ddr_16_3_320_s, ?, ?, ?, ?, ?, ?, dataflow</column>
 <column name="grp_upsample_and_enhance_fu_402">upsample_and_enhance, ?, ?, ?, ?, ?, ?, no</column>
 </table>
 </item>

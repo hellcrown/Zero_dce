@@ -5,73 +5,9 @@ Loaded image: 72x72 = 5184 pixels
 Buffers allocated.
 Input data packed.
 Calling zero_dce_accel...
-DEBUG: Entering zero_dce_accel with H=72, W=72
 zero_dce_accel completed.
-Processing time: 1455 ms
-Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260205_164716_412.png
-Input image intensity range: [5.631, 51.546]
-Enhanced image intensity range: [10.116, 76.044]
-Testbench completed.
-INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 432
-Testbench started (No OpenCV version).
-Attempting to load image: /home/mingya/zero_dce/images/1.png
-Image loaded successfully: 72x72
-Loaded image: 72x72 = 5184 pixels
-Buffers allocated.
-Input data packed.
-Calling zero_dce_accel...
-DEBUG: Entering zero_dce_accel with H=72, W=72
-zero_dce_accel completed.
-Processing time: 1439 ms
-Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260205_165526_760.png
-Input image intensity range: [5.631, 51.546]
-Enhanced image intensity range: [10.116, 76.044]
-Testbench completed.
-INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 432
-Testbench started (No OpenCV version).
-Attempting to load image: /home/mingya/zero_dce/images/1.png
-Image loaded successfully: 72x72
-Loaded image: 72x72 = 5184 pixels
-Buffers allocated.
-Input data packed.
-Calling zero_dce_accel...
-ERROR: System received a signal named SIGSEGV and the program has to stop immediately!
-This signal was generated when a program tries to read or write outside the memory that is allocated for it, or to write memory that can only be read.
-Possible cause of this problem may be:
-  1) Missing depth information for one or more pointers to arrays in the interface;
-  2) Insufficient depth setting for array argument(s);
-  3) Excessive depth setting for array argument(s), that exceeds the maximum virtual memory size for the process;
-  4) Null pointer etc.
-Current execution stopped during CodeState = ENTER_WRAPC.
-You can search CodeState variable name in apatb*.cpp file under ./sim/wrapc dir to locate the position.
-
-Testbench started (No OpenCV version).
-Attempting to load image: /home/mingya/zero_dce/images/1.png
-Image loaded successfully: 72x72
-Loaded image: 72x72 = 5184 pixels
-Buffers allocated.
-Input data packed.
-Calling zero_dce_accel...
-ERROR: System received a signal named SIGSEGV and the program has to stop immediately!
-This signal was generated when a program tries to read or write outside the memory that is allocated for it, or to write memory that can only be read.
-Possible cause of this problem may be:
-  1) Missing depth information for one or more pointers to arrays in the interface;
-  2) Insufficient depth setting for array argument(s);
-  3) Excessive depth setting for array argument(s), that exceeds the maximum virtual memory size for the process;
-  4) Null pointer etc.
-Current execution stopped during CodeState = DUMP_OUTPUTS.
-You can search CodeState variable name in apatb*.cpp file under ./sim/wrapc dir to locate the position.
-
-Testbench started (No OpenCV version).
-Attempting to load image: /home/mingya/zero_dce/images/1.png
-Image loaded successfully: 72x72
-Loaded image: 72x72 = 5184 pixels
-Buffers allocated.
-Input data packed.
-Calling zero_dce_accel...
-zero_dce_accel completed.
-Processing time: 1454 ms
-Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260206_093043_489.png
+Processing time: 1322 ms
+Saved enhanced image to: /home/mingya/zero_dce/images/output/enhanced_11_20260207_160140_619.png
 Input image intensity range: [5.631, 51.546]
 Enhanced image intensity range: [10.116, 76.044]
 Testbench completed.

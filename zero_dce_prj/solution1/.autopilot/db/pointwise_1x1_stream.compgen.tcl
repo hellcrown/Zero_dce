@@ -21,37 +21,37 @@ if {${::AESL::PGuard_autoexp_gen}} {
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 225 \
-    name temp_stream \
+    id 310 \
+    name temp_s1 \
     type fifo \
     dir I \
     reset_level 1 \
     sync_rst true \
-    corename dc_temp_stream \
+    corename dc_temp_s1 \
     op interface \
-    ports { temp_stream_dout { I 256 vector } temp_stream_empty_n { I 1 bit } temp_stream_read { O 1 bit } temp_stream_num_data_valid { I 3 vector } temp_stream_fifo_cap { I 3 vector } } \
+    ports { temp_s1_dout { I 256 vector } temp_s1_empty_n { I 1 bit } temp_s1_read { O 1 bit } temp_s1_num_data_valid { I 5 vector } temp_s1_fifo_cap { I 5 vector } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 226 \
-    name temp_stream2 \
+    id 311 \
+    name temp_s2 \
     type fifo \
     dir O \
     reset_level 1 \
     sync_rst true \
-    corename dc_temp_stream2 \
+    corename dc_temp_s2 \
     op interface \
-    ports { temp_stream2_din { O 256 vector } temp_stream2_full_n { I 1 bit } temp_stream2_write { O 1 bit } temp_stream2_num_data_valid { I 3 vector } temp_stream2_fifo_cap { I 3 vector } } \
+    ports { temp_s2_din { O 256 vector } temp_s2_full_n { I 1 bit } temp_s2_write { O 1 bit } temp_s2_num_data_valid { I 5 vector } temp_s2_fifo_cap { I 5 vector } } \
 } "
 }
 
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 227 \
+    id 312 \
     name height \
     type fifo \
     dir I \
@@ -66,7 +66,7 @@ eval "cg_default_interface_gen_dc { \
 # Direct connection:
 if {${::AESL::PGuard_autoexp_gen}} {
 eval "cg_default_interface_gen_dc { \
-    id 228 \
+    id 313 \
     name width \
     type fifo \
     dir I \
