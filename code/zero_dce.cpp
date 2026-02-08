@@ -20,8 +20,11 @@
 #define SAFE_DEPTH_CURVE_LOW DEPTH_CURVE_LOW
 #define SAFE_DEPTH_HIGH      DEPTH_HIGHRES
 
-// Stream depth large enough to cover line-buffer latency before convolution.
-#define IN_STREAM_DEPTH (2 * MAX_WIDTH + 10)
+// Stream depth for DATAFLOW FIFOs.
+// NOTE: The previous setting (2*MAX_WIDTH+10) mapped the 256-bit streams to large BRAM FIFOs
+// (e.g. depth=2570), dominating BRAM usage. A modest depth is sufficient for producer/consumer
+// decoupling here and dramatically reduces BRAM.
+#define IN_STREAM_DEPTH 64
 
 // NOTE: Array partition pragmas for weight arrays are applied inside
 // `zero_dce_accel` function scope (below) to satisfy HLS requirement that
@@ -717,9 +720,11 @@ void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, c
 
     hls::stream<PixelFM16> temp_s1;
 #pragma HLS STREAM variable = temp_s1 depth = 16
+    #pragma HLS BIND_STORAGE variable = temp_s1 type = fifo impl = lutram
 
     hls::stream<PixelFM16> temp_s2;
 #pragma HLS STREAM variable = temp_s2 depth = 16
+    #pragma HLS BIND_STORAGE variable = temp_s2 type = fifo impl = lutram
 
     depthwise_3x3_stream(in, temp_s1, dw_weights, dw_bias, height, width, in_ch);
     pointwise_1x1_stream(temp_s1, temp_s2, pw_weights, pw_bias, in_ch, out_ch, height, width);
@@ -934,10 +939,10 @@ void concat_op(hls::stream<PixelFM16>& s1, hls::stream<PixelFM16>& s2, hls::stre
 }
 
 // Wrapper for standard layer: DDR -> Conv -> DDR
-template <int IN_CH, int OUT_CH>
 void run_layer_ddr_to_ddr(mem_t* in_ddr, mem_t* out_ddr,
                           const fixed_t* dw_w, const fixed_t* dw_b,
                           const fixed_t* pw_w, const fixed_t* pw_b,
+                          int in_ch, int out_ch,
                           int height, int width, bool apply_relu) {
     #pragma HLS INLINE off
     #pragma HLS DATAFLOW
@@ -949,20 +954,23 @@ void run_layer_ddr_to_ddr(mem_t* in_ddr, mem_t* out_ddr,
     #pragma HLS STREAM variable=s_in depth=IN_STREAM_DEPTH
     #pragma HLS STREAM variable=s_comp depth=16
     #pragma HLS STREAM variable=s_dummy depth=2
+    #pragma HLS BIND_STORAGE variable = s_in type = fifo impl = lutram
+    #pragma HLS BIND_STORAGE variable = s_comp type = fifo impl = lutram
+    #pragma HLS BIND_STORAGE variable = s_dummy type = fifo impl = lutram
     
     int npix = height * width;
     read_mem_to_stream(in_ddr, s_in, npix);
 
-    fused_conv_block(s_in, s_comp, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, apply_relu);
+    fused_conv_block(s_in, s_comp, dw_w, dw_b, pw_w, pw_b, in_ch, out_ch, height, width, apply_relu);
 
     write_and_store_ddr(s_comp, s_dummy, out_ddr, npix, true, false);
 }
 
 // Wrapper for Skip Connection Layer: (Main + Skip) -> Conv -> DDR
-template <int IN_CH, int OUT_CH>
 void run_concat_layer_ddr(mem_t* main_ddr, mem_t* skip_ddr, mem_t* out_ddr,
                           const fixed_t* dw_w, const fixed_t* dw_b,
                           const fixed_t* pw_w, const fixed_t* pw_b,
+                          int in_ch, int out_ch,
                           int height, int width, bool apply_relu) {
     #pragma HLS INLINE off
     #pragma HLS DATAFLOW
@@ -974,20 +982,23 @@ void run_concat_layer_ddr(mem_t* main_ddr, mem_t* skip_ddr, mem_t* out_ddr,
     #pragma HLS STREAM variable=s_sum depth=IN_STREAM_DEPTH
     #pragma HLS STREAM variable=s_comp depth=16
     #pragma HLS STREAM variable=s_dummy depth=2
+    #pragma HLS BIND_STORAGE variable = s_sum type = fifo impl = lutram
+    #pragma HLS BIND_STORAGE variable = s_comp type = fifo impl = lutram
+    #pragma HLS BIND_STORAGE variable = s_dummy type = fifo impl = lutram
 
     int npix = height * width;
     read_add_mems_to_stream(main_ddr, skip_ddr, s_sum, npix);
 
-    fused_conv_block(s_sum, s_comp, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, apply_relu);
+    fused_conv_block(s_sum, s_comp, dw_w, dw_b, pw_w, pw_b, in_ch, out_ch, height, width, apply_relu);
 
     write_and_store_ddr(s_comp, s_dummy, out_ddr, npix, true, false);
 }
 
 // Wrapper for Final Curve Layer: (Main + Skip) -> Conv -> CurveToBuf -> DDR
-template <int IN_CH, int OUT_CH>
 void run_curve_layer_ddr(mem_t* main_ddr, mem_t* skip_ddr, mem_t* out_ddr,
                          const fixed_t* dw_w, const fixed_t* dw_b,
                          const fixed_t* pw_w, const fixed_t* pw_b,
+                         int in_ch, int out_ch,
                          int height, int width) {
     #pragma HLS INLINE off
     #pragma HLS DATAFLOW
@@ -997,11 +1008,13 @@ void run_curve_layer_ddr(mem_t* main_ddr, mem_t* skip_ddr, mem_t* out_ddr,
     
     #pragma HLS STREAM variable=s_sum depth=16
     #pragma HLS STREAM variable=s_curve_pw depth=16
+    #pragma HLS BIND_STORAGE variable = s_sum type = fifo impl = lutram
+    #pragma HLS BIND_STORAGE variable = s_curve_pw type = fifo impl = lutram
 
     int npix = height * width;
     read_add_mems_to_stream(main_ddr, skip_ddr, s_sum, npix);
 
-    fused_conv_block(s_sum, s_curve_pw, dw_w, dw_b, pw_w, pw_b, IN_CH, OUT_CH, height, width, false);
+    fused_conv_block(s_sum, s_curve_pw, dw_w, dw_b, pw_w, pw_b, in_ch, out_ch, height, width, false);
 
     curve_to_buf(s_curve_pw, out_ddr, npix);
 }
@@ -1074,6 +1087,11 @@ void zero_dce_accel(ap_uint<32>* in_img,   // input image
     #pragma HLS INTERFACE s_axilite port=img_buf_ddr bundle=control
 
     // 强制资源复用
+    #pragma HLS ALLOCATION function instances=run_layer_ddr_to_ddr limit=1
+    #pragma HLS ALLOCATION function instances=run_concat_layer_ddr limit=1
+    #pragma HLS ALLOCATION function instances=run_curve_layer_ddr limit=1
+    #pragma HLS ALLOCATION function instances=depthwise_3x3_stream limit=1
+    #pragma HLS ALLOCATION function instances=pointwise_1x1_stream limit=1
     #pragma HLS ALLOCATION function instances=fused_conv_block limit=1
 
     if (height > MAX_HEIGHT) height = MAX_HEIGHT;
@@ -1088,37 +1106,53 @@ void zero_dce_accel(ap_uint<32>* in_img,   // input image
 
     if (low_height > 0 && low_width > 0) {
         // 2. Encoder Layers (Sequential)
-        run_layer_ddr_to_ddr<IMG_CHANNELS, NUM_FILTERS>(lowres_ddr, x1_store_ddr,
-                             e_conv1_depth_w, e_conv1_depth_b, e_conv1_point_w, e_conv1_point_b, 
-                     low_height, low_width, true);
-        
-        run_layer_ddr_to_ddr<NUM_FILTERS, NUM_FILTERS>(x1_store_ddr, x2_store_ddr,
-                             e_conv2_depth_w, e_conv2_depth_b, e_conv2_point_w, e_conv2_point_b, 
-                     low_height, low_width, true);
+        run_layer_ddr_to_ddr(lowres_ddr, x1_store_ddr,
+                             e_conv1_depth_w, e_conv1_depth_b,
+                             e_conv1_point_w, e_conv1_point_b,
+                             IMG_CHANNELS, NUM_FILTERS,
+                             low_height, low_width, true);
 
-        run_layer_ddr_to_ddr<NUM_FILTERS, NUM_FILTERS>(x2_store_ddr, x3_store_ddr,
-                             e_conv3_depth_w, e_conv3_depth_b, e_conv3_point_w, e_conv3_point_b,
-                     low_height, low_width, true);
-        
-        run_layer_ddr_to_ddr<NUM_FILTERS, NUM_FILTERS>(x3_store_ddr, x4_store_ddr,
-                             e_conv4_depth_w, e_conv4_depth_b, e_conv4_point_w, e_conv4_point_b,
-                     low_height, low_width, true);
-        
-        // 3. Decoder Layers
-        run_concat_layer_ddr<NUM_FILTERS, NUM_FILTERS>(x4_store_ddr, x3_store_ddr, x5_store_ddr,
-                             e_conv5_depth_w, e_conv5_depth_b, e_conv5_point_w, e_conv5_point_b,
-                     low_height, low_width, true);
-        
-        run_concat_layer_ddr<NUM_FILTERS, NUM_FILTERS>(x5_store_ddr, x2_store_ddr, x6_store_ddr,
-                             e_conv6_depth_w, e_conv6_depth_b, e_conv6_point_w, e_conv6_point_b,
-                     low_height, low_width, true);
+        run_layer_ddr_to_ddr(x1_store_ddr, x2_store_ddr,
+                             e_conv2_depth_w, e_conv2_depth_b,
+                             e_conv2_point_w, e_conv2_point_b,
+                             NUM_FILTERS, NUM_FILTERS,
+                             low_height, low_width, true);
 
-        run_curve_layer_ddr<NUM_FILTERS, IMG_CHANNELS>(x6_store_ddr, x1_store_ddr, curve_buf_low_ddr,
-                            e_conv7_depth_w, e_conv7_depth_b, e_conv7_point_w, e_conv7_point_b,
-                    low_height, low_width);
+        run_layer_ddr_to_ddr(x2_store_ddr, x3_store_ddr,
+                             e_conv3_depth_w, e_conv3_depth_b,
+                             e_conv3_point_w, e_conv3_point_b,
+                             NUM_FILTERS, NUM_FILTERS,
+                             low_height, low_width, true);
+
+        run_layer_ddr_to_ddr(x3_store_ddr, x4_store_ddr,
+                             e_conv4_depth_w, e_conv4_depth_b,
+                             e_conv4_point_w, e_conv4_point_b,
+                             NUM_FILTERS, NUM_FILTERS,
+                             low_height, low_width, true);
+
+        // 3. Decoder Layers (Skip + Conv)
+        run_concat_layer_ddr(x4_store_ddr, x3_store_ddr, x5_store_ddr,
+                             e_conv5_depth_w, e_conv5_depth_b,
+                             e_conv5_point_w, e_conv5_point_b,
+                             NUM_FILTERS, NUM_FILTERS,
+                             low_height, low_width, true);
+
+        run_concat_layer_ddr(x5_store_ddr, x2_store_ddr, x6_store_ddr,
+                             e_conv6_depth_w, e_conv6_depth_b,
+                             e_conv6_point_w, e_conv6_point_b,
+                             NUM_FILTERS, NUM_FILTERS,
+                             low_height, low_width, true);
+
+        // Final Curve Layer
+        run_curve_layer_ddr(x6_store_ddr, x1_store_ddr, curve_buf_low_ddr,
+                            e_conv7_depth_w, e_conv7_depth_b,
+                            e_conv7_point_w, e_conv7_point_b,
+                            NUM_FILTERS, IMG_CHANNELS,
+                            low_height, low_width);
 
         // 4. Upsample and Enhance
-        upsample_and_enhance(curve_buf_low_ddr, curve_buf_high_ddr, img_buf_ddr, in_img, out_img, low_height, low_width, height, width);
+        upsample_and_enhance(curve_buf_low_ddr, curve_buf_high_ddr, img_buf_ddr, in_img, out_img, low_height, low_width,
+                             height, width);
     } else {
         // Fallback (原始代码)
         // No explicitly defined fallback

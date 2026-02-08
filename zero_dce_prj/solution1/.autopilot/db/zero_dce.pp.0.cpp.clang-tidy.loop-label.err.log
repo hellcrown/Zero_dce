@@ -1,5 +1,0 @@
-3 warnings and 32 errors generated.
-Error while processing /home/mingya/zero_dce/zero_dce_prj/solution1/.autopilot/db/zero_dce.pp.0.cpp.
-clang-tidy applied 193 of 193 suggested fixes.
-Suppressed 135 warnings (132 in non-user code, 3 with check filters).
-Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

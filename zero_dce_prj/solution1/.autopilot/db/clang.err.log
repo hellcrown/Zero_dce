@@ -1,7 +1,0 @@
-code/zero_dce.cpp:1079:43: warning: Allocation pragma is ignored, because Instances value is not valid function pointer expression  [-Winvalid-hls-pragmas]
-#pragma HLS ALLOCATION function instances=fused_conv_block limit=1
-                                          ^
-code/zero_dce.cpp:1079:9: warning: 'xlx_function_allocation' attribute cannot be applied to a statement [-Wignored-attributes]
-#pragma HLS ALLOCATION function instances=fused_conv_block limit=1
-~       ^
-2 warnings generated.
