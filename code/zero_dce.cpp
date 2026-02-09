@@ -175,11 +175,13 @@ void downsample_12x(ap_uint<32>* in_img, mem_t* lowres_ddr, int& out_height, int
     int          low_npix     = out_height * out_width;
 
     int           low_idx = 0;
+    const fm_t inv255 = fm_t(1.0 / 255.0);
     for (int i = 0; i < height; i += 3) {
         int row_idx = i * width;
        
         // Simple loop without manual 128-bit casting
         for (int j = 0; j < out_width; j++) {
+            #pragma HLS PIPELINE II = 1
             ap_uint<32> px = 0;
             // Sampling at j*4 + 1
             int cx = j * 4 + 1;
@@ -187,23 +189,17 @@ void downsample_12x(ap_uint<32>* in_img, mem_t* lowres_ddr, int& out_height, int
                 px = in_img[row_idx + cx];
             }
 
-            fm_t r = fm_t((ap_uint<8>)px.range(7, 0)) * fm_t(1.0 / 255.0);
-            fm_t g = fm_t((ap_uint<8>)px.range(15, 8)) * fm_t(1.0 / 255.0);
-            fm_t b = fm_t((ap_uint<8>)px.range(23, 16)) * fm_t(1.0 / 255.0);
+            fm_t r = fm_t((ap_uint<8>)px.range(7, 0)) * inv255;
+            fm_t g = fm_t((ap_uint<8>)px.range(15, 8)) * inv255;
+            fm_t b = fm_t((ap_uint<8>)px.range(23, 16)) * inv255;
 
             ap_uint<128> w0 = 0;
-            ap_uint<128> w1 = 0;
-            for (int c = 0; c < 8; c++) {
-#pragma HLS UNROLL factor = 1
-                fm_t v = (c == 0) ? r : (c == 1) ? g : (c == 2) ? b : fm_t(0);
-                w0.range(c * 16 + 15, c * 16) = fm_to_bits(v);
-            }
-            for (int c = 0; c < 8; c++) {
-#pragma HLS UNROLL factor = 1
-                w1.range(c * 16 + 15, c * 16) = fm_to_bits(fm_t(0));
-            }
+            w0.range(15, 0)  = fm_to_bits(r);
+            w0.range(31, 16) = fm_to_bits(g);
+            w0.range(47, 32) = fm_to_bits(b);
+
             lowres_ddr[low_idx * 2]     = w0;
-            lowres_ddr[low_idx * 2 + 1] = w1;
+            lowres_ddr[low_idx * 2 + 1] = 0;
             low_idx++;
         }
     }
@@ -561,40 +557,71 @@ void enhance_image(mem_t* img_buf, mem_t* curve_buf, int height, int width) {
     int num_words      = (total_elements + 7) / 8;
 
     for (int w = 0; w < num_words; w++) {
+        const int base_idx = w << 3;
         ap_uint<128> data_img = img_buf[w];
         ap_uint<128> data_crv = curve_buf[w];
-        ap_uint<128> data_out = 0;
 
+        enhance_t x_lane[8];
+        enhance_t r_lane[8];
+        bool      v_lane[8];
+        ap_uint<16> out_lane[8];
+#pragma HLS ARRAY_PARTITION variable = x_lane complete
+#pragma HLS ARRAY_PARTITION variable = r_lane complete
+#pragma HLS ARRAY_PARTITION variable = v_lane complete
+#pragma HLS ARRAY_PARTITION variable = out_lane complete
+
+        // load 8 lanes
         for (int k = 0; k < 8; k++) {
-            // Serial processing to save area.
-            // HLS will use a single DSP block for the quadratic iteration across all 8 scalar pairs.
-            // Disabling pipeline forces sequential execution -> minimum area.
-#pragma HLS PIPELINE off
-
-            if (w * 8 + k >= total_elements) break;
-
-            // Extract 16 bits. Since k is loop variable, HLS generates a Mux (cheaper than shifter)
-            ap_uint<16> raw_img = data_img.range(k * 16 + 15, k * 16);
-            ap_uint<16> raw_crv = data_crv.range(k * 16 + 15, k * 16);
-
-            enhance_t x = bits_to_enhance(raw_img);
-            enhance_t r = bits_to_enhance(raw_crv);
-
-            for (int iter = 0; iter < ENHANCE_ITERS; iter++) {
-                // x + r * x * (x - 1)
-                // This complex expression will be mapped to DSPs.
-                // Since this loop is inside the serial k loop, we instantiate ONLY 1 set of DSPs for the whole
-                // function.
-#pragma HLS PIPELINE off
-                x = x + r * x * (x - enhance_t(1));
+#pragma HLS UNROLL
+            int idx = base_idx + k;
+            if (idx >= total_elements) {
+                v_lane[k]   = false;
+                x_lane[k]   = enhance_t(0);
+                r_lane[k]   = enhance_t(0);
+                out_lane[k] = 0;
+            } else {
+                v_lane[k] = true;
+                ap_uint<16> raw_img = data_img.range(k * 16 + 15, k * 16);
+                ap_uint<16> raw_crv = data_crv.range(k * 16 + 15, k * 16);
+                x_lane[k] = bits_to_enhance(raw_img);
+                r_lane[k] = bits_to_enhance(raw_crv);
             }
+        }
 
-            if (x < enhance_t(0))
-                x = enhance_t(0);
-            else if (x > enhance_t(1))
-                x = enhance_t(1);
+        // Iterate enhancement; 2-lane parallel keeps Fmax high and area reasonable
+        for (int iter = 0; iter < ENHANCE_ITERS; iter++) {
+            for (int k = 0; k < 8; k += 2) {
+#pragma HLS PIPELINE II = 1
+                if (v_lane[k]) {
+                    enhance_t x0 = x_lane[k];
+                    enhance_t r0 = r_lane[k];
+                    x_lane[k]    = x0 + r0 * x0 * (x0 - enhance_t(1));
+                }
+                if (v_lane[k + 1]) {
+                    enhance_t x1 = x_lane[k + 1];
+                    enhance_t r1 = r_lane[k + 1];
+                    x_lane[k + 1] = x1 + r1 * x1 * (x1 - enhance_t(1));
+                }
+            }
+        }
 
-            data_out.range(k * 16 + 15, k * 16) = enhance_to_bits(x);
+        // clamp + pack
+        for (int k = 0; k < 8; k++) {
+#pragma HLS UNROLL
+            if (v_lane[k]) {
+                enhance_t x = x_lane[k];
+                if (x < enhance_t(0))
+                    x = enhance_t(0);
+                else if (x > enhance_t(1))
+                    x = enhance_t(1);
+                out_lane[k] = enhance_to_bits(x);
+            }
+        }
+
+        ap_uint<128> data_out = 0;
+        for (int k = 0; k < 8; k++) {
+#pragma HLS UNROLL
+            data_out.range(k * 16 + 15, k * 16) = out_lane[k];
         }
         img_buf[w] = data_out;
     }
@@ -603,25 +630,25 @@ void enhance_image(mem_t* img_buf, mem_t* curve_buf, int height, int width) {
 // ================= Helper Functions =================
 inline ap_uint<16> fm_to_bits(fm_t v) {
 #pragma HLS INLINE
-    return *((ap_uint<16>*)(&v));
+    return v.range(15, 0);
 }
 
 inline fm_t bits_to_fm(ap_uint<16> b) {
 #pragma HLS INLINE
-    fm_t v                = 0;
-    *((ap_uint<16>*)(&v)) = b;
+    fm_t v = 0;
+    v.range(15, 0) = b;
     return v;
 }
 
 inline ap_uint<16> enhance_to_bits(enhance_t v) {
 #pragma HLS INLINE
-    return *((ap_uint<16>*)(&v));
+    return v.range(15, 0);
 }
 
 inline enhance_t bits_to_enhance(ap_uint<16> b) {
 #pragma HLS INLINE
-    enhance_t v           = 0;
-    *((ap_uint<16>*)(&v)) = b;
+    enhance_t v = 0;
+    v.range(15, 0) = b;
     return v;
 }
 
@@ -780,49 +807,76 @@ void curve_to_buf(hls::stream<PixelFM16>& s_curve_pw, mem_t* curve_buf, int npix
 }
 
 void input_to_img_buf(ap_uint<32>* in_img, mem_t* img_buf, int npix) {
-    // Optimization: Buffer writes to eliminate RMW on 128-bit words.
-    // Logic: Pack sequential enhances into 128-bit words and burst write.
-    // Reduces LUTs by removing read_mem_enhance logic and Barrel Shifters.
+    #pragma HLS INLINE off
 
-    ap_uint<16> chunks[8];
-#pragma HLS ARRAY_PARTITION variable = chunks complete
+    const enhance_t inv255 = enhance_t(1.0 / 255.0);
 
-    int count    = 0;
-    int word_idx = 0;
+    // Tight pack (RGB lanes) into 128-bit words: 8 lanes/word.
+    // Layout must match `enhance_image` / `output_from_buf` expectations.
+    mem_t wbuf     = 0;
+    int   lane     = 0;  // next 16-bit lane to fill in wbuf [0..7]
+    int   word_idx = 0;  // index into img_buf (mem_t words)
 
     for (int i = 0; i < npix; i++) {
-// Optimization: Serialized processing to reduce resources (II=3)
-// Recycles the same hardware (Divider logic) for 3 channels
-#pragma HLS PIPELINE II = 3
+        #pragma HLS PIPELINE II = 1
         ap_uint<32> px = in_img[i];
-        for (int c = 0; c < 3; c++) {
-            ap_uint<8> sub = px.range((c + 1) * 8 - 1, c * 8);
-            enhance_t  v   = (enhance_t)sub / enhance_t(255.0);
 
-            chunks[count] = enhance_to_bits(v);
-            count++;
+        ap_uint<8> r8 = (ap_uint<8>)px.range(7, 0);
+        ap_uint<8> g8 = (ap_uint<8>)px.range(15, 8);
+        ap_uint<8> b8 = (ap_uint<8>)px.range(23, 16);
 
-            if (count == 8) {
-                ap_uint<128> w =
-                    (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
-                img_buf[word_idx++] = w;
-                count               = 0;
-            }
+        ap_uint<16> br = enhance_to_bits(enhance_t(r8) * inv255);
+        ap_uint<16> bg = enhance_to_bits(enhance_t(g8) * inv255);
+        ap_uint<16> bb = enhance_to_bits(enhance_t(b8) * inv255);
+
+        if (lane <= 5) {
+            wbuf.range((lane + 0) * 16 + 15, (lane + 0) * 16) = br;
+            wbuf.range((lane + 1) * 16 + 15, (lane + 1) * 16) = bg;
+            wbuf.range((lane + 2) * 16 + 15, (lane + 2) * 16) = bb;
+            lane += 3;
+        } else if (lane == 6) {
+            wbuf.range(6 * 16 + 15, 6 * 16) = br;
+            wbuf.range(7 * 16 + 15, 7 * 16) = bg;
+            img_buf[word_idx++]              = wbuf;
+            wbuf                             = 0;
+            wbuf.range(15, 0)                = bb;
+            lane                             = 1;
+        } else {  // lane == 7
+            wbuf.range(7 * 16 + 15, 7 * 16) = br;
+            img_buf[word_idx++]             = wbuf;
+            wbuf                            = 0;
+            wbuf.range(15, 0)               = bg;
+            wbuf.range(31, 16)              = bb;
+            lane                            = 2;
         }
     }
-    // Flush remainder
-    if (count > 0) {
-        // Pad remainder with zeros
-        for (int k = count; k < 8; k++) chunks[k] = 0;
-        ap_uint<128> w_rem = (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
-        img_buf[word_idx]  = w_rem;
+
+    if (lane != 0) {
+        img_buf[word_idx] = wbuf;
     }
 }
 
 void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width) {
-    const int   TILE_W = MAX_WIDTH;
-    ap_uint<32> line_buf[TILE_W];
-#pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
+    #pragma HLS INLINE off
+
+    const int npix = height * width;
+    if (npix <= 0) return;
+
+    const int total_vals = npix * 3;
+    const int nwords     = (total_vals + 7) / 8;
+
+    hls::stream<mem_t> s_words;
+    #pragma HLS STREAM variable=s_words depth=IN_STREAM_DEPTH
+    #pragma HLS BIND_STORAGE variable=s_words type=fifo impl=lutram
+
+    // Split DDR reads from pixel writes to keep the output loop II low.
+    #pragma HLS DATAFLOW
+
+    // Producer: sequential burst reads
+    for (int i = 0; i < nwords; i++) {
+        #pragma HLS PIPELINE II = 1
+        s_words.write(img_buf[i]);
+    }
 
     auto quantize = [](enhance_t v) -> ap_uint<8> {
         v             = (v < enhance_t(0)) ? enhance_t(0) : (v > enhance_t(1)) ? enhance_t(1) : v;
@@ -832,27 +886,273 @@ void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width
         return (ap_uint<8>)iv;
     };
 
-    for (int r = 0; r < height; r++) {
-        int base = r * width;
-        for (int c = 0; c < width; c++) {
-#pragma HLS PIPELINE II = 1
-            int       idx   = base + c;
-            enhance_t r_val = read_mem_enhance(img_buf, idx * 3 + 0);
-            enhance_t g_val = read_mem_enhance(img_buf, idx * 3 + 1);
-            enhance_t b_val = read_mem_enhance(img_buf, idx * 3 + 2);
+    // Consumer: unpack sequential words and write 1 pixel per cycle.
+    mem_t w0 = s_words.read();
+    int   words_left = nwords - 1;
+    mem_t w1 = (words_left > 0) ? s_words.read() : mem_t(0);
+    if (words_left > 0) words_left--;
+    int lane = 0;  // next 16-bit lane to consume from w0 [0..7]
 
-            ap_uint<8> rr = quantize(r_val);
-            ap_uint<8> gg = quantize(g_val);
-            ap_uint<8> bb = quantize(b_val);
+    for (int idx = 0; idx < npix; idx++) {
+        #pragma HLS PIPELINE II = 1
 
-            ap_uint<32> px_out   = 0;
-            px_out.range(23, 16) = bb;
-            px_out.range(15, 8)  = gg;
-            px_out.range(7, 0)   = rr;
+        ap_uint<16> br, bg, bb;
 
-            out_img[idx] = px_out;
+        if (lane <= 5) {
+            br = w0.range((lane + 0) * 16 + 15, (lane + 0) * 16);
+            bg = w0.range((lane + 1) * 16 + 15, (lane + 1) * 16);
+            bb = w0.range((lane + 2) * 16 + 15, (lane + 2) * 16);
+            lane += 3;
+        } else if (lane == 6) {
+            br = w0.range(6 * 16 + 15, 6 * 16);
+            bg = w0.range(7 * 16 + 15, 7 * 16);
+            bb = w1.range(15, 0);
+            lane = 1;
+            w0   = w1;
+            w1   = (words_left > 0) ? s_words.read() : mem_t(0);
+            if (words_left > 0) words_left--;
+        } else {  // lane == 7
+            br = w0.range(7 * 16 + 15, 7 * 16);
+            bg = w1.range(15, 0);
+            bb = w1.range(31, 16);
+            lane = 2;
+            w0   = w1;
+            w1   = (words_left > 0) ? s_words.read() : mem_t(0);
+            if (words_left > 0) words_left--;
+        }
+
+        enhance_t r_val = bits_to_enhance(br);
+        enhance_t g_val = bits_to_enhance(bg);
+        enhance_t b_val = bits_to_enhance(bb);
+
+        ap_uint<8> rr  = quantize(r_val);
+        ap_uint<8> gg  = quantize(g_val);
+        ap_uint<8> bb8 = quantize(b_val);
+
+        ap_uint<32> px_out   = 0;
+        px_out.range(23, 16) = bb8;
+        px_out.range(15, 8)  = gg;
+        px_out.range(7, 0)   = rr;
+
+        out_img[idx] = px_out;
+
+        if (lane >= 8) {
+            lane -= 8;
+            w0   = w1;
+            w1   = (words_left > 0) ? s_words.read() : mem_t(0);
+            if (words_left > 0) words_left--;
         }
     }
+}
+
+// ================= Fused High-Res Enhance + Output (Streamed) =================
+
+static void input_to_img_words(ap_uint<32>* in_img, hls::stream<mem_t>& s_words, int npix) {
+    #pragma HLS INLINE off
+
+    const enhance_t inv255 = enhance_t(1.0 / 255.0);
+    const int       total_vals = npix * 3;
+    const int       nwords     = (total_vals + 7) / 8;
+
+    mem_t wbuf     = 0;
+    int   lane     = 0;
+    int   produced = 0;
+
+    for (int i = 0; i < npix; i++) {
+        #pragma HLS PIPELINE II = 1
+        ap_uint<32> px = in_img[i];
+
+        ap_uint<8> r8 = (ap_uint<8>)px.range(7, 0);
+        ap_uint<8> g8 = (ap_uint<8>)px.range(15, 8);
+        ap_uint<8> b8 = (ap_uint<8>)px.range(23, 16);
+
+        ap_uint<16> br = enhance_to_bits(enhance_t(r8) * inv255);
+        ap_uint<16> bg = enhance_to_bits(enhance_t(g8) * inv255);
+        ap_uint<16> bb = enhance_to_bits(enhance_t(b8) * inv255);
+
+        if (lane <= 5) {
+            wbuf.range((lane + 0) * 16 + 15, (lane + 0) * 16) = br;
+            wbuf.range((lane + 1) * 16 + 15, (lane + 1) * 16) = bg;
+            wbuf.range((lane + 2) * 16 + 15, (lane + 2) * 16) = bb;
+            lane += 3;
+        } else if (lane == 6) {
+            wbuf.range(6 * 16 + 15, 6 * 16) = br;
+            wbuf.range(7 * 16 + 15, 7 * 16) = bg;
+            s_words.write(wbuf);
+            produced++;
+            wbuf              = 0;
+            wbuf.range(15, 0) = bb;
+            lane              = 1;
+        } else {  // lane == 7
+            wbuf.range(7 * 16 + 15, 7 * 16) = br;
+            s_words.write(wbuf);
+            produced++;
+            wbuf                = 0;
+            wbuf.range(15, 0)   = bg;
+            wbuf.range(31, 16)  = bb;
+            lane                = 2;
+        }
+    }
+
+    if (lane != 0) {
+        s_words.write(wbuf);
+        produced++;
+    }
+
+#ifndef __SYNTHESIS__
+    if (produced != nwords) {
+        std::fprintf(stderr, "input_to_img_words: produced=%d expected=%d\n", produced, nwords);
+    }
+#endif
+}
+
+static void enhance_words(hls::stream<mem_t>& s_img_in, mem_t* curve_buf, hls::stream<mem_t>& s_img_out, int height,
+                          int width) {
+    #pragma HLS INLINE off
+
+    int npix           = height * width;
+    int total_elements = npix * 3;
+    int num_words      = (total_elements + 7) / 8;
+
+    for (int w = 0; w < num_words; w++) {
+        #pragma HLS LOOP_FLATTEN off
+    ap_uint<128> data_img = s_img_in.read();
+    ap_uint<128> data_crv = curve_buf[w];
+
+        enhance_t  x_lane[8];
+        enhance_t  r_lane[8];
+        ap_uint<16> out_lane[8];
+        #pragma HLS ARRAY_PARTITION variable = x_lane complete
+        #pragma HLS ARRAY_PARTITION variable = r_lane complete
+        #pragma HLS ARRAY_PARTITION variable = out_lane complete
+
+        for (int k = 0; k < 8; k++) {
+            #pragma HLS UNROLL
+            // Treat any padding lanes as zeros; downstream only consumes total_elements values.
+            ap_uint<16> raw_img = data_img.range(k * 16 + 15, k * 16);
+            ap_uint<16> raw_crv = data_crv.range(k * 16 + 15, k * 16);
+            x_lane[k] = bits_to_enhance(raw_img);
+            r_lane[k] = bits_to_enhance(raw_crv);
+            out_lane[k] = 0;
+        }
+
+        for (int iter = 0; iter < ENHANCE_ITERS; iter++) {
+            #pragma HLS LOOP_FLATTEN off
+            for (int k = 0; k < 8; k += 2) {
+                #pragma HLS PIPELINE II = 1
+                enhance_t x0 = x_lane[k];
+                enhance_t r0 = r_lane[k];
+                x_lane[k]    = x0 + r0 * x0 * (x0 - enhance_t(1));
+
+                enhance_t x1  = x_lane[k + 1];
+                enhance_t r1  = r_lane[k + 1];
+                x_lane[k + 1] = x1 + r1 * x1 * (x1 - enhance_t(1));
+            }
+        }
+
+        for (int k = 0; k < 8; k++) {
+            #pragma HLS UNROLL
+            enhance_t x = x_lane[k];
+            if (x < enhance_t(0))
+                x = enhance_t(0);
+            else if (x > enhance_t(1))
+                x = enhance_t(1);
+            out_lane[k] = enhance_to_bits(x);
+        }
+
+        ap_uint<128> data_out = 0;
+        for (int k = 0; k < 8; k++) {
+            #pragma HLS UNROLL
+            data_out.range(k * 16 + 15, k * 16) = out_lane[k];
+        }
+        s_img_out.write((mem_t)data_out);
+    }
+}
+
+static void output_from_words(hls::stream<mem_t>& s_words, ap_uint<32>* out_img, int height, int width) {
+    #pragma HLS INLINE off
+
+    const int npix = height * width;
+    if (npix <= 0) return;
+
+    const int total_vals = npix * 3;
+    const int nwords     = (total_vals + 7) / 8;
+
+    auto quantize = [](enhance_t v) -> ap_uint<8> {
+        v             = (v < enhance_t(0)) ? enhance_t(0) : (v > enhance_t(1)) ? enhance_t(1) : v;
+        enhance_t tmp = v * enhance_t(255.0) + enhance_t(0.5);
+        int       iv  = tmp.to_int();
+        iv            = (iv < 0) ? 0 : (iv > 255) ? 255 : iv;
+        return (ap_uint<8>)iv;
+    };
+
+    mem_t w0 = s_words.read();
+    int  words_left = nwords - 1;
+    mem_t w1 = (words_left > 0) ? s_words.read() : mem_t(0);
+    if (words_left > 0) words_left--;
+    int lane = 0;
+
+    for (int idx = 0; idx < npix; idx++) {
+        #pragma HLS PIPELINE II = 1
+
+        ap_uint<16> br, bg, bb;
+
+        if (lane <= 5) {
+            br = w0.range((lane + 0) * 16 + 15, (lane + 0) * 16);
+            bg = w0.range((lane + 1) * 16 + 15, (lane + 1) * 16);
+            bb = w0.range((lane + 2) * 16 + 15, (lane + 2) * 16);
+            lane += 3;
+        } else if (lane == 6) {
+            br = w0.range(6 * 16 + 15, 6 * 16);
+            bg = w0.range(7 * 16 + 15, 7 * 16);
+            bb = w1.range(15, 0);
+            lane = 1;
+        } else {  // lane == 7
+            br = w0.range(7 * 16 + 15, 7 * 16);
+            bg = w1.range(15, 0);
+            bb = w1.range(31, 16);
+            lane = 2;
+        }
+
+        enhance_t r_val = bits_to_enhance(br);
+        enhance_t g_val = bits_to_enhance(bg);
+        enhance_t b_val = bits_to_enhance(bb);
+
+        ap_uint<8> rr  = quantize(r_val);
+        ap_uint<8> gg  = quantize(g_val);
+        ap_uint<8> bb8 = quantize(b_val);
+
+        ap_uint<32> px_out   = 0;
+        px_out.range(23, 16) = bb8;
+        px_out.range(15, 8)  = gg;
+        px_out.range(7, 0)   = rr;
+        out_img[idx]         = px_out;
+
+        if (lane >= 8) {
+            lane -= 8;
+            w0 = w1;
+            w1 = (words_left > 0) ? s_words.read() : mem_t(0);
+            if (words_left > 0) words_left--;
+        }
+    }
+}
+
+static void enhance_and_output_fused(ap_uint<32>* in_img, mem_t* curve_buf, ap_uint<32>* out_img, int height,
+                                     int width) {
+    #pragma HLS INLINE off
+    #pragma HLS DATAFLOW
+
+    hls::stream<mem_t> s_img_words;
+    hls::stream<mem_t> s_enh_words;
+    #pragma HLS STREAM variable = s_img_words depth = 64
+    #pragma HLS STREAM variable = s_enh_words depth = 64
+    #pragma HLS BIND_STORAGE variable = s_img_words type = fifo impl = lutram
+    #pragma HLS BIND_STORAGE variable = s_enh_words type = fifo impl = lutram
+
+    int npix = height * width;
+    input_to_img_words(in_img, s_img_words, npix);
+    enhance_words(s_img_words, curve_buf, s_enh_words, height, width);
+    output_from_words(s_enh_words, out_img, height, width);
 }
 
 // ================= Manual DDR Management Wrappers =================
@@ -1025,66 +1325,43 @@ void upsample_and_enhance(mem_t* curve_low, mem_t* curve_high, mem_t* img_buf, a
     int high_npix = high_h * high_w;
     
     upsample_curves(curve_low, curve_high, low_h, low_w, high_h, high_w);
-    input_to_img_buf(in_img, img_buf, high_npix);
-    enhance_image(img_buf, curve_high, high_h, high_w);
-    output_from_buf(img_buf, out_img, high_h, high_w);
+    (void)img_buf;  // fused path bypasses img_buf DDR to reduce bandwidth
+    enhance_and_output_fused(in_img, curve_high, out_img, high_h, high_w);
 }
 
 // ================= Top-Level Function =================
 void zero_dce_accel(ap_uint<32>* in_img,   // input image
                     ap_uint<32>* out_img,  // output enhanced image
-                    // DDR buffers (must be allocated in PS and their base addrs passed in)
-                    mem_t* lowres_ddr,          // packed: 8 x 16-bit per 128-bit word
-                    mem_t* x1_store_ddr,        // packed store Layer 1
-                    mem_t* x2_store_ddr,        // packed store Layer 2
-                    mem_t* x3_store_ddr,        // packed store Layer 3
-                    mem_t* x4_store_ddr,        // packed store Layer 4
-                    mem_t* x5_store_ddr,        // packed store Layer 5
-                    mem_t* x6_store_ddr,        // packed store Layer 6
-                    mem_t* curve_buf_low_ddr,   // packed enhance_t
-                    mem_t* curve_buf_high_ddr,  // packed enhance_t
-                    mem_t* img_buf_ddr,         // packed enhance_t
+                    // Merged DDR buffers (base pointers)
+                    mem_t* gmem1_base,
+                    mem_t* gmem2_base,
                     int height, int width) {
     #pragma HLS INTERFACE ap_ctrl_hs port=return
     
     #pragma HLS INTERFACE s_axilite port=height bundle=control
     #pragma HLS INTERFACE s_axilite port=width bundle=control
 
-    #pragma HLS INTERFACE m_axi port=in_img offset=slave bundle=gmem0 depth=SAFE_DEPTH_HIGH
+    #pragma HLS INTERFACE m_axi port=in_img offset=slave bundle=gmem0 \
+        depth=SAFE_DEPTH_HIGH max_widen_bitwidth=128 \
+        max_read_burst_length=64 num_read_outstanding=8
     #pragma HLS INTERFACE s_axilite port=in_img bundle=control
 
-    #pragma HLS INTERFACE m_axi port=out_img offset=slave bundle=gmem0 depth=SAFE_DEPTH_HIGH
+    // Put output on a dedicated AXI master to avoid read/write arbitration on gmem0
+    // (important for the fused DATAFLOW path where input and output overlap).
+    #pragma HLS INTERFACE m_axi port=out_img offset=slave bundle=gmem3 \
+        depth=SAFE_DEPTH_HIGH max_widen_bitwidth=128 \
+        max_write_burst_length=64 num_write_outstanding=8
     #pragma HLS INTERFACE s_axilite port=out_img bundle=control
 
-    #pragma HLS INTERFACE m_axi port=lowres_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=lowres_ddr bundle=control
+    #pragma HLS INTERFACE s_axilite port=gmem1_base bundle=control
+    #pragma HLS INTERFACE m_axi port=gmem1_base offset=slave bundle=gmem1 \
+        depth=DEPTH_GMEM1 max_read_burst_length=64 max_write_burst_length=64 \
+        num_read_outstanding=8 num_write_outstanding=8
 
-    #pragma HLS INTERFACE m_axi port=x1_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=x1_store_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=x2_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=x2_store_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=x3_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=x3_store_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=x4_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=x4_store_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=x5_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=x5_store_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=x6_store_ddr offset=slave bundle=gmem1 depth=SAFE_DEPTH_LOW
-    #pragma HLS INTERFACE s_axilite port=x6_store_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=curve_buf_low_ddr offset=slave bundle=gmem2 depth=SAFE_DEPTH_CURVE_LOW
-    #pragma HLS INTERFACE s_axilite port=curve_buf_low_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=curve_buf_high_ddr offset=slave bundle=gmem2 depth=SAFE_DEPTH_HIGH
-    #pragma HLS INTERFACE s_axilite port=curve_buf_high_ddr bundle=control
-
-    #pragma HLS INTERFACE m_axi port=img_buf_ddr offset=slave bundle=gmem2 depth=SAFE_DEPTH_HIGH
-    #pragma HLS INTERFACE s_axilite port=img_buf_ddr bundle=control
+    #pragma HLS INTERFACE s_axilite port=gmem2_base bundle=control
+    #pragma HLS INTERFACE m_axi port=gmem2_base offset=slave bundle=gmem2 \
+        depth=DEPTH_GMEM2 max_read_burst_length=64 max_write_burst_length=64 \
+        num_read_outstanding=8 num_write_outstanding=8
 
     // 强制资源复用
     #pragma HLS ALLOCATION function instances=run_layer_ddr_to_ddr limit=1
@@ -1093,6 +1370,19 @@ void zero_dce_accel(ap_uint<32>* in_img,   // input image
     #pragma HLS ALLOCATION function instances=depthwise_3x3_stream limit=1
     #pragma HLS ALLOCATION function instances=pointwise_1x1_stream limit=1
     #pragma HLS ALLOCATION function instances=fused_conv_block limit=1
+
+    // Derive internal buffer pointers from merged base pointers
+    mem_t* lowres_ddr         = gmem1_base + GMEM1_OFF_LOWRES;
+    mem_t* x1_store_ddr       = gmem1_base + GMEM1_OFF_X1;
+    mem_t* x2_store_ddr       = gmem1_base + GMEM1_OFF_X2;
+    mem_t* x3_store_ddr       = gmem1_base + GMEM1_OFF_X3;
+    mem_t* x4_store_ddr       = gmem1_base + GMEM1_OFF_X4;
+    mem_t* x5_store_ddr       = gmem1_base + GMEM1_OFF_X5;
+    mem_t* x6_store_ddr       = gmem1_base + GMEM1_OFF_X6;
+
+    mem_t* curve_buf_low_ddr  = gmem2_base + GMEM2_OFF_CURVE_LOW;
+    mem_t* curve_buf_high_ddr = gmem2_base + GMEM2_OFF_CURVE_HIGH;
+    mem_t* img_buf_ddr        = gmem2_base + GMEM2_OFF_IMG_BUF;
 
     if (height > MAX_HEIGHT) height = MAX_HEIGHT;
     if (width > MAX_WIDTH) width = MAX_WIDTH;

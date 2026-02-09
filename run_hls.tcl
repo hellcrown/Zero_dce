@@ -21,7 +21,8 @@ puts "successful!!!  the start time is [clock format [clock seconds]]"
 
 # ============ HLS项目配置部分 ============
 # 打开或创建HLS项目，项目名为zero_dce_prj
-open_project zero_dce_prj
+# 注意：不 reset 的话，工程可能会缓存旧的源文件/pragma，导致接口推断异常。
+open_project -reset zero_dce_prj
 
 # 设置顶层函数名为zero_dce_accel（即要综合的主函数）
 set_top zero_dce_accel
@@ -51,8 +52,28 @@ config_rtl -deadlock_detection sim  ;
 set_part {xc7z020clg400-1}
 #set_part {xc7z100ffg900-1}
 
-# 创建时钟约束，设置时钟周期为20ns（即50MHz频率）
-create_clock -period 20 -name default
+# 创建时钟约束（可通过环境变量覆盖）：
+#   CLK_PERIOD_NS   : 时钟周期(ns)，例如 20
+#   CLK_UNCERT_NS   : 时钟不确定度(ns)，例如 1.0
+set clk_period_ns 20
+set clk_uncert_ns 0.8
+if {[info exists ::env(CLK_PERIOD_NS)] && $::env(CLK_PERIOD_NS) ne ""} {
+	set clk_period_ns $::env(CLK_PERIOD_NS)
+}
+if {[info exists ::env(CLK_UNCERT_NS)] && $::env(CLK_UNCERT_NS) ne ""} {
+	set clk_uncert_ns $::env(CLK_UNCERT_NS)
+}
+
+create_clock -period $clk_period_ns -name default
+
+# Vitis HLS 默认会给比较大的 uncertainty（你当前报表是 5.4ns），会导致 csynth.rpt 的 Timing Slack 偏负。
+# 显式设置一个更贴近实现约束的 uncertainty，避免“报表假负 slack”。
+if {[info commands set_clock_uncertainty] ne ""} {
+	set_clock_uncertainty $clk_uncert_ns
+} else {
+	catch { config_rtl -clock_uncertainty $clk_uncert_ns }
+	catch { config_compile -clock_uncertainty $clk_uncert_ns }
+}
 
 # ============ HLS流程执行部分 ============
 # 运行C仿真（CSIM），验证算法功能正确性

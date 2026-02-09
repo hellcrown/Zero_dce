@@ -1,0 +1,2 @@
+help set_directive_bind_op
+exit

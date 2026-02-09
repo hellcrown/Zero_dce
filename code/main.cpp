@@ -98,19 +98,12 @@ int main() {
     ap_uint<32>* ddr_in_buf  = new ap_uint<32>[max_pixels];
     ap_uint<32>* ddr_out_buf = new ap_uint<32>[max_pixels];
 
-    // 3. Allocate intermediate buffers using MAX dimensions
-    // Packed 16-channel per pixel layout: 2 mem_t words per pixel
+    // 3. Allocate intermediate buffers using merged layout (matches kernel interface)
+    // gmem1: [lowres][x1][x2][x3][x4][x5][x6]
+    // gmem2: [curve_low][curve_high][img_buf]
     static_assert(DEPTH_LOWRES >= (MAX_LOW_H * MAX_LOW_W * 2), "DEPTH_LOWRES too small for packed 16ch layout");
-    mem_t* lowres_ddr         = new mem_t[DEPTH_LOWRES];
-    mem_t* x1_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x2_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x3_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x4_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x5_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x6_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* curve_buf_low_ddr  = new mem_t[DEPTH_CURVE_LOW];
-    mem_t* curve_buf_high_ddr = new mem_t[DEPTH_HIGHRES];
-    mem_t* img_buf_ddr        = new mem_t[DEPTH_HIGHRES];
+    mem_t* gmem1_base = new mem_t[DEPTH_GMEM1];
+    mem_t* gmem2_base = new mem_t[DEPTH_GMEM2];
 
     std::cout << "Buffers allocated." << std::endl;
 
@@ -137,9 +130,7 @@ int main() {
     auto t0 = std::chrono::high_resolution_clock::now();
 
     std::cout << "Calling zero_dce_accel..." << std::endl;
-    zero_dce_accel(ddr_in_buf, ddr_out_buf, lowres_ddr, x1_store_ddr, x2_store_ddr, x3_store_ddr,
-                   x4_store_ddr, x5_store_ddr, x6_store_ddr,
-                   curve_buf_low_ddr, curve_buf_high_ddr, img_buf_ddr, height, width);
+    zero_dce_accel(ddr_in_buf, ddr_out_buf, gmem1_base, gmem2_base, height, width);
     std::cout << "zero_dce_accel completed." << std::endl;
 
     auto t1      = std::chrono::high_resolution_clock::now();
@@ -183,16 +174,8 @@ int main() {
     stbi_image_free(img_data); // Free stb loaded image
     delete[] ddr_in_buf;
     delete[] ddr_out_buf;
-    delete[] lowres_ddr;
-    delete[] x1_store_ddr;
-    delete[] x2_store_ddr;
-    delete[] x3_store_ddr;
-    delete[] x4_store_ddr;
-    delete[] x5_store_ddr;
-    delete[] x6_store_ddr;
-    delete[] curve_buf_low_ddr;
-    delete[] curve_buf_high_ddr;
-    delete[] img_buf_ddr;
+    delete[] gmem1_base;
+    delete[] gmem2_base;
 
     std::cout << "Testbench completed." << std::endl;
     return 0;

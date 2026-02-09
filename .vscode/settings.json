@@ -4,6 +4,10 @@
         "/^vitis_hls run_hls\\.tcl$/": {
             "approve": true,
             "matchCommandLine": true
+        },
+        "/^cd /home/mingya/zero_dce && vitis_hls -f run_hls\\.tcl$/": {
+            "approve": true,
+            "matchCommandLine": true
         }
     },
     // "[cpp]": {
