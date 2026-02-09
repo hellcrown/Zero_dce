@@ -44,12 +44,7 @@ void zero_dce_accel(ap_uint<32>* in_img,   // input image
                     ap_uint<32>* out_img,  // output enhanced image
                     // DDR buffers (must be allocated in PS and their base addrs passed in)
                     mem_t* lowres_ddr,          // packed: 8 x 16-bit per 128-bit word
-                    mem_t* x1_store_ddr,        // packed store
-                    mem_t* x2_store_ddr,        // packed store
-                    mem_t* x3_store_ddr,        // packed store
-                    mem_t* x4_store_ddr,        // packed store
-                    mem_t* x5_store_ddr,        // packed store
-                    mem_t* x6_store_ddr,        // packed store
+                    mem_t* feature_maps,        // storage for x1..x6
                     mem_t* curve_buf_low_ddr,   // packed enhance_t
                     mem_t* curve_buf_high_ddr,  // packed enhance_t
                     mem_t* img_buf_ddr,         // packed enhance_t

@@ -102,12 +102,7 @@ int main() {
     // Packed 16-channel per pixel layout: 2 mem_t words per pixel
     static_assert(DEPTH_LOWRES >= (MAX_LOW_H * MAX_LOW_W * 2), "DEPTH_LOWRES too small for packed 16ch layout");
     mem_t* lowres_ddr         = new mem_t[DEPTH_LOWRES];
-    mem_t* x1_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x2_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x3_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x4_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x5_store_ddr       = new mem_t[DEPTH_LOWRES];
-    mem_t* x6_store_ddr       = new mem_t[DEPTH_LOWRES];
+    mem_t* feature_maps       = new mem_t[DEPTH_LOWRES * 6];
     mem_t* curve_buf_low_ddr  = new mem_t[DEPTH_CURVE_LOW];
     mem_t* curve_buf_high_ddr = new mem_t[DEPTH_HIGHRES];
     mem_t* img_buf_ddr        = new mem_t[DEPTH_HIGHRES];
@@ -137,8 +132,7 @@ int main() {
     auto t0 = std::chrono::high_resolution_clock::now();
 
     std::cout << "Calling zero_dce_accel..." << std::endl;
-    zero_dce_accel(ddr_in_buf, ddr_out_buf, lowres_ddr, x1_store_ddr, x2_store_ddr, x3_store_ddr,
-                   x4_store_ddr, x5_store_ddr, x6_store_ddr,
+    zero_dce_accel(ddr_in_buf, ddr_out_buf, lowres_ddr, feature_maps,
                    curve_buf_low_ddr, curve_buf_high_ddr, img_buf_ddr, height, width);
     std::cout << "zero_dce_accel completed." << std::endl;
 
@@ -184,12 +178,7 @@ int main() {
     delete[] ddr_in_buf;
     delete[] ddr_out_buf;
     delete[] lowres_ddr;
-    delete[] x1_store_ddr;
-    delete[] x2_store_ddr;
-    delete[] x3_store_ddr;
-    delete[] x4_store_ddr;
-    delete[] x5_store_ddr;
-    delete[] x6_store_ddr;
+    delete[] feature_maps;
     delete[] curve_buf_low_ddr;
     delete[] curve_buf_high_ddr;
     delete[] img_buf_ddr;
