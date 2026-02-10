@@ -51,8 +51,8 @@ config_rtl -deadlock_detection sim  ;
 set_part {xc7z020clg400-1}
 #set_part {xc7z100ffg900-1}
 
-# 创建时钟约束，设置时钟周期为20ns（即50MHz频率）
-create_clock -period 20 -name default
+# 创建时钟约束，设置时钟周期为10ns（即100MHz频率）
+create_clock -period 10 -name default
 
 # ============ HLS流程执行部分 ============
 # 运行C仿真（CSIM），验证算法功能正确性
