@@ -427,12 +427,13 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 // ================= Depthwise 3x3 Stream Optimized =================
 void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* weights,
                           const fixed_t* bias, int height, int width, int channels) {
-#pragma HLS INLINE off
+// #pragma HLS INLINE off
 
     // Line Buffer: 存储 3 行数据以实现 3x3 窗口
     // Optimization: Remove partition to avoid Muxes (uses BRAM block reads)
     static PixelFM16 line_buf[3][LOW_TILE_W];
-#pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
+// Use ram_2p to allow simultaneous read/write without arbitration logic overhead
+#pragma HLS BIND_STORAGE variable = line_buf type = ram_2p impl = bram
     //    #pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 1
 
     int idx_top = 0, idx_mid = 1, idx_bot = 2;
@@ -495,7 +496,8 @@ void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& ou
 
                                 fixed_t w = weights[w_base + ky * 3 + kx];
                                 // Remove conditional check to simplify control flow
-                                acc += val * (fm_t)w;
+                                fm_t prod = val * (fm_t)w;
+                                acc += prod;
                             }
                         }
                         outp.ch[c] = relu(acc);
@@ -689,7 +691,7 @@ void activation_and_pack(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out
                          bool apply_relu) {
 #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II = 1
+#pragma HLS PIPELINE II 
         PixelFM16 p = in.read();
 
         if (apply_relu) {
@@ -736,16 +738,16 @@ void write_and_store_ddr(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out
 void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* dw_weights,
                       const fixed_t* dw_bias, const fixed_t* pw_weights, const fixed_t* pw_bias, int in_ch, int out_ch,
                       int height, int width, bool apply_relu) {
-#pragma HLS INLINE off
+// #pragma HLS INLINE off
 #pragma HLS DATAFLOW
 
     hls::stream<PixelFM16> temp_s1;
 #pragma HLS STREAM variable = temp_s1 depth = 16
-#pragma HLS BIND_STORAGE variable = temp_s1 type = fifo impl = lutram
+#pragma HLS BIND_STORAGE variable = temp_s1 type = fifo impl = srl
 
     hls::stream<PixelFM16> temp_s2;
 #pragma HLS STREAM variable = temp_s2 depth = 16
-#pragma HLS BIND_STORAGE variable = temp_s2 type = fifo impl = lutram
+#pragma HLS BIND_STORAGE variable = temp_s2 type = fifo impl = srl
 
     depthwise_3x3_stream(in, temp_s1, dw_weights, dw_bias, height, width, in_ch);
     pointwise_1x1_stream(temp_s1, temp_s2, pw_weights, pw_bias, in_ch, out_ch, height, width);
@@ -768,7 +770,7 @@ void curve_to_buf(hls::stream<PixelFM16>& s_curve_pw, mem_t* curve_buf, int npix
     int word_idx = 0;
 
     for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II = 1
+// #pragma HLS PIPELINE II = 1
         PixelFM16 p = s_curve_pw.read();
 
         VITIS_LOOP_748_1: for (int c = 0; c < 3; c++) {
@@ -881,9 +883,9 @@ void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width
 
 // Read DDR (packed 16-channel per pixel) -> Stream
 void read_mem_to_stream(const mem_t* in_ddr, hls::stream<PixelFM16>& out, int npix) {
-#pragma HLS INLINE off
+// #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II = 1
+#pragma HLS PIPELINE II
         ap_uint<128> w0 = in_ddr[i * 2];
         ap_uint<128> w1 = in_ddr[i * 2 + 1];
 
@@ -1069,6 +1071,20 @@ void upsample_and_enhance(mem_t* curve_low, mem_t* curve_high, mem_t* img_buf, a
     output_from_buf(img_buf, out_img, high_h, high_w);
 }
 
+// Optimization: Isolate scalar calculation to break critical path from AXI reads to all sub-modules
+static void calc_low_dims(int height, int width, int& low_height, int& low_width) {
+#pragma HLS INLINE off
+    // Manual optimization for division to avoid slow divider/logic
+    // (height + 2) / 3
+    ap_uint<12> h_cast    = (ap_uint<12>)height;
+    ap_uint<24> h_process = h_cast + 2;
+    ap_uint<24> h_mul     = h_process * 21846;  // 1/3 approx 21846/65536
+    low_height            = (int)(h_mul >> 16);
+
+    // (width + 3) / 4 -> Shift
+    low_width = (width + 3) >> 2;
+}
+
 // ================= Top-Level Function =================
 void                             zero_dce_accel(ap_uint<32>* in_img,   // input image
                                                 ap_uint<32>* out_img,  // output enhanced image
@@ -1116,7 +1132,7 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
 // 强制资源复用 - REMOVED for Timing Optimization
     // #pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr limit = 1
     #pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr_hidden limit = 1
-    #pragma HLS ALLOCATION function instances = run_concat_layer_ddr limit = 1
+    // #pragma HLS ALLOCATION function instances = run_concat_layer_ddr limit = 1
     // #pragma HLS ALLOCATION function instances = run_curve_layer_ddr limit = 1
     // #pragma HLS ALLOCATION function instances = depthwise_3x3_stream limit = 1
     // #pragma HLS ALLOCATION function instances = pointwise_1x1_stream limit = 1
@@ -1125,15 +1141,9 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
     if (width > MAX_WIDTH) width = MAX_WIDTH;
     if (height <= 0 || width <= 0) return;
 
-    // Manual optimization for division to avoid slow divider/logic
-    // (height + 2) / 3
-    ap_uint<12> h_cast = (ap_uint<12>)height;
-    ap_uint<24> h_process = h_cast + 2;
-    ap_uint<24> h_mul = h_process * 21846; // 1/3 approx 21846/65536
-    int low_height = (int)(h_mul >> 16);
-
-    // (width + 3) / 4 -> Shift
-    int low_width  = (width + 3) >> 2;
+    int low_height, low_width;
+    // Break timing path by function call boundary
+    calc_low_dims(height, width, low_height, low_width);
 
     // 1. Downsample
     downsample_to_ddr(in_img, lowres_ddr, height, width, low_height, low_width);
