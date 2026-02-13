@@ -990,7 +990,7 @@ void run_layer_ddr_to_ddr(const mem_t* in_ddr, mem_t* out_ddr, const fixed_t* dw
 void run_layer_ddr_to_ddr_hidden(mem_t* mem_base, int in_off, int out_off, const fixed_t* dw_w, const fixed_t* dw_b, const fixed_t* pw_w,
                           const fixed_t* pw_b, int in_ch, int out_ch, int height, int width, bool apply_relu) {
 #pragma HLS INLINE off
-//#pragma HLS DATAFLOW
+#pragma HLS DATAFLOW
 
     hls::stream<PixelFM16> s_in;
     hls::stream<PixelFM16> s_comp;
@@ -1016,7 +1016,7 @@ void run_concat_layer_ddr(mem_t* mem_base, int main_off, int skip_off, int out_o
                           const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch, int height, int width,
                           bool apply_relu) {
 #pragma HLS INLINE off
-//#pragma HLS DATAFLOW
+#pragma HLS DATAFLOW
 
     hls::stream<PixelFM16> s_sum;
     hls::stream<PixelFM16> s_comp;
