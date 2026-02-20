@@ -1,6 +1,5 @@
 # 删除之前运行产生的日志文件，清理工作环境
 exec sh -c "rm -f flex*.log"
-exec sh -c "rm -f ./logs/*.log"
 # exec sh -c "rm -rf zero_dce_prj"
 
 # 打印脚本开始执行的时间信息，便于跟踪执行过程
@@ -64,18 +63,17 @@ csim_design
 # csim_design -ldflags "-L$opencv_lib -Wl,-rpath,$opencv_lib -lopencv_core -lopencv_imgproc -lopencv_imgcodecs" -argv "/home/mingya/zero_dce/images/4.png"
 
 # 运行C综合（CSYNTH），将C++代码转换为RTL硬件描述
-csynth_design
+# csynth_design
 
 # 运行C/RTL协同仿真（COSIM），验证综合后RTL与C++行为一致性
 # -ldflags: 无需OpenCV链接库
 # 注意：最新版 Vitis HLS 可能不再支持 -deadlock_detection 作为 cosim_design 参数
-# cosim_design -trace_level all -enable_dataflow_profiling -wave_debug -tool vivado_simulator -O
-
+# cosim_design -trace_level none -enable_dataflow_profiling -wave_debug -tool vivado_simulator -O
 # 旧的 cosim (包含OpenCV)
 # cosim_design -trace_level all -ldflags "-L$opencv_lib -Wl,-rpath,$opencv_lib -lopencv_core -lopencv_imgproc -lopencv_imgcodecs" -argv "/home/mingya/zero_dce/images/4.png"
 
 # 导出IP核
-export_design -format ip_catalog
+# export_design -format ip_catalog
 
 # 退出Vitis HLS工具
 exit

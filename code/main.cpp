@@ -109,21 +109,28 @@ int main() {
 
     std::cout << "Buffers allocated." << std::endl;
 
-    // 4. 将 RGB 转换为 ap_uint<32> 打包格式
-    // Note: stb_image loads as RGB by default when requesting 3 channels.
-    // HLS expects: 0xBBGGRR (Bits 23-16: B, 15-8: G, 7-0: R)
+    // 4. 将 RGB8 转换为 RGB565 并按 2 像素/32-bit 打包（低 16 位为偶数像素）
     for (int i = 0; i < height; i++) {
         for (int j = 0; j < width; j++) {
-            int idx = (i * width + j) * channels;
+            int pix_idx = i * width + j;
+            int idx     = pix_idx * channels;
             unsigned char r = img_data[idx];
             unsigned char g = img_data[idx + 1];
             unsigned char b = img_data[idx + 2];
-            
-            ap_uint<32> px            = 0;
-            px.range(23, 16)          = (ap_uint<8>)b;  // B
-            px.range(15, 8)           = (ap_uint<8>)g;  // G
-            px.range(7, 0)            = (ap_uint<8>)r;  // R
-            ddr_in_buf[i * width + j] = px;
+
+            ap_uint<16> pix16 = 0;
+            pix16.range(15, 11) = (ap_uint<5>)(r >> 3);
+            pix16.range(10, 5)  = (ap_uint<6>)(g >> 2);
+            pix16.range(4, 0)   = (ap_uint<5>)(b >> 3);
+
+            int word_idx = pix_idx >> 1;
+            ap_uint<32> cur = ddr_in_buf[word_idx];
+            if ((pix_idx & 1) == 0) {
+                cur.range(15, 0) = pix16;
+            } else {
+                cur.range(31, 16) = pix16;
+            }
+            ddr_in_buf[word_idx] = cur;
         }
     }
     std::cout << "Input data packed." << std::endl;
@@ -140,19 +147,23 @@ int main() {
     auto elapsed = std::chrono::duration_cast<std::chrono::milliseconds>(t1 - t0);
     std::cout << "Processing time: " << elapsed.count() << " ms\n";
 
-    // 6. 将输出数据回填至输出 buffer (RGB 格式)
+    // 6. 将输出从 RGB565 解包回 RGB8 并保存到 enhanced_data
     std::vector<unsigned char> enhanced_data(width * height * 3);
     for (int i = 0; i < height; i++) {
         for (int j = 0; j < width; j++) {
-            ap_uint<32>   px                 = ddr_out_buf[i * width + j];
-            unsigned char b                  = (unsigned char)px.range(23, 16);
-            unsigned char g                  = (unsigned char)px.range(15, 8);
-            unsigned char r                  = (unsigned char)px.range(7, 0);
-            
-            int idx = (i * width + j) * 3;
-            enhanced_data[idx]     = r;
-            enhanced_data[idx + 1] = g;
-            enhanced_data[idx + 2] = b;
+            int pix_idx = i * width + j;
+            int word_idx = pix_idx >> 1;
+            ap_uint<32> w = ddr_out_buf[word_idx];
+            ap_uint<16> raw16 = (pix_idx & 1) ? w.range(31, 16) : w.range(15, 0);
+
+            unsigned char r8 = (unsigned char)(((raw16 >> 11) & 0x1F) << 3);
+            unsigned char g8 = (unsigned char)(((raw16 >> 5) & 0x3F) << 2);
+            unsigned char b8 = (unsigned char)((raw16 & 0x1F) << 3);
+
+            int idx = pix_idx * 3;
+            enhanced_data[idx]     = r8;
+            enhanced_data[idx + 1] = g8;
+            enhanced_data[idx + 2] = b8;
         }
     }
 

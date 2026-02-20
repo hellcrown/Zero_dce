@@ -683,37 +683,61 @@ void curve_to_buf(hls::stream<PixelFM16>& s_curve_pw, enhance_t* curve_buf, int 
 
 void input_to_img_buf(ap_uint<32>* in_img, enhance_t* img_buf, int npix) {
     for (int i = 0; i < npix; i++) {
-        ap_uint<32> px     = in_img[i];
-        img_buf[i * 3 + 0] = (enhance_t)((ap_uint<8>)px.range(7, 0)) / enhance_t(255.0);
-        img_buf[i * 3 + 1] = (enhance_t)((ap_uint<8>)px.range(15, 8)) / enhance_t(255.0);
-        img_buf[i * 3 + 2] = (enhance_t)((ap_uint<8>)px.range(23, 16)) / enhance_t(255.0);
+        // in_img stores RGB565 packed as two 16-bit pixels per 32-bit word
+        int win = i >> 1;
+        ap_uint<32> w = in_img[win];
+        ap_uint<16> raw16 = (i & 1) ? w.range(31, 16) : w.range(15, 0);
+
+        ap_uint<8> r8 = (ap_uint<8>)(((raw16 >> 11) & 0x1F) << 3);
+        ap_uint<8> g8 = (ap_uint<8>)(((raw16 >> 5) & 0x3F) << 2);
+        ap_uint<8> b8 = (ap_uint<8>)((raw16 & 0x1F) << 3);
+
+        img_buf[i * 3 + 0] = (enhance_t)r8 / enhance_t(255.0);
+        img_buf[i * 3 + 1] = (enhance_t)g8 / enhance_t(255.0);
+        img_buf[i * 3 + 2] = (enhance_t)b8 / enhance_t(255.0);
     }
 }
 
 void output_from_buf(enhance_t* img_buf, ap_uint<32>* out_img, int npix) {
-    for (int i = 0; i < npix; i++) {
-        ap_uint<32> px_out = 0;
-        enhance_t   r_val  = img_buf[i * 3 + 0];
-        enhance_t   g_val  = img_buf[i * 3 + 1];
-        enhance_t   b_val  = img_buf[i * 3 + 2];
+    ap_uint<16> pack16[2];
+#pragma HLS ARRAY_PARTITION variable = pack16 complete
+    int pack_cnt = 0;
+    int out_word_idx = 0;
 
-        auto quantize = [](enhance_t v) -> ap_uint<8> {
-            v             = (v < enhance_t(0)) ? enhance_t(0) : (v > enhance_t(1)) ? enhance_t(1) : v;
-            enhance_t tmp = v * enhance_t(255.0) + enhance_t(0.5);
-            int       iv  = tmp.to_int();
-            iv            = (iv < 0) ? 0 : (iv > 255) ? 255 : iv;
-            return (ap_uint<8>)iv;
-        };
+    auto quantize = [](enhance_t v) -> ap_uint<8> {
+        v             = (v < enhance_t(0)) ? enhance_t(0) : (v > enhance_t(1)) ? enhance_t(1) : v;
+        enhance_t tmp = v * enhance_t(255.0) + enhance_t(0.5);
+        int       iv  = tmp.to_int();
+        iv            = (iv < 0) ? 0 : (iv > 255) ? 255 : iv;
+        return (ap_uint<8>)iv;
+    };
+
+    for (int i = 0; i < npix; i++) {
+        enhance_t r_val = img_buf[i * 3 + 0];
+        enhance_t g_val = img_buf[i * 3 + 1];
+        enhance_t b_val = img_buf[i * 3 + 2];
 
         ap_uint<8> r = quantize(r_val);
         ap_uint<8> g = quantize(g_val);
         ap_uint<8> b = quantize(b_val);
 
-        px_out(23, 16) = b;
-        px_out(15, 8)  = g;
-        px_out(7, 0)   = r;
+        ap_uint<16> pix16 = 0;
+        pix16.range(15, 11) = (r >> 3);
+        pix16.range(10, 5)  = (g >> 2);
+        pix16.range(4, 0)   = (b >> 3);
 
-        out_img[i] = px_out;
+        pack16[pack_cnt++] = pix16;
+        if (pack_cnt == 2) {
+            ap_uint<32> w = (pack16[1], pack16[0]);
+            out_img[out_word_idx++] = w;
+            pack_cnt = 0;
+        }
+    }
+
+    if (pack_cnt > 0) {
+        ap_uint<32> w = 0;
+        w.range(15, 0) = pack16[0];
+        out_img[out_word_idx] = w;
     }
 }
 

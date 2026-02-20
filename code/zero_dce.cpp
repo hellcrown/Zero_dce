@@ -81,6 +81,9 @@ inline void        write_mem_fm(mem_t* mem, int idx, fm_t val);
 inline fm_t        read_mem_fm(const mem_t* mem, int idx);
 inline void        write_mem_enhance(mem_t* mem, int idx, enhance_t val);
 inline enhance_t   read_mem_enhance(const mem_t* mem, int idx);
+// pack helper forward declarations
+void pack_16_to_128(hls::stream<enhance_t>& in_str, hls::stream<ap_uint<128>>& out_str, int total_elements);
+void write_128_stream_to_ddr(hls::stream<ap_uint<128>>& in_str, mem_t* curve_buf, int num_words);
 
 // ================= tanh LUT (static 256 entries) =================
 // Range: input x in [-2,2] sampled at x = -2 + 4*i/255
@@ -186,16 +189,25 @@ void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height
 
         // Simple loop without manual 128-bit casting
         for (int j = 0; j < out_width; j++) {
-            ap_uint<32> px = 0;
+            ap_uint<16> raw16 = 0;
             // Sampling at j*4 + 1
             int cx = j * 4 + 1;
             if (cx < width) {
-                px = in_img[row_idx + cx];
+                int pix_idx = row_idx + cx;
+                int word_idx = pix_idx >> 1; // two RGB565 pixels per 32-bit word
+                ap_uint<32> w = in_img[word_idx];
+                if ((pix_idx & 1) == 0) raw16 = w.range(15, 0);
+                else raw16 = w.range(31, 16);
             }
 
-            fm_t r = fm_t((ap_uint<8>)px.range(7, 0)) * fm_t(1.0 / 255.0);
-            fm_t g = fm_t((ap_uint<8>)px.range(15, 8)) * fm_t(1.0 / 255.0);
-            fm_t b = fm_t((ap_uint<8>)px.range(23, 16)) * fm_t(1.0 / 255.0);
+            // Extract RGB565 -> expand to 8-bit components
+            ap_uint<8> r8 = (ap_uint<8>)(((raw16 >> 11) & 0x1F) << 3);
+            ap_uint<8> g8 = (ap_uint<8>)(((raw16 >> 5) & 0x3F) << 2);
+            ap_uint<8> b8 = (ap_uint<8>)((raw16 & 0x1F) << 3);
+
+            fm_t r = fm_t(r8) * fm_t(1.0 / 255.0);
+            fm_t g = fm_t(g8) * fm_t(1.0 / 255.0);
+            fm_t b = fm_t(b8) * fm_t(1.0 / 255.0);
 
             ap_uint<128> w0 = 0;
             ap_uint<128> w1 = 0;
@@ -225,35 +237,37 @@ void downsample_to_ddr(const ap_uint<32>* in_img, mem_t* lowres_ddr, int height,
 void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int low_w, int high_h, int high_w) {
 #pragma HLS INLINE off
 
-    const int CH = IMG_CHANNELS;  // 通常是 3
+    const int CH = IMG_CHANNELS; // 3
 
-    // 行缓冲：存储 low-res 当前一行（3通道 packed）
+    // 行缓冲：存储 low-res 当前一行
     enhance_t line_buf[MAX_LOW_W][CH];
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
-#pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 2  // 通道维度完全展开
+#pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 2
 
     int scale_h = (high_h + low_h - 1) / low_h;
     int scale_w = (high_w + low_w - 1) / low_w;
 
-    int low_row = -1;  // 当前已读入的 low-res 行号
-
+    int low_row = -1;
     int target_low_row = 0;
     int row_cnt = 0;
-    int current_dst_idx = 0;
+
+    // --- 修改点 1: 定义写缓存变量 ---
+    ap_uint<16> pack_cache[8];
+    #pragma HLS ARRAY_PARTITION variable=pack_cache complete
+    int pack_cnt = 0;
+    int word_idx = 0; // DDR 的 128-bit 字地址索引
+    // ----------------------------
 
     for (int hi = 0; hi < high_h; hi++) {
-        // 计算当前 high row 对应的 low row (Incremental)
         int safe_low_row = (target_low_row >= low_h) ? (low_h - 1) : target_low_row;
 
-        // 如果需要，读入新的 low-res 行（只在行变化时读）
+        // 读入新行 logic 保持不变
         if (safe_low_row != low_row) {
             low_row = safe_low_row;
-
-            // burst 读入一整行（通道优先布局假设：c*low_npix + pix）
             for (int c = 0; c < CH; c++) {
 #pragma HLS PIPELINE II = 1
                 for (int lw = 0; lw < low_w; lw++) {
-                    int src_idx     = (low_row * low_w + lw) * CH + c;
+                    int src_idx = (low_row * low_w + lw) * CH + c;
                     line_buf[lw][c] = read_mem_enhance(curve_buf_low, src_idx);
                 }
             }
@@ -262,18 +276,29 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
         int target_low_col = 0;
         int col_cnt = 0;
 
-        // 现在对当前 high row 进行上采样 + 写出
         for (int hj = 0; hj < high_w; hj++) {
-#pragma HLS PIPELINE II = 1
-
+// #pragma HLS PIPELINE II = 1
             int safe_low_col = (target_low_col >= low_w) ? (low_w - 1) : target_low_col;
 
-            // 直接从 line_buf 取值（片上访问，非常快）
             for (int c = 0; c < CH; c++) {
 #pragma HLS UNROLL factor = 1
                 enhance_t v = line_buf[safe_low_col][c];
-                write_mem_enhance(curve_buf_high, current_dst_idx, v);
-                current_dst_idx++;
+                
+                // --- 修改点 2: 写入缓存而不是直接写 DDR ---
+                pack_cache[pack_cnt] = enhance_to_bits(v);
+                pack_cnt++;
+
+                // 攒满 8 个 (128-bit)，执行一次 Burst Write
+                if (pack_cnt == 8) {
+                    ap_uint<128> val_out;
+                    for (int k = 0; k < 8; k++) {
+                        val_out.range(k * 16 + 15, k * 16) = pack_cache[k];
+                    }
+                    curve_buf_high[word_idx] = val_out; // 纯写操作，无 Read
+                    word_idx++;
+                    pack_cnt = 0;
+                }
+                // ----------------------------------------
             }
 
             col_cnt++;
@@ -288,6 +313,16 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
             target_low_row++;
             row_cnt = 0;
         }
+    }
+
+    // --- 修改点 3: 处理剩余的尾部数据 (Flush) ---
+    if (pack_cnt > 0) {
+        ap_uint<128> val_out = 0;
+        for (int k = 0; k < pack_cnt; k++) {
+            val_out.range(k * 16 + 15, k * 16) = pack_cache[k];
+        }
+        // 剩余部分补 0 即可，因为后面读取时不会用到
+        curve_buf_high[word_idx] = val_out;
     }
 }
 
@@ -592,7 +627,7 @@ void enhance_image(mem_t* img_buf, mem_t* curve_buf, int height, int width) {
             // Serial processing to save area.
             // HLS will use a single DSP block for the quadratic iteration across all 8 scalar pairs.
             // Disabling pipeline forces sequential execution -> minimum area.
-#pragma HLS PIPELINE off
+// #pragma HLS PIPELINE off
 
             if (w * 8 + k >= total_elements) break;
 
@@ -761,45 +796,67 @@ void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, c
 void curve_to_buf(hls::stream<PixelFM16>& s_curve_pw, mem_t* curve_buf, int npix) {
     static const enhance_t rgb_gain[3] = {enhance_t(1.0), enhance_t(0.92), enhance_t(1.05)};
 
-    // Internal buffer to pack 8x 16-bit values into one 128-bit word
-    // Eliminates Read-Modify-Write operations on the AXI bus
-    ap_uint<16> pack_buf[8];
-#pragma HLS ARRAY_PARTITION variable = pack_buf complete
+    // Intermediate streams for DATAFLOW: compute -> pack -> DDR write
+    hls::stream<enhance_t> s_enh;
+#pragma HLS STREAM variable = s_enh depth = 32
+#pragma HLS BIND_STORAGE variable = s_enh type = fifo impl = bram
 
-    int pack_idx = 0;
-    int word_idx = 0;
+    hls::stream<ap_uint<128>> s_words;
+#pragma HLS STREAM variable = s_words depth = 16
+#pragma HLS BIND_STORAGE variable = s_words type = fifo impl = bram
 
+    int total_elements = npix * 3;
+    int num_words      = (total_elements + 7) / 8;
+
+#pragma HLS DATAFLOW
+    // 1) Compute stage: PixelFM16 -> enhance_t stream
     for (int i = 0; i < npix; i++) {
-// #pragma HLS PIPELINE II = 1
+#pragma HLS PIPELINE II = 1
         PixelFM16 p = s_curve_pw.read();
-
-        VITIS_LOOP_748_1: for (int c = 0; c < 3; c++) {
-#pragma HLS UNROLL factor=3
+        for (int c = 0; c < 3; c++) {
+#pragma HLS UNROLL factor = 3
             fm_t x = p.ch[c];
-            // Clamp
             if (x > fm_t(2.0)) x = fm_t(2.0);
             if (x < fm_t(-2.0)) x = fm_t(-2.0);
-            // LUT and Gain
             enhance_t val = tanh_lut(x) * rgb_gain[c];
-
-            pack_buf[pack_idx++] = enhance_to_bits(val);
-
-            // When we have 8 elements, flush to DDR
-            if (pack_idx == 8) {
-                ap_uint<128> w;
-                for (int k = 0; k < 8; k++) w.range(k * 16 + 15, k * 16) = pack_buf[k];
-                curve_buf[word_idx++] = w;
-                pack_idx              = 0;
-            }
+            s_enh.write(val);
         }
     }
 
-    // Flush remainder (if any)
-    // Note: Since we own the buffer, zero-padding the last word is acceptable
-    if (pack_idx > 0) {
-        ap_uint<128> w = 0;
-        for (int k = 0; k < pack_idx; k++) w.range(k * 16 + 15, k * 16) = pack_buf[k];
-        curve_buf[word_idx] = w;
+    // 2) Pack stage: enhance_t stream -> 128-bit word stream
+    pack_16_to_128(s_enh, s_words, total_elements);
+
+    // 3) Write stage: 128-bit word stream -> DDR buffer
+    write_128_stream_to_ddr(s_words, curve_buf, num_words);
+}
+
+// Pack helper: only does bit packing (no math), writes 128-bit words to stream
+void pack_16_to_128(hls::stream<enhance_t>& in_str, hls::stream<ap_uint<128>>& out_str, int total_elements) {
+    ap_uint<128> tmp_word = 0;
+    int pack_idx = 0;
+
+    for (int i = 0; i < total_elements; i++) {
+#pragma HLS PIPELINE II = 1
+        enhance_t v = in_str.read();
+        ap_uint<16> b = enhance_to_bits(v);
+        int offset = (i % 8) * 16;
+        tmp_word.range(offset + 15, offset) = b;
+
+        pack_idx++;
+        if ((i % 8) == 7 || i == total_elements - 1) {
+            out_str.write(tmp_word);
+            tmp_word = 0;
+            pack_idx = 0;
+        }
+    }
+}
+
+// Write 128-bit words from stream into DDR buffer
+void write_128_stream_to_ddr(hls::stream<ap_uint<128>>& in_str, mem_t* curve_buf, int num_words) {
+    for (int w = 0; w < num_words; w++) {
+#pragma HLS PIPELINE II = 1
+        ap_uint<128> word = in_str.read();
+        curve_buf[w] = word;
     }
 }
 
@@ -816,22 +873,42 @@ void input_to_img_buf(ap_uint<32>* in_img, mem_t* img_buf, int npix) {
 
     for (int i = 0; i < npix; i++) {
 // Optimization: Serialized processing to reduce resources (II=3)
-// Recycles the same hardware (Divider logic) for 3 channels
+// Recycles the same hardware for channel conversion
 #pragma HLS PIPELINE II = 3
-        ap_uint<32> px = in_img[i];
-        for (int c = 0; c < 3; c++) {
-            ap_uint<8> sub = px.range((c + 1) * 8 - 1, c * 8);
-            enhance_t  v   = (enhance_t)sub / enhance_t(255.0);
+        // in_img stores RGB565 packed as two 16-bit pixels per 32-bit word
+        int word_idx_in = i >> 1;
+        ap_uint<32> w_in = in_img[word_idx_in];
+        ap_uint<16> raw16 = (i & 1) ? w_in.range(31, 16) : w_in.range(15, 0);
 
-            chunks[count] = enhance_to_bits(v);
-            count++;
+        // Expand RGB565 -> 8-bit components
+        ap_uint<8> r8 = (ap_uint<8>)(((raw16 >> 11) & 0x1F) << 3);
+        ap_uint<8> g8 = (ap_uint<8>)(((raw16 >> 5) & 0x3F) << 2);
+        ap_uint<8> b8 = (ap_uint<8>)((raw16 & 0x1F) << 3);
 
-            if (count == 8) {
-                ap_uint<128> w =
-                    (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
-                img_buf[word_idx++] = w;
-                count               = 0;
-            }
+        enhance_t vr = (enhance_t)r8 / enhance_t(255.0);
+        enhance_t vg = (enhance_t)g8 / enhance_t(255.0);
+        enhance_t vb = (enhance_t)b8 / enhance_t(255.0);
+
+        // store R,G,B sequentially into chunks for 128-bit packing
+        chunks[count++] = enhance_to_bits(vr);
+        if (count == 8) {
+            ap_uint<128> w = (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
+            img_buf[word_idx++] = w;
+            count               = 0;
+        }
+
+        chunks[count++] = enhance_to_bits(vg);
+        if (count == 8) {
+            ap_uint<128> w = (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
+            img_buf[word_idx++] = w;
+            count               = 0;
+        }
+
+        chunks[count++] = enhance_to_bits(vb);
+        if (count == 8) {
+            ap_uint<128> w = (chunks[7], chunks[6], chunks[5], chunks[4], chunks[3], chunks[2], chunks[1], chunks[0]);
+            img_buf[word_idx++] = w;
+            count               = 0;
         }
     }
     // Flush remainder
@@ -856,11 +933,17 @@ void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width
         return (ap_uint<8>)iv;
     };
 
+    // Pack two RGB565 pixels into each 32-bit word (low 16 bits = even pixel)
+    ap_uint<16> pack16[2];
+#pragma HLS ARRAY_PARTITION variable = pack16 complete
+    int pack_cnt = 0;
+    int out_word_idx = 0;
+
     for (int r = 0; r < height; r++) {
         int base = r * width;
         for (int c = 0; c < width; c++) {
 #pragma HLS PIPELINE II = 1
-            int       idx   = base + c;
+            int idx = base + c;
             enhance_t r_val = read_mem_enhance(img_buf, idx * 3 + 0);
             enhance_t g_val = read_mem_enhance(img_buf, idx * 3 + 1);
             enhance_t b_val = read_mem_enhance(img_buf, idx * 3 + 2);
@@ -869,19 +952,53 @@ void output_from_buf(mem_t* img_buf, ap_uint<32>* out_img, int height, int width
             ap_uint<8> gg = quantize(g_val);
             ap_uint<8> bb = quantize(b_val);
 
-            ap_uint<32> px_out   = 0;
-            px_out.range(23, 16) = bb;
-            px_out.range(15, 8)  = gg;
-            px_out.range(7, 0)   = rr;
+            // Convert 8-bit -> RGB565 16-bit
+            ap_uint<16> pix16 = 0;
+            pix16.range(15, 11) = (rr >> 3);
+            pix16.range(10, 5)  = (gg >> 2);
+            pix16.range(4, 0)   = (bb >> 3);
 
-            out_img[idx] = px_out;
+            pack16[pack_cnt++] = pix16;
+            if (pack_cnt == 2) {
+                ap_uint<32> w = (pack16[1], pack16[0]);
+                out_img[out_word_idx++] = w;
+                pack_cnt = 0;
+            }
         }
+    }
+
+    // Flush remainder (odd width*height)
+    if (pack_cnt > 0) {
+        ap_uint<32> w = 0;
+        w.range(15, 0) = pack16[0];
+        out_img[out_word_idx] = w;
     }
 }
 
 // ================= Manual DDR Management Wrappers =================
 
 // Read DDR (packed 16-channel per pixel) -> Stream
+// 读取内存到流，适配 VDMA 32-bit 像素 [X R G B]，输出 PixelFM3
+void read_mem_to_stream(const mem_t* in_img, hls::stream<PixelFM3>& out_str, int height, int width) {
+    int npix = height * width;
+    for (int i = 0; i < (npix + 3) / 4; i++) {
+        #pragma HLS PIPELINE II=4
+        mem_t val = in_img[i];
+        for (int j = 0; j < 4; j++) {
+            if (i * 4 + j < npix) {
+                ap_uint<32> pixel32 = val.range(j * 32 + 31, j * 32);
+                PixelFM3 p;
+                // OV5640 / VDMA 小端：LSB = R, 中位 = G, MSB = B
+                p.ch[0] = (fm_t)((ap_uint<8>)pixel32.range(7, 0)) / fm_t(255.0);   // R
+                p.ch[1] = (fm_t)((ap_uint<8>)pixel32.range(15, 8)) / fm_t(255.0);  // G
+                p.ch[2] = (fm_t)((ap_uint<8>)pixel32.range(23, 16)) / fm_t(255.0); // B
+                out_str.write(p);
+            }
+        }
+    }
+}
+
+// 原始接口：读取内存到流（packed 16-channel per pixel）-> Stream
 void read_mem_to_stream(const mem_t* in_ddr, hls::stream<PixelFM16>& out, int npix) {
 // #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
@@ -930,6 +1047,29 @@ void read_add_mems_to_stream(const mem_t* m1, const mem_t* m2, hls::stream<Pixel
 }
 
 // Write Stream -> DDR (packed 16-channel per pixel)
+// 写流到内存，适配 VDMA 32-bit 像素 [X R G B]，输入 PixelFM3
+void write_stream_to_mem(hls::stream<PixelFM3>& in_str, mem_t* out_img, int height, int width) {
+    int npix = height * width;
+    for (int i = 0; i < (npix + 3) / 4; i++) {
+        #pragma HLS PIPELINE II=4
+        mem_t val = 0;
+        for (int j = 0; j < 4; j++) {
+            if (i * 4 + j < npix) {
+                PixelFM3 p = in_str.read();
+                ap_uint<32> pixel32 = 0;
+                // Pack in same small-endian order: bits[7:0]=R, [15:8]=G, [23:16]=B
+                pixel32.range(7, 0)   = (ap_uint<8>)(p.ch[0] * fm_t(255.0)); // R
+                pixel32.range(15, 8)  = (ap_uint<8>)(p.ch[1] * fm_t(255.0)); // G
+                pixel32.range(23, 16) = (ap_uint<8>)(p.ch[2] * fm_t(255.0)); // B
+                pixel32.range(31, 24) = 0xFF; // Alpha/Reserved
+                val.range(j * 32 + 31, j * 32) = pixel32;
+            }
+        }
+        out_img[i] = val;
+    }
+}
+
+// 原始接口：写流到内存（packed 16-channel per pixel）
 void write_stream_to_mem(hls::stream<PixelFM16>& in, mem_t* out_ddr, int npix) {
 #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
@@ -1095,7 +1235,7 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
                                                 mem_t* curve_buf_high_ddr,  // packed enhance_t
                                                 mem_t* img_buf_ddr,         // packed enhance_t
                                                 int height, int width) {
-#pragma HLS INTERFACE ap_ctrl_hs port = return
+#pragma HLS INTERFACE s_axilite port = return bundle = control
 
 #pragma HLS INTERFACE s_axilite port = height bundle = control
 #pragma HLS INTERFACE s_axilite port = width bundle = control

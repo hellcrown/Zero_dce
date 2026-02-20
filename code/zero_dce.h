@@ -17,8 +17,8 @@ typedef ap_fixed<16, 8, AP_RND, AP_SAT> enhance_t;  // 与fm_t保持相同精度
 using mem_t = ap_uint<128>;
 
 // ================ 配置 ================
-#define MAX_HEIGHT 720
-#define MAX_WIDTH 1280
+#define MAX_HEIGHT 1280
+#define MAX_WIDTH 720
 #define IMG_CHANNELS 3
 #define NUM_FILTERS 16
 #define MAX_CHANNELS 16
