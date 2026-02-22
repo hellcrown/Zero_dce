@@ -17,8 +17,8 @@ typedef ap_fixed<16, 8, AP_RND, AP_SAT> enhance_t;  // 与fm_t保持相同精度
 using mem_t = ap_uint<128>;
 
 // ================ 配置 ================
-#define MAX_HEIGHT 1280
-#define MAX_WIDTH 720
+#define MAX_HEIGHT 480
+#define MAX_WIDTH 800
 #define IMG_CHANNELS 3
 #define NUM_FILTERS 16
 #define MAX_CHANNELS 16
@@ -37,6 +37,9 @@ using mem_t = ap_uint<128>;
 // curve_buf_high_ddr, img_buf_ddr: height * width * IMG_CHANNELS
 #define DEPTH_HIGHRES ((MAX_HEIGHT * MAX_WIDTH * IMG_CHANNELS + 7) / 8)
 
+// RGB565 buffers (u32 words). Each u32 packs two RGB565 pixels.
+#define DEPTH_IMG ((MAX_HEIGHT * MAX_WIDTH) >> 1)
+
 #define SYSTOLIC_PE 4
 #define PW_OUT_BLOCK 2
 
@@ -47,7 +50,7 @@ void zero_dce_accel(ap_uint<32>* in_img,   // input image
                     mem_t* feature_maps,        // storage for x1..x6
                     mem_t* curve_buf_low_ddr,   // packed enhance_t
                     mem_t* curve_buf_high_ddr,  // packed enhance_t
-                    mem_t* img_buf_ddr,         // packed enhance_t
+                    fm_t* img_buf_ddr,         // packed enhance_t (fm_t elements)
                     int height, int width);
 
 #endif

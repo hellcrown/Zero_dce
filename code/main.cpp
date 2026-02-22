@@ -105,35 +105,42 @@ int main() {
     mem_t* feature_maps       = new mem_t[DEPTH_LOWRES * 6];
     mem_t* curve_buf_low_ddr  = new mem_t[DEPTH_CURVE_LOW];
     mem_t* curve_buf_high_ddr = new mem_t[DEPTH_HIGHRES];
-    mem_t* img_buf_ddr        = new mem_t[DEPTH_HIGHRES];
+    fm_t* img_buf_ddr        = new fm_t[DEPTH_HIGHRES];
 
     std::cout << "Buffers allocated." << std::endl;
 
-    // 4. 将 RGB8 转换为 RGB565 并按 2 像素/32-bit 打包（低 16 位为偶数像素）
-    for (int i = 0; i < height; i++) {
-        for (int j = 0; j < width; j++) {
-            int pix_idx = i * width + j;
-            int idx     = pix_idx * channels;
-            unsigned char r = img_data[idx];
-            unsigned char g = img_data[idx + 1];
-            unsigned char b = img_data[idx + 2];
+    // ------------------- 替换原有的步骤 4 -------------------
+    std::cout << "Packing input image into ddr_in_buf (from 1.png)..." << std::endl;
 
-            ap_uint<16> pix16 = 0;
-            pix16.range(15, 11) = (ap_uint<5>)(r >> 3);
-            pix16.range(10, 5)  = (ap_uint<6>)(g >> 2);
-            pix16.range(4, 0)   = (ap_uint<5>)(b >> 3);
+    // 初始化为 0
+    for (size_t i = 0; i < max_pixels; i++) ddr_in_buf[i] = 0;
 
-            int word_idx = pix_idx >> 1;
-            ap_uint<32> cur = ddr_in_buf[word_idx];
-            if ((pix_idx & 1) == 0) {
-                cur.range(15, 0) = pix16;
-            } else {
-                cur.range(31, 16) = pix16;
-            }
-            ddr_in_buf[word_idx] = cur;
+    // 将加载的 RGB8 图像打包为 RGB565 并写入 ddr_in_buf（每个 32-bit 含 2 像素）
+    int npix = width * height;
+    for (int pix = 0; pix < npix; pix++) {
+        int word_idx = pix >> 1;
+        int p = pix & 1; // 0 -> low 16, 1 -> high 16 (VDMA ordering)
+        int idx = pix * 3;
+        unsigned char r8 = img_data[idx];
+        unsigned char g8 = img_data[idx + 1];
+        unsigned char b8 = img_data[idx + 2];
+
+        ap_uint<16> pix16 = 0;
+        pix16.range(15,11) = (ap_uint<5>)(r8 >> 3);
+        pix16.range(10,5)  = (ap_uint<6>)(g8 >> 2);
+        pix16.range(4,0)   = (ap_uint<5>)(b8 >> 3);
+
+        // 与 HLS 侧的强制字节交换对应：先在 testbench 侧做一次交换，
+        // 这样 HLS 输入再交换一次后恢复为原始 pix16
+        ap_uint<16> pix16_swapped = (pix16.range(7,0), pix16.range(15,8));
+
+        if (p == 0) {
+            ddr_in_buf[word_idx].range(15, 0) = pix16_swapped;
+        } else {
+            ddr_in_buf[word_idx].range(31, 16) = pix16_swapped;
         }
     }
-    std::cout << "Input data packed." << std::endl;
+    std::cout << "Packed image into ddr_in_buf." << std::endl;
 
     // 5. 调用新版 HLS 顶层函数
     auto t0 = std::chrono::high_resolution_clock::now();
@@ -147,6 +154,24 @@ int main() {
     auto elapsed = std::chrono::duration_cast<std::chrono::milliseconds>(t1 - t0);
     std::cout << "Processing time: " << elapsed.count() << " ms\n";
 
+    // ------------------- 在步骤 5 之后插入 -------------------
+    std::cout << "[CSIM ENH] first 10 pixels (words): " << std::hex;
+    for (int i = 0; i < 10; i++) {
+        std::cout << "0x" << std::setw(8) << std::setfill('0') << (unsigned int)ddr_out_buf[i] << " ";
+        if (i == 4) std::cout << "\n[CSIM ENH] first 10 pixels (words): ";
+    }
+    std::cout << std::dec << std::endl;
+    // --------------------------------------------------------
+
+    // 自动对比：将 CSIM 第一个输出 word 与硬件日志期望值比较
+    unsigned int hw_expected = 0x56abf602u;
+    if ((unsigned int)ddr_out_buf[0] == hw_expected) {
+        std::cout << "SUCCESS: CSIM matches Hardware Log!" << std::endl;
+    } else {
+        std::cout << "STILL MISMATCH: CSIM 0x" << std::hex << (unsigned int)ddr_out_buf[0]
+                  << " vs HW 0x" << hw_expected << std::dec << std::endl;
+    }
+
     // 6. 将输出从 RGB565 解包回 RGB8 并保存到 enhanced_data
     std::vector<unsigned char> enhanced_data(width * height * 3);
     for (int i = 0; i < height; i++) {
@@ -156,9 +181,12 @@ int main() {
             ap_uint<32> w = ddr_out_buf[word_idx];
             ap_uint<16> raw16 = (pix_idx & 1) ? w.range(31, 16) : w.range(15, 0);
 
-            unsigned char r8 = (unsigned char)(((raw16 >> 11) & 0x1F) << 3);
-            unsigned char g8 = (unsigned char)(((raw16 >> 5) & 0x3F) << 2);
-            unsigned char b8 = (unsigned char)((raw16 & 0x1F) << 3);
+            // HLS 在写回前做了强制字节交换，这里把 16-bit 交换回原始顺序再解包
+            ap_uint<16> raw16_un = (raw16.range(7,0), raw16.range(15,8));
+
+            unsigned char r8 = (unsigned char)(((raw16_un >> 11) & 0x1F) << 3);
+            unsigned char g8 = (unsigned char)(((raw16_un >> 5) & 0x3F) << 2);
+            unsigned char b8 = (unsigned char)((raw16_un & 0x1F) << 3);
 
             int idx = pix_idx * 3;
             enhanced_data[idx]     = r8;
