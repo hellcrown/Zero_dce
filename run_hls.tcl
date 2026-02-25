@@ -73,7 +73,7 @@ csynth_design
 # cosim_design -trace_level all -ldflags "-L$opencv_lib -Wl,-rpath,$opencv_lib -lopencv_core -lopencv_imgproc -lopencv_imgcodecs" -argv "/home/mingya/zero_dce/images/4.png"
 
 # 导出IP核
-export_design -format ip_catalog
+# export_design -format ip_catalog
 
 # 退出Vitis HLS工具
 exit

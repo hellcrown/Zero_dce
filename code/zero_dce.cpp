@@ -149,7 +149,7 @@ static_assert(256 == (sizeof(tanh_table) / sizeof(tanh_table[0])), "tanh_table m
 
 inline enhance_t tanh_lut(fm_t x) {
 #pragma HLS INLINE
-    #pragma HLS BIND_STORAGE variable = tanh_table type = ram_2p impl = bram
+#pragma HLS BIND_STORAGE variable = tanh_table type = ram_2p impl = bram
     // Partition table to allow concurrent reads from unrolled loops
     // #pragma HLS ARRAY_PARTITION variable = tanh_table complete
 
@@ -163,27 +163,28 @@ inline enhance_t tanh_lut(fm_t x) {
 
     fm_t frac = pos - fm_t(idx);
     // read v0 and v1 from separate ROM copies to allow concurrent reads
-    enhance_t v0     = tanh_table[idx];
-    enhance_t v1     = tanh_table[idx + 1];
-    enhance_t diff   = v1 - v0;
-    
+    enhance_t v0   = tanh_table[idx];
+    enhance_t v1   = tanh_table[idx + 1];
+    enhance_t diff = v1 - v0;
+
     // Explicitly use DSP for multiplication to improve timing
     enhance_t product;
-#pragma HLS BIND_OP variable=product op=mul impl=dsp
+#pragma HLS BIND_OP variable = product op = mul impl = dsp
     product = diff * (enhance_t)frac;
-    
+
     enhance_t interp = v0 + product;
 
     return interp;
 }
 
 // ================= Downsampling Function =================
-void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height, int out_width, int height, int width) {
+void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height, int out_width, int height,
+                    int width) {
 #pragma HLS INLINE off
     // 引入行缓存，先进行整行突发读取，再从 BRAM 中采样，避免在 DDR 上随机读取
 
     // 假设 width 不超过 MAX_WIDTH
-    const int WORDS_PER_ROW = (MAX_WIDTH + 1) / 2; // 每个32-bit含2像素
+    const int   WORDS_PER_ROW = (MAX_WIDTH + 1) / 2;  // 每个32-bit含2像素
     ap_uint<32> row_buffer[WORDS_PER_ROW];
 #pragma HLS BIND_STORAGE variable = row_buffer type = ram_1p impl = bram
 
@@ -194,19 +195,20 @@ void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height
 
         // 整行突发读取到 BRAM（按32-bit word）
         int row_start_addr = (src_r * width) / 2;
-        int row_words = (width + 1) / 2; // 使用运行时 width，支持奇数宽度
+        int row_words      = (width + 1) / 2;  // 使用运行时 width，支持奇数宽度
         for (int w = 0; w < row_words; w++) {
-    #pragma HLS PIPELINE II=1
+#pragma HLS PIPELINE II = 1
             row_buffer[w] = in_img[row_start_addr + w];
         }
 
         // 从 BRAM 采样
         for (int j = 0; j < out_width; j++) {
-#pragma HLS PIPELINE II=3
-            int src_c = j * (width / out_width);
+#pragma HLS PIPELINE II = 3
+            int         src_c  = j * (width / out_width);
             ap_uint<32> word32 = row_buffer[src_c / 2];
             // Pixel 0 应位于低 16 位，先取出 raw，然后进行字节交换
-            ap_uint<16> pix16_raw = (src_c % 2 == 0) ? (ap_uint<16>)word32.range(15, 0) : (ap_uint<16>)word32.range(31, 16);
+            ap_uint<16> pix16_raw =
+                (src_c % 2 == 0) ? (ap_uint<16>)word32.range(15, 0) : (ap_uint<16>)word32.range(31, 16);
             // 字节交换
             ap_uint<16> pix16 = (pix16_raw.range(7, 0), pix16_raw.range(15, 8));
 
@@ -220,7 +222,7 @@ void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height
             ap_uint<128> w1 = 0;
             for (int c = 0; c < 8; c++) {
 #pragma HLS UNROLL factor = 1
-                fm_t v = (c == 0) ? r : (c == 1) ? g : (c == 2) ? b : fm_t(0);
+                fm_t v                        = (c == 0) ? r : (c == 1) ? g : (c == 2) ? b : fm_t(0);
                 w0.range(c * 16 + 15, c * 16) = fm_to_bits(v);
             }
             for (int c = 0; c < 8; c++) {
@@ -235,7 +237,8 @@ void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height
 }
 
 // Wrapper to align with DDR-first flow naming
-void downsample_to_ddr(const ap_uint<32>* in_img, mem_t* lowres_ddr, int height, int width, int out_height, int out_width) {
+void downsample_to_ddr(const ap_uint<32>* in_img, mem_t* lowres_ddr, int height, int width, int out_height,
+                       int out_width) {
 #pragma HLS INLINE off
     downsample_12x(in_img, lowres_ddr, out_height, out_width, height, width);
 }
@@ -244,7 +247,7 @@ void downsample_to_ddr(const ap_uint<32>* in_img, mem_t* lowres_ddr, int height,
 void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int low_w, int high_h, int high_w) {
 #pragma HLS INLINE off
 
-    const int CH = IMG_CHANNELS; // 3
+    const int CH = IMG_CHANNELS;  // 3
 
     // 行缓冲：存储 low-res 当前一行
     enhance_t line_buf[MAX_LOW_W][CH];
@@ -254,15 +257,15 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
     int scale_h = (high_h + low_h - 1) / low_h;
     int scale_w = (high_w + low_w - 1) / low_w;
 
-    int low_row = -1;
+    int low_row        = -1;
     int target_low_row = 0;
-    int row_cnt = 0;
+    int row_cnt        = 0;
 
     // --- 修改点 1: 定义写缓存变量 ---
     ap_uint<16> pack_cache[8];
-    #pragma HLS ARRAY_PARTITION variable=pack_cache complete
+#pragma HLS ARRAY_PARTITION variable = pack_cache complete
     int pack_cnt = 0;
-    int word_idx = 0; // DDR 的 128-bit 字地址索引
+    int word_idx = 0;  // DDR 的 128-bit 字地址索引
     // ----------------------------
 
     for (int hi = 0; hi < high_h; hi++) {
@@ -274,23 +277,23 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
             for (int c = 0; c < CH; c++) {
 #pragma HLS PIPELINE II = 1
                 for (int lw = 0; lw < low_w; lw++) {
-                    int src_idx = (low_row * low_w + lw) * CH + c;
+                    int src_idx     = (low_row * low_w + lw) * CH + c;
                     line_buf[lw][c] = read_mem_enhance(curve_buf_low, src_idx);
                 }
             }
         }
 
         int target_low_col = 0;
-        int col_cnt = 0;
+        int col_cnt        = 0;
 
         for (int hj = 0; hj < high_w; hj++) {
-// #pragma HLS PIPELINE II = 1
+            // #pragma HLS PIPELINE II = 1
             int safe_low_col = (target_low_col >= low_w) ? (low_w - 1) : target_low_col;
 
             for (int c = 0; c < CH; c++) {
 #pragma HLS UNROLL factor = 1
                 enhance_t v = line_buf[safe_low_col][c];
-                
+
                 // --- 修改点 2: 写入缓存而不是直接写 DDR ---
                 pack_cache[pack_cnt] = enhance_to_bits(v);
                 pack_cnt++;
@@ -301,7 +304,7 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
                     for (int k = 0; k < 8; k++) {
                         val_out.range(k * 16 + 15, k * 16) = pack_cache[k];
                     }
-                    curve_buf_high[word_idx] = val_out; // 纯写操作，无 Read
+                    curve_buf_high[word_idx] = val_out;  // 纯写操作，无 Read
                     word_idx++;
                     pack_cnt = 0;
                 }
@@ -466,97 +469,89 @@ void depthwise_3x3_ddr(mem_t* lowres_ddr, hls::stream<PixelFM16>& out, const fix
 #    define LINE_CH 16  // Constant 16 to avoid dynamic logic
 #endif
 
-// ================= Depthwise 3x3 Stream Optimized =================
-void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* weights,
-                          const fixed_t* bias, int height, int width, int channels) {
-// #pragma HLS INLINE off
+// ================= Depthwise 3x3 Stream (LineBuffer II=1 Template) =================
+template <int MAX_W, int CH>
+void depthwise_3x3_linebuffer(hls::stream<PixelFM_t<CH>>& in_stream, hls::stream<PixelFM_t<CH>>& out_stream,
+                              const fixed_t* weights, const fixed_t* bias, int height, int width, int active_channels) {
+#pragma HLS INLINE off
 
-    // Line Buffer: 存储 3 行数据以实现 3x3 窗口
-    // Optimization: Remove partition to avoid Muxes (uses BRAM block reads)
-    static PixelFM16 line_buf[3][LOW_TILE_W];
-// Use ram_2p to allow simultaneous read/write without arbitration logic overhead
+    // 1. Line Buffer and 3x3 Window
+    static PixelFM_t<CH> line_buf[2][MAX_W];
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_2p impl = bram
-    //    #pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 1
+#pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 1
 
-    int idx_top = 0, idx_mid = 1, idx_bot = 2;
+    PixelFM_t<CH> window[3][3];
+#pragma HLS ARRAY_PARTITION variable = window complete dim = 0
 
-    // 逐行处理
-    for (int y = 0; y < height + 1; y++) {
-        for (int x = 0; x < width; x++) {
-// Optimization: Disable pipeline completely to force resource sharing across x,y
-// This is the most aggressive area optimization (minimizes control logic and DSPs)
-#pragma HLS PIPELINE off
-            // 1. 读取新像素到 Line Buffer 的底行
-            if (y < height) {
-                PixelFM16 pin = in.read();
-                // Write entire structure at once (wide write)
-                line_buf[idx_bot][x] = pin;
-            } else {
-                // 最后一行填充 0
-                PixelFM16 zero_p;
-                for (int c = 0; c < 16; c++) zero_p.ch[c] = fm_t(0);
-                line_buf[idx_bot][x] = zero_p;
+    // 2. Core pipeline over pixels (with one extra row/col to flush)
+    for (int r = 0; r < height + 1; r++) {
+        for (int c = 0; c < width + 1; c++) {
+            // #pragma HLS PIPELINE II
+
+            // A. shift window left
+            for (int ch = 0; ch < CH; ch++) {
+#pragma HLS UNROLL factor = 2
+                for (int i = 0; i < 3; i++) {
+                    window[i][0].ch[ch] = window[i][1].ch[ch];
+                    window[i][1].ch[ch] = window[i][2].ch[ch];
+                }
             }
 
-            // 2. 当有足够行数时开始产生输出 (从 y=1 开始)
-            if (y >= 1) {
-                PixelFM16 outp;
+            // B. read new pixel (or zero pad)
+            PixelFM_t<CH> new_pixel;
+            if (r < height && c < width) {
+                new_pixel = in_stream.read();
+            } else {
+                for (int ch = 0; ch < CH; ch++) new_pixel.ch[ch] = fm_t(0);
+            }
 
-                // 对每个通道进行计算
-                for (int c = 0; c < 16; c++) {
-                    // Turn off pipelining again to ensure serial execution
-#pragma HLS PIPELINE off
+            PixelFM_t<CH> top_pixel = (r > 1 && c < width) ? line_buf[0][c] : PixelFM_t<CH>{0};
+            PixelFM_t<CH> mid_pixel = (r > 0 && c < width) ? line_buf[1][c] : PixelFM_t<CH>{0};
 
-                    fm_t acc    = (c < channels) ? (fm_t)bias[c] : fm_t(0);
-                    int  w_base = c * 9;
+            if (c < width) {
+                line_buf[0][c] = mid_pixel;
+                line_buf[1][c] = new_pixel;
+            }
 
-                    if (c < channels) {
-                        // 使用嵌套循环强制串行化 3x3 卷积
-                        // 这样只会消耗 1 个乘法器逻辑，极大降低 LUT
-                        for (int ky = 0; ky < 3; ky++) {
-                            for (int kx = 0; kx < 3; kx++) {
-#pragma HLS PIPELINE off
-                                int cur_y_idx;
-                                // Use switch/if with constant indices to help generic logic opt
-                                if (ky == 0)
-                                    cur_y_idx = idx_top;
-                                else if (ky == 1)
-                                    cur_y_idx = idx_mid;
-                                else
-                                    cur_y_idx = idx_bot;
+            for (int ch = 0; ch < CH; ch++) {
+#pragma HLS UNROLL factor = 2
+                window[0][2].ch[ch] = top_pixel.ch[ch];
+                window[1][2].ch[ch] = mid_pixel.ch[ch];
+                window[2][2].ch[ch] = new_pixel.ch[ch];
+            }
 
-                                int  cur_x_idx = x + kx - 1;
-                                fm_t val;
+            // C. compute when center is valid
+            if (r >= 1 && c >= 1) {
+                PixelFM_t<CH> out_pixel;
 
-                                // 边界处理
-                                if (cur_x_idx >= 0 && cur_x_idx < width) {
-                                    // Read wide word then extract channel
-                                    val = line_buf[cur_y_idx][cur_x_idx].ch[c];
-                                } else {
-                                    val = fm_t(0);
-                                }
+                for (int ch = 0; ch < CH; ch++) {
+#pragma HLS UNROLL factor = 2
+                    if (ch < active_channels) {
+                        fm_t acc    = (fm_t)bias[ch];
+                        int  w_base = ch * 9;
 
-                                fixed_t w = weights[w_base + ky * 3 + kx];
-                                // Remove conditional check to simplify control flow
-                                fm_t prod = val * (fm_t)w;
-                                acc += prod;
+                        for (int wy = 0; wy < 3; wy++) {
+                            for (int wx = 0; wx < 3; wx++) {
+                                fm_t val = window[wy][wx].ch[ch];
+                                fm_t w   = (fm_t)weights[w_base + wy * 3 + wx];
+                                acc += val * w;
                             }
                         }
-                        outp.ch[c] = relu(acc);
+                        out_pixel.ch[ch] = (acc > fm_t(0)) ? acc : fm_t(0);
                     } else {
-                        outp.ch[c] = fm_t(0);
+                        out_pixel.ch[ch] = fm_t(0);
                     }
                 }
-                out.write(outp);
+                out_stream.write(out_pixel);
             }
         }
-
-        // 3. 轮转 Line Buffer 指针 (行滑动窗口)
-        int temp = idx_top;
-        idx_top  = idx_mid;
-        idx_mid  = idx_bot;
-        idx_bot  = temp;
     }
+}
+
+// Thin wrapper to keep legacy signature and instantiate template with compile-time sizes
+void depthwise_3x3_stream(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, const fixed_t* weights,
+                          const fixed_t* bias, int height, int width, int channels) {
+    depthwise_3x3_linebuffer<LOW_TILE_W, 16>(in, out, weights, bias, height, width, channels);
 }
 
 // ================= Pointwise 1x1 Convolution =================
@@ -749,7 +744,7 @@ void activation_and_pack(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out
                          bool apply_relu) {
 #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II 
+#pragma HLS PIPELINE II
         PixelFM16 p = in.read();
 
         if (apply_relu) {
@@ -799,13 +794,13 @@ void fused_conv_block(hls::stream<PixelFM16>& in, hls::stream<PixelFM16>& out, c
 // #pragma HLS INLINE off
 #pragma HLS DATAFLOW
 
-    hls::stream<PixelFM16> temp_s1;
-#pragma HLS STREAM variable = temp_s1 depth = 16
-#pragma HLS BIND_STORAGE variable = temp_s1 type = fifo impl = srl
+    hls::stream<PixelFM16> temp_s1("dw_to_pw_stream");
+#pragma HLS STREAM variable = temp_s1 depth = 4
+#pragma HLS BIND_STORAGE variable = temp_s1 type = fifo impl = bram
 
-    hls::stream<PixelFM16> temp_s2;
-#pragma HLS STREAM variable = temp_s2 depth = 16
-#pragma HLS BIND_STORAGE variable = temp_s2 type = fifo impl = srl
+    hls::stream<PixelFM16> temp_s2("pw_to_act_stream");
+#pragma HLS STREAM variable = temp_s2 depth = 4
+#pragma HLS BIND_STORAGE variable = temp_s2 type = fifo impl = bram
 
     depthwise_3x3_stream(in, temp_s1, dw_weights, dw_bias, height, width, in_ch);
     pointwise_1x1_stream(temp_s1, temp_s2, pw_weights, pw_bias, in_ch, out_ch, height, width);
@@ -856,13 +851,13 @@ void curve_to_buf(hls::stream<PixelFM16>& s_curve_pw, mem_t* curve_buf, int npix
 // Pack helper: only does bit packing (no math), writes 128-bit words to stream
 void pack_16_to_128(hls::stream<enhance_t>& in_str, hls::stream<ap_uint<128>>& out_str, int total_elements) {
     ap_uint<128> tmp_word = 0;
-    int pack_idx = 0;
+    int          pack_idx = 0;
 
     for (int i = 0; i < total_elements; i++) {
 #pragma HLS PIPELINE II = 1
-        enhance_t v = in_str.read();
-        ap_uint<16> b = enhance_to_bits(v);
-        int offset = pack_idx * 16;
+        enhance_t   v                       = in_str.read();
+        ap_uint<16> b                       = enhance_to_bits(v);
+        int         offset                  = pack_idx * 16;
         tmp_word.range(offset + 15, offset) = b;
 
         pack_idx++;
@@ -879,25 +874,26 @@ void write_128_stream_to_ddr(hls::stream<ap_uint<128>>& in_str, mem_t* curve_buf
     for (int w = 0; w < num_words; w++) {
 #pragma HLS PIPELINE II = 1
         ap_uint<128> word = in_str.read();
-        curve_buf[w] = word;
+        curve_buf[w]      = word;
     }
 }
 
 void input_to_img_buf(const ap_uint<32>* in_img, fm_t* img_buf, int height, int width) {
 #pragma HLS INLINE off
-    int npix = height * width;
-    int total_words = (npix + 1) / 2; // 每个32-bit包含最多2个像素
-    int buf_ptr = 0;
-    Loop_Burst_Read: for (int w = 0; w < total_words; w++) {
+    int npix        = height * width;
+    int total_words = (npix + 1) / 2;  // 每个32-bit包含最多2个像素
+    int buf_ptr     = 0;
+Loop_Burst_Read:
+    for (int w = 0; w < total_words; w++) {
         ap_uint<32> data = in_img[w];
 
         // ================== 新增调试打印 ==================
 #ifndef __SYNTHESIS__
-        if (w < 2) { // 只打印前 2 个 Word 进行观察
+        if (w < 2) {  // 只打印前 2 个 Word 进行观察
             printf("\n[DEBUG HLS] Reading Word %d: 0x%08X\n", w, (unsigned int)data);
         }
 #endif
-// ================================================
+        // ================================================
         for (int p = 0; p < 2; p++) {
             int pix_idx = w * 2 + p;
             if (pix_idx >= npix) break;
@@ -915,15 +911,12 @@ void input_to_img_buf(const ap_uint<32>* in_img, fm_t* img_buf, int height, int 
 // ================== 新增解析结果打印 ==================
 #ifndef __SYNTHESIS__
             if (w < 2) {
-                printf("  -> Pixel %d (pix16: 0x%04X): R_raw=%d, G_raw=%d, B_raw=%d (Float: R=%.2f, G=%.2f, B=%.2f)\n", 
-                       p, (unsigned int)pix16, 
-                       (int)((pix16 >> 11) & 0x1F), 
-                       (int)((pix16 >> 5) & 0x3F), 
-                       (int)(pix16 & 0x1F), 
-                       (float)r, (float)g, (float)b);
+                printf("  -> Pixel %d (pix16: 0x%04X): R_raw=%d, G_raw=%d, B_raw=%d (Float: R=%.2f, G=%.2f, B=%.2f)\n",
+                       p, (unsigned int)pix16, (int)((pix16 >> 11) & 0x1F), (int)((pix16 >> 5) & 0x3F),
+                       (int)(pix16 & 0x1F), (float)r, (float)g, (float)b);
             }
 #endif
-// ================================================
+            // ================================================
             img_buf[buf_ptr++] = r;
             img_buf[buf_ptr++] = g;
             img_buf[buf_ptr++] = b;
@@ -933,14 +926,14 @@ void input_to_img_buf(const ap_uint<32>* in_img, fm_t* img_buf, int height, int 
 
 void output_from_buf(fm_t* img_buf, ap_uint<32>* out_img, int height, int width) {
 #pragma HLS INLINE off
-    int npix = height * width;
+    int         npix = height * width;
     ap_uint<16> pix_pair[2];
 #pragma HLS ARRAY_PARTITION variable = pix_pair complete
     int pair_cnt = 0;
-    int out_ptr = 0;
+    int out_ptr  = 0;
 
     for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II=3
+#pragma HLS PIPELINE II = 3
         // 读取增强后值（存储在 fm_t 数组中）
         enhance_t r_e = img_buf[i * 3 + 0];
         enhance_t g_e = img_buf[i * 3 + 1];
@@ -951,11 +944,10 @@ void output_from_buf(fm_t* img_buf, ap_uint<32>* out_img, int height, int width)
         enhance_t g_c = (g_e < enhance_t(0)) ? enhance_t(0) : ((g_e > enhance_t(1)) ? enhance_t(1) : g_e);
         enhance_t b_c = (b_e < enhance_t(0)) ? enhance_t(0) : ((b_e > enhance_t(1)) ? enhance_t(1) : b_e);
 
-
-        ap_uint<16> pix16 = 0;
-        pix16.range(15,11) = (ap_uint<5>)((r_c * enhance_t(31.0) + enhance_t(0.5)).to_int());
-        pix16.range(10,5)  = (ap_uint<6>)((g_c * enhance_t(63.0) + enhance_t(0.5)).to_int());
-        pix16.range(4,0)   = (ap_uint<5>)((b_c * enhance_t(31.0) + enhance_t(0.5)).to_int());
+        ap_uint<16> pix16   = 0;
+        pix16.range(15, 11) = (ap_uint<5>)((r_c * enhance_t(31.0) + enhance_t(0.5)).to_int());
+        pix16.range(10, 5)  = (ap_uint<6>)((g_c * enhance_t(63.0) + enhance_t(0.5)).to_int());
+        pix16.range(4, 0)   = (ap_uint<5>)((b_c * enhance_t(31.0) + enhance_t(0.5)).to_int());
 
         // 在写回 DDR 之前强制字节交换，恢复到板卡可识别的字节序
         pix_pair[pair_cnt++] = (pix16.range(7, 0), pix16.range(15, 8));
@@ -963,16 +955,16 @@ void output_from_buf(fm_t* img_buf, ap_uint<32>* out_img, int height, int width)
         if (pair_cnt == 2) {
             // 修正：Pixel 0 放在低 16 位，Pixel 1 放在高 16 位
             ap_uint<32> word32 = ((ap_uint<32>)pix_pair[1] << 16) | (ap_uint<32>)pix_pair[0];
-            out_img[out_ptr++] = word32; // 连续 Burst 写
-            pair_cnt = 0;
+            out_img[out_ptr++] = word32;  // 连续 Burst 写
+            pair_cnt           = 0;
         }
     }
 
     // Flush 单数像素
     if (pair_cnt == 1) {
-        ap_uint<32> word32 = 0;
-        word32.range(15,0) = pix_pair[0];
-        out_img[out_ptr++] = word32;
+        ap_uint<32> word32  = 0;
+        word32.range(15, 0) = pix_pair[0];
+        out_img[out_ptr++]  = word32;
     }
 }
 
@@ -983,16 +975,16 @@ void output_from_buf(fm_t* img_buf, ap_uint<32>* out_img, int height, int width)
 void read_mem_to_stream(const mem_t* in_img, hls::stream<PixelFM3>& out_str, int height, int width) {
     int npix = height * width;
     for (int i = 0; i < (npix + 3) / 4; i++) {
-        #pragma HLS PIPELINE II=4
+#pragma HLS PIPELINE II = 4
         mem_t val = in_img[i];
         for (int j = 0; j < 4; j++) {
             if (i * 4 + j < npix) {
                 ap_uint<32> pixel32 = val.range(j * 32 + 31, j * 32);
-                PixelFM3 p;
+                PixelFM3    p;
                 // OV5640 / VDMA 小端：LSB = R, 中位 = G, MSB = B
-                p.ch[0] = (fm_t)((ap_uint<8>)pixel32.range(7, 0)) / fm_t(255.0);   // R
-                p.ch[1] = (fm_t)((ap_uint<8>)pixel32.range(15, 8)) / fm_t(255.0);  // G
-                p.ch[2] = (fm_t)((ap_uint<8>)pixel32.range(23, 16)) / fm_t(255.0); // B
+                p.ch[0] = (fm_t)((ap_uint<8>)pixel32.range(7, 0)) / fm_t(255.0);    // R
+                p.ch[1] = (fm_t)((ap_uint<8>)pixel32.range(15, 8)) / fm_t(255.0);   // G
+                p.ch[2] = (fm_t)((ap_uint<8>)pixel32.range(23, 16)) / fm_t(255.0);  // B
                 out_str.write(p);
             }
         }
@@ -1001,7 +993,7 @@ void read_mem_to_stream(const mem_t* in_img, hls::stream<PixelFM3>& out_str, int
 
 // 原始接口：读取内存到流（packed 16-channel per pixel）-> Stream
 void read_mem_to_stream(const mem_t* in_ddr, hls::stream<PixelFM16>& out, int npix) {
-// #pragma HLS INLINE off
+    // #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
 #pragma HLS PIPELINE II
         ap_uint<128> w0 = in_ddr[i * 2];
@@ -1052,17 +1044,17 @@ void read_add_mems_to_stream(const mem_t* m1, const mem_t* m2, hls::stream<Pixel
 void write_stream_to_mem(hls::stream<PixelFM3>& in_str, mem_t* out_img, int height, int width) {
     int npix = height * width;
     for (int i = 0; i < (npix + 3) / 4; i++) {
-        #pragma HLS PIPELINE II=4
+#pragma HLS PIPELINE II = 4
         mem_t val = 0;
         for (int j = 0; j < 4; j++) {
             if (i * 4 + j < npix) {
-                PixelFM3 p = in_str.read();
+                PixelFM3    p       = in_str.read();
                 ap_uint<32> pixel32 = 0;
                 // Pack in same small-endian order: bits[7:0]=R, [15:8]=G, [23:16]=B
-                pixel32.range(7, 0)   = (ap_uint<8>)(p.ch[0] * fm_t(255.0)); // R
-                pixel32.range(15, 8)  = (ap_uint<8>)(p.ch[1] * fm_t(255.0)); // G
-                pixel32.range(23, 16) = (ap_uint<8>)(p.ch[2] * fm_t(255.0)); // B
-                pixel32.range(31, 24) = 0xFF; // Alpha/Reserved
+                pixel32.range(7, 0)            = (ap_uint<8>)(p.ch[0] * fm_t(255.0));  // R
+                pixel32.range(15, 8)           = (ap_uint<8>)(p.ch[1] * fm_t(255.0));  // G
+                pixel32.range(23, 16)          = (ap_uint<8>)(p.ch[2] * fm_t(255.0));  // B
+                pixel32.range(31, 24)          = 0xFF;                                 // Alpha/Reserved
                 val.range(j * 32 + 31, j * 32) = pixel32;
             }
         }
@@ -1104,8 +1096,9 @@ void concat_op(hls::stream<PixelFM16>& s1, hls::stream<PixelFM16>& s2, hls::stre
 }
 
 // Wrapper for standard layer: DDR -> Conv -> DDR
-void run_layer_ddr_to_ddr(const mem_t* in_ddr, mem_t* out_ddr, const fixed_t* dw_w, const fixed_t* dw_b, const fixed_t* pw_w,
-                          const fixed_t* pw_b, int in_ch, int out_ch, int height, int width, bool apply_relu) {
+void run_layer_ddr_to_ddr(const mem_t* in_ddr, mem_t* out_ddr, const fixed_t* dw_w, const fixed_t* dw_b,
+                          const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch, int height, int width,
+                          bool apply_relu) {
 #pragma HLS INLINE off
 #pragma HLS DATAFLOW
 
@@ -1128,8 +1121,9 @@ void run_layer_ddr_to_ddr(const mem_t* in_ddr, mem_t* out_ddr, const fixed_t* dw
     write_and_store_ddr(s_comp, s_dummy, out_ddr, npix, true, false);
 }
 
-void run_layer_ddr_to_ddr_hidden(mem_t* mem_base, int in_off, int out_off, const fixed_t* dw_w, const fixed_t* dw_b, const fixed_t* pw_w,
-                          const fixed_t* pw_b, int in_ch, int out_ch, int height, int width, bool apply_relu) {
+void run_layer_ddr_to_ddr_hidden(mem_t* mem_base, int in_off, int out_off, const fixed_t* dw_w, const fixed_t* dw_b,
+                                 const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch, int height, int width,
+                                 bool apply_relu) {
 #pragma HLS INLINE off
 #pragma HLS DATAFLOW
 
@@ -1153,9 +1147,9 @@ void run_layer_ddr_to_ddr_hidden(mem_t* mem_base, int in_off, int out_off, const
 }
 
 // Wrapper for Skip Connection Layer: (Main + Skip) -> Conv -> DDR
-void run_concat_layer_ddr(mem_t* mem_base, int main_off, int skip_off, int out_off, const fixed_t* dw_w, const fixed_t* dw_b,
-                          const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch, int height, int width,
-                          bool apply_relu) {
+void run_concat_layer_ddr(mem_t* mem_base, int main_off, int skip_off, int out_off, const fixed_t* dw_w,
+                          const fixed_t* dw_b, const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch,
+                          int height, int width, bool apply_relu) {
 #pragma HLS INLINE off
 #pragma HLS DATAFLOW
 
@@ -1179,8 +1173,9 @@ void run_concat_layer_ddr(mem_t* mem_base, int main_off, int skip_off, int out_o
 }
 
 // Wrapper for Final Curve Layer: (Main + Skip) -> Conv -> CurveToBuf -> DDR
-void run_curve_layer_ddr(const mem_t* main_ddr, const mem_t* skip_ddr, mem_t* out_ddr, const fixed_t* dw_w, const fixed_t* dw_b,
-                         const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch, int height, int width) {
+void run_curve_layer_ddr(const mem_t* main_ddr, const mem_t* skip_ddr, mem_t* out_ddr, const fixed_t* dw_w,
+                         const fixed_t* dw_b, const fixed_t* pw_w, const fixed_t* pw_b, int in_ch, int out_ch,
+                         int height, int width) {
 #pragma HLS INLINE off
 #pragma HLS DATAFLOW
 
@@ -1201,8 +1196,8 @@ void run_curve_layer_ddr(const mem_t* main_ddr, const mem_t* skip_ddr, mem_t* ou
 }
 
 // Wrapper for Upsample + Enhance + Output
-void upsample_and_enhance(mem_t* curve_low, mem_t* curve_high, fm_t* img_buf, ap_uint<32>* in_img,
-                          ap_uint<32>* out_img, int low_h, int low_w, int high_h, int high_w) {
+void upsample_and_enhance(mem_t* curve_low, mem_t* curve_high, fm_t* img_buf, ap_uint<32>* in_img, ap_uint<32>* out_img,
+                          int low_h, int low_w, int high_h, int high_w) {
 #pragma HLS INLINE off
     int high_npix = high_h * high_w;
 
@@ -1227,15 +1222,15 @@ static void calc_low_dims(int height, int width, int& low_height, int& low_width
 }
 
 // ================= Top-Level Function =================
-void                             zero_dce_accel(ap_uint<32>* in_img,   // input image
-                                                ap_uint<32>* out_img,  // output enhanced image
-                                                // DDR buffers (must be allocated in PS and their base addrs passed in)
-                                                mem_t* lowres_ddr,          // packed: 8 x 16-bit per 128-bit word
-                                                mem_t* feature_maps,        // storage for x1..x6
-                                                mem_t* curve_buf_low_ddr,   // packed enhance_t
-                                                mem_t* curve_buf_high_ddr,  // packed enhance_t
-                                                fm_t* img_buf_ddr,         // packed enhance_t (fm_t elements)
-                                                int height, int width) {
+void                            zero_dce_accel(ap_uint<32>* in_img,   // input image
+                                               ap_uint<32>* out_img,  // output enhanced image
+                                               // DDR buffers (must be allocated in PS and their base addrs passed in)
+                                               mem_t* lowres_ddr,          // packed: 8 x 16-bit per 128-bit word
+                                               mem_t* feature_maps,        // storage for x1..x6
+                                               mem_t* curve_buf_low_ddr,   // packed enhance_t
+                                               mem_t* curve_buf_high_ddr,  // packed enhance_t
+                                               fm_t*  img_buf_ddr,         // packed enhance_t (fm_t elements)
+                                               int height, int width) {
 #pragma HLS INTERFACE s_axilite port = return bundle = control
 
 #pragma HLS INTERFACE s_axilite port = height bundle = control
@@ -1250,7 +1245,7 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
 #pragma HLS INTERFACE m_axi port = lowres_ddr offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOW
 #pragma HLS INTERFACE s_axilite port = lowres_ddr bundle = control
 
-#pragma HLS INTERFACE m_axi port = feature_maps offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOW*6
+#pragma HLS INTERFACE m_axi port = feature_maps offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOW * 6
 #pragma HLS INTERFACE s_axilite port = feature_maps bundle = control
 
 #pragma HLS INTERFACE m_axi port = curve_buf_low_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_CURVE_LOW
@@ -1259,7 +1254,8 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
 #pragma HLS INTERFACE m_axi port = curve_buf_high_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_HIGH
 #pragma HLS INTERFACE s_axilite port = curve_buf_high_ddr bundle = control
 
-#pragma HLS INTERFACE m_axi port = img_buf_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_HIGH max_widen_bitwidth=128
+#pragma HLS INTERFACE m_axi port = img_buf_ddr offset = slave bundle                            = gmem2 depth = \
+    SAFE_DEPTH_HIGH                                                          max_widen_bitwidth = 128
 #pragma HLS INTERFACE s_axilite port = img_buf_ddr bundle = control
 
     // Defined offsets
@@ -1270,9 +1266,9 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
     mem_t* x5_store_ddr = feature_maps + 4 * SAFE_DEPTH_LOW;
     mem_t* x6_store_ddr = feature_maps + 5 * SAFE_DEPTH_LOW;
 
-// 强制资源复用 - REMOVED for Timing Optimization
+    // 强制资源复用 - REMOVED for Timing Optimization
     // #pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr limit = 1
-    #pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr_hidden limit = 1
+#pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr_hidden limit = 1
     // #pragma HLS ALLOCATION function instances = run_concat_layer_ddr limit = 1
     // #pragma HLS ALLOCATION function instances = run_curve_layer_ddr limit = 1
     // #pragma HLS ALLOCATION function instances = depthwise_3x3_stream limit = 1
@@ -1295,29 +1291,28 @@ void                             zero_dce_accel(ap_uint<32>* in_img,   // input 
                              e_conv1_point_b, IMG_CHANNELS, NUM_FILTERS, low_height, low_width, true);
 
         // Layer 2
-        run_layer_ddr_to_ddr_hidden(feature_maps, 0, SAFE_DEPTH_LOW, 
-                                    e_conv2_depth_w, e_conv2_depth_b, e_conv2_point_w, e_conv2_point_b,
-                                    NUM_FILTERS, NUM_FILTERS, low_height, low_width, true);
+        run_layer_ddr_to_ddr_hidden(feature_maps, 0, SAFE_DEPTH_LOW, e_conv2_depth_w, e_conv2_depth_b, e_conv2_point_w,
+                                    e_conv2_point_b, NUM_FILTERS, NUM_FILTERS, low_height, low_width, true);
         // Layer 3
-        run_layer_ddr_to_ddr_hidden(feature_maps, SAFE_DEPTH_LOW, 2*SAFE_DEPTH_LOW, 
-                                    e_conv3_depth_w, e_conv3_depth_b, e_conv3_point_w, e_conv3_point_b,
-                                    NUM_FILTERS, NUM_FILTERS, low_height, low_width, true);
+        run_layer_ddr_to_ddr_hidden(feature_maps, SAFE_DEPTH_LOW, 2 * SAFE_DEPTH_LOW, e_conv3_depth_w, e_conv3_depth_b,
+                                    e_conv3_point_w, e_conv3_point_b, NUM_FILTERS, NUM_FILTERS, low_height, low_width,
+                                    true);
         // Layer 4
-        run_layer_ddr_to_ddr_hidden(feature_maps, 2*SAFE_DEPTH_LOW, 3*SAFE_DEPTH_LOW, 
-                                    e_conv4_depth_w, e_conv4_depth_b, e_conv4_point_w, e_conv4_point_b,
-                                    NUM_FILTERS, NUM_FILTERS, low_height, low_width, true);
+        run_layer_ddr_to_ddr_hidden(feature_maps, 2 * SAFE_DEPTH_LOW, 3 * SAFE_DEPTH_LOW, e_conv4_depth_w,
+                                    e_conv4_depth_b, e_conv4_point_w, e_conv4_point_b, NUM_FILTERS, NUM_FILTERS,
+                                    low_height, low_width, true);
 
         // Layer 5 (Decoder 1)
         // main=x4 (3*off), skip=x3 (2*off), out=x5 (4*off)
-        run_concat_layer_ddr(feature_maps, 3*SAFE_DEPTH_LOW, 2*SAFE_DEPTH_LOW, 4*SAFE_DEPTH_LOW,
-                             e_conv5_depth_w, e_conv5_depth_b, e_conv5_point_w, e_conv5_point_b,
-                             NUM_FILTERS, NUM_FILTERS, low_height, low_width, true);
-                             
+        run_concat_layer_ddr(feature_maps, 3 * SAFE_DEPTH_LOW, 2 * SAFE_DEPTH_LOW, 4 * SAFE_DEPTH_LOW, e_conv5_depth_w,
+                             e_conv5_depth_b, e_conv5_point_w, e_conv5_point_b, NUM_FILTERS, NUM_FILTERS, low_height,
+                             low_width, true);
+
         // Layer 6 (Decoder 2)
         // main=x5 (4*off), skip=x2 (1*off), out=x6 (5*off)
-        run_concat_layer_ddr(feature_maps, 4*SAFE_DEPTH_LOW, 1*SAFE_DEPTH_LOW, 5*SAFE_DEPTH_LOW,
-                             e_conv6_depth_w, e_conv6_depth_b, e_conv6_point_w, e_conv6_point_b,
-                             NUM_FILTERS, NUM_FILTERS, low_height, low_width, true);
+        run_concat_layer_ddr(feature_maps, 4 * SAFE_DEPTH_LOW, 1 * SAFE_DEPTH_LOW, 5 * SAFE_DEPTH_LOW, e_conv6_depth_w,
+                             e_conv6_depth_b, e_conv6_point_w, e_conv6_point_b, NUM_FILTERS, NUM_FILTERS, low_height,
+                             low_width, true);
 
         // Final Curve Layer
         run_curve_layer_ddr(x6_store_ddr, x1_store_ddr, curve_buf_low_ddr, e_conv7_depth_w, e_conv7_depth_b,
