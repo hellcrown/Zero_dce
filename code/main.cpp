@@ -67,7 +67,7 @@ int main() {
               << ms.count();
 
     // --- 路径配置 (保持与您的要求一致) ---
-    std::string input_filename = "/home/mingya/zero_dce/images/1.png";
+    std::string input_filename = "/home/mingya/zero_dce/images/4.png";
     std::string output_dir     = "/home/mingya/zero_dce/images/output/";
     if (!directory_exists(output_dir)) {
         create_directory(output_dir);
@@ -105,7 +105,10 @@ int main() {
     mem_t* feature_maps       = new mem_t[DEPTH_LOWRES * 6];
     mem_t* curve_buf_low_ddr  = new mem_t[DEPTH_CURVE_LOW];
     mem_t* curve_buf_high_ddr = new mem_t[DEPTH_HIGHRES];
-    fm_t* img_buf_ddr        = new fm_t[DEPTH_HIGHRES];
+    // img_buf_ddr stores per-channel fm_t elements (height*width*channels),
+    // so allocate by element count, not by mem_t words (DEPTH_HIGHRES).
+    size_t max_fm_elements = (size_t)MAX_HEIGHT * (size_t)MAX_WIDTH * (size_t)IMG_CHANNELS;
+    fm_t* img_buf_ddr        = new fm_t[max_fm_elements];
 
     std::cout << "Buffers allocated." << std::endl;
 

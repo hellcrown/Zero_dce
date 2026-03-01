@@ -1,31 +1,16 @@
-# ZERO_DCE
-## 关于 fm_t 和 enhance_t 的位宽
-这个图片是<16,8>位宽 ![16,18图片](./images/output/enhanced_5_20260103_105825_079.png)
+# 基于zynq7020的卷积神经网络图像增强加速器
 
-这个图片是<18,10>位宽 ![18,10图片](./images/output/enhanced_5_20260103_112616_470.png)
+## 吐槽
+本人能力有限，靠自己摸索出来的一条道路，中间有很多瑕疵我自己心里也清楚。各位可以自行修正或联系作者 `b52228733@gmail.com`
 
-这个图片是<16,10>位宽 ![16,10图片](./images/output/enhanced_5_20260103_113228_057.png)
+作者在毕设时期选择了这个课题，苦于毫无经验，便在AI的建议下，搜索轻量级的图像增强网络。最终选择了（其实是瞎选的）zero_dce作为网络。~~现在看来当时的AI真的是太不靠谱了~~
 
-## HLS 优化说明
+ZERO_DCE是零参数的图像增强网络，基于深度卷积网络，在图像增强方面表现优秀。我在pytorch上将其复现后，曾经尝试过将其完全体部署在7020上（也是AI的破点子），仿真后发现资源占用达到了惊人的3000%左右。不过当时我没有添加DDR的代码，也就是说所有的图像数据都在BRAM里跑。但是经过多次尝试，我决定将DDR添加到代码中，并尝试将其部署在7020上。于是就有了现在这个项目。
 
-- 减少 BRAM：`depthwise_3x3_stream` 将 `line_buf[3][MAX_LOW_W][MAX_CHANNELS]` 重塑为 1D `fm_t line_buf[3*MAX_LOW_W*MAX_CHANNELS]`，并使用线性索引访问，结合 `#pragma HLS ARRAY_RESHAPE variable=line_buf cyclic factor=4 dim=1` 进行银行化；综合报告预期单模块 BRAM 从约 60 降到约 30。
-- 提高并行度：在深度卷积外层 `x` 循环增加 `#pragma HLS PIPELINE II=4`，并对通道循环按 4 并行展开（`UNROLL factor=4`）。
-- Pointwise 1x1 优化：将输出通道循环按 8 并行展开，`p.ch` 与 `o.ch` 进行 `block factor=8` 的分区，并在像素循环与内层 `ic` 循环使用 `#pragma HLS PIPELINE II=1` 以降低 II（报告目标接近 ~4）。
-- 这些改动在 [code/zero_dce.cpp](code/zero_dce.cpp) 与 [code/zero_dce_classic_version.cpp](code/zero_dce_classic_version.cpp) 中保持一致，便于对比与回退。
+我剪枝了权重中的一些数据，并人为地忽略掉一些层，例如`NUM_FILTERS`和`MAX_CHANNELS`这两个参数以前都是64的，但是在我修改过程中，发现改成16最终结果也可以接受。由于我急着完成毕设（不想去学校），便采用了这种方式，导致图像偏黄。
 
-## 运行 HLS（Vitis HLS）
-
-在安装好 Vitis HLS 的环境下，执行：
-
-```
-vitis_hls -f run_hls.tcl
-```
-
-脚本会自动进行 `csim_design` 和 `csynth_design`，并链接 OpenCV（路径配置见 `run_hls.tcl`）。若设备/版本不同，请调整 `set_part` 与 OpenCV 路径。
-
-这个图片是<16,6>位宽 ![16,6图片](./images/output/enhanced_5_20260103_113445_146.png)
-
-这个图片是<12,6>位宽 ![12,6图片](images/output/enhanced_5_20260103_114440_046.png)
-
-## 2026-01-03 12:17:36 更新
-使用tanh表来生成增强后图片 ![tanh表](images/output/enhanced_5_20260103_121553_653.png)
+## 使用说明
+1. 确保你的Linux系统已经安装好Vitis HLS。
+2. 进入运行环境，检查[`main.cpp`](./code/main.cpp)，将其中我的路径改为你的对应的路径。
+3. 运行[`run_hls.tcl`](run_hls.tcl)，等待运行完成。（我的main.cpp是经过一系列修改的，目前只支持1.png的仿真，我也懒得改了）
+4. 打开[vitis_hls.log](./vitis_hls.log)阅读日志确认无误。

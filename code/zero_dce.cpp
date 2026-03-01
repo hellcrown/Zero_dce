@@ -246,10 +246,7 @@ void downsample_to_ddr(const ap_uint<32>* in_img, mem_t* lowres_ddr, int height,
 // ================= Upsampling Function =================
 void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_h, int low_w, int high_h, int high_w) {
 #pragma HLS INLINE off
-
-    const int CH = IMG_CHANNELS;  // 3
-
-    // 行缓冲：存储 low-res 当前一行
+    const int CH = 3;
     enhance_t line_buf[MAX_LOW_W][CH];
 #pragma HLS BIND_STORAGE variable = line_buf type = ram_1p impl = bram
 #pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 2
@@ -257,82 +254,28 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
     int scale_h = (high_h + low_h - 1) / low_h;
     int scale_w = (high_w + low_w - 1) / low_w;
 
-    int low_row        = -1;
-    int target_low_row = 0;
-    int row_cnt        = 0;
-
-    // --- 修改点 1: 定义写缓存变量 ---
-    ap_uint<16> pack_cache[8];
-#pragma HLS ARRAY_PARTITION variable = pack_cache complete
-    int pack_cnt = 0;
-    int word_idx = 0;  // DDR 的 128-bit 字地址索引
-    // ----------------------------
-
+    int low_row = -1;
     for (int hi = 0; hi < high_h; hi++) {
-        int safe_low_row = (target_low_row >= low_h) ? (low_h - 1) : target_low_row;
-
-        // 读入新行 logic 保持不变
-        if (safe_low_row != low_row) {
-            low_row = safe_low_row;
+        int target_low_row = hi * low_h / high_h;
+        if (target_low_row != low_row) {
+            low_row = target_low_row;
             for (int c = 0; c < CH; c++) {
 #pragma HLS PIPELINE II = 1
                 for (int lw = 0; lw < low_w; lw++) {
-                    int src_idx     = (low_row * low_w + lw) * CH + c;
-                    line_buf[lw][c] = read_mem_enhance(curve_buf_low, src_idx);
+                    line_buf[lw][c] = read_mem_enhance(curve_buf_low, (low_row * low_w + lw) * CH + c);
                 }
             }
         }
-
-        int target_low_col = 0;
-        int col_cnt        = 0;
 
         for (int hj = 0; hj < high_w; hj++) {
-            // #pragma HLS PIPELINE II = 1
-            int safe_low_col = (target_low_col >= low_w) ? (low_w - 1) : target_low_col;
-
+#pragma HLS PIPELINE II = 1
+            int target_low_col = hj * low_w / high_w;
             for (int c = 0; c < CH; c++) {
-#pragma HLS UNROLL factor = 1
-                enhance_t v = line_buf[safe_low_col][c];
-
-                // --- 修改点 2: 写入缓存而不是直接写 DDR ---
-                pack_cache[pack_cnt] = enhance_to_bits(v);
-                pack_cnt++;
-
-                // 攒满 8 个 (128-bit)，执行一次 Burst Write
-                if (pack_cnt == 8) {
-                    ap_uint<128> val_out;
-                    for (int k = 0; k < 8; k++) {
-                        val_out.range(k * 16 + 15, k * 16) = pack_cache[k];
-                    }
-                    curve_buf_high[word_idx] = val_out;  // 纯写操作，无 Read
-                    word_idx++;
-                    pack_cnt = 0;
-                }
-                // ----------------------------------------
-            }
-
-            col_cnt++;
-            if (col_cnt == scale_w) {
-                target_low_col++;
-                col_cnt = 0;
+#pragma HLS UNROLL
+                enhance_t v = line_buf[target_low_col][c];
+                write_mem_enhance(curve_buf_high, (hi * high_w + hj) * CH + c, v);
             }
         }
-
-        row_cnt++;
-        if (row_cnt == scale_h) {
-            target_low_row++;
-            row_cnt = 0;
-        }
-    }
-
-    // --- 修改点 3: 处理剩余的尾部数据 (Flush) ---
-    if (pack_cnt > 0) {
-        ap_uint<128> val_out = 0;
-        for (int k = 0; k < pack_cnt; k++) {
-            val_out.range(k * 16 + 15, k * 16) = pack_cache[k];
-        }
-        // 剩余部分补 0 即可，因为后面读取时不会用到
-        curve_buf_high[word_idx] = val_out;
     }
 }
 
@@ -490,7 +433,7 @@ void depthwise_3x3_linebuffer(hls::stream<PixelFM_t<CH>>& in_stream, hls::stream
 
             // A. shift window left
             for (int ch = 0; ch < CH; ch++) {
-#pragma HLS UNROLL factor = 2
+// #pragma HLS UNROLL factor = 2
                 for (int i = 0; i < 3; i++) {
                     window[i][0].ch[ch] = window[i][1].ch[ch];
                     window[i][1].ch[ch] = window[i][2].ch[ch];
@@ -514,7 +457,7 @@ void depthwise_3x3_linebuffer(hls::stream<PixelFM_t<CH>>& in_stream, hls::stream
             }
 
             for (int ch = 0; ch < CH; ch++) {
-#pragma HLS UNROLL factor = 2
+// #pragma HLS UNROLL factor = 2
                 window[0][2].ch[ch] = top_pixel.ch[ch];
                 window[1][2].ch[ch] = mid_pixel.ch[ch];
                 window[2][2].ch[ch] = new_pixel.ch[ch];
@@ -525,7 +468,7 @@ void depthwise_3x3_linebuffer(hls::stream<PixelFM_t<CH>>& in_stream, hls::stream
                 PixelFM_t<CH> out_pixel;
 
                 for (int ch = 0; ch < CH; ch++) {
-#pragma HLS UNROLL factor = 2
+// #pragma HLS UNROLL factor = 2
                     if (ch < active_channels) {
                         fm_t acc    = (fm_t)bias[ch];
                         int  w_base = ch * 9;
@@ -665,12 +608,23 @@ void enhance_image(fm_t* img_buf, mem_t* curve_buf, int height, int width) {
 #pragma HLS INLINE off
     int npix = height * width;
     for (int i = 0; i < npix; i++) {
+// #pragma HLS PIPELINE II = 1
         for (int c = 0; c < 3; c++) {
+#pragma HLS UNROLL factor = 3
             enhance_t x = img_buf[i * 3 + c];
             enhance_t r = read_mem_enhance(curve_buf, i * 3 + c);
+
+            // 假设你的 ENHANCE_ITERS <= 8（常见值），直接 unroll
             for (int iter = 0; iter < ENHANCE_ITERS; iter++) {
-                x = x + r * x * (x - enhance_t(1));
+                x = x + r * x * (x - enhance_t(1.0));
             }
+
+            // clamp
+            if (x < enhance_t(0))
+                x = enhance_t(0);
+            else if (x > enhance_t(1))
+                x = enhance_t(1);
+
             img_buf[i * 3 + c] = x;
         }
     }
@@ -880,91 +834,54 @@ void write_128_stream_to_ddr(hls::stream<ap_uint<128>>& in_str, mem_t* curve_buf
 
 void input_to_img_buf(const ap_uint<32>* in_img, fm_t* img_buf, int height, int width) {
 #pragma HLS INLINE off
-    int npix        = height * width;
-    int total_words = (npix + 1) / 2;  // 每个32-bit包含最多2个像素
-    int buf_ptr     = 0;
-Loop_Burst_Read:
-    for (int w = 0; w < total_words; w++) {
-        ap_uint<32> data = in_img[w];
+    int npix = height * width;
+    for (int i = 0; i < npix; i++) {
+#pragma HLS PIPELINE II = 1
+        int         word_idx  = i >> 1;
+        ap_uint<32> data      = in_img[word_idx];
+        ap_uint<16> pix16_raw = (i & 1) ? data.range(31, 16) : data.range(15, 0);
+        ap_uint<16> pix16     = (pix16_raw.range(7, 0), pix16_raw.range(15, 8));
 
-        // ================== 新增调试打印 ==================
-#ifndef __SYNTHESIS__
-        if (w < 2) {  // 只打印前 2 个 Word 进行观察
-            printf("\n[DEBUG HLS] Reading Word %d: 0x%08X\n", w, (unsigned int)data);
-        }
-#endif
-        // ================================================
-        for (int p = 0; p < 2; p++) {
-            int pix_idx = w * 2 + p;
-            if (pix_idx >= npix) break;
+        fm_t r = fm_t((pix16 >> 11) & 0x1F) / (fm_t)31.0;
+        fm_t g = fm_t((pix16 >> 5) & 0x3F) / (fm_t)63.0;
+        fm_t b = fm_t(pix16 & 0x1F) / (fm_t)31.0;
 
-            // 1. 像素拆解 (对齐 Zynq VDMA: Pixel 0 在低 16 位)
-            ap_uint<16> pix16_raw = (p == 0) ? (ap_uint<16>)data.range(15, 0) : (ap_uint<16>)data.range(31, 16);
-
-            // 2. 字节交换（强制）：提取后立即交换高低字节以匹配板卡端序
-            ap_uint<16> pix16 = (pix16_raw.range(7, 0), pix16_raw.range(15, 8));
-
-            fm_t r = (fm_t)((pix16 >> 11) & 0x1F) / fm_t(31.0);
-            fm_t g = (fm_t)((pix16 >> 5) & 0x3F) / fm_t(63.0);
-            fm_t b = (fm_t)(pix16 & 0x1F) / fm_t(31.0);
-
-// ================== 新增解析结果打印 ==================
-#ifndef __SYNTHESIS__
-            if (w < 2) {
-                printf("  -> Pixel %d (pix16: 0x%04X): R_raw=%d, G_raw=%d, B_raw=%d (Float: R=%.2f, G=%.2f, B=%.2f)\n",
-                       p, (unsigned int)pix16, (int)((pix16 >> 11) & 0x1F), (int)((pix16 >> 5) & 0x3F),
-                       (int)(pix16 & 0x1F), (float)r, (float)g, (float)b);
-            }
-#endif
-            // ================================================
-            img_buf[buf_ptr++] = r;
-            img_buf[buf_ptr++] = g;
-            img_buf[buf_ptr++] = b;
-        }
+        img_buf[i * 3 + 0] = r;
+        img_buf[i * 3 + 1] = g;
+        img_buf[i * 3 + 2] = b;
     }
 }
 
 void output_from_buf(fm_t* img_buf, ap_uint<32>* out_img, int height, int width) {
 #pragma HLS INLINE off
     int         npix = height * width;
-    ap_uint<16> pix_pair[2];
-#pragma HLS ARRAY_PARTITION variable = pix_pair complete
-    int pair_cnt = 0;
-    int out_ptr  = 0;
-
+    ap_uint<32> word = 0;
+    int         cnt  = 0;
     for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II = 3
-        // 读取增强后值（存储在 fm_t 数组中）
-        enhance_t r_e = img_buf[i * 3 + 0];
-        enhance_t g_e = img_buf[i * 3 + 1];
-        enhance_t b_e = img_buf[i * 3 + 2];
+#pragma HLS PIPELINE II = 1
+        enhance_t r = img_buf[i * 3], g = img_buf[i * 3 + 1], b = img_buf[i * 3 + 2];
+        // clamp + quantize to RGB565
+        r = (r < 0) ? (enhance_t)0 : (r > 1) ? (enhance_t)1 : r;
+        g = (g < 0) ? (enhance_t)0 : (g > 1) ? (enhance_t)1 : g;
+        b = (b < 0) ? (enhance_t)0 : (b > 1) ? (enhance_t)1 : b;
 
-        // 量化到 RGB565 的位宽（clamp + 四舍五入）
-        enhance_t r_c = (r_e < enhance_t(0)) ? enhance_t(0) : ((r_e > enhance_t(1)) ? enhance_t(1) : r_e);
-        enhance_t g_c = (g_e < enhance_t(0)) ? enhance_t(0) : ((g_e > enhance_t(1)) ? enhance_t(1) : g_e);
-        enhance_t b_c = (b_e < enhance_t(0)) ? enhance_t(0) : ((b_e > enhance_t(1)) ? enhance_t(1) : b_e);
+        ap_uint<16> pix   = 0;
+        pix.range(15, 11) = (ap_uint<5>)(r * (enhance_t)31.0 + (enhance_t)0.5);
+        pix.range(10, 5)  = (ap_uint<6>)(g * (enhance_t)63.0 + (enhance_t)0.5);
+        pix.range(4, 0)   = (ap_uint<5>)(b * (enhance_t)31.0 + (enhance_t)0.5);
 
-        ap_uint<16> pix16   = 0;
-        pix16.range(15, 11) = (ap_uint<5>)((r_c * enhance_t(31.0) + enhance_t(0.5)).to_int());
-        pix16.range(10, 5)  = (ap_uint<6>)((g_c * enhance_t(63.0) + enhance_t(0.5)).to_int());
-        pix16.range(4, 0)   = (ap_uint<5>)((b_c * enhance_t(31.0) + enhance_t(0.5)).to_int());
+        ap_uint<16> swapped = (pix.range(7, 0), pix.range(15, 8));
 
-        // 在写回 DDR 之前强制字节交换，恢复到板卡可识别的字节序
-        pix_pair[pair_cnt++] = (pix16.range(7, 0), pix16.range(15, 8));
+        if (cnt == 0)
+            word.range(15, 0) = swapped;
+        else
+            word.range(31, 16) = swapped;
 
-        if (pair_cnt == 2) {
-            // 修正：Pixel 0 放在低 16 位，Pixel 1 放在高 16 位
-            ap_uint<32> word32 = ((ap_uint<32>)pix_pair[1] << 16) | (ap_uint<32>)pix_pair[0];
-            out_img[out_ptr++] = word32;  // 连续 Burst 写
-            pair_cnt           = 0;
+        cnt++;
+        if (cnt == 2 || i == npix - 1) {
+            out_img[(i >> 1)] = word;
+            cnt               = 0;
         }
-    }
-
-    // Flush 单数像素
-    if (pair_cnt == 1) {
-        ap_uint<32> word32  = 0;
-        word32.range(15, 0) = pix_pair[0];
-        out_img[out_ptr++]  = word32;
     }
 }
 
