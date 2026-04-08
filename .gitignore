@@ -8,3 +8,4 @@ images/output/
 # Tool logs/journals
 *.log
 *.jou
+*.py

@@ -20,18 +20,18 @@ using mem_t = ap_uint<128>;
 #define MAX_HEIGHT 480
 #define MAX_WIDTH 800
 #define IMG_CHANNELS 3
-#define NUM_FILTERS 16
-#define MAX_CHANNELS 16
-#define PIXEL_CH 16
+#define NUM_FILTERS 32
+#define MAX_CHANNELS 64
+#define PIXEL_CH 64
 #define KERNEL 3
 #define ENHANCE_ITERS 8
 
-#define MAX_LOW_H ((MAX_HEIGHT + 2) / 3)
-#define MAX_LOW_W ((MAX_WIDTH + 3) / 4)
+#define MAX_LOW_H (MAX_HEIGHT / 12)
+#define MAX_LOW_W (MAX_WIDTH / 12)
 
 // Depth constants for m_axi interfaces (mem_t = 128-bit)
-// lowres_ddr, x*_store_ddr: packed 16ch => 2 mem_t per pixel
-#define DEPTH_LOWRES (MAX_LOW_H * MAX_LOW_W * 2)
+// lowres_ddr, x*_store_ddr: packed 32ch => 4 mem_t per pixel
+#define DEPTH_LOWRES (MAX_LOW_H * MAX_LOW_W * 4)
 // curve_buf_low_ddr: low_npix * IMG_CHANNELS
 #define DEPTH_CURVE_LOW ((MAX_LOW_H * MAX_LOW_W * IMG_CHANNELS + 7) / 8)
 // curve_buf_high_ddr, img_buf_ddr: height * width * IMG_CHANNELS
