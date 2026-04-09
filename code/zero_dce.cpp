@@ -536,6 +536,7 @@ void depthwise_3x3_linebuffer(hls::stream<PixelFM_t<CH>>& in_stream, hls::stream
 
                         for (int wy = 0; wy < 3; wy++) {
                             for (int wx = 0; wx < 3; wx++) {
+#pragma HLS UNROLL factor = 1
                                 int r_coord = r - 1 + wy - 1; // Center is at r-1
                                 int c_coord = c - 1 + wx - 1; // Center is at c-1
                                 int p_wy = wy;
@@ -591,6 +592,7 @@ void pointwise_1x1_stream(hls::stream<PixelFM_t<IN_CH>>& in, hls::stream<PixelFM
 #pragma HLS PIPELINE off
             fm_t in_v = p.ch[ic];
             for (int oc = 0; oc < OUT_CH; oc++) {
+#pragma HLS UNROLL factor = 1
                 int     widx = oc * IN_CH + ic;
                 fixed_t w    = weights[widx];
                 local_out[oc] += (fm_t)w * in_v;
@@ -995,10 +997,11 @@ void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<enhance_t>&
         PixelFM3 p = img_in.read();
         PixelFM3 o;
         for (int c = 0; c < 3; c++) {
-#pragma HLS UNROLL
+#pragma HLS UNROLL factor = 1
             enhance_t x = p.ch[c];
             enhance_t r = curve_in.read();
             for (int iter = 0; iter < ENHANCE_ITERS; iter++) {
+#pragma HLS UNROLL factor = 1
                 x = x + r * x * (x - enhance_t(1.0));
             }
             if (x < enhance_t(0))
