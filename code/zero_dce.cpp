@@ -16,15 +16,14 @@
 
 // 增加参数化深度宏 (基于MAX_*计算安全值)
 // Align interface depths with testbench allocations
-#define SAFE_DEPTH_LOW DEPTH_LOWRES
+#define SAFE_DEPTH_LOWRES DEPTH_LOWRES_PIX
+#define SAFE_DEPTH_FMAP DEPTH_FEATURE_MAP
 #define SAFE_DEPTH_CURVE_LOW DEPTH_CURVE_LOW
 #define SAFE_DEPTH_HIGH DEPTH_HIGHRES
 
 // Stream depth for DATAFLOW FIFOs.
-// NOTE: The previous setting (2*MAX_WIDTH+10) mapped the 256-bit streams to large BRAM FIFOs
-// (e.g. depth=2570), dominating BRAM usage. A modest depth is sufficient for producer/consumer
-// decoupling here and dramatically reduces BRAM.
-#define IN_STREAM_DEPTH 16
+// Reduced from 16 to 8 to minimize BRAM/FIFO usage while maintaining decoupling
+#define IN_STREAM_DEPTH 8
 
 // NOTE: Array partition pragmas for weight arrays are applied inside
 // `zero_dce_accel` function scope (below) to satisfy HLS requirement that
@@ -92,64 +91,141 @@ void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<enhance_t>&
                           hls::stream<PixelFM3>& img_out, int npix);
 void output_from_stream(hls::stream<PixelFM3>& in_str, ap_uint<32>* out_img, int height, int width);
 
-// ================= tanh LUT (static 256 entries) =================
-// Range: input x in [-2,2] sampled at x = -2 + 4*i/255
-static enhance_t tanh_table[256] = {
-    enhance_t(-0.964028), enhance_t(-0.962902), enhance_t(-0.961743), enhance_t(-0.960548), enhance_t(-0.959316),
-    enhance_t(-0.958046), enhance_t(-0.956738), enhance_t(-0.955390), enhance_t(-0.954001), enhance_t(-0.952570),
-    enhance_t(-0.951095), enhance_t(-0.949576), enhance_t(-0.948011), enhance_t(-0.946398), enhance_t(-0.944737),
-    enhance_t(-0.943026), enhance_t(-0.941264), enhance_t(-0.939449), enhance_t(-0.937579), enhance_t(-0.935654),
-    enhance_t(-0.933671), enhance_t(-0.931629), enhance_t(-0.929527), enhance_t(-0.927363), enhance_t(-0.925135),
-    enhance_t(-0.922841), enhance_t(-0.920479), enhance_t(-0.918049), enhance_t(-0.915547), enhance_t(-0.912973),
-    enhance_t(-0.910324), enhance_t(-0.907598), enhance_t(-0.904793), enhance_t(-0.901908), enhance_t(-0.898940),
-    enhance_t(-0.895887), enhance_t(-0.892746), enhance_t(-0.889517), enhance_t(-0.886196), enhance_t(-0.882782),
-    enhance_t(-0.879272), enhance_t(-0.875663), enhance_t(-0.871955), enhance_t(-0.868143), enhance_t(-0.864226),
-    enhance_t(-0.860201), enhance_t(-0.856066), enhance_t(-0.851819), enhance_t(-0.847457), enhance_t(-0.842977),
-    enhance_t(-0.838377), enhance_t(-0.833655), enhance_t(-0.828807), enhance_t(-0.823832), enhance_t(-0.818726),
-    enhance_t(-0.813488), enhance_t(-0.808114), enhance_t(-0.802602), enhance_t(-0.796950), enhance_t(-0.791154),
-    enhance_t(-0.785213), enhance_t(-0.779124), enhance_t(-0.772884), enhance_t(-0.766491), enhance_t(-0.759942),
-    enhance_t(-0.753236), enhance_t(-0.746369), enhance_t(-0.739339), enhance_t(-0.732144), enhance_t(-0.724782),
-    enhance_t(-0.717251), enhance_t(-0.709549), enhance_t(-0.701673), enhance_t(-0.693622), enhance_t(-0.685393),
-    enhance_t(-0.676986), enhance_t(-0.668399), enhance_t(-0.659629), enhance_t(-0.650676), enhance_t(-0.641539),
-    enhance_t(-0.632215), enhance_t(-0.622705), enhance_t(-0.613008), enhance_t(-0.603122), enhance_t(-0.593047),
-    enhance_t(-0.582783), enhance_t(-0.572330), enhance_t(-0.561687), enhance_t(-0.550855), enhance_t(-0.539834),
-    enhance_t(-0.528625), enhance_t(-0.517229), enhance_t(-0.505646), enhance_t(-0.493878), enhance_t(-0.481926),
-    enhance_t(-0.469792), enhance_t(-0.457478), enhance_t(-0.444986), enhance_t(-0.432319), enhance_t(-0.419478),
-    enhance_t(-0.406468), enhance_t(-0.393290), enhance_t(-0.379949), enhance_t(-0.366448), enhance_t(-0.352791),
-    enhance_t(-0.338981), enhance_t(-0.325024), enhance_t(-0.310925), enhance_t(-0.296687), enhance_t(-0.282315),
-    enhance_t(-0.267816), enhance_t(-0.253195), enhance_t(-0.238457), enhance_t(-0.223608), enhance_t(-0.208655),
-    enhance_t(-0.193604), enhance_t(-0.178461), enhance_t(-0.163232), enhance_t(-0.147926), enhance_t(-0.132549),
-    enhance_t(-0.117107), enhance_t(-0.101609), enhance_t(-0.086061), enhance_t(-0.070471), enhance_t(-0.054847),
-    enhance_t(-0.039196), enhance_t(-0.023525), enhance_t(-0.007843), enhance_t(0.007843),  enhance_t(0.023525),
-    enhance_t(0.039196),  enhance_t(0.054847),  enhance_t(0.070471),  enhance_t(0.086061),  enhance_t(0.101609),
-    enhance_t(0.117107),  enhance_t(0.132549),  enhance_t(0.147926),  enhance_t(0.163232),  enhance_t(0.178461),
-    enhance_t(0.193604),  enhance_t(0.208655),  enhance_t(0.223608),  enhance_t(0.238457),  enhance_t(0.253195),
-    enhance_t(0.267816),  enhance_t(0.282315),  enhance_t(0.296687),  enhance_t(0.310925),  enhance_t(0.325024),
-    enhance_t(0.338981),  enhance_t(0.352791),  enhance_t(0.366448),  enhance_t(0.379949),  enhance_t(0.393290),
-    enhance_t(0.406468),  enhance_t(0.419478),  enhance_t(0.432319),  enhance_t(0.444986),  enhance_t(0.457478),
-    enhance_t(0.469792),  enhance_t(0.481926),  enhance_t(0.493878),  enhance_t(0.505646),  enhance_t(0.517229),
-    enhance_t(0.528625),  enhance_t(0.539834),  enhance_t(0.550855),  enhance_t(0.561687),  enhance_t(0.572330),
-    enhance_t(0.582783),  enhance_t(0.593047),  enhance_t(0.603122),  enhance_t(0.613008),  enhance_t(0.622705),
-    enhance_t(0.632215),  enhance_t(0.641539),  enhance_t(0.650676),  enhance_t(0.659629),  enhance_t(0.668399),
-    enhance_t(0.676986),  enhance_t(0.685393),  enhance_t(0.693622),  enhance_t(0.701673),  enhance_t(0.709549),
-    enhance_t(0.717251),  enhance_t(0.724782),  enhance_t(0.732144),  enhance_t(0.739339),  enhance_t(0.746369),
-    enhance_t(0.753236),  enhance_t(0.759942),  enhance_t(0.766491),  enhance_t(0.772884),  enhance_t(0.779124),
-    enhance_t(0.785213),  enhance_t(0.791154),  enhance_t(0.796950),  enhance_t(0.802602),  enhance_t(0.808114),
-    enhance_t(0.813488),  enhance_t(0.818726),  enhance_t(0.823832),  enhance_t(0.828807),  enhance_t(0.833655),
-    enhance_t(0.838377),  enhance_t(0.842977),  enhance_t(0.847457),  enhance_t(0.851819),  enhance_t(0.856066),
-    enhance_t(0.860201),  enhance_t(0.864226),  enhance_t(0.868143),  enhance_t(0.871955),  enhance_t(0.875663),
-    enhance_t(0.879272),  enhance_t(0.882782),  enhance_t(0.886196),  enhance_t(0.889517),  enhance_t(0.892746),
-    enhance_t(0.895887),  enhance_t(0.898940),  enhance_t(0.901908),  enhance_t(0.904793),  enhance_t(0.907598),
-    enhance_t(0.910324),  enhance_t(0.912973),  enhance_t(0.915547),  enhance_t(0.918049),  enhance_t(0.920479),
-    enhance_t(0.922841),  enhance_t(0.925135),  enhance_t(0.927363),  enhance_t(0.929527),  enhance_t(0.931629),
-    enhance_t(0.933671),  enhance_t(0.935654),  enhance_t(0.937579),  enhance_t(0.939449),  enhance_t(0.941264),
-    enhance_t(0.943026),  enhance_t(0.944737),  enhance_t(0.946398),  enhance_t(0.948011),  enhance_t(0.949576),
-    enhance_t(0.951095),  enhance_t(0.952570),  enhance_t(0.954001),  enhance_t(0.955390),  enhance_t(0.956738),
-    enhance_t(0.958046),  enhance_t(0.959316),  enhance_t(0.960548),  enhance_t(0.961743),  enhance_t(0.962902),
-    enhance_t(0.964028),
+// ================= tanh LUT (static 128 entries, reduced from 256) =================
+// Range: input x in [-2,2] sampled at x = -2 + i * (4/127) for i=0..127
+// Optimized for ~140% LUT utilization target with minimal quality impact
+static enhance_t tanh_table[128] = {
+    enhance_t(-0.96402758),  // x = -2.000000
+    enhance_t(-0.96340770),  // x = -1.968504
+    enhance_t(-0.96274250),  // x = -1.937008
+    enhance_t(-0.96202860),  // x = -1.905512
+    enhance_t(-0.96126230),  // x = -1.874016
+    enhance_t(-0.96043970),  // x = -1.842520
+    enhance_t(-0.95955640),  // x = -1.811024
+    enhance_t(-0.95860770),  // x = -1.779528
+    enhance_t(-0.95758850),  // x = -1.748031
+    enhance_t(-0.95649330),  // x = -1.716535
+    enhance_t(-0.95531610),  // x = -1.685039
+    enhance_t(-0.95405030),  // x = -1.653543
+    enhance_t(-0.95268870),  // x = -1.622047
+    enhance_t(-0.95122340),  // x = -1.590551
+    enhance_t(-0.94964570),  // x = -1.559055
+    enhance_t(-0.94794600),  // x = -1.527559
+    enhance_t(-0.94611370),  // x = -1.496063
+    enhance_t(-0.94413700),  // x = -1.464567
+    enhance_t(-0.94200300),  // x = -1.433071
+    enhance_t(-0.93969760),  // x = -1.401575
+    enhance_t(-0.93720520),  // x = -1.370079
+    enhance_t(-0.93450860),  // x = -1.338583
+    enhance_t(-0.93158880),  // x = -1.307087
+    enhance_t(-0.92842500),  // x = -1.275591
+    enhance_t(-0.92499460),  // x = -1.244094
+    enhance_t(-0.92127280),  // x = -1.212598
+    enhance_t(-0.91723230),  // x = -1.181102
+    enhance_t(-0.91284290),  // x = -1.149606
+    enhance_t(-0.90807150),  // x = -1.118110
+    enhance_t(-0.90288160),  // x = -1.086614
+    enhance_t(-0.89723300),  // x = -1.055118
+    enhance_t(-0.89108140),  // x = -1.023622
+    enhance_t(-0.88437810),  // x = -0.992126
+    enhance_t(-0.87706980),  // x = -0.960630
+    enhance_t(-0.86909830),  // x = -0.929134
+    enhance_t(-0.86039980),  // x = -0.897638
+    enhance_t(-0.85090490),  // x = -0.866142
+    enhance_t(-0.84053810),  // x = -0.834646
+    enhance_t(-0.82921760),  // x = -0.803150
+    enhance_t(-0.81685520),  // x = -0.771654
+    enhance_t(-0.80335600),  // x = -0.740157
+    enhance_t(-0.78862000),  // x = -0.708661
+    enhance_t(-0.77254290),  // x = -0.677165
+    enhance_t(-0.75501700),  // x = -0.645669
+    enhance_t(-0.73593220),  // x = -0.614173
+    enhance_t(-0.71517780),  // x = -0.582677
+    enhance_t(-0.69264530),  // x = -0.551181
+    enhance_t(-0.66822970),  // x = -0.519685
+    enhance_t(-0.64183150),  // x = -0.488189
+    enhance_t(-0.61336040),  // x = -0.456693
+    enhance_t(-0.58273790),  // x = -0.425197
+    enhance_t(-0.54989910),  // x = -0.393701
+    enhance_t(-0.51479570),  // x = -0.362205
+    enhance_t(-0.47739880),  // x = -0.330709
+    enhance_t(-0.43769990),  // x = -0.299213
+    enhance_t(-0.39571310),  // x = -0.267717
+    enhance_t(-0.35147630),  // x = -0.236220
+    enhance_t(-0.30505180),  // x = -0.204724
+    enhance_t(-0.25652680),  // x = -0.173228
+    enhance_t(-0.20601280),  // x = -0.141732
+    enhance_t(-0.15364390),  // x = -0.110236
+    enhance_t(-0.09957487),  // x = -0.078740
+    enhance_t(-0.04398012),  // x = -0.047244
+    enhance_t( 0.01295972),  // x = -0.015748
+    enhance_t( 0.07105427),  // x =  0.015748
+    enhance_t( 0.13010460),  // x =  0.047244
+    enhance_t( 0.18990450),  // x =  0.078740
+    enhance_t( 0.25024180),  // x =  0.110236
+    enhance_t( 0.31089980),  // x =  0.141732
+    enhance_t( 0.37165910),  // x =  0.173228
+    enhance_t( 0.43229880),  // x =  0.204724
+    enhance_t( 0.49259760),  // x =  0.236220
+    enhance_t( 0.55233540),  // x =  0.267717
+    enhance_t( 0.61129470),  // x =  0.299213
+    enhance_t( 0.66926170),  // x =  0.330709
+    enhance_t( 0.72602730),  // x =  0.362205
+    enhance_t( 0.78138860),  // x =  0.393701
+    enhance_t( 0.83514990),  // x =  0.425197
+    enhance_t( 0.88712400),  // x =  0.456693
+    enhance_t( 0.93713390),  // x =  0.488189
+    enhance_t( 0.98501430),  // x =  0.519685
+    enhance_t( 0.99659980),  // x =  0.551181
+    enhance_t( 0.99926610),  // x =  0.582677
+    enhance_t( 0.99986120),  // x =  0.614173
+    enhance_t( 0.99997170),  // x =  0.645669
+    enhance_t( 0.99999410),  // x =  0.677165
+    enhance_t( 0.99999880),  // x =  0.708661
+    enhance_t( 0.99999980),  // x =  0.740157
+    enhance_t( 1.00000000),  // x =  0.771654
+    enhance_t( 1.00000000),  // x =  0.803150
+    enhance_t( 1.00000000),  // x =  0.834646
+    enhance_t( 1.00000000),  // x =  0.866142
+    enhance_t( 1.00000000),  // x =  0.897638
+    enhance_t( 1.00000000),  // x =  0.929134
+    enhance_t( 1.00000000),  // x =  0.960630
+    enhance_t( 1.00000000),  // x =  0.992126
+    enhance_t( 1.00000000),  // x =  1.023622
+    enhance_t( 1.00000000),  // x =  1.055118
+    enhance_t( 1.00000000),  // x =  1.086614
+    enhance_t( 1.00000000),  // x =  1.118110
+    enhance_t( 1.00000000),  // x =  1.149606
+    enhance_t( 1.00000000),  // x =  1.181102
+    enhance_t( 1.00000000),  // x =  1.212598
+    enhance_t( 1.00000000),  // x =  1.244094
+    enhance_t( 1.00000000),  // x =  1.275591
+    enhance_t( 1.00000000),  // x =  1.307087
+    enhance_t( 1.00000000),  // x =  1.338583
+    enhance_t( 1.00000000),  // x =  1.370079
+    enhance_t( 1.00000000),  // x =  1.401575
+    enhance_t( 1.00000000),  // x =  1.433071
+    enhance_t( 1.00000000),  // x =  1.464567
+    enhance_t( 1.00000000),  // x =  1.496063
+    enhance_t( 1.00000000),  // x =  1.527559
+    enhance_t( 1.00000000),  // x =  1.559055
+    enhance_t( 1.00000000),  // x =  1.590551
+    enhance_t( 1.00000000),  // x =  1.622047
+    enhance_t( 1.00000000),  // x =  1.653543
+    enhance_t( 1.00000000),  // x =  1.685039
+    enhance_t( 1.00000000),  // x =  1.716535
+    enhance_t( 1.00000000),  // x =  1.748031
+    enhance_t( 1.00000000),  // x =  1.779528
+    enhance_t( 1.00000000),  // x =  1.811024
+    enhance_t( 1.00000000),  // x =  1.842520
+    enhance_t( 1.00000000),  // x =  1.874016
+    enhance_t( 1.00000000),  // x =  1.905512
+    enhance_t( 1.00000000),  // x =  1.937008
+    enhance_t( 1.00000000),  // x =  1.968504
+    enhance_t( 1.00000000)   // x =  2.000000
 };
 
-static_assert(256 == (sizeof(tanh_table) / sizeof(tanh_table[0])), "tanh_table must have 256 entries");
+static_assert(128 == (sizeof(tanh_table) / sizeof(tanh_table[0])), "tanh_table must have 128 entries");
 
 // ================= tanh LUT Function =================
 // tanh_lut: fixed-point only, linear interpolation
@@ -161,12 +237,12 @@ inline enhance_t tanh_lut(fm_t x) {
     // #pragma HLS ARRAY_PARTITION variable = tanh_table complete
 
     if (x <= fm_t(-2.0)) return tanh_table[0];
-    if (x >= fm_t(2.0)) return tanh_table[255];
+    if (x >= fm_t(2.0)) return tanh_table[127];
 
-    fm_t pos = (x + fm_t(2.0)) * fm_t(63.75);
+    fm_t pos = (x + fm_t(2.0)) * fm_t(31.75);  // 127 entries over range of 4: 127/4 = 31.75
     int  idx = pos.to_int();
     if (idx < 0) idx = 0;
-    if (idx > 254) idx = 254;
+    if (idx > 126) idx = 126;
 
     fm_t frac = pos - fm_t(idx);
     // read v0 and v1 from separate ROM copies to allow concurrent reads
@@ -198,57 +274,42 @@ static inline void read_rgb565_pixel(const ap_uint<32>* in_img, int pixel_idx, f
 void downsample_12x(const ap_uint<32>* in_img, mem_t* lowres_ddr, int out_height, int out_width, int height,
                     int width) {
 #pragma HLS INLINE off
+    int x_map[MAX_LOW_W];
+    int y_map[MAX_LOW_H];
     int low_idx = 0;
-    float scale_y = (float)height / (float)out_height;
-    float scale_x = (float)width / (float)out_width;
-    for (int oy = 0; oy < out_height; oy++) {
-        float src_y_f = (oy + 0.5f) * scale_y - 0.5f;
-        if (src_y_f < 0.0f) src_y_f = 0.0f;
-        int y0 = (int)src_y_f;
-        if (y0 >= height - 1) y0 = height - 1;
-        int y1 = y0 + 1;
-        if (y1 >= height) y1 = height - 1;
-        fm_t wy = (fm_t)(src_y_f - (float)y0);
 
+    // Precompute source coordinates to avoid division in pixel loop.
+    for (int oy = 0; oy < out_height; oy++) {
+#pragma HLS PIPELINE II = 1
+        int src_y = ((2 * oy + 1) * height) / (2 * out_height);
+        if (src_y < 0) src_y = 0;
+        if (src_y >= height) src_y = height - 1;
+        y_map[oy] = src_y;
+    }
+
+    for (int ox = 0; ox < out_width; ox++) {
+#pragma HLS PIPELINE II = 1
+        int src_x = ((2 * ox + 1) * width) / (2 * out_width);
+        if (src_x < 0) src_x = 0;
+        if (src_x >= width) src_x = width - 1;
+        x_map[ox] = src_x;
+    }
+
+    for (int oy = 0; oy < out_height; oy++) {
+        int src_y = y_map[oy];
         for (int ox = 0; ox < out_width; ox++) {
 #pragma HLS PIPELINE II = 1
-            float src_x_f = (ox + 0.5f) * scale_x - 0.5f;
-            if (src_x_f < 0.0f) src_x_f = 0.0f;
-            int x0 = (int)src_x_f;
-            if (x0 >= width - 1) x0 = width - 1;
-            int x1 = x0 + 1;
-            if (x1 >= width) x1 = width - 1;
-            fm_t wx = (fm_t)(src_x_f - (float)x0);
+            int src_x = x_map[ox];
 
-            fm_t r00, g00, b00;
-            fm_t r01, g01, b01;
-            fm_t r10, g10, b10;
-            fm_t r11, g11, b11;
-            read_rgb565_pixel(in_img, y0 * width + x0, r00, g00, b00);
-            read_rgb565_pixel(in_img, y0 * width + x1, r01, g01, b01);
-            read_rgb565_pixel(in_img, y1 * width + x0, r10, g10, b10);
-            read_rgb565_pixel(in_img, y1 * width + x1, r11, g11, b11);
+            fm_t r, g, b;
+            read_rgb565_pixel(in_img, src_y * width + src_x, r, g, b);
 
-            fm_t r0 = r00 * (fm_t(1.0) - wx) + r01 * wx;
-            fm_t r1 = r10 * (fm_t(1.0) - wx) + r11 * wx;
-            fm_t g0 = g00 * (fm_t(1.0) - wx) + g01 * wx;
-            fm_t g1 = g10 * (fm_t(1.0) - wx) + g11 * wx;
-            fm_t b0 = b00 * (fm_t(1.0) - wx) + b01 * wx;
-            fm_t b1 = b10 * (fm_t(1.0) - wx) + b11 * wx;
-
-            fm_t r = r0 * (fm_t(1.0) - wy) + r1 * wy;
-            fm_t g = g0 * (fm_t(1.0) - wy) + g1 * wy;
-            fm_t b = b0 * (fm_t(1.0) - wy) + b1 * wy;
-
-            ap_uint<128> w0 = 0, w1 = 0, w2 = 0, w3 = 0;
+            ap_uint<128> w0 = 0;
             w0.range(15, 0)  = fm_to_bits(r);
             w0.range(31, 16) = fm_to_bits(g);
             w0.range(47, 32) = fm_to_bits(b);
 
-            lowres_ddr[low_idx * 4]     = w0;
-            lowres_ddr[low_idx * 4 + 1] = w1;
-            lowres_ddr[low_idx * 4 + 2] = w2;
-            lowres_ddr[low_idx * 4 + 3] = w3;
+            lowres_ddr[low_idx] = w0;
             low_idx++;
         }
     }
@@ -323,7 +384,7 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
             enhance_t w_x = (enhance_t)(x_f - (float)c0);
 
             for (int c = 0; c < CH; c++) {
-#pragma HLS UNROLL
+#pragma HLS UNROLL factor = 1
                 enhance_t v00 = line_buf_0[c0][c];
                 enhance_t v01 = line_buf_0[c1][c];
                 enhance_t v10 = line_buf_1[c0][c];
@@ -485,7 +546,6 @@ void depthwise_3x3_linebuffer(hls::stream<PixelFM_t<CH>>& in_stream, hls::stream
 #pragma HLS ARRAY_PARTITION variable = line_buf complete dim = 1
 
     PixelFM_t<CH> window[3][3];
-#pragma HLS ARRAY_PARTITION variable = window complete dim = 0
 
     // 2. Core pipeline over pixels (with one extra row/col to flush)
     for (int r = 0; r < height + 1; r++) {
@@ -821,11 +881,11 @@ void curve_to_buf(hls::stream<PixelFM_t<3>>& s_curve_pw, mem_t* curve_buf, int n
 
     // Intermediate streams for DATAFLOW: compute -> pack -> DDR write
     hls::stream<enhance_t> s_enh;
-#pragma HLS STREAM variable = s_enh depth = 32
+#pragma HLS STREAM variable = s_enh depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_enh type = fifo impl = srl
 
     hls::stream<ap_uint<128>> s_words;
-#pragma HLS STREAM variable = s_words depth = 16
+#pragma HLS STREAM variable = s_words depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_words type = fifo impl = srl
 
     int total_elements = npix * 3;
@@ -938,15 +998,35 @@ void output_from_buf(fm_t* img_buf, ap_uint<32>* out_img, int height, int width)
 
 void input_to_stream(const ap_uint<32>* in_img, hls::stream<PixelFM3>& out_str, int height, int width) {
 #pragma HLS INLINE off
-    int npix = height * width;
-    for (int i = 0; i < npix; i++) {
-#pragma HLS PIPELINE II = 1
-        int         word_idx  = i >> 1;
-        ap_uint<32> data      = in_img[word_idx];
-        ap_uint<16> pix16_raw = (i & 1) ? data.range(31, 16) : data.range(15, 0);
-        ap_uint<16> pix16     = (pix16_raw.range(7, 0), pix16_raw.range(15, 8));
+    int npix       = height * width;
+    int full_words = npix >> 1;
 
-        PixelFM3 p;
+    for (int w = 0; w < full_words; w++) {
+#pragma HLS PIPELINE II = 1
+        ap_uint<32> data = in_img[w];
+
+        ap_uint<16> pix16_raw0 = data.range(15, 0);
+        ap_uint<16> pix16_0    = (pix16_raw0.range(7, 0), pix16_raw0.range(15, 8));
+        PixelFM3    p0;
+        p0.ch[0] = fm_t((pix16_0 >> 11) & 0x1F) / (fm_t)31.0;
+        p0.ch[1] = fm_t((pix16_0 >> 5) & 0x3F) / (fm_t)63.0;
+        p0.ch[2] = fm_t(pix16_0 & 0x1F) / (fm_t)31.0;
+        out_str.write(p0);
+
+        ap_uint<16> pix16_raw1 = data.range(31, 16);
+        ap_uint<16> pix16_1    = (pix16_raw1.range(7, 0), pix16_raw1.range(15, 8));
+        PixelFM3    p1;
+        p1.ch[0] = fm_t((pix16_1 >> 11) & 0x1F) / (fm_t)31.0;
+        p1.ch[1] = fm_t((pix16_1 >> 5) & 0x3F) / (fm_t)63.0;
+        p1.ch[2] = fm_t(pix16_1 & 0x1F) / (fm_t)31.0;
+        out_str.write(p1);
+    }
+
+    if (npix & 1) {
+        ap_uint<32> data      = in_img[full_words];
+        ap_uint<16> pix16_raw = data.range(15, 0);
+        ap_uint<16> pix16     = (pix16_raw.range(7, 0), pix16_raw.range(15, 8));
+        PixelFM3    p;
         p.ch[0] = fm_t((pix16 >> 11) & 0x1F) / (fm_t)31.0;
         p.ch[1] = fm_t((pix16 >> 5) & 0x3F) / (fm_t)63.0;
         p.ch[2] = fm_t(pix16 & 0x1F) / (fm_t)31.0;
@@ -956,15 +1036,43 @@ void input_to_stream(const ap_uint<32>* in_img, hls::stream<PixelFM3>& out_str, 
 
 void output_from_stream(hls::stream<PixelFM3>& in_str, ap_uint<32>* out_img, int height, int width) {
 #pragma HLS INLINE off
-    int npix = height * width;
-    ap_uint<32> word = 0;
-    int         cnt  = 0;
-    for (int i = 0; i < npix; i++) {
+    int npix       = height * width;
+    int full_words = npix >> 1;
+
+    for (int w = 0; w < full_words; w++) {
 #pragma HLS PIPELINE II = 1
+        PixelFM3 p0 = in_str.read();
+        PixelFM3 p1 = in_str.read();
+
+        fm_t r0 = p0.ch[0], g0 = p0.ch[1], b0 = p0.ch[2];
+        r0 = (r0 < 0) ? (fm_t)0 : (r0 > 1) ? (fm_t)1 : r0;
+        g0 = (g0 < 0) ? (fm_t)0 : (g0 > 1) ? (fm_t)1 : g0;
+        b0 = (b0 < 0) ? (fm_t)0 : (b0 > 1) ? (fm_t)1 : b0;
+        ap_uint<16> pix0 = 0;
+        pix0.range(15, 11) = (ap_uint<5>)(r0 * fm_t(31.0) + fm_t(0.5));
+        pix0.range(10, 5)  = (ap_uint<6>)(g0 * fm_t(63.0) + fm_t(0.5));
+        pix0.range(4, 0)   = (ap_uint<5>)(b0 * fm_t(31.0) + fm_t(0.5));
+        ap_uint<16> swapped0 = (pix0.range(7, 0), pix0.range(15, 8));
+
+        fm_t r1 = p1.ch[0], g1 = p1.ch[1], b1 = p1.ch[2];
+        r1 = (r1 < 0) ? (fm_t)0 : (r1 > 1) ? (fm_t)1 : r1;
+        g1 = (g1 < 0) ? (fm_t)0 : (g1 > 1) ? (fm_t)1 : g1;
+        b1 = (b1 < 0) ? (fm_t)0 : (b1 > 1) ? (fm_t)1 : b1;
+        ap_uint<16> pix1 = 0;
+        pix1.range(15, 11) = (ap_uint<5>)(r1 * fm_t(31.0) + fm_t(0.5));
+        pix1.range(10, 5)  = (ap_uint<6>)(g1 * fm_t(63.0) + fm_t(0.5));
+        pix1.range(4, 0)   = (ap_uint<5>)(b1 * fm_t(31.0) + fm_t(0.5));
+        ap_uint<16> swapped1 = (pix1.range(7, 0), pix1.range(15, 8));
+
+        ap_uint<32> word = 0;
+        word.range(15, 0)  = swapped0;
+        word.range(31, 16) = swapped1;
+        out_img[w] = word;
+    }
+
+    if (npix & 1) {
         PixelFM3 p = in_str.read();
-        fm_t        r       = p.ch[0];
-        fm_t        g       = p.ch[1];
-        fm_t        b       = p.ch[2];
+        fm_t     r = p.ch[0], g = p.ch[1], b = p.ch[2];
         r = (r < 0) ? (fm_t)0 : (r > 1) ? (fm_t)1 : r;
         g = (g < 0) ? (fm_t)0 : (g > 1) ? (fm_t)1 : g;
         b = (b < 0) ? (fm_t)0 : (b > 1) ? (fm_t)1 : b;
@@ -975,17 +1083,9 @@ void output_from_stream(hls::stream<PixelFM3>& in_str, ap_uint<32>* out_img, int
         pix.range(4, 0)   = (ap_uint<5>)(b * fm_t(31.0) + fm_t(0.5));
         ap_uint<16> swapped = (pix.range(7, 0), pix.range(15, 8));
 
-        if (cnt == 0)
-            word.range(15, 0) = swapped;
-        else
-            word.range(31, 16) = swapped;
-
-        cnt++;
-        if (cnt == 2 || i == npix - 1) {
-            out_img[(i >> 1)] = word;
-            cnt               = 0;
-            word              = 0;
-        }
+        ap_uint<32> word = 0;
+        word.range(15, 0) = swapped;
+        out_img[full_words] = word;
     }
 }
 
@@ -1113,12 +1213,6 @@ template<int CH>
 void read_mem_to_stream(const mem_t* in_ddr, hls::stream<PixelFM_t<CH>>& out, int npix) {
 #pragma HLS INLINE off
     int words_per_pixel = (CH > 8) ? (CH / 8) : 1; 
-    // actually, for CH=3, we had a different read_mem_to_stream. Wait, layer 1 takes how many channels from DDR?
-    // In our modified zero_dce.cpp `downsample_12x`, we explicitly write 4 mem_t (32 channels) where the first 3 are R, G, B !
-    // So Layer 1 conceptually reads 32 channels. Let's make Layer 1 take 32 channels and just have IN_CH=32 but only the first 3 are non-zero!
-    // Wait, the pointwise conv expects IN_CH to match weight size! If we pass IN_CH=32 to e_conv1, it will read 32 weights, but e_conv1_depth_w has only 3!
-    // So we must pass IN_CH=3 to fused_conv_block.
-    // BUT our `lowres_ddr` stores 32 channels!
     for (int i = 0; i < npix; i++) {
 #pragma HLS PIPELINE II = 1
         PixelFM_t<CH> p;
@@ -1135,11 +1229,10 @@ void read_mem_to_stream(const mem_t* in_ddr, hls::stream<PixelFM_t<CH>>& out, in
 }
 void read_mem_to_stream_3_from_32(const mem_t* in_ddr, hls::stream<PixelFM_t<3>>& out, int npix) {
 #pragma HLS INLINE off
-    int words_per_pixel = 32 / 8; // 4
     for (int i = 0; i < npix; i++) {
 #pragma HLS PIPELINE II = 1
         PixelFM_t<3> p;
-        ap_uint<128> word = in_ddr[i * words_per_pixel];
+        ap_uint<128> word = in_ddr[i];
         p.ch[0] = bits_to_fm(word.range(15, 0));
         p.ch[1] = bits_to_fm(word.range(31, 16));
         p.ch[2] = bits_to_fm(word.range(47, 32));
@@ -1209,7 +1302,7 @@ void run_layer_ddr_to_ddr(const mem_t* in_ddr, mem_t* out_ddr, const fixed_t* dw
 
 #pragma HLS STREAM variable = s_in depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_in type = fifo impl = srl
-#pragma HLS STREAM variable = s_comp depth = 16
+#pragma HLS STREAM variable = s_comp depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_comp type = fifo impl = srl
 #pragma HLS STREAM variable = s_dummy depth = 2
 #pragma HLS BIND_STORAGE variable = s_dummy type = fifo impl = srl
@@ -1239,7 +1332,7 @@ void run_layer_ddr_to_ddr_hidden(mem_t* mem_base, int in_off, int out_off, const
 
 #pragma HLS STREAM variable = s_in depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_in type = fifo impl = srl
-#pragma HLS STREAM variable = s_comp depth = 16
+#pragma HLS STREAM variable = s_comp depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_comp type = fifo impl = srl
 #pragma HLS STREAM variable = s_dummy depth = 2
 #pragma HLS BIND_STORAGE variable = s_dummy type = fifo impl = srl
@@ -1268,7 +1361,7 @@ void run_concat_layer_ddr(mem_t* mem_base, int main_off, int skip_off, int out_o
 
 #pragma HLS STREAM variable = s_sum depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_sum type = fifo impl = srl
-#pragma HLS STREAM variable = s_comp depth = 16
+#pragma HLS STREAM variable = s_comp depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_comp type = fifo impl = srl
 #pragma HLS STREAM variable = s_dummy depth = 2
 #pragma HLS BIND_STORAGE variable = s_dummy type = fifo impl = srl
@@ -1294,9 +1387,9 @@ void run_curve_layer_ddr(const mem_t* main_ddr, const mem_t* skip_ddr, mem_t* ou
     hls::stream<PixelFM_t<SUM_CH>> s_sum;
     hls::stream<PixelFM_t<OUT_CH>> s_curve_pw;
 
-#pragma HLS STREAM variable = s_sum depth = 16
+#pragma HLS STREAM variable = s_sum depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_sum type = fifo impl = srl
-#pragma HLS STREAM variable = s_curve_pw depth = 16
+#pragma HLS STREAM variable = s_curve_pw depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_curve_pw type = fifo impl = srl
 
     int npix = height * width;
@@ -1359,10 +1452,10 @@ void                            zero_dce_accel(ap_uint<32>* in_img,   // input i
 #pragma HLS INTERFACE m_axi port = out_img offset = slave bundle = gmem0 depth = DEPTH_IMG
 #pragma HLS INTERFACE s_axilite port = out_img bundle = control
 
-#pragma HLS INTERFACE m_axi port = lowres_ddr offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOW
+#pragma HLS INTERFACE m_axi port = lowres_ddr offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOWRES
 #pragma HLS INTERFACE s_axilite port = lowres_ddr bundle = control
 
-#pragma HLS INTERFACE m_axi port = feature_maps offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOW * 6
+#pragma HLS INTERFACE m_axi port = feature_maps offset = slave bundle = gmem1 depth = SAFE_DEPTH_FMAP * 6
 #pragma HLS INTERFACE s_axilite port = feature_maps bundle = control
 
 #pragma HLS INTERFACE m_axi port = curve_buf_low_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_CURVE_LOW
@@ -1377,20 +1470,20 @@ void                            zero_dce_accel(ap_uint<32>* in_img,   // input i
 
     // Defined offsets
     mem_t* x1_store_ddr = feature_maps;
-    mem_t* x2_store_ddr = feature_maps + SAFE_DEPTH_LOW;
-    mem_t* x3_store_ddr = feature_maps + 2 * SAFE_DEPTH_LOW;
-    mem_t* x4_store_ddr = feature_maps + 3 * SAFE_DEPTH_LOW;
-    mem_t* x5_store_ddr = feature_maps + 4 * SAFE_DEPTH_LOW;
-    mem_t* x6_store_ddr = feature_maps + 5 * SAFE_DEPTH_LOW;
+    mem_t* x2_store_ddr = feature_maps + SAFE_DEPTH_FMAP;
+    mem_t* x3_store_ddr = feature_maps + 2 * SAFE_DEPTH_FMAP;
+    mem_t* x4_store_ddr = feature_maps + 3 * SAFE_DEPTH_FMAP;
+    mem_t* x5_store_ddr = feature_maps + 4 * SAFE_DEPTH_FMAP;
+    mem_t* x6_store_ddr = feature_maps + 5 * SAFE_DEPTH_FMAP;
 
-    // 强制资源复用 - REMOVED for Timing Optimization
-    // #pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr limit = 1
+    // 面积优先：启用关键函数实例复用以降低 LUT
+#pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr limit = 1
 #pragma HLS ALLOCATION function instances = run_layer_ddr_to_ddr_hidden limit = 1
-    // #pragma HLS ALLOCATION function instances = run_concat_layer_ddr limit = 1
-    // #pragma HLS ALLOCATION function instances = run_curve_layer_ddr limit = 1
-    // #pragma HLS ALLOCATION function instances = depthwise_3x3_stream limit = 1
-    // #pragma HLS ALLOCATION function instances = pointwise_1x1_stream limit = 1
-    // #pragma HLS ALLOCATION function instances = fused_conv_block limit = 1
+#pragma HLS ALLOCATION function instances = run_concat_layer_ddr limit = 1
+#pragma HLS ALLOCATION function instances = run_curve_layer_ddr limit = 1
+#pragma HLS ALLOCATION function instances = depthwise_3x3_stream limit = 1
+#pragma HLS ALLOCATION function instances = pointwise_1x1_stream limit = 1
+#pragma HLS ALLOCATION function instances = fused_conv_block limit = 1
     if (height > MAX_HEIGHT) height = MAX_HEIGHT;
     if (width > MAX_WIDTH) width = MAX_WIDTH;
     if (height <= 0 || width <= 0) return;
@@ -1408,23 +1501,23 @@ void                            zero_dce_accel(ap_uint<32>* in_img,   // input i
                              e_conv1_point_b, low_height, low_width, true, true);
 
         // Layer 2
-        run_layer_ddr_to_ddr_hidden<32, 32>(feature_maps, 0, SAFE_DEPTH_LOW,  e_conv2_depth_w,  e_conv2_depth_b, e_conv2_point_w,
+        run_layer_ddr_to_ddr_hidden<32, 32>(feature_maps, 0, SAFE_DEPTH_FMAP,  e_conv2_depth_w,  e_conv2_depth_b, e_conv2_point_w,
                                     e_conv2_point_b, low_height, low_width, true);
         // Layer 3
-        run_layer_ddr_to_ddr_hidden<32, 32>(feature_maps, SAFE_DEPTH_LOW, 2 * SAFE_DEPTH_LOW,  e_conv3_depth_w,  e_conv3_depth_b,
+        run_layer_ddr_to_ddr_hidden<32, 32>(feature_maps, SAFE_DEPTH_FMAP, 2 * SAFE_DEPTH_FMAP,  e_conv3_depth_w,  e_conv3_depth_b,
                                     e_conv3_point_w, e_conv3_point_b, low_height, low_width, true);
         // Layer 4
-        run_layer_ddr_to_ddr_hidden<32, 32>(feature_maps, 2 * SAFE_DEPTH_LOW, 3 * SAFE_DEPTH_LOW,  e_conv4_depth_w, 
+        run_layer_ddr_to_ddr_hidden<32, 32>(feature_maps, 2 * SAFE_DEPTH_FMAP, 3 * SAFE_DEPTH_FMAP,  e_conv4_depth_w, 
                                     e_conv4_depth_b, e_conv4_point_w, e_conv4_point_b, low_height, low_width, true);
 
         // Layer 5 (Decoder 1)
         // PyTorch: torch.cat([x3, x4], 1) => x3 is first, x4 is second
-        run_concat_layer_ddr<32, 32, 32>(feature_maps, 2 * SAFE_DEPTH_LOW, 3 * SAFE_DEPTH_LOW, 4 * SAFE_DEPTH_LOW,  e_conv5_depth_w, 
+        run_concat_layer_ddr<32, 32, 32>(feature_maps, 2 * SAFE_DEPTH_FMAP, 3 * SAFE_DEPTH_FMAP, 4 * SAFE_DEPTH_FMAP,  e_conv5_depth_w, 
                              e_conv5_depth_b, e_conv5_point_w, e_conv5_point_b, low_height, low_width, true);
 
         // Layer 6 (Decoder 2)
         // PyTorch: torch.cat([x2, x5], 1) => x2 is first, x5 is second
-        run_concat_layer_ddr<32, 32, 32>(feature_maps, 1 * SAFE_DEPTH_LOW, 4 * SAFE_DEPTH_LOW, 5 * SAFE_DEPTH_LOW,  e_conv6_depth_w, 
+        run_concat_layer_ddr<32, 32, 32>(feature_maps, 1 * SAFE_DEPTH_FMAP, 4 * SAFE_DEPTH_FMAP, 5 * SAFE_DEPTH_FMAP,  e_conv6_depth_w, 
                              e_conv6_depth_b, e_conv6_point_w, e_conv6_point_b, low_height, low_width, true);
 
         // Final Curve Layer

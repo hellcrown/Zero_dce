@@ -24,14 +24,18 @@ using mem_t = ap_uint<128>;
 #define MAX_CHANNELS 64
 #define PIXEL_CH 64
 #define KERNEL 3
-#define ENHANCE_ITERS 8
+#define ENHANCE_ITERS 6
 
 #define MAX_LOW_H (MAX_HEIGHT / 12)
 #define MAX_LOW_W (MAX_WIDTH / 12)
 
 // Depth constants for m_axi interfaces (mem_t = 128-bit)
-// lowres_ddr, x*_store_ddr: packed 32ch => 4 mem_t per pixel
-#define DEPTH_LOWRES (MAX_LOW_H * MAX_LOW_W * 4)
+// lowres_ddr: each low-res pixel stores RGB in one 128-bit word (low 48 bits used)
+#define DEPTH_LOWRES_PIX (MAX_LOW_H * MAX_LOW_W)
+// feature_maps/x1..x6: 32 channels, 16-bit each => 4 mem_t words per pixel
+#define DEPTH_FEATURE_MAP (MAX_LOW_H * MAX_LOW_W * 4)
+// Legacy alias kept for backward compatibility with old host code.
+#define DEPTH_LOWRES DEPTH_FEATURE_MAP
 // curve_buf_low_ddr: low_npix * IMG_CHANNELS
 #define DEPTH_CURVE_LOW ((MAX_LOW_H * MAX_LOW_W * IMG_CHANNELS + 7) / 8)
 // curve_buf_high_ddr, img_buf_ddr: height * width * IMG_CHANNELS

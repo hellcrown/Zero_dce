@@ -67,7 +67,7 @@ int main() {
               << ms.count();
 
     // --- 路径配置 (保持与您的要求一致) ---
-    std::string input_filename = "/home/mingya/Zero_dce/Zero_dce/images/4.png";
+    std::string input_filename = "/home/mingya/Zero_dce/Zero_dce/images/2.png";
     std::string output_dir     = "/home/mingya/Zero_dce/Zero_dce/images/output/";
     if (!directory_exists(output_dir)) {
         create_directory(output_dir);
@@ -99,10 +99,12 @@ int main() {
     ap_uint<32>* ddr_out_buf = new ap_uint<32>[max_pixels];
 
     // 3. Allocate intermediate buffers using MAX dimensions
-    // Packed 16-channel per pixel layout: 2 mem_t words per pixel
-    static_assert(DEPTH_LOWRES >= (MAX_LOW_H * MAX_LOW_W * 2), "DEPTH_LOWRES too small for packed 16ch layout");
-    mem_t* lowres_ddr         = new mem_t[DEPTH_LOWRES];
-    mem_t* feature_maps       = new mem_t[DEPTH_LOWRES * 6];
+    // lowres_ddr: one mem_t per low-res pixel, RGB in low 48 bits.
+    static_assert(DEPTH_LOWRES_PIX >= (MAX_LOW_H * MAX_LOW_W), "DEPTH_LOWRES_PIX too small");
+    // feature_maps: 32 channels -> 4 mem_t words per pixel, six feature buffers total.
+    static_assert(DEPTH_FEATURE_MAP >= (MAX_LOW_H * MAX_LOW_W * 4), "DEPTH_FEATURE_MAP too small");
+    mem_t* lowres_ddr         = new mem_t[DEPTH_LOWRES_PIX];
+    mem_t* feature_maps       = new mem_t[DEPTH_FEATURE_MAP * 6];
     mem_t* curve_buf_low_ddr  = new mem_t[DEPTH_CURVE_LOW];
     mem_t* curve_buf_high_ddr = new mem_t[DEPTH_HIGHRES];
     // img_buf_ddr stores per-channel fm_t elements (height*width*channels),
