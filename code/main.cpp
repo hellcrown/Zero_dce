@@ -67,7 +67,7 @@ int main() {
               << ms.count();
 
     // --- 路径配置 (保持与您的要求一致) ---
-    std::string input_filename = "/home/mingya/Zero_dce/Zero_dce/images/2.png";
+    std::string input_filename = "/home/mingya/Zero_dce/Zero_dce/images/4.png";
     std::string output_dir     = "/home/mingya/Zero_dce/Zero_dce/images/output/";
     if (!directory_exists(output_dir)) {
         create_directory(output_dir);

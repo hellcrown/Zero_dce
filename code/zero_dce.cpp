@@ -22,7 +22,7 @@
 #define SAFE_DEPTH_HIGH DEPTH_HIGHRES
 
 // Stream depth for DATAFLOW FIFOs.
-// Reduced from 16 to 8 to minimize BRAM/FIFO usage while maintaining decoupling
+// Keep depth modest to control resource overhead.
 #define IN_STREAM_DEPTH 8
 
 // NOTE: Array partition pragmas for weight arrays are applied inside
@@ -35,6 +35,10 @@
 template <int CH>
 struct PixelFM_t {
     fm_t ch[CH];
+};
+
+struct CurvePix3_t {
+    enhance_t ch[3];
 };
 
 // 拆分为两种类型
@@ -84,10 +88,10 @@ inline enhance_t   read_mem_enhance(const mem_t* mem, int idx);
 // pack helper forward declarations
 void pack_16_to_128(hls::stream<enhance_t>& in_str, hls::stream<ap_uint<128>>& out_str, int total_elements);
 void write_128_stream_to_ddr(hls::stream<ap_uint<128>>& in_str, mem_t* curve_buf, int num_words);
-void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<enhance_t>& curve_stream, int low_h,
+void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<CurvePix3_t>& curve_stream, int low_h,
                                int low_w, int high_h, int high_w);
 void input_to_stream(const ap_uint<32>* in_img, hls::stream<PixelFM3>& out_str, int height, int width);
-void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<enhance_t>& curve_in,
+void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<CurvePix3_t>& curve_in,
                           hls::stream<PixelFM3>& img_out, int npix);
 void output_from_stream(hls::stream<PixelFM3>& in_str, ap_uint<32>* out_img, int height, int width);
 
@@ -328,9 +332,9 @@ void upsample_curves(const mem_t* curve_buf_low, mem_t* curve_buf_high, int low_
     const int CH = 3;
     enhance_t line_buf_0[MAX_LOW_W][CH];
     enhance_t line_buf_1[MAX_LOW_W][CH];
-#pragma HLS BIND_STORAGE variable = line_buf_0 type = ram_1p impl = bram
+#pragma HLS BIND_STORAGE variable = line_buf_0 type = ram_2p impl = bram
 #pragma HLS ARRAY_PARTITION variable = line_buf_0 complete dim = 2
-#pragma HLS BIND_STORAGE variable = line_buf_1 type = ram_1p impl = bram
+#pragma HLS BIND_STORAGE variable = line_buf_1 type = ram_2p impl = bram
 #pragma HLS ARRAY_PARTITION variable = line_buf_1 complete dim = 2
 
     int cur_r0 = -1;
@@ -641,15 +645,15 @@ void pointwise_1x1_stream(hls::stream<PixelFM_t<IN_CH>>& in, hls::stream<PixelFM
         PixelFM_t<IN_CH> p = in.read();
 
         fm_t local_out[OUT_CH];
-#pragma HLS BIND_STORAGE variable = local_out type = ram_1p impl = lutram
+    #pragma HLS BIND_STORAGE variable = local_out type = ram_1p impl = lutram
 
         for (int oc = 0; oc < OUT_CH; oc++) {
-#pragma HLS UNROLL factor = 1
+    #pragma HLS UNROLL factor = 1
             local_out[oc] = (fm_t)bias[oc];
         }
 
         for (int ic = 0; ic < IN_CH; ic++) {
-#pragma HLS PIPELINE off
+    #pragma HLS PIPELINE off
             fm_t in_v = p.ch[ic];
             for (int oc = 0; oc < OUT_CH; oc++) {
 #pragma HLS UNROLL factor = 1
@@ -800,6 +804,38 @@ inline enhance_t read_mem_enhance(const mem_t* mem, int idx) {
     ap_uint<128> w    = mem[word];
     ap_uint<16>  b    = w.range(off * 16 + 15, off * 16);
     return bits_to_enhance(b);
+}
+
+static void load_curve_row_cached(const mem_t* curve_buf_low, enhance_t line_buf[MAX_LOW_W][3], int row, int low_w) {
+#pragma HLS INLINE off
+    int row_base = row * low_w * 3;
+    int lw       = 0;
+    int ch       = 0;
+
+    int          cached_word_idx = -1;
+    ap_uint<128> cached_word     = 0;
+
+    for (int e = 0; e < low_w * 3; e++) {
+#pragma HLS PIPELINE II = 1
+        int idx = row_base + e;
+        int w   = idx >> 3;
+        int off = idx & 7;
+
+        if (w != cached_word_idx) {
+            cached_word     = curve_buf_low[w];
+            cached_word_idx = w;
+        }
+
+        ap_uint<16> b = cached_word.range(off * 16 + 15, off * 16);
+        line_buf[lw][ch] = bits_to_enhance(b);
+
+        if (ch == 2) {
+            ch = 0;
+            lw++;
+        } else {
+            ch++;
+        }
+    }
 }
 
 // ================= Stream Post-Processing =================
@@ -1089,17 +1125,18 @@ void output_from_stream(hls::stream<PixelFM3>& in_str, ap_uint<32>* out_img, int
     }
 }
 
-void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<enhance_t>& curve_in,
+void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<CurvePix3_t>& curve_in,
                           hls::stream<PixelFM3>& img_out, int npix) {
 #pragma HLS INLINE off
     for (int i = 0; i < npix; i++) {
 #pragma HLS PIPELINE II = 1
         PixelFM3 p = img_in.read();
+    CurvePix3_t curve_pack = curve_in.read();
         PixelFM3 o;
         for (int c = 0; c < 3; c++) {
-#pragma HLS UNROLL factor = 1
+#pragma HLS UNROLL factor = 3
             enhance_t x = p.ch[c];
-            enhance_t r = curve_in.read();
+        enhance_t r = curve_pack.ch[c];
             for (int iter = 0; iter < ENHANCE_ITERS; iter++) {
 #pragma HLS UNROLL factor = 1
                 x = x + r * x * (x - enhance_t(1.0));
@@ -1114,15 +1151,15 @@ void enhance_image_stream(hls::stream<PixelFM3>& img_in, hls::stream<enhance_t>&
     }
 }
 
-void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<enhance_t>& curve_stream, int low_h,
+void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<CurvePix3_t>& curve_stream, int low_h,
                                int low_w, int high_h, int high_w) {
 #pragma HLS INLINE off
     const int CH = 3;
     enhance_t line_buf_0[MAX_LOW_W][CH];
     enhance_t line_buf_1[MAX_LOW_W][CH];
-#pragma HLS BIND_STORAGE variable = line_buf_0 type = ram_1p impl = bram
+#pragma HLS BIND_STORAGE variable = line_buf_0 type = ram_2p impl = bram
 #pragma HLS ARRAY_PARTITION variable = line_buf_0 complete dim = 2
-#pragma HLS BIND_STORAGE variable = line_buf_1 type = ram_1p impl = bram
+#pragma HLS BIND_STORAGE variable = line_buf_1 type = ram_2p impl = bram
 #pragma HLS ARRAY_PARTITION variable = line_buf_1 complete dim = 2
 
     int   cur_r0  = -1;
@@ -1140,10 +1177,7 @@ void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<enhance_t
         enhance_t w_y = (enhance_t)(y_f - (float)r0);
 
         if (r0 != cur_r0 && r0 != cur_r1) {
-            for (int lw = 0; lw < low_w; lw++) {
-#pragma HLS PIPELINE II = 1
-                for (int c = 0; c < CH; c++) line_buf_0[lw][c] = read_mem_enhance(curve_buf_low, (r0 * low_w + lw) * CH + c);
-            }
+            load_curve_row_cached(curve_buf_low, line_buf_0, r0, low_w);
             cur_r0 = r0;
         } else if (r0 == cur_r1) {
             for (int lw = 0; lw < low_w; lw++) {
@@ -1154,10 +1188,7 @@ void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<enhance_t
         }
 
         if (r1 != cur_r1) {
-            for (int lw = 0; lw < low_w; lw++) {
-#pragma HLS PIPELINE II = 1
-                for (int c = 0; c < CH; c++) line_buf_1[lw][c] = read_mem_enhance(curve_buf_low, (r1 * low_w + lw) * CH + c);
-            }
+            load_curve_row_cached(curve_buf_low, line_buf_1, r1, low_w);
             cur_r1 = r1;
         }
 
@@ -1171,6 +1202,7 @@ void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<enhance_t
             if (c1 >= low_w) c1 = low_w - 1;
             enhance_t w_x = (enhance_t)(x_f - (float)c0);
 
+            CurvePix3_t curve_pix;
             for (int c = 0; c < CH; c++) {
 #pragma HLS UNROLL
                 enhance_t v00 = line_buf_0[c0][c];
@@ -1179,8 +1211,9 @@ void upsample_curves_to_stream(const mem_t* curve_buf_low, hls::stream<enhance_t
                 enhance_t v11 = line_buf_1[c1][c];
                 enhance_t interp0 = v00 * (enhance_t(1.0) - w_x) + v01 * w_x;
                 enhance_t interp1 = v10 * (enhance_t(1.0) - w_x) + v11 * w_x;
-                curve_stream.write(interp0 * (enhance_t(1.0) - w_y) + interp1 * w_y);
+                curve_pix.ch[c] = interp0 * (enhance_t(1.0) - w_y) + interp1 * w_y;
             }
+            curve_stream.write(curve_pix);
         }
     }
 }
@@ -1408,7 +1441,7 @@ void upsample_and_enhance(mem_t* curve_low, mem_t* curve_high, fm_t* img_buf, ap
 
     hls::stream<PixelFM3>  s_img_in("s_img_in");
     hls::stream<PixelFM3>  s_img_out("s_img_out");
-    hls::stream<enhance_t> s_curve("s_curve");
+    hls::stream<CurvePix3_t> s_curve("s_curve");
 
 #pragma HLS STREAM variable = s_img_in depth = IN_STREAM_DEPTH
 #pragma HLS BIND_STORAGE variable = s_img_in type = fifo impl = srl
@@ -1446,26 +1479,32 @@ void                            zero_dce_accel(ap_uint<32>* in_img,   // input i
 #pragma HLS INTERFACE s_axilite port = height bundle = control
 #pragma HLS INTERFACE s_axilite port = width bundle = control
 
-#pragma HLS INTERFACE m_axi port = in_img offset = slave bundle = gmem0 depth = DEPTH_IMG
+#pragma HLS INTERFACE m_axi port = in_img offset = slave bundle = gmem0 depth = DEPTH_IMG \
+    max_read_burst_length = 64 num_read_outstanding = 32
 #pragma HLS INTERFACE s_axilite port = in_img bundle = control
 
-#pragma HLS INTERFACE m_axi port = out_img offset = slave bundle = gmem0 depth = DEPTH_IMG
+#pragma HLS INTERFACE m_axi port = out_img offset = slave bundle = gmem3 depth = DEPTH_IMG \
+    max_write_burst_length = 64 num_write_outstanding = 32
 #pragma HLS INTERFACE s_axilite port = out_img bundle = control
 
-#pragma HLS INTERFACE m_axi port = lowres_ddr offset = slave bundle = gmem1 depth = SAFE_DEPTH_LOWRES
+#pragma HLS INTERFACE m_axi port = lowres_ddr offset = slave bundle = gmem4 depth = SAFE_DEPTH_LOWRES \
+    max_read_burst_length = 64 num_read_outstanding = 32 max_write_burst_length = 64 num_write_outstanding = 32
 #pragma HLS INTERFACE s_axilite port = lowres_ddr bundle = control
 
-#pragma HLS INTERFACE m_axi port = feature_maps offset = slave bundle = gmem1 depth = SAFE_DEPTH_FMAP * 6
+#pragma HLS INTERFACE m_axi port = feature_maps offset = slave bundle = gmem1 depth = SAFE_DEPTH_FMAP * 6 \
+    max_read_burst_length = 64 num_read_outstanding = 32 max_write_burst_length = 64 num_write_outstanding = 32
 #pragma HLS INTERFACE s_axilite port = feature_maps bundle = control
 
-#pragma HLS INTERFACE m_axi port = curve_buf_low_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_CURVE_LOW
+#pragma HLS INTERFACE m_axi port = curve_buf_low_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_CURVE_LOW \
+    max_read_burst_length = 64 num_read_outstanding = 32 max_write_burst_length = 64 num_write_outstanding = 32
 #pragma HLS INTERFACE s_axilite port = curve_buf_low_ddr bundle = control
 
-#pragma HLS INTERFACE m_axi port = curve_buf_high_ddr offset = slave bundle = gmem2 depth = SAFE_DEPTH_HIGH
+#pragma HLS INTERFACE m_axi port = curve_buf_high_ddr offset = slave bundle = gmem5 depth = SAFE_DEPTH_HIGH \
+    max_read_burst_length = 64 num_read_outstanding = 32 max_write_burst_length = 64 num_write_outstanding = 32
 #pragma HLS INTERFACE s_axilite port = curve_buf_high_ddr bundle = control
 
-#pragma HLS INTERFACE m_axi port = img_buf_ddr offset = slave bundle                            = gmem2 depth = \
-    SAFE_DEPTH_HIGH                                                          max_widen_bitwidth = 128
+#pragma HLS INTERFACE m_axi port = img_buf_ddr offset = slave bundle = gmem6 depth = SAFE_DEPTH_HIGH \
+    max_widen_bitwidth = 128 max_read_burst_length = 64 num_read_outstanding = 16 max_write_burst_length = 64 num_write_outstanding = 16
 #pragma HLS INTERFACE s_axilite port = img_buf_ddr bundle = control
 
     // Defined offsets
